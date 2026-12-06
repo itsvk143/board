@@ -16,7 +16,7 @@ async function runTestSuite() {
   const { VERIFIED_PYQ_BANK } = await import('../src/data/verifiedPyqBank.js');
 
   let passedTests = 0;
-  let totalTests = 21;
+  let totalTests = 22;
 
   // -------------------------------------------------------------
   // Test 1: Class 10 Science Isolation
@@ -743,6 +743,70 @@ async function runTestSuite() {
       mathIdDups,
       mathExactDups,
       mathMaxMatrixOverlap
+    });
+  }
+
+  // -------------------------------------------------------------
+  // Test 22: CBSE Class 10 Science 40-Paper Cross-Paper Zero Duplication & 40x40 Matrix
+  // -------------------------------------------------------------
+  console.log('\n[RUNNING TEST 22] CBSE Class 10 Science 40-Paper Cross-Paper Zero Duplication & 40x40 Matrix...');
+  const globalSciIds = new Set();
+  const globalSciNorms = new Set();
+  let sciIdDups = 0;
+  let sciExactDups = 0;
+  let sciMaxMatrixOverlap = 0;
+
+  const sciPaperSets = cbseC10SciPapers.map(p => {
+    const idSet = new Set();
+    const normSet = new Set();
+    p.sections.forEach(sec => {
+      sec.questions.forEach(q => {
+        if (q.sourceQuestionId) {
+          if (globalSciIds.has(q.sourceQuestionId)) sciIdDups++;
+          globalSciIds.add(q.sourceQuestionId);
+          idSet.add(q.sourceQuestionId);
+        }
+        const norm = normalizeQuestionText(q.questionText);
+        if (globalSciNorms.has(norm)) {
+          sciExactDups++;
+        } else {
+          globalSciNorms.add(norm);
+        }
+        normSet.add(norm);
+      });
+    });
+    return { id: p.id, idSet, normSet };
+  });
+
+  for (let i = 0; i < sciPaperSets.length; i++) {
+    for (let j = i + 1; j < sciPaperSets.length; j++) {
+      let shared = 0;
+      for (const qid of sciPaperSets[i].idSet) {
+        if (sciPaperSets[j].idSet.has(qid)) shared++;
+      }
+      for (const nm of sciPaperSets[i].normSet) {
+        if (sciPaperSets[j].normSet.has(nm)) shared++;
+      }
+      if (shared > sciMaxMatrixOverlap) sciMaxMatrixOverlap = shared;
+    }
+  }
+
+  if (
+    cbseC10SciPapers.length === 40 &&
+    globalSciNorms.size === 1520 &&
+    sciIdDups === 0 &&
+    sciExactDups === 0 &&
+    sciMaxMatrixOverlap === 0
+  ) {
+    console.log(`  ✓ PASSED: All 40 CBSE Class 10 Science papers contain 1,520 unique questions. 40x40 similarity matrix off-diagonal max overlap = 0%.`);
+    passedTests++;
+  } else {
+    console.error(`  ✗ FAILED: Science cross-paper duplication detected!`, {
+      papers: cbseC10SciPapers.length,
+      uniqueNorms: globalSciNorms.size,
+      sciIdDups,
+      sciExactDups,
+      sciMaxMatrixOverlap
     });
   }
 
