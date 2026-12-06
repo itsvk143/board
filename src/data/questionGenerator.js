@@ -825,7 +825,7 @@ export function generate2026AlignedSections(subjectId, classLevel, paperNumber, 
   const subjectCode = (subjectId === 'hindi-a') ? '002' : ((subjectId === 'hindi-b') ? '085' : ((subjectId === 'english-184') ? '184' : ((subjectId === 'english-101') ? '101' : null)));
 
   const paperId = `${board.toLowerCase()}-${classLevel}-${subjectId}-${tier}-${paperNumber}`;
-  const isSstDisjoint = board === 'CBSE' && classKey === '10' && (subjectId === 'social-science' || subjectId === 'mathematics' || subjectId === 'science' || subjectId === 'english-184' || subjectId === 'english-101');
+  const isSstDisjoint = board === 'CBSE' && classKey === '10' && (subjectId === 'social-science' || subjectId === 'mathematics' || subjectId === 'science' || subjectId === 'english-184' || subjectId === 'english-101' || subjectId === 'hindi-a');
   const sstSlot = (tier === 'model' ? 20 : (tier === 'pyq' ? 30 : 0)) + (paperNumber - 1);
   const sections = [];
   let globalQNum = 1;

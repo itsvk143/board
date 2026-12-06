@@ -16,7 +16,7 @@ async function runTestSuite() {
   const { VERIFIED_PYQ_BANK } = await import('../src/data/verifiedPyqBank.js');
 
   let passedTests = 0;
-  let totalTests = 24;
+  let totalTests = 25;
 
   // -------------------------------------------------------------
   // Test 1: Class 10 Science Isolation
@@ -937,6 +937,80 @@ async function runTestSuite() {
       eng101IdDups,
       eng101ExactDups,
       eng101MaxMatrixOverlap
+    });
+  }
+
+  // -------------------------------------------------------------
+  // Test 25: CBSE Class 10 Hindi Course A (Code 002) 40-Paper Cross-Paper Zero Duplication, Exclusions & 40x40 Matrix
+  // -------------------------------------------------------------
+  console.log('\n[RUNNING TEST 25] CBSE Class 10 Hindi Course A (Code 002) 40-Paper Cross-Paper Zero Duplication & 40x40 Matrix...');
+  const cbseC10HindiAPapers = ALL_PAPERS.filter(p => p.board === 'CBSE' && p.classLevel === '10' && p.subjectId === 'hindi-a');
+  const globalHindiAIds = new Set();
+  const globalHindiANorms = new Set();
+  let hindiAIdDups = 0;
+  let hindiAExactDups = 0;
+  let hindiAMaxMatrixOverlap = 0;
+  let hindiAExcludedCount = 0;
+  const bannedHindiATerms = ['छाया मत छूना', 'कन्यादान', 'स्त्री-शिक्षा के विरोधी', 'मानवीय करुणा की दिव्य चमक', 'एही ठैयाँ झुलनी', 'जॉर्ज पंचम की नाक'];
+
+  const hindiAPaperSets = cbseC10HindiAPapers.map(p => {
+    const idSet = new Set();
+    const normSet = new Set();
+    p.sections.forEach(sec => {
+      sec.questions.forEach(q => {
+        if (q.sourceQuestionId) {
+          if (globalHindiAIds.has(q.sourceQuestionId)) hindiAIdDups++;
+          globalHindiAIds.add(q.sourceQuestionId);
+          idSet.add(q.sourceQuestionId);
+        }
+        const norm = normalizeQuestionText(q.questionText);
+        if (globalHindiANorms.has(norm)) {
+          hindiAExactDups++;
+        } else {
+          globalHindiANorms.add(norm);
+        }
+        normSet.add(norm);
+        const fullStr = `${q.questionText || ''} ${q.chapter || ''} ${(q.options || []).join(' ')}`;
+        for (const term of bannedHindiATerms) {
+          if (fullStr.includes(term)) hindiAExcludedCount++;
+        }
+        if (/(?:^|[^\u0900-\u097F])श्लेष(?:[^\u0900-\u097F]|$)/.test(fullStr)) hindiAExcludedCount++;
+      });
+    });
+    return { id: p.id, idSet, normSet };
+  });
+
+  for (let i = 0; i < hindiAPaperSets.length; i++) {
+    for (let j = i + 1; j < hindiAPaperSets.length; j++) {
+      let shared = 0;
+      for (const qid of hindiAPaperSets[i].idSet) {
+        if (hindiAPaperSets[j].idSet.has(qid)) shared++;
+      }
+      for (const nm of hindiAPaperSets[i].normSet) {
+        if (hindiAPaperSets[j].normSet.has(nm)) shared++;
+      }
+      if (shared > hindiAMaxMatrixOverlap) hindiAMaxMatrixOverlap = shared;
+    }
+  }
+
+  if (
+    cbseC10HindiAPapers.length === 40 &&
+    globalHindiANorms.size === 1520 &&
+    hindiAIdDups === 0 &&
+    hindiAExactDups === 0 &&
+    hindiAMaxMatrixOverlap === 0 &&
+    hindiAExcludedCount === 0
+  ) {
+    console.log(`  ✓ PASSED: All 40 CBSE Class 10 Hindi Course A (Code 002) papers contain 1,520 unique questions, 0 excluded texts/Shlesh, and 40x40 similarity matrix off-diagonal max overlap = 0%.`);
+    passedTests++;
+  } else {
+    console.error(`  ✗ FAILED: Hindi Course A audit check failed!`, {
+      papers: cbseC10HindiAPapers.length,
+      uniqueNorms: globalHindiANorms.size,
+      hindiAIdDups,
+      hindiAExactDups,
+      hindiAMaxMatrixOverlap,
+      hindiAExcludedCount
     });
   }
 
