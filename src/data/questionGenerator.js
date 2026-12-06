@@ -824,6 +824,8 @@ export function generate2026AlignedSections(subjectId, classLevel, paperNumber, 
   const subjectCode = (subjectId === 'hindi-a') ? '002' : ((subjectId === 'hindi-b') ? '085' : ((subjectId === 'english-184') ? '184' : ((subjectId === 'english-101') ? '101' : null)));
 
   const paperId = `${board.toLowerCase()}-${classLevel}-${subjectId}-${tier}-${paperNumber}`;
+  const isSstDisjoint = board === 'CBSE' && classKey === '10' && subjectId === 'social-science';
+  const sstSlot = (tier === 'model' ? 20 : (tier === 'pyq' ? 30 : 0)) + (paperNumber - 1);
   const sections = [];
   let globalQNum = 1;
 
@@ -1081,10 +1083,13 @@ export function generate2026AlignedSections(subjectId, classLevel, paperNumber, 
           const isAR = secSpec.hasAR && qNum >= secSpec.arRange[0] && qNum <= secSpec.arRange[1];
 
           if (isAR) {
-            const preferredIndex = (qNum + paperNumber) % ars.length;
+            const preferredIndex = isSstDisjoint
+              ? (sstSlot * 2 + (qNum - secSpec.arRange[0]))
+              : (qNum + paperNumber) % ars.length;
             const t = pickUniqueItem(ars, preferredIndex, 'Assertion-Reason', qNum, secSpec);
             qObj = {
               id: `${paperId}-q${qNum}`,
+              sourceQuestionId: t.id || null,
               qNumber: qNum,
               type: 'Assertion-Reason',
               marks: secSpec.marksPerQ || 1,
@@ -1102,10 +1107,13 @@ export function generate2026AlignedSections(subjectId, classLevel, paperNumber, 
               solution: t.sol
             };
           } else {
-            const preferredIndex = (i * 2 + paperNumber * 3) % mcqs.length;
+            const preferredIndex = isSstDisjoint
+              ? (sstSlot * 18 + i)
+              : (i * 2 + paperNumber * 3) % mcqs.length;
             const t = pickUniqueItem(mcqs, preferredIndex, 'MCQ', qNum, secSpec);
             qObj = {
               id: `${paperId}-q${qNum}`,
+              sourceQuestionId: t.id || null,
               qNumber: qNum,
               type: 'MCQ',
               marks: secSpec.marksPerQ || 1,
@@ -1124,10 +1132,13 @@ export function generate2026AlignedSections(subjectId, classLevel, paperNumber, 
             };
           }
         } else if (secSpec.sectionId === 'B') {
-          const preferredIndex = (i + paperNumber * 2) % vsa.length;
+          const preferredIndex = isSstDisjoint
+            ? (sstSlot * 5 + i)
+            : (i + paperNumber * 2) % vsa.length;
           const t = pickUniqueItem(vsa, preferredIndex, 'Very Short Answer', qNum, secSpec);
           qObj = {
             id: `${paperId}-q${qNum}`,
+            sourceQuestionId: t.id || null,
             qNumber: qNum,
             type: 'Very Short Answer',
             marks: secSpec.marksPerQ || 2,
@@ -1144,10 +1155,13 @@ export function generate2026AlignedSections(subjectId, classLevel, paperNumber, 
             solution: t.sol
           };
         } else if (secSpec.sectionId === 'C') {
-          const preferredIndex = (i + paperNumber) % sa.length;
+          const preferredIndex = isSstDisjoint
+            ? (sstSlot * 6 + i)
+            : (i + paperNumber) % sa.length;
           const t = pickUniqueItem(sa, preferredIndex, 'Short Answer', qNum, secSpec);
           qObj = {
             id: `${paperId}-q${qNum}`,
+            sourceQuestionId: t.id || null,
             qNumber: qNum,
             type: 'Short Answer',
             marks: secSpec.marksPerQ || 3,
@@ -1165,10 +1179,13 @@ export function generate2026AlignedSections(subjectId, classLevel, paperNumber, 
           };
         } else if (secSpec.sectionId === 'D') {
           if (secSpec.marksPerQ === 4) {
-            const preferredIndex = (i + paperNumber) % caseStudies.length;
+            const preferredIndex = isSstDisjoint
+              ? (sstSlot * 3 + i)
+              : (i + paperNumber) % caseStudies.length;
             const t = pickUniqueItem(caseStudies, preferredIndex, 'Case-Based', qNum, secSpec);
             qObj = {
               id: `${paperId}-q${qNum}`,
+              sourceQuestionId: t.id || null,
               qNumber: qNum,
               type: 'Case-Based',
               marks: 4,
@@ -1179,16 +1196,20 @@ export function generate2026AlignedSections(subjectId, classLevel, paperNumber, 
               book: t.book || null,
               board,
               chapter: t.chapter,
-              questionText: `**${t.title || 'Case-Based Unit'}**\n\n${t.text}`,
+              questionText: t.text.startsWith('**') ? t.text : `**${t.title || 'Case-Based Unit'}**\n\n${t.text}`,
               subQuestions: t.subQuestions,
+              correctAnswer: t.ans,
               markingRubric: t.rubric,
-              solution: 'Detailed sub-question solutions provided.'
+              solution: t.sol || 'Detailed sub-question solutions provided.'
             };
           } else {
-            const preferredIndex = (i + paperNumber) % la.length;
+            const preferredIndex = isSstDisjoint
+              ? (sstSlot * 4 + i)
+              : (i + paperNumber) % la.length;
             const t = pickUniqueItem(la, preferredIndex, 'Long Answer', qNum, secSpec);
             qObj = {
               id: `${paperId}-q${qNum}`,
+              sourceQuestionId: t.id || null,
               qNumber: qNum,
               type: 'Long Answer',
               marks: secSpec.marksPerQ || 5,
@@ -1207,10 +1228,13 @@ export function generate2026AlignedSections(subjectId, classLevel, paperNumber, 
           }
         } else if (secSpec.sectionId === 'E') {
           if (secSpec.marksPerQ === 4) {
-            const preferredIndex = (i + paperNumber) % caseStudies.length;
+            const preferredIndex = isSstDisjoint
+              ? (sstSlot * 3 + i)
+              : (i + paperNumber) % caseStudies.length;
             const t = pickUniqueItem(caseStudies, preferredIndex, 'Case-Based', qNum, secSpec);
             qObj = {
               id: `${paperId}-q${qNum}`,
+              sourceQuestionId: t.id || null,
               qNumber: qNum,
               type: 'Case-Based',
               marks: 4,
@@ -1221,7 +1245,7 @@ export function generate2026AlignedSections(subjectId, classLevel, paperNumber, 
               book: t.book || null,
               board,
               chapter: t.chapter,
-              questionText: `**${t.title || 'Competency Unit'}**\n\n${t.text}`,
+              questionText: t.text.startsWith('**') ? t.text : `**${t.title || 'Competency Unit'}**\n\n${t.text}`,
               subQuestions: t.subQuestions,
               correctAnswer: t.ans,
               markingRubric: t.rubric,

@@ -16,7 +16,7 @@ async function runTestSuite() {
   const { VERIFIED_PYQ_BANK } = await import('../src/data/verifiedPyqBank.js');
 
   let passedTests = 0;
-  let totalTests = 19;
+  let totalTests = 20;
 
   // -------------------------------------------------------------
   // Test 1: Class 10 Science Isolation
@@ -608,6 +608,78 @@ async function runTestSuite() {
     passedTests++;
   } else {
     console.error(`  ✗ FAILED: Found ${sstJargonViolations.length} violations in CBSE Class 10 Social Science!`, sstJargonViolations.slice(0, 3));
+  }
+
+  // -------------------------------------------------------------
+  // Test 20: CBSE Class 10 Social Science 40-Paper Cross-Paper Zero Duplication & 40x40 Matrix
+  // -------------------------------------------------------------
+  console.log('\n[RUNNING TEST 20] CBSE Class 10 Social Science 40-Paper Cross-Paper Zero Duplication & 40x40 Matrix...');
+  const globalSstIds = new Set();
+  const globalSstNorms = new Set();
+  const globalSstStems = [];
+  let crossPaperIdDups = 0;
+  let crossPaperExactDups = 0;
+  let crossPaperSemDups = 0;
+  let maxMatrixOverlap = 0;
+
+  const paperQuestionSets = cbseC10SstPapers.map(p => {
+    const idSet = new Set();
+    const normSet = new Set();
+    p.sections.forEach(sec => {
+      sec.questions.forEach(q => {
+        if (q.sourceQuestionId) {
+          if (globalSstIds.has(q.sourceQuestionId)) crossPaperIdDups++;
+          globalSstIds.add(q.sourceQuestionId);
+          idSet.add(q.sourceQuestionId);
+        }
+        const norm = normalizeQuestionText(q.questionText);
+        if (globalSstNorms.has(norm)) {
+          crossPaperExactDups++;
+        } else {
+          globalSstNorms.add(norm);
+        }
+        normSet.add(norm);
+        if (globalSstStems.some(prev => areQuestionsNearDuplicate(q.questionText, prev))) {
+          crossPaperSemDups++;
+        } else {
+          globalSstStems.push(q.questionText);
+        }
+      });
+    });
+    return { id: p.id, idSet, normSet };
+  });
+
+  for (let i = 0; i < paperQuestionSets.length; i++) {
+    for (let j = i + 1; j < paperQuestionSets.length; j++) {
+      let shared = 0;
+      for (const qid of paperQuestionSets[i].idSet) {
+        if (paperQuestionSets[j].idSet.has(qid)) shared++;
+      }
+      for (const nm of paperQuestionSets[i].normSet) {
+        if (paperQuestionSets[j].normSet.has(nm)) shared++;
+      }
+      if (shared > maxMatrixOverlap) maxMatrixOverlap = shared;
+    }
+  }
+
+  if (
+    cbseC10SstPapers.length === 40 &&
+    globalSstNorms.size === 1520 &&
+    crossPaperIdDups === 0 &&
+    crossPaperExactDups === 0 &&
+    crossPaperSemDups === 0 &&
+    maxMatrixOverlap === 0
+  ) {
+    console.log(`  ✓ PASSED: All 40 CBSE Class 10 Social Science papers contain 1,520 unique questions. 40x40 similarity matrix off-diagonal max overlap = 0%.`);
+    passedTests++;
+  } else {
+    console.error(`  ✗ FAILED: Cross-paper duplication detected!`, {
+      uniqueNorms: globalSstNorms.size,
+      crossPaperIdDups,
+      crossPaperExactDups,
+      crossPaperSemDups,
+      maxMatrixOverlap
+    });
   }
 
   console.log('\n===============================================================');

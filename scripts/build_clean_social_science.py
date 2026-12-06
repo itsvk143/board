@@ -2030,45 +2030,51 @@ caseStudies = [
     }
 ]
 
-bank = {
-    "mcqs": mcqs,
-    "ars": ars,
-    "vsa": vsa,
-    "sa": sa,
-    "la": la,
-    "caseStudies": caseStudies
-}
+def get_base_bank():
+    b = {
+        "mcqs": list(mcqs),
+        "ars": list(ars),
+        "vsa": list(vsa),
+        "sa": list(sa),
+        "la": list(la),
+        "caseStudies": list(caseStudies),
+    }
 
-# Attach structured subQuestions to every case study for UI & audit compliance
-for cs in bank["caseStudies"]:
-    parts = cs["text"].split("**Sub-questions:**")
-    passage = parts[0].strip()
-    sub_block = parts[1].strip() if len(parts) > 1 else ""
-    sub_lines = [ln.strip() for ln in sub_block.splitlines() if ln.strip()]
-    ans_lines = re.split(r'\s*\((?:i|ii|iii)\)\s*', cs["ans"].strip())
-    ans_lines = [a.strip() for a in ans_lines if a.strip()]
-    sol_lines = re.split(r'\s*\((?:i|ii|iii)\)\s*', cs["sol"].strip())
-    sol_lines = [s.strip() for s in sol_lines if s.strip()]
-    sub_qs = []
-    for idx_s, s_line in enumerate(sub_lines):
-        m_marks = 2 if "[2M]" in s_line else 1
-        clean_q = re.sub(r'^\((?:i|ii|iii)\)\s*', '', s_line).replace('[1M]', '').replace('[2M]', '').strip()
-        sub_qs.append({
-            "label": ["(i)", "(ii)", "(iii)"][idx_s] if idx_s < 3 else f"({idx_s+1})",
-            "questionText": clean_q,
-            "marks": m_marks,
-            "correctAnswer": ans_lines[idx_s] if idx_s < len(ans_lines) else cs["ans"],
-            "solution": sol_lines[idx_s] if idx_s < len(sol_lines) else cs["sol"]
-        })
-    cs["title"] = passage.splitlines()[0].replace("**", "").strip()
-    cs["subQuestions"] = sub_qs
+    # Attach structured subQuestions to every case study for UI & audit compliance
+    for cs in b["caseStudies"]:
+        if "subQuestions" in cs:
+            continue
+        parts = cs["text"].split("**Sub-questions:**")
+        passage = parts[0].strip()
+        sub_block = parts[1].strip() if len(parts) > 1 else ""
+        sub_lines = [ln.strip() for ln in sub_block.splitlines() if ln.strip()]
+        ans_lines = re.split(r'\s*\((?:i|ii|iii)\)\s*', cs["ans"].strip())
+        ans_lines = [a.strip() for a in ans_lines if a.strip()]
+        sol_lines = re.split(r'\s*\((?:i|ii|iii)\)\s*', cs["sol"].strip())
+        sol_lines = [s.strip() for s in sol_lines if s.strip()]
+        sub_qs = []
+        for idx_s, s_line in enumerate(sub_lines):
+            m_marks = 2 if "[2M]" in s_line else 1
+            clean_q = re.sub(r'^\((?:i|ii|iii)\)\s*', '', s_line).replace('[1M]', '').replace('[2M]', '').strip()
+            sub_qs.append({
+                "label": ["(i)", "(ii)", "(iii)"][idx_s] if idx_s < 3 else f"({idx_s+1})",
+                "questionText": clean_q,
+                "marks": m_marks,
+                "correctAnswer": ans_lines[idx_s] if idx_s < len(ans_lines) else cs["ans"],
+                "solution": sol_lines[idx_s] if idx_s < len(sol_lines) else cs["sol"]
+            })
+        cs["title"] = passage.splitlines()[0].replace("**", "").strip()
+        cs["subQuestions"] = sub_qs
+    return b
 
-dups = validate_bank_uniqueness(bank)
-if dups > 0:
-    raise SystemExit(f"Found {dups} duplicates!")
+if __name__ == "__main__":
+    bank = get_base_bank()
+    dups = validate_bank_uniqueness(bank)
+    if dups > 0:
+        raise SystemExit(f"Found {dups} duplicates!")
 
-output_path = "src/data/questionBanks/class10SocialScienceBank.js"
-js_content = f"""/**
+    output_path = "src/data/questionBanks/class10SocialScienceBank.js"
+    js_content = f"""/**
  * Authentic CBSE Class 10 Social Science (Code 087) Question Bank (2027 Pattern)
  * 100% NCERT Prescribed Syllabus Compliant across all 4 Components:
  * - History (India and the Contemporary World - II)
@@ -2081,7 +2087,7 @@ js_content = f"""/**
 export const CLASS_10_SOCIAL_SCIENCE_BANK = {json.dumps(bank, indent=2, ensure_ascii=False)};
 """
 
-with open(output_path, "w", encoding="utf-8") as f:
-    f.write(js_content)
+    with open(output_path, "w", encoding="utf-8") as f:
+        f.write(js_content)
 
-print(f"Successfully wrote {output_path}")
+    print(f"Successfully wrote {output_path}")
