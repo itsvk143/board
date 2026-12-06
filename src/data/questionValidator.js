@@ -63,8 +63,7 @@ export const VALID_CHAPTERS = {
       'Development',
       'Sectors of the Indian Economy',
       'Money and Credit',
-      'Globalisation and the Indian Economy',
-      'Consumer Rights'
+      'Globalisation and the Indian Economy'
     ],
     'english-184': [
       'Reading Skills: Discursive & Factual Case Passages',
@@ -484,6 +483,29 @@ export const FORBIDDEN_CLASS_10_MATH_JARGON = [
   'argand plane'
 ];
 
+export const FORBIDDEN_CLASS_10_SST_JARGON = [
+  'invariant boundary',
+  'conservation laws',
+  'conservation criteria',
+  'standard variables',
+  'standard operational conditions',
+  'core theorems',
+  'research laboratory',
+  'automated fabrication',
+  'technological paradigms',
+  'constitutive equations',
+  'coordinate translations',
+  'flux components',
+  'stochastic divergence',
+  'non-inertial reference',
+  'dissipation coefficients',
+  'rate constant',
+  'consumer rights',
+  'democracy and diversity',
+  'popular struggles and movements',
+  'challenges to democracy'
+];
+
 /**
  * Forbidden keywords in Class 12 (Strict Class 10-only elementary concepts when lacking advanced treatment)
  */
@@ -611,6 +633,16 @@ export function validateQuestion(question, expectedClass, expectedSubject, expec
       for (const jargon of FORBIDDEN_CLASS_10_MATH_JARGON) {
         if (combinedContent.includes(jargon.toLowerCase())) {
           errors.push(`NCERT Math Compliance Violation: Question contains prohibited senior concept/AI jargon "${jargon}". Must remain within Class 10 NCERT.`);
+          break;
+        }
+      }
+    }
+
+    // Strict CBSE Class 10 Social Science Syllabus & Zero AI Jargon Guard
+    if (expectedSubject === 'social-science') {
+      for (const jargon of FORBIDDEN_CLASS_10_SST_JARGON) {
+        if (combinedContent.includes(jargon.toLowerCase())) {
+          errors.push(`NCERT Social Science Compliance Violation: Question contains prohibited AI jargon or deleted syllabus topic "${jargon}".`);
           break;
         }
       }

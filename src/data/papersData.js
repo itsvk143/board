@@ -94,6 +94,7 @@ export const CHAPTERS_BY_CLASS_SUBJECT = {
       'The Age of Industrialisation',
       'Print Culture and the Modern World',
       'Resources and Development',
+      'Forest and Wildlife Resources',
       'Water Resources',
       'Agriculture',
       'Minerals and Energy Resources',
@@ -388,10 +389,17 @@ export const CHAPTERS_BY_SUBJECT = {
   ],
   'social-science': [
     'Rise of Nationalism in Europe',
+    'Nationalism in India',
     'Resources and Development',
-    'Power Sharing & Federalism',
-    'Development & Sectors of Indian Economy',
+    'Forest and Wildlife Resources',
+    'Power Sharing',
+    'Federalism',
+    'Gender, Religion and Caste',
+    'Political Parties',
+    'Development',
+    'Sectors of the Indian Economy',
     'Money and Credit',
+    'Globalisation and the Indian Economy',
     'Print Culture and the Modern World'
   ],
   'english-184': [

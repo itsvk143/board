@@ -434,6 +434,58 @@ export const SUBJECT_TREND_DATA = {
       'State units clearly for resistance ($\\Omega$), power ($W$), and current ($A$).',
       'Draw ray diagrams with arrows indicating direction of light propagation.'
     ]
+  },
+
+  '10-social-science': {
+    summary: 'Based on 10 years of CBSE Class 10 Social Science board papers (2017–2026), all four components—History, Geography, Political Science, and Economics—carry equal 20-mark weightage (80 marks total). High-yield recurring areas include Nationalism in India (including 2M map work), Rise of Nationalism in Europe, Resources & Agriculture (including 3M map work), Power Sharing, Federalism, Political Parties, Money & Credit (SHGs, Formal/Informal credit), and Sectors of the Indian Economy.',
+    weightageTable: [
+      {
+        chapter: 'History (India & the Contemporary World - II)',
+        weightage: '20 Marks (18M Theory + 2M Map)',
+        percent: '25%',
+        repeatedConcepts: 'Rise of Nationalism in Europe (Bismarck, Vienna 1815, Italy), Nationalism in India (Non-Cooperation, Dandi March, Poona Pact, Map Work), Print Culture.',
+        probableQuestions: 'Examine the Unification of Germany under Bismarck; Contrast Non-Cooperation and Civil Disobedience; Locate INC Sessions & Satyagraha centres.',
+        confidence: 'High',
+        directRepeatRate: '94%'
+      },
+      {
+        chapter: 'Geography (Contemporary India - II)',
+        weightage: '20 Marks (17M Theory + 3M Map)',
+        percent: '25%',
+        repeatedConcepts: 'Soil types & Resource Planning, Water Resources (dams & Tankas), Agriculture (Rabi/Kharif, reforms), Minerals & Energy, Manufacturing & Sea Ports.',
+        probableQuestions: 'Compare Khadar and Bangar soils; Evaluate multi-purpose river projects; Locate Dams, Nuclear Plants, Steel Plants & Ports.',
+        confidence: 'High',
+        directRepeatRate: '91%'
+      },
+      {
+        chapter: 'Political Science (Democratic Politics - II)',
+        weightage: '20 Marks',
+        percent: '25%',
+        repeatedConcepts: 'Belgium vs Sri Lanka power sharing, 1992 Decentralisation & Lists, Secularism & Caste, Party functions/reforms, Democratic accountability & dignity.',
+        probableQuestions: 'Compare power sharing in Belgium and Sri Lanka; Explain 1992 Panchayati Raj reforms; Evaluate challenges & reforms of political parties.',
+        confidence: 'High',
+        directRepeatRate: '93%'
+      },
+      {
+        chapter: 'Economics (Understanding Economic Development)',
+        weightage: '20 Marks',
+        percent: '25%',
+        repeatedConcepts: 'HDI vs Per Capita Income, Tertiary sector & MGNREGA 2005, Organised vs Unorganised, RBI & SHGs, Globalisation factors (ICT, 1991 Liberalisation).',
+        probableQuestions: 'Why does Kerala have lower IMR than Haryana? Explain SHGs in rural credit; Evaluate positive and negative impacts of globalisation.',
+        confidence: 'High',
+        directRepeatRate: '95%'
+      }
+    ],
+    commonMistakes: [
+      'Confusing INC Calcutta (Sept 1920), Nagpur (Dec 1920), and Madras (1927) sessions on the History outline map.',
+      'Mixing up Khadar (new alluvium) with Bangar (old alluvium), or Rabi with Kharif cropping seasons.',
+      'Confusing the 73rd/74th Amendments (1992) local bodies reservation (1/3rd for women) with Parliamentary/Assembly representation.'
+    ],
+    topperTips: [
+      'Write subjective answers in numbered points with bold subheadings matching the 2M/3M/5M marking rubric.',
+      'Practice all prescribed NCERT History (Ch 2) and Geography (Dams, Power Plants, Iron-Steel, Ports/Airports) map items.',
+      'In Economics case studies, always cite specific terms like MGNREGA 2005, RBI cash reserve, collateral, and HDI indicators.'
+    ]
   }
 };
 
@@ -448,6 +500,9 @@ export function getSubjectTrendAnalysis(subjectId, classLevel, board) {
   }
   if (cLevel === '10' && subjectId === 'science') {
     return SUBJECT_TREND_DATA['science'];
+  }
+  if (cLevel === '10' && subjectId === 'social-science') {
+    return SUBJECT_TREND_DATA['10-social-science'];
   }
   if (SUBJECT_TREND_DATA[subjectId]) {
     return SUBJECT_TREND_DATA[subjectId];

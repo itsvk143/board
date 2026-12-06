@@ -308,8 +308,8 @@ export default function App() {
                     : (filters.onlyFavorites ? 'Favorite Papers' : 'Question Papers')}
                 </h2>
                 <span className="catalog-count-pill">
-                  {displayedPapers.length === filteredPapers.length 
-                    ? `${filteredPapers.length} Papers` 
+                  {displayedPapers.length === filteredPapers.length
+                    ? `${filteredPapers.length} Papers`
                     : `${displayedPapers.length} of ${filteredPapers.length} Papers`}
                 </span>
               </div>

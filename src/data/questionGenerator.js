@@ -1223,8 +1223,9 @@ export function generate2026AlignedSections(subjectId, classLevel, paperNumber, 
               chapter: t.chapter,
               questionText: `**${t.title || 'Competency Unit'}**\n\n${t.text}`,
               subQuestions: t.subQuestions,
+              correctAnswer: t.ans,
               markingRubric: t.rubric,
-              solution: 'Detailed step-by-step case analysis provided.'
+              solution: t.sol || 'Detailed step-by-step case analysis provided.'
             };
           } else {
             const preferredIndex = (i + paperNumber) % la.length;

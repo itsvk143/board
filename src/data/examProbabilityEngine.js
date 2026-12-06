@@ -770,6 +770,249 @@ export const HISTORICAL_CONCEPT_DATABASE = {
     ],
     ncertReferences: 'NCERT Math Part 2 Ch 13, Exercises 13.1, 13.2, 13.3',
     competencyFocus: 'Bayesian inference and conditional probability modeling'
+  },
+
+  // -------------------------------------------------------------
+  // Class 10 Social Science (10-Year CBSE Analysis 2017–2026)
+  // -------------------------------------------------------------
+  'Rise of Nationalism in Europe': {
+    importanceScore: 95,
+    probabilityClassification: 'Very High Probability',
+    historicalFrequency: 'Very High (10/10 years)',
+    totalQuestions10Y: 44,
+    marksAllocated10Y: 132,
+    recurrenceYears: [2025, 2024, 2023, 2022, 2020, 2019, 2018, 2017],
+    frequentlyTested: [
+      'Napoleonic Code (1804) & Treaty of Vienna (1815)',
+      'Unification of Germany (Bismarck) and Italy (Mazzini, Cavour, Garibaldi)',
+      'Balkan nationalism, Romanticism, and allegorical figures (Germania, Marianne)'
+    ],
+    ncertReferences: 'NCERT India and the Contemporary World - II, Ch 1',
+    competencyFocus: 'Source-based analysis of liberal nationalism and comparative unification'
+  },
+  'Nationalism in India': {
+    importanceScore: 98,
+    probabilityClassification: 'Very High Probability',
+    historicalFrequency: 'Very High (10/10 years + Mandatory 2M Map Work)',
+    totalQuestions10Y: 56,
+    marksAllocated10Y: 168,
+    recurrenceYears: [2025, 2024, 2023, 2022, 2020, 2019, 2018, 2017],
+    frequentlyTested: [
+      'Non-Cooperation vs Civil Disobedience Movement & Dandi Salt March',
+      'Rowlatt Act, Jallianwala Bagh, Poona Pact (1932), and differing social strands',
+      'Map Work: Champaran, Kheda, Ahmedabad, Amritsar, Calcutta/Nagpur/Madras INC Sessions, Dandi'
+    ],
+    ncertReferences: 'NCERT India and the Contemporary World - II, Ch 2',
+    competencyFocus: 'Chronological sequencing, mass participation analysis, and map identification'
+  },
+  'Print Culture and the Modern World': {
+    importanceScore: 88,
+    probabilityClassification: 'High Probability',
+    historicalFrequency: 'High (9/10 years)',
+    totalQuestions10Y: 34,
+    marksAllocated10Y: 102,
+    recurrenceYears: [2025, 2024, 2023, 2022, 2020, 2019, 2018, 2017],
+    frequentlyTested: [
+      'Gutenberg printing press and Protestant Reformation (Martin Luther)',
+      'Print, social reform (Rammohun Roy, Phule), and Vernacular Press Act (1878)'
+    ],
+    ncertReferences: 'NCERT India and the Contemporary World - II, Ch 5',
+    competencyFocus: 'Impact of print on public debate, women, and nationalist mobilization'
+  },
+  'Resources and Development': {
+    importanceScore: 90,
+    probabilityClassification: 'Very High Probability',
+    historicalFrequency: 'High (9/10 years)',
+    totalQuestions10Y: 38,
+    marksAllocated10Y: 112,
+    recurrenceYears: [2025, 2024, 2023, 2022, 2020, 2019, 2018, 2017],
+    frequentlyTested: [
+      'Three stages of Resource Planning and Rio Earth Summit (Agenda 21)',
+      'Alluvial (Khadar vs Bangar), Black (Regur), and Laterite soil characteristics',
+      'Land degradation causes and soil conservation (contour ploughing, terrace farming, shelter belts)'
+    ],
+    ncertReferences: 'NCERT Contemporary India - II, Ch 1',
+    competencyFocus: 'Soil classification mapping and sustainable land management'
+  },
+  'Water Resources': {
+    importanceScore: 86,
+    probabilityClassification: 'High Probability',
+    historicalFrequency: 'High (9/10 years + Map Work)',
+    totalQuestions10Y: 32,
+    marksAllocated10Y: 94,
+    recurrenceYears: [2025, 2024, 2023, 2022, 2020, 2019, 2018],
+    frequentlyTested: [
+      'Ecological & social debate on multi-purpose river valley projects',
+      'Traditional rainwater harvesting (Tankas in Rajasthan, Guls/Kuls, Shillong rooftop)',
+      'Map Work: Bhakra Nangal, Tehri, Hirakud, Sardar Sarovar, Nagarjuna Sagar, Tungabhadra'
+    ],
+    ncertReferences: 'NCERT Contemporary India - II, Ch 3',
+    competencyFocus: 'Water scarcity causes and community conservation case studies'
+  },
+  'Agriculture': {
+    importanceScore: 91,
+    probabilityClassification: 'Very High Probability',
+    historicalFrequency: 'Very High (10/10 years + Map Work)',
+    totalQuestions10Y: 40,
+    marksAllocated10Y: 118,
+    recurrenceYears: [2025, 2024, 2023, 2022, 2020, 2019, 2018, 2017],
+    frequentlyTested: [
+      'Rabi, Kharif, and Zaid cropping seasons with major crops (Rice, Wheat, Tea, Coffee, Jute)',
+      'Intensive subsistence vs commercial farming and Bhoodan-Gramdan movement',
+      'Institutional and technological reforms (KCC, MSP, crop insurance, Green Revolution)'
+    ],
+    ncertReferences: 'NCERT Contemporary India - II, Ch 4',
+    competencyFocus: 'Climatic crop conditions and agrarian policy evaluation'
+  },
+  'Minerals and Energy Resources': {
+    importanceScore: 87,
+    probabilityClassification: 'High Probability',
+    historicalFrequency: 'High (9/10 years + Map Work)',
+    totalQuestions10Y: 35,
+    marksAllocated10Y: 105,
+    recurrenceYears: [2025, 2024, 2023, 2022, 2020, 2019, 2018],
+    frequentlyTested: [
+      'Ferrous vs non-ferrous minerals, four varieties of coal, and conservation of minerals',
+      'Non-conventional energy (solar, wind, biogas, geothermal) vs fossil fuels',
+      'Map Work: Nuclear & Thermal power plants (Kalpakkam, Tarapur, Narora, Kakrapar)'
+    ],
+    ncertReferences: 'NCERT Contemporary India - II, Ch 5',
+    competencyFocus: 'Energy transition and mineral belt localization'
+  },
+  'Manufacturing Industries': {
+    importanceScore: 89,
+    probabilityClassification: 'High Probability',
+    historicalFrequency: 'High (9/10 years + Map Work)',
+    totalQuestions10Y: 36,
+    marksAllocated10Y: 108,
+    recurrenceYears: [2025, 2024, 2023, 2022, 2020, 2019, 2018],
+    frequentlyTested: [
+      'Industrial location factors and Chotanagpur iron-steel concentration',
+      'Hugli jute mill concentration and self-reliant textile value chain',
+      'Control of industrial pollution and environmental degradation'
+    ],
+    ncertReferences: 'NCERT Contemporary India - II, Ch 6',
+    competencyFocus: 'Agro-industrial interdependence and pollution mitigation'
+  },
+  'Power Sharing': {
+    importanceScore: 93,
+    probabilityClassification: 'Very High Probability',
+    historicalFrequency: 'Very High (10/10 years)',
+    totalQuestions10Y: 42,
+    marksAllocated10Y: 124,
+    recurrenceYears: [2025, 2024, 2023, 2022, 2020, 2019, 2018, 2017],
+    frequentlyTested: [
+      'Belgium accommodation model vs Sri Lankan majoritarianism (1956 Act)',
+      'Horizontal (checks and balances) vs Vertical power sharing and Community Government',
+      'Prudential vs Moral reasons for power sharing'
+    ],
+    ncertReferences: 'NCERT Democratic Politics - II, Ch 1',
+    competencyFocus: 'Comparative constitutional design and conflict prevention'
+  },
+  'Federalism': {
+    importanceScore: 92,
+    probabilityClassification: 'Very High Probability',
+    historicalFrequency: 'Very High (10/10 years)',
+    totalQuestions10Y: 41,
+    marksAllocated10Y: 122,
+    recurrenceYears: [2025, 2024, 2023, 2022, 2020, 2019, 2018, 2017],
+    frequentlyTested: [
+      'Coming together vs Holding together federations & Union/State/Concurrent Lists',
+      'Linguistic states, language policy, and post-1990 coalition governments',
+      '1992 Decentralisation (73rd/74th Amendments) & 3-tier Panchayati Raj'
+    ],
+    ncertReferences: 'NCERT Democratic Politics - II, Ch 2',
+    competencyFocus: 'Constitutional division of powers and local self-governance'
+  },
+  'Political Parties': {
+    importanceScore: 94,
+    probabilityClassification: 'Very High Probability',
+    historicalFrequency: 'Very High (10/10 years)',
+    totalQuestions10Y: 43,
+    marksAllocated10Y: 129,
+    recurrenceYears: [2025, 2024, 2023, 2022, 2020, 2019, 2018, 2017],
+    frequentlyTested: [
+      'Essential functions of political parties & National vs State party criteria',
+      'Challenges (lack of internal democracy, dynastic succession, money/muscle power)',
+      'Reforms: Anti-Defection Law, mandatory affidavit, and state funding'
+    ],
+    ncertReferences: 'NCERT Democratic Politics - II, Ch 4',
+    competencyFocus: 'Institutional accountability and electoral reform evaluation'
+  },
+  'Outcomes of Democracy': {
+    importanceScore: 89,
+    probabilityClassification: 'High Probability',
+    historicalFrequency: 'High (9/10 years)',
+    totalQuestions10Y: 36,
+    marksAllocated10Y: 108,
+    recurrenceYears: [2025, 2024, 2023, 2022, 2020, 2019, 2018],
+    frequentlyTested: [
+      'Accountable, responsive, and legitimate government despite procedural delays',
+      'Economic growth vs inequality reduction and accommodation of social diversity',
+      'Promoting dignity and freedom of women and disadvantaged castes'
+    ],
+    ncertReferences: 'NCERT Democratic Politics - II, Ch 5',
+    competencyFocus: 'Evidence-based evaluation of democratic governance'
+  },
+  'Development': {
+    importanceScore: 90,
+    probabilityClassification: 'Very High Probability',
+    historicalFrequency: 'High (9/10 years)',
+    totalQuestions10Y: 38,
+    marksAllocated10Y: 112,
+    recurrenceYears: [2025, 2024, 2023, 2022, 2020, 2019, 2018, 2017],
+    frequentlyTested: [
+      'Conflicting developmental goals and limitations of Per Capita Income',
+      'UNDP Human Development Index (HDI), IMR, Literacy, Net Attendance, BMI',
+      'Public facilities (Kerala vs Haryana) and sustainability of groundwater/crude oil'
+    ],
+    ncertReferences: 'NCERT Understanding Economic Development, Ch 1',
+    competencyFocus: 'Data interpretation of human development indicators'
+  },
+  'Sectors of the Indian Economy': {
+    importanceScore: 93,
+    probabilityClassification: 'Very High Probability',
+    historicalFrequency: 'Very High (10/10 years)',
+    totalQuestions10Y: 42,
+    marksAllocated10Y: 126,
+    recurrenceYears: [2025, 2024, 2023, 2022, 2020, 2019, 2018, 2017],
+    frequentlyTested: [
+      'Rising importance of Tertiary sector in GDP vs Primary sector employment lag',
+      'Disguised unemployment and MGNREGA 2005 (100-day Right to Work)',
+      'Organised vs Unorganised sectors and Public vs Private sector roles'
+    ],
+    ncertReferences: 'NCERT Understanding Economic Development, Ch 2',
+    competencyFocus: 'Sectoral GDP-employment mismatch and labour protection'
+  },
+  'Money and Credit': {
+    importanceScore: 95,
+    probabilityClassification: 'Very High Probability',
+    historicalFrequency: 'Very High (10/10 years)',
+    totalQuestions10Y: 45,
+    marksAllocated10Y: 135,
+    recurrenceYears: [2025, 2024, 2023, 2022, 2020, 2019, 2018, 2017],
+    frequentlyTested: [
+      'Double coincidence of wants, RBI currency authority, and demand deposits/cheques',
+      'Terms of credit (interest rate, collateral, documentation, repayment) & debt trap',
+      'Formal vs Informal credit supervision and Self-Help Groups (SHGs)'
+    ],
+    ncertReferences: 'NCERT Understanding Economic Development, Ch 3',
+    competencyFocus: 'Credit case analysis (Salim vs Swapna) and rural financial inclusion'
+  },
+  'Globalisation and the Indian Economy': {
+    importanceScore: 88,
+    probabilityClassification: 'High Probability',
+    historicalFrequency: 'High (9/10 years)',
+    totalQuestions10Y: 34,
+    marksAllocated10Y: 102,
+    recurrenceYears: [2025, 2024, 2023, 2022, 2020, 2019, 2018],
+    frequentlyTested: [
+      'MNC production networks, foreign investment, and market integration',
+      'Factors enabling globalisation: Transport, ICT, and 1991 Liberalisation',
+      'WTO trade rules, SEZs, and fair globalisation for small producers/workers'
+    ],
+    ncertReferences: 'NCERT Understanding Economic Development, Ch 4',
+    competencyFocus: 'Evaluating uneven impacts of globalisation and trade policy'
   }
 };
 

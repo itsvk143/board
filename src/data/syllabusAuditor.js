@@ -173,11 +173,43 @@ export const SYLLABUS_MASTER_TOPIC_REGISTRY = {
       'The Making of a Global World': [
         'Pre-modern Trade Networks and Silk Routes',
         'Nineteenth Century Global Economy (Colonial Trade, Migration)',
-        'The Inter-war Economy and Great Depression'
+        'Food Travels, Disease, and Conquest of the Americas'
+      ],
+      'The Age of Industrialisation': [
+        'Proto-Industrialisation and Factory Growth in Britain',
+        'Indian Weavers, Gomasthas, and Manchester Competition'
+      ],
+      'Print Culture and the Modern World': [
+        'Gutenberg Press and the European Print Revolution',
+        'Print, Social Reform, and Nationalist Press in India'
       ],
       'Resources and Development': [
         'Classification and Planning of Natural Resources in India',
-        'Land Degradation and Soil Conservation Strategies'
+        'Land Degradation, Major Soil Types, and Conservation Strategies'
+      ],
+      'Forest and Wildlife Resources': [
+        'Biodiversity Conservation and Wildlife Protection Act 1972',
+        'Joint Forest Management (JFM) and Sacred Groves'
+      ],
+      'Water Resources': [
+        'Multi-Purpose River Valley Projects and Ecological Debates',
+        'Traditional Rainwater Harvesting (Tankas, Guls, Rooftop)'
+      ],
+      'Agriculture': [
+        'Cropping Seasons (Rabi, Kharif, Zaid) and Major Crops',
+        'Institutional and Technological Agricultural Reforms'
+      ],
+      'Minerals and Energy Resources': [
+        'Classification of Minerals (Ferrous, Non-Ferrous, Coal)',
+        'Conventional vs Non-Conventional Energy & Conservation'
+      ],
+      'Manufacturing Industries': [
+        'Industrial Location Factors and Agro/Mineral-Based Industries',
+        'Industrial Pollution Control and Environmental Degradation'
+      ],
+      'Lifelines of National Economy': [
+        'Roadways, Railways, Pipelines, and Airways',
+        'Major Sea Ports and International Trade Map Work'
       ],
       'Power Sharing': [
         'Case Studies of Belgium and Sri Lanka',
@@ -188,19 +220,33 @@ export const SYLLABUS_MASTER_TOPIC_REGISTRY = {
         'Key Features of Federalism & Three-Tier Division of Powers',
         'Decentralisation in India and 1992 Panchayati Raj Amendment'
       ],
+      'Gender, Religion and Caste': [
+        'Sexual Division of Labour and Women\'s Political Representation',
+        'Secularism, Communalism, and Caste in Politics'
+      ],
+      'Political Parties': [
+        'Functions and Challenges of Political Parties',
+        'National vs State Party Recognition & Party Reforms'
+      ],
+      'Outcomes of Democracy': [
+        'Accountable, Responsive, and Legitimate Governance',
+        'Economic Inequality, Social Diversity, and Citizen Dignity'
+      ],
       'Development': [
         'Development Goals and National Development Indicators',
-        'Income and Human Development Index (HDI) Metrics'
+        'Income, Public Facilities, and Human Development Index (HDI)'
       ],
       'Sectors of the Indian Economy': [
         'Primary, Secondary, and Tertiary Sectors Comparison',
-        'Rising Importance of the Tertiary Sector in Employment',
-        'Organised vs Unorganised Employment Conditions'
+        'Disguised Unemployment, MGNREGA 2005, and Organised vs Unorganised Sectors'
       ],
       'Money and Credit': [
-        'Barter System and Modern Forms of Money',
-        'Loan Activities of Banks and Terms of Credit',
-        'Formal vs Informal Sources of Credit in Rural India'
+        'Barter System, Modern Forms of Money, and RBI Supervision',
+        'Loan Activities of Banks, Terms of Credit, and SHGs'
+      ],
+      'Globalisation and the Indian Economy': [
+        'MNC Production Networks and Foreign Trade Integration',
+        'Liberalisation (1991), ICT, WTO, and Fair Globalisation'
       ]
     },
     'english-184': {
