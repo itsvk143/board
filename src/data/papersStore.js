@@ -1,7 +1,4 @@
-import { ALL_PAPERS } from './papersData';
-
-const BOOKMARKS_KEY = 'classboard_bookmarks_v1';
-const FAVORITES_KEY = 'classboard_favorites_v1';
+import { INITIAL_METADATA } from './metadata/index.js';
 
 export function getStoredList(key) {
   try {
@@ -21,7 +18,8 @@ export function saveStoredList(key, list) {
 }
 
 /**
- * Filter the catalog by multiple facets
+ * Filter the lightweight paper metadata catalog by multiple facets.
+ * Operates strictly on metadata without requiring full question content.
  */
 export function filterPapers(papers, filters) {
   const {
@@ -51,16 +49,18 @@ export function filterPapers(papers, filters) {
     if (language && language !== 'ALL' && paper.language !== language) return false;
 
     if (chapter && chapter !== 'ALL') {
-      const matchChapter = paper.chaptersCovered.some(c =>
+      const matchChapter = (paper.chaptersCovered || []).some(c =>
         c.toLowerCase().includes(chapter.toLowerCase())
       );
       if (!matchChapter) return false;
     }
 
     if (questionType && questionType !== 'ALL') {
-      const hasQType = paper.sections.some(sec =>
-        sec.questions.some(q => q.type === questionType)
-      );
+      const hasQType = Array.isArray(paper.questionTypes)
+        ? paper.questionTypes.includes(questionType)
+        : (paper.sections || []).some(sec =>
+            (sec.questions || []).some(q => q.type === questionType)
+          );
       if (!hasQType) return false;
     }
 
@@ -77,8 +77,8 @@ export function filterPapers(papers, filters) {
       const inTitle = paper.title.toLowerCase().includes(q);
       const inSubject = paper.subject.toLowerCase().includes(q);
       const inBoard = paper.board.toLowerCase().includes(q);
-      const inChapters = paper.chaptersCovered.some(c => c.toLowerCase().includes(q));
-      const inYear = paper.year.includes(q);
+      const inChapters = (paper.chaptersCovered || []).some(c => c.toLowerCase().includes(q));
+      const inYear = (paper.year || '').includes(q);
       if (!inTitle && !inSubject && !inBoard && !inChapters && !inYear) {
         return false;
       }
@@ -89,17 +89,18 @@ export function filterPapers(papers, filters) {
 }
 
 /**
- * Smart recommendation: returns top 4 related papers based on subject, board, and level
+ * Smart recommendation: returns top 4 related paper metadata entries
+ * without loading full paper contents.
  */
-export function getRecommendedPapers(currentPaper, limit = 4) {
+export function getRecommendedPapers(currentPaper, limit = 4, metadataPool = INITIAL_METADATA) {
   if (!currentPaper) return [];
-  return ALL_PAPERS
+  const pool = Array.isArray(metadataPool) && metadataPool.length > 0 ? metadataPool : INITIAL_METADATA;
+  return pool
     .filter(p => p.id !== currentPaper.id && p.subjectId === currentPaper.subjectId && p.classLevel === currentPaper.classLevel)
     .sort((a, b) => {
-      // Prioritize same board, then recommendationScore
       const aSameBoard = a.board === currentPaper.board ? 20 : 0;
       const bSameBoard = b.board === currentPaper.board ? 20 : 0;
-      return (b.recommendationScore + bSameBoard) - (a.recommendationScore + aSameBoard);
+      return (bSameBoard + (b.recommendationScore || 0)) - (aSameBoard + (a.recommendationScore || 0));
     })
     .slice(0, limit);
 }

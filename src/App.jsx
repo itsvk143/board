@@ -1,17 +1,20 @@
-import React, { useState, useEffect, useMemo, useRef } from 'react';
+import React, { useState, useEffect, useMemo, useRef, useCallback, Suspense, lazy } from 'react';
 import Navbar from './components/Navbar';
 import FilterSidebar from './components/FilterSidebar';
 import PaperCard from './components/PaperCard';
-import PaperViewerModal from './components/PaperViewerModal';
 import SubjectDirectory from './components/SubjectDirectory';
-import AdminAuditModal from './components/AdminAuditModal';
-import AdminLoginModal from './components/AdminLoginModal';
-import { ALL_PAPERS, SUBJECTS_BY_CLASS } from './data/papersData';
+import { SUBJECTS_BY_CLASS } from './data/subjectsCatalog';
+import { INITIAL_METADATA, TOTAL_CATALOG_COUNT, loadMetadataForScope } from './data/metadata/index.js';
+import { fetchPaperById } from './data/paperApi';
 import {
   filterPapers,
   getStoredList,
   saveStoredList
 } from './data/papersStore';
+
+const PaperViewerModal = lazy(() => import('./components/PaperViewerModal'));
+const AdminAuditModal = lazy(() => import('./components/AdminAuditModal'));
+const AdminLoginModal = lazy(() => import('./components/AdminLoginModal'));
 import {
   BookOpen,
   GraduationCap,
@@ -49,8 +52,16 @@ export default function App() {
   const [bookmarks, setBookmarks] = useState(() => getStoredList('classboard_bookmarks_v1'));
   const [favorites, setFavorites] = useState(() => getStoredList('classboard_favorites_v1'));
 
-  // Active Modals
+  // Metadata Catalog State (Frontend-first: CBSE Class 10 loads immediately, other shards load on demand)
+  const [metadataPapers, setMetadataPapers] = useState(INITIAL_METADATA);
+
+  // Active Modals & Single-Paper Retrieval State
   const [activePaper, setActivePaper] = useState(null);
+  const [openingPaperMeta, setOpeningPaperMeta] = useState(null);
+  const [paperLoading, setPaperLoading] = useState(false);
+  const [paperError, setPaperError] = useState(null);
+  const paperAbortRef = useRef(null);
+  const activeRequestIdRef = useRef(0);
   const [mobileFiltersOpen, setMobileFiltersOpen] = useState(false);
   const [auditModalOpen, setAuditModalOpen] = useState(false);
   const [adminLoginOpen, setAdminLoginOpen] = useState(false);
@@ -169,9 +180,109 @@ export default function App() {
     );
   };
 
-  // Filter & Sort Papers
+  // Load lightweight metadata shard when Board/Class or Bookmarks/Favorites scope changes
+  useEffect(() => {
+    let cancelled = false;
+    const scopeBoard = (filters.onlyBookmarks || filters.onlyFavorites || filters.searchQuery.trim())
+      ? 'ALL'
+      : filters.board;
+    const scopeClass = (filters.onlyBookmarks || filters.onlyFavorites || filters.searchQuery.trim())
+      ? 'ALL'
+      : filters.classLevel;
+
+    loadMetadataForScope(scopeBoard, scopeClass)
+      .then((list) => {
+        if (!cancelled && Array.isArray(list)) {
+          setMetadataPapers(list);
+        }
+      })
+      .catch((err) => {
+        console.error('Failed to load paper metadata shard:', err);
+      });
+
+    return () => {
+      cancelled = true;
+    };
+  }, [filters.board, filters.classLevel, filters.onlyBookmarks, filters.onlyFavorites, filters.searchQuery]);
+
+  // Single-paper on-demand retrieval handler with AbortController & stale-response protection
+  const handleOpenPaper = useCallback(async (paperMeta, forceRefresh = false) => {
+    if (!paperMeta || !paperMeta.id) return;
+
+    // Cancel any previous in-flight request
+    if (paperAbortRef.current) {
+      paperAbortRef.current.abort();
+    }
+    const controller = new AbortController();
+    paperAbortRef.current = controller;
+    const requestSeq = ++activeRequestIdRef.current;
+
+    setOpeningPaperMeta(paperMeta);
+    setPaperError(null);
+    setPaperLoading(true);
+
+    // Push browser history state so Android/browser Back closes the viewer cleanly
+    if (!window.history.state?.paperViewer) {
+      window.history.pushState({ paperViewer: paperMeta.id }, '');
+    }
+
+    try {
+      const fullPaper = await fetchPaperById(paperMeta.id, {
+        signal: controller.signal,
+        forceRefresh,
+      });
+
+      if (activeRequestIdRef.current !== requestSeq || controller.signal.aborted) {
+        return;
+      }
+
+      setActivePaper(fullPaper);
+      setPaperLoading(false);
+    } catch (err) {
+      if (err?.name === 'AbortError' || activeRequestIdRef.current !== requestSeq) {
+        return;
+      }
+      setPaperError(err?.message || 'Unable to load this question paper. Please try again.');
+      setPaperLoading(false);
+    }
+  }, []);
+
+  const handleClosePaper = useCallback(() => {
+    if (paperAbortRef.current) {
+      paperAbortRef.current.abort();
+      paperAbortRef.current = null;
+    }
+    activeRequestIdRef.current++;
+    setActivePaper(null);
+    setOpeningPaperMeta(null);
+    setPaperLoading(false);
+    setPaperError(null);
+    if (window.history.state?.paperViewer) {
+      window.history.back();
+    }
+  }, []);
+
+  useEffect(() => {
+    const onPopState = () => {
+      if (activePaper || paperLoading || paperError) {
+        if (paperAbortRef.current) {
+          paperAbortRef.current.abort();
+          paperAbortRef.current = null;
+        }
+        activeRequestIdRef.current++;
+        setActivePaper(null);
+        setOpeningPaperMeta(null);
+        setPaperLoading(false);
+        setPaperError(null);
+      }
+    };
+    window.addEventListener('popstate', onPopState);
+    return () => window.removeEventListener('popstate', onPopState);
+  }, [activePaper, paperLoading, paperError]);
+
+  // Filter & Sort Papers (operates strictly on lightweight metadata)
   const filteredPapers = useMemo(() => {
-    const list = filterPapers(ALL_PAPERS, {
+    const list = filterPapers(metadataPapers, {
       ...filters,
       bookmarks,
       favorites,
@@ -187,7 +298,7 @@ export default function App() {
       // default: recommended score
       return b.recommendationScore - a.recommendationScore;
     });
-  }, [filters, bookmarks, favorites, sortBy]);
+  }, [metadataPapers, filters, bookmarks, favorites, sortBy]);
 
   // Active subject object if filtered
   const activeSubjectObj = useMemo(() => {
@@ -226,7 +337,7 @@ export default function App() {
       <Navbar
         filters={filters}
         setFilters={setFilters}
-        totalPapersCount={ALL_PAPERS.length}
+        totalPapersCount={TOTAL_CATALOG_COUNT}
         bookmarksCount={bookmarks.length}
         favoritesCount={favorites.length}
         onOpenMobileFilters={() => setMobileFiltersOpen(true)}
@@ -254,7 +365,7 @@ export default function App() {
           filters={filters}
           setFilters={setFilters}
           totalMatching={filteredPapers.length}
-          totalAvailable={ALL_PAPERS.length}
+          totalAvailable={TOTAL_CATALOG_COUNT}
           isOpenMobile={mobileFiltersOpen}
           onCloseMobile={() => setMobileFiltersOpen(false)}
         />
@@ -371,7 +482,7 @@ export default function App() {
                     isFavorite={favorites.includes(paper.id)}
                     onToggleBookmark={toggleBookmark}
                     onToggleFavorite={toggleFavorite}
-                    onOpenPaper={(p) => setActivePaper(p)}
+                    onOpenPaper={handleOpenPaper}
                     isCompact={viewMode === 'compact'}
                   />
                 ))}
@@ -424,35 +535,78 @@ export default function App() {
         </section>
       </main>
 
-      {/* Modals */}
-      {activePaper && (
-        <PaperViewerModal
-          paper={activePaper}
-          isBookmarked={bookmarks.includes(activePaper.id)}
-          isFavorite={favorites.includes(activePaper.id)}
-          onToggleBookmark={toggleBookmark}
-          onToggleFavorite={toggleFavorite}
-          onSelectPaper={(p) => setActivePaper(p)}
-          onClose={() => setActivePaper(null)}
-          theme={theme}
-          onToggleTheme={toggleTheme}
-        />
+      {/* Fullscreen Single-Paper Loading / Error Overlay */}
+      {(paperLoading || paperError) && !activePaper && (
+        <div className="paper-fullscreen-root paper-fetch-overlay" role="dialog" aria-modal="true" aria-label="Loading exam paper">
+          <div className="paper-fetch-card">
+            {paperLoading ? (
+              <>
+                <div className="paper-fetch-spinner" />
+                <h3 className="paper-fetch-title">Loading Exam Paper...</h3>
+                <p className="paper-fetch-subtitle">
+                  {openingPaperMeta?.title || 'Retrieving selected question paper and LaTeX source'}
+                </p>
+              </>
+            ) : (
+              <>
+                <h3 className="paper-fetch-title paper-fetch-error-title">Unable to Open Paper</h3>
+                <p className="paper-fetch-subtitle">{paperError}</p>
+                <div className="paper-fetch-actions">
+                  <button
+                    type="button"
+                    className="btn-paper-retry"
+                    onClick={() => handleOpenPaper(openingPaperMeta, true)}
+                  >
+                    Retry
+                  </button>
+                  <button
+                    type="button"
+                    className="btn-paper-cancel"
+                    onClick={handleClosePaper}
+                  >
+                    Back to Papers
+                  </button>
+                </div>
+              </>
+            )}
+          </div>
+        </div>
       )}
 
-      {/* Admin Login Modal */}
-      <AdminLoginModal
-        isOpen={adminLoginOpen}
-        onClose={() => setAdminLoginOpen(false)}
-        onLoginSuccess={handleAdminLoginSuccess}
-      />
+      {/* Lazy-Loaded Modals */}
+      <Suspense fallback={null}>
+        {activePaper && (
+          <PaperViewerModal
+            paper={activePaper}
+            metadataPool={metadataPapers}
+            isBookmarked={bookmarks.includes(activePaper.id)}
+            isFavorite={favorites.includes(activePaper.id)}
+            onToggleBookmark={toggleBookmark}
+            onToggleFavorite={toggleFavorite}
+            onSelectPaper={handleOpenPaper}
+            onClose={handleClosePaper}
+            theme={theme}
+            onToggleTheme={toggleTheme}
+          />
+        )}
 
-      {/* Admin Audit & Quality Assurance Modal - Visible Only to Admin */}
-      {isAdmin && (
-        <AdminAuditModal
-          isOpen={auditModalOpen}
-          onClose={() => setAuditModalOpen(false)}
-        />
-      )}
+        {/* Admin Login Modal */}
+        {adminLoginOpen && (
+          <AdminLoginModal
+            isOpen={adminLoginOpen}
+            onClose={() => setAdminLoginOpen(false)}
+            onLoginSuccess={handleAdminLoginSuccess}
+          />
+        )}
+
+        {/* Admin Audit & Quality Assurance Modal - Visible Only to Admin */}
+        {isAdmin && auditModalOpen && (
+          <AdminAuditModal
+            isOpen={auditModalOpen}
+            onClose={() => setAuditModalOpen(false)}
+          />
+        )}
+      </Suspense>
 
       {/* Admin Mode Floating Status Pill (Only Visible when Admin Mode is Enabled) */}
       {isAdmin && (

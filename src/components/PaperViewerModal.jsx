@@ -38,6 +38,7 @@ import { evaluateQuestionExamProbability, evaluatePaperQuality } from '../data/e
 
 export default function PaperViewerModal({
   paper,
+  metadataPool = [],
   isBookmarked,
   isFavorite,
   onToggleBookmark,
@@ -79,7 +80,26 @@ export default function PaperViewerModal({
   useEffect(() => {
     setRevealedChapters({});
     setExpandedProbabilities({});
+    setActiveSectionId('ALL');
+    setIsMoreMenuOpen(false);
+    setIsMobileMenuOpen(false);
+    setShowScrollTop(false);
+    if (scrollContainerRef.current) {
+      scrollContainerRef.current.scrollTop = 0;
+    }
   }, [paper?.id]);
+
+  // Lock background document scroll while paper viewer is open (prevents mobile overlap/bleed-through)
+  useEffect(() => {
+    const prevOverflow = document.body.style.overflow;
+    const prevOverscroll = document.body.style.overscrollBehavior;
+    document.body.style.overflow = 'hidden';
+    document.body.style.overscrollBehavior = 'none';
+    return () => {
+      document.body.style.overflow = prevOverflow;
+      document.body.style.overscrollBehavior = prevOverscroll;
+    };
+  }, []);
 
   const scrollContainerRef = useRef(null);
   const moreMenuRef = useRef(null);
@@ -118,10 +138,13 @@ export default function PaperViewerModal({
     return () => document.removeEventListener('mousedown', handleClickOutside);
   }, [isMoreMenuOpen, isMobileMenuOpen]);
 
-  if (!paper) return null;
+  const paperQuality = useMemo(() => (paper ? evaluatePaperQuality(paper) : null), [paper]);
+  const recommendedPapers = useMemo(
+    () => (paper ? getRecommendedPapers(paper, 3, metadataPool) : []),
+    [paper, metadataPool]
+  );
 
-  const paperQuality = useMemo(() => evaluatePaperQuality(paper), [paper]);
-  const recommendedPapers = getRecommendedPapers(paper, 3);
+  if (!paper) return null;
 
   // Track scroll position for active section & scroll-to-top button
   const handleScroll = (e) => {

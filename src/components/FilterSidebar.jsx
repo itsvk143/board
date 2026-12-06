@@ -20,7 +20,7 @@ import {
   TIERS,
   CHAPTERS_BY_SUBJECT,
   getChaptersForSubject
-} from '../data/papersData';
+} from '../data/subjectsCatalog';
 
 export default function FilterSidebar({
   filters,

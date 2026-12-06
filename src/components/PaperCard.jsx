@@ -115,9 +115,9 @@ export default function PaperCard({
         >
           <div className="syllabus-header-row">
             <span className="syllabus-section-label">Syllabus Coverage</span>
-            {paper.syllabusAudit && (
+            {(paper.syllabusAudit || paper.chaptersCount > 0) && (
               <span className="syllabus-coverage-badge">
-                {paper.syllabusCoverage?.length || 0} Chapters • {paper.syllabusAudit?.uniqueTopicsCount || 0} Topics
+                {paper.chaptersCount || paper.syllabusCoverage?.length || (paper.chaptersCovered || []).length} Chapters • {paper.uniqueTopicsCount || paper.syllabusAudit?.uniqueTopicsCount || 0} Topics
               </span>
             )}
           </div>
@@ -145,33 +145,44 @@ export default function PaperCard({
             <div className="syllabus-inline-drawer" onClick={(e) => e.stopPropagation()}>
               <div className="drawer-subhead">
                 <span className="drawer-title-strong">Chapters Covered</span>
-                <span className="drawer-q-total">{paper.syllabusAudit?.mappedQuestions || paper.questionCount} Questions Mapped</span>
+                <span className="drawer-q-total">{paper.mappedQuestions || paper.syllabusAudit?.mappedQuestions || paper.questionCount} Questions Mapped</span>
               </div>
 
               <div className="drawer-chapters-scroll">
-                {(paper.syllabusCoverage || []).map((ch, idx) => (
-                  <div key={ch.chapterId || idx} className="drawer-chapter-card">
-                    <div className="drawer-ch-title-row">
-                      <span className="ch-num">{idx + 1}.</span>
-                      <strong className="ch-name">{ch.chapterName}</strong>
-                      <span className="ch-qcount-pill">{ch.questionCount} Q{ch.questionCount > 1 ? 's' : ''}</span>
-                    </div>
+                {paper.syllabusCoverage && paper.syllabusCoverage.length > 0 ? (
+                  paper.syllabusCoverage.map((ch, idx) => (
+                    <div key={ch.chapterId || idx} className="drawer-chapter-card">
+                      <div className="drawer-ch-title-row">
+                        <span className="ch-num">{idx + 1}.</span>
+                        <strong className="ch-name">{ch.chapterName}</strong>
+                        <span className="ch-qcount-pill">{ch.questionCount} Q{ch.questionCount > 1 ? 's' : ''}</span>
+                      </div>
 
-                    {ch.topics && ch.topics.length > 0 && (
-                      <ul className="drawer-topics-list">
-                        {ch.topics.map((top, tIdx) => (
-                          <li key={top.topicId || tIdx} className="drawer-topic-item">
-                            <span className="topic-dot">•</span>
-                            <span className="topic-text">{top.topicName}</span>
-                            {top.questionCount > 1 && (
-                              <span className="topic-badge">({top.questionCount})</span>
-                            )}
-                          </li>
-                        ))}
-                      </ul>
-                    )}
-                  </div>
-                ))}
+                      {ch.topics && ch.topics.length > 0 && (
+                        <ul className="drawer-topics-list">
+                          {ch.topics.map((top, tIdx) => (
+                            <li key={top.topicId || tIdx} className="drawer-topic-item">
+                              <span className="topic-dot">•</span>
+                              <span className="topic-text">{top.topicName}</span>
+                              {top.questionCount > 1 && (
+                                <span className="topic-badge">({top.questionCount})</span>
+                              )}
+                            </li>
+                          ))}
+                        </ul>
+                      )}
+                    </div>
+                  ))
+                ) : (
+                  (paper.chaptersCovered || []).map((chName, idx) => (
+                    <div key={chName || idx} className="drawer-chapter-card">
+                      <div className="drawer-ch-title-row">
+                        <span className="ch-num">{idx + 1}.</span>
+                        <strong className="ch-name">{chName}</strong>
+                      </div>
+                    </div>
+                  ))
+                )}
               </div>
             </div>
           )}

@@ -1,0 +1,336 @@
+/**
+ * Lightweight Static Subject, Board, Class & Chapter Catalog
+ * Zero question banks or paper content imported here.
+ */
+
+export const BOARDS = ['CBSE', 'ICSE', 'IB'];
+export const CLASSES = ['10', '12'];
+
+export const SUBJECTS_BY_CLASS = {
+  '10': [
+    { id: 'mathematics', name: 'Mathematics', icon: '📐' },
+    { id: 'science', name: 'Science', icon: '🔬' },
+    { id: 'social-science', name: 'Social Science', icon: '🌍' },
+    { id: 'english-184', name: 'English Language & Lit', code: '184', icon: '📖', textbooks: 'First Flight & Footprints' },
+    { id: 'english-101', name: 'English Communicative', code: '101', icon: '🗣️', textbooks: 'Interact in English' },
+    { id: 'hindi-a', name: 'Hindi Course A', code: '002', icon: '✍️', textbooks: 'Kshitij & Kritika' },
+    { id: 'hindi-b', name: 'Hindi Course B', code: '085', icon: '📖', textbooks: 'Sparsh & Sanchayan' },
+    { id: 'computer-applications', name: 'Computer Applications & IT', icon: '💻' },
+    { id: 'artificial-intelligence', name: 'Artificial Intelligence', icon: '🤖' },
+    { id: 'sanskrit', name: 'Sanskrit', icon: '📜' },
+  ],
+  '12': [
+    { id: 'physics', name: 'Physics', icon: '⚡' },
+    { id: 'chemistry', name: 'Chemistry', icon: '🧪' },
+    { id: 'mathematics', name: 'Mathematics', icon: '∫' },
+    { id: 'biology', name: 'Biology', icon: '🧬' },
+    { id: 'computer-science', name: 'Computer Science', icon: '💻' },
+    { id: 'english', name: 'English Core', icon: '📖' },
+    { id: 'economics', name: 'Economics', icon: '📈' },
+    { id: 'accountancy', name: 'Accountancy', icon: '📑' },
+    { id: 'business-studies', name: 'Business Studies', icon: '💼' },
+    { id: 'physical-education', name: 'Physical Education', icon: '🏃' },
+    { id: 'political-science', name: 'Political Science', icon: '🏛️' },
+    { id: 'history', name: 'History', icon: '🏺' },
+  ],
+};
+
+export const YEARS = ['2027', '2026', '2025', '2024', '2023', '2022', '2021', '2020'];
+export const DIFFICULTIES = ['Easy', 'Medium', 'Hard'];
+export const TIERS = [
+  { id: 'all', label: 'All 40 Papers' },
+  { id: 'practice', label: '20 Original Practice Papers', badge: 'Practice Paper' },
+  { id: 'model', label: '10 Model / Sample Papers', badge: 'Model / Blueprint' },
+  { id: 'pyq', label: '10 Previous-Year Archives', badge: 'Official Archive / PYQ' },
+];
+
+export const CHAPTERS_BY_CLASS_SUBJECT = {
+  '10': {
+    'mathematics': [
+      'Real Numbers',
+      'Polynomials',
+      'Pair of Linear Equations in Two Variables',
+      'Quadratic Equations',
+      'Arithmetic Progressions',
+      'Triangles',
+      'Coordinate Geometry',
+      'Introduction to Trigonometry',
+      'Some Applications of Trigonometry',
+      'Circles',
+      'Areas Related to Circles',
+      'Surface Areas and Volumes',
+      'Statistics',
+      'Probability'
+    ],
+    'science': [
+      'Chemical Reactions and Equations',
+      'Acids, Bases and Salts',
+      'Metals and Non-metals',
+      'Carbon and Its Compounds',
+      'Life Processes',
+      'Control and Coordination',
+      'How Do Organisms Reproduce?',
+      'Heredity and Evolution',
+      'Light - Reflection and Refraction',
+      'Human Eye and Colourful World',
+      'Electricity',
+      'Magnetic Effects of Electric Current',
+      'Our Environment'
+    ],
+    'social-science': [
+      'Rise of Nationalism in Europe',
+      'Nationalism in India',
+      'The Making of a Global World',
+      'The Age of Industrialisation',
+      'Print Culture and the Modern World',
+      'Resources and Development',
+      'Forest and Wildlife Resources',
+      'Water Resources',
+      'Agriculture',
+      'Minerals and Energy Resources',
+      'Manufacturing Industries',
+      'Lifelines of National Economy',
+      'Power Sharing',
+      'Federalism',
+      'Gender, Religion and Caste',
+      'Political Parties',
+      'Outcomes of Democracy',
+      'Development',
+      'Sectors of the Indian Economy',
+      'Money and Credit',
+      'Globalisation and the Indian Economy'
+    ],
+    'english-184': [
+      'Reading Skills: Discursive & Factual Case Passages',
+      'Applied Grammar: Tenses, Modals, Concord & Reported Speech',
+      'Writing Skills: Formal Letters (Editor, Complaint, Inquiry, Order)',
+      'Writing Skills: Analytical Paragraph from Cues & Data',
+      'First Flight (Prose): Lencho, Mandela, Anne Frank, Glimpses, Mijbil, Valli, Benares, Proposal',
+      'First Flight (Poetry): Frost, Norris, Klein, Rich, Sandburg, Nash & Yeats Poems',
+      'Footprints Without Feet: Herriot, Ruskin Bond, Arthur, Canning, Wells, Ebright, Loisel, Bholi'
+    ],
+    'english-101': [
+      'Reading Skills: Literary, Factual & Discursive Passages',
+      'Writing Skills: Notice, Message, Article & Factual Description',
+      'Writing Skills: Formal & Informal Letters',
+      'Applied Grammar: Gap Filling, Editing, Omission & Sentence Reordering',
+      'Literature Reader (Fiction): Two Gentlemen of Verona, Mrs Packletide, The Letter, Shady Plot, Patol Babu, Virtually True',
+      'Literature Reader (Poetry): Frog & Nightingale, Mirror, Not Marble, Ozymandias, Ancient Mariner, Snake',
+      'Literature Reader (Drama): The Dear Departed & Julius Caesar'
+    ],
+    'english': [
+      'Reading Skills: Discursive & Factual Case Passages',
+      'Applied Grammar: Tenses, Modals, Concord & Reported Speech',
+      'Writing Skills: Formal Letters (Editor, Complaint, Inquiry, Order)',
+      'Writing Skills: Analytical Paragraph from Cues & Data',
+      'First Flight (Prose): Lencho, Mandela, Anne Frank, Glimpses, Mijbil, Valli, Benares, Proposal',
+      'First Flight (Poetry): Frost, Norris, Klein, Rich, Sandburg, Nash & Yeats Poems',
+      'Footprints Without Feet: Herriot, Ruskin Bond, Arthur, Canning, Wells, Ebright, Loisel, Bholi'
+    ],
+    'hindi-a': [
+      'क्षितिज: काव्य खंड (सूरदास के पद, तुलसीदास, जयशंकर प्रसाद, निराला, नागार्जुन, मंगलेश डबराल)',
+      'क्षितिज: गद्य खंड (नेताजी का चश्मा, बालगोबिन भगत, लखनवी अंदाज़, एक कहानी यह भी, नौबतखाने में इबादत, संस्कृति)',
+      'कृतिका: पूरक पाठ्यपुस्तक (माता का अँचल, साना-साना हाथ जोड़ि, मैं क्यों लिखता हूँ)',
+      'व्यावहारिक व्याकरण: रचना के आधार पर वाक्य भेद व रूपांतरण',
+      'व्यावहारिक व्याकरण: वाच्य (कर्तृवाच्य, कर्मवाच्य, भाववाच्य)',
+      'व्यावहारिक व्याकरण: पद-परिचय एवं व्याकरणिक इकाइयाँ',
+      'व्यावहारिक व्याकरण: अलंकार (श्लेष, उत्प्रेक्षा, अतिशयोक्ति, मानवीकरण)',
+      'रचनात्मक लेखन: अनुच्छेद, पत्र लेखन, ई-मेल, स्ववृत्त व संदेश लेखन'
+    ],
+    'hindi-b': [
+      'स्पर्श: पद्य खंड (कबीर की साखी, मीरा के पद, मैथिलीशरण गुप्त - मनुष्यता, पर्वत प्रदेश में पावस, तोप, कर चले हम फ़िदा, आत्मत्राण)',
+      'स्पर्श: गद्य खंड (बड़े भाई साहब, डायरी का एक पन्ना, तंतारा-वामीरो कथा, तीसरी कसम के शिल्पकार, अब कहाँ दूसरे के दुख से, पतझर में टूटी पत्तियाँ, कारतूस)',
+      'संचयन: पूरक पाठ्यपुस्तक (हरिहर काका, सपनों के-से दिन, टोपी शुक्ला)',
+      'व्यावहारिक व्याकरण: पदबंध (संज्ञा, सर्वनाम, विशेषण, क्रिया, क्रियाविशेषण पदबंध)',
+      'व्यावहारिक व्याकरण: रचना के आधार पर वाक्य रूपांतरण',
+      'व्यावहारिक व्याकरण: समास (समस्त पद एवं विग्रह)',
+      'व्यावहारिक व्याकरण: मुहावरे (अर्थ व वाक्य प्रयोग)',
+      'रचनात्मक लेखन: अनुच्छेद, औपचारिक पत्र, सूचना लेखन, विज्ञापन व लघुकथा'
+    ],
+    'hindi': [
+      'क्षितिज: काव्य खंड (सूरदास के पद, तुलसीदास, जयशंकर प्रसाद, निराला, नागार्जुन, मंगलेश डबराल)',
+      'क्षितिज: गद्य खंड (नेताजी का चश्मा, बालगोबिन भगत, लखनवी अंदाज़, एक कहानी यह भी, नौबतखाने में इबादत, संस्कृति)',
+      'कृतिका: पूरक पाठ्यपुस्तक (माता का अँचल, साना-साना हाथ जोड़ि, मैं क्यों लिखता हूँ)',
+      'व्यावहारिक व्याकरण: रचना के आधार पर वाक्य भेद व रूपांतरण'
+    ],
+    'computer-applications': [
+      'Networking Basics & Internet Protocols (HTTP, FTP, TCP/IP)',
+      'HTML5 Essentials & Web Designing (Tables, Forms, CSS)',
+      'Cyber Ethics, Open Source Software & Digital Footprints',
+      'Python Programming & Problem Solving (Loops, Conditionals, Lists)',
+      'Database Management System (DBMS) & SQL Queries',
+      'Office Automation Tools & Safe Computing Practices'
+    ],
+    'artificial-intelligence': [
+      'Introduction to AI & 3 Domains (Data, Computer Vision, NLP)',
+      'AI Project Cycle (Problem Scoping, Data Acquisition, Exploration)',
+      'Modelling & Machine Learning (Rule-based vs Learning-based)',
+      'Evaluation Metrics (Confusion Matrix, Accuracy, Precision, Recall, F1)',
+      'Computer Vision (Image Processing, Features & Pixel Grids)',
+      'Natural Language Processing (Text Normalization, Bag of Words, TF-IDF)',
+      'Ethics, Bias & Sustainable Development Goals (SDGs) in AI'
+    ],
+    'sanskrit': [
+      'शेमुषी (प्रथमो भागः/द्वितीयो भागः - पाठाधारित प्रश्नाः)',
+      'सन्धिकार्यम् (स्वरसन्धिः, व्यञ्जनसन्धिः, विसर्गसन्धिः)',
+      'समास-प्रकरणम् (तत्पुरुषः, कर्मधारयः, द्वन्द्वः, अव्ययीभावः)',
+      'प्रत्ययाः (क्त, क्तवतु, मतुप्, ठक्, त्व, तल्, टाप्)',
+      'शब्दरूपाणि व धातुरूपाणि (सर्वलकारेषु रूपाणि)',
+      'अपठित-अवबोधनम्, पत्रलेखनम् व चित्रवर्णनम्'
+    ]
+  },
+  '12': {
+    'mathematics': [
+      'Relations and Functions',
+      'Inverse Trigonometric Functions',
+      'Matrices',
+      'Determinants',
+      'Continuity and Differentiability',
+      'Applications of Derivatives',
+      'Integrals',
+      'Applications of Integrals',
+      'Differential Equations',
+      'Vector Algebra',
+      'Three-Dimensional Geometry',
+      'Linear Programming',
+      'Probability'
+    ],
+    'physics': [
+      'Electric Charges and Fields',
+      'Electrostatic Potential and Capacitance',
+      'Current Electricity',
+      'Moving Charges and Magnetism',
+      'Magnetism and Matter',
+      'Electromagnetic Induction',
+      'Alternating Current',
+      'Electromagnetic Waves',
+      'Ray Optics and Optical Instruments',
+      'Wave Optics',
+      'Dual Nature of Radiation and Matter',
+      'Atoms',
+      'Nuclei',
+      'Semiconductor Electronics'
+    ],
+    'chemistry': [
+      'Solutions',
+      'Electrochemistry',
+      'Chemical Kinetics',
+      'd- and f-Block Elements',
+      'Coordination Compounds',
+      'Haloalkanes and Haloarenes',
+      'Alcohols, Phenols and Ethers',
+      'Aldehydes, Ketones and Carboxylic Acids',
+      'Amines',
+      'Biomolecules'
+    ],
+    'biology': [
+      'Sexual Reproduction in Flowering Plants',
+      'Human Reproduction',
+      'Reproductive Health',
+      'Principles of Inheritance and Variation',
+      'Molecular Basis of Inheritance',
+      'Evolution',
+      'Human Health and Disease',
+      'Microbes in Human Welfare',
+      'Biotechnology: Principles and Processes',
+      'Biotechnology and its Applications',
+      'Organisms and Populations',
+      'Ecosystem',
+      'Biodiversity and Conservation'
+    ],
+    'computer-science': [
+      'Python Functions & File Handling',
+      'Data Structures (Stack Implementation)',
+      'Computer Networks & Protocols',
+      'Database Concepts & SQL Queries',
+      'Cyber Ethics & Society'
+    ],
+    'english': [
+      'Reading Comprehension & Advanced Prose',
+      'Flamingo: Prose & Poetry Analysis',
+      'Vistas: Supplementary Reader Studies',
+      'Notice, Invitations & Formal Responses',
+      'Official Letter Writing & Job Applications',
+      'Article & Analytical Report Composition'
+    ],
+    'economics': [
+      'National Income and Related Aggregates',
+      'Money and Banking (Credit Creation, Central Bank)',
+      'Determination of Income and Employment (AD-AS & Multiplier)',
+      'Government Budget and the Economy (Fiscal Deficits)',
+      'Balance of Payments and Foreign Exchange Rate',
+      'Indian Economic Development (1947-1990 & 1991 Reforms)',
+      'Current Challenges: Poverty, Human Capital & Rural Development',
+      'Sustainable Economic Development & Comparative Experience'
+    ],
+    'accountancy': [
+      'Accounting for Partnership Firms: Fundamentals & Goodwill',
+      'Reconstitution: Admission of a Partner',
+      'Reconstitution: Retirement and Death of a Partner',
+      'Dissolution of Partnership Firm',
+      'Accounting for Share Capital (Issue & Forfeiture)',
+      'Accounting for Debentures (Issue & Terms of Redemption)',
+      'Financial Statement Analysis & Accounting Ratios',
+      'Cash Flow Statement (AS-3 Revised)'
+    ],
+    'business-studies': [
+      'Nature and Significance of Management',
+      'Principles of Management (Fayol & Taylor)',
+      'Business Environment & Economic Policy Changes',
+      'Planning and Organizing (Types of Organization & Delegation)',
+      'Staffing (Recruitment, Selection & Training)',
+      'Directing (Supervision, Motivation, Leadership & Communication)',
+      'Controlling (Relationship with Planning)',
+      'Financial Management & Capital Structure Planning',
+      'Financial Markets (Money Market, Capital Market & SEBI)',
+      'Marketing Management & Consumer Protection Act 2019'
+    ],
+    'physical-education': [
+      'Management of Sporting Events (Fixtures, Knockout & League)',
+      'Children and Women in Sports (Special Considerations)',
+      'Yoga as Preventive Measure for Lifestyle Diseases',
+      'Physical Education & Sports for CWSN (Divyang)',
+      'Sports and Nutrition (Balanced Diet & Macronutrients)',
+      'Test and Measurement in Sports (SAI Khelo India Test)',
+      'Physiology, Injuries in Sports & Biomechanics'
+    ],
+    'political-science': [
+      'The End of Bipolarity & Disintegration of the Soviet Union',
+      'Contemporary Centres of Power (European Union, ASEAN, China)',
+      'Contemporary South Asia (Peace, Conflict & Democratization)',
+      'International Organizations (UN, Security Council Reform)',
+      'Security in the Contemporary World (Traditional & Non-Traditional)',
+      'Environment and Natural Resources & Global Commons',
+      'Challenges of Nation Building & Sardar Patel\'s Integration',
+      'Era of One-Party Dominance & Planned Economic Development',
+      'India\'s External Relations & Foreign Policy Doctrines',
+      'Democratic Resurgence & Recent Developments in Indian Politics'
+    ],
+    'history': [
+      'Theme 1: Bricks, Beads and Bones (The Harappan Civilisation)',
+      'Theme 2: Kings, Farmers and Towns (Early States and Economies)',
+      'Theme 3: Kinship, Caste and Class (Early Societies c. 600 BCE - 600 CE)',
+      'Theme 4: Thinkers, Beliefs and Buildings (Cultural Developments)',
+      'Theme 6: Bhakti-Sufi Traditions (Changes in Religious Beliefs)',
+      'Theme 7: An Imperial Capital: Vijayanagara',
+      'Theme 10: Colonialism and the Countryside (Official Archives)',
+      'Theme 11: Rebels and the Raj (1857 Revolt and its Representations)',
+      'Theme 13: Mahatma Gandhi and the Nationalist Movement',
+      'Theme 15: Framing the Constitution (The Beginning of a New Era)'
+    ]
+  }
+};
+
+export const CHAPTERS_BY_SUBJECT = {
+  ...CHAPTERS_BY_CLASS_SUBJECT['10'],
+  ...CHAPTERS_BY_CLASS_SUBJECT['12'],
+};
+
+export function getChaptersForSubject(classLevel, subjectId) {
+  const cKey = String(classLevel) === '12' ? '12' : '10';
+  if (CHAPTERS_BY_CLASS_SUBJECT[cKey]?.[subjectId]) {
+    return CHAPTERS_BY_CLASS_SUBJECT[cKey][subjectId];
+  }
+  return CHAPTERS_BY_SUBJECT[subjectId] || ['Core Syllabus Unit 1', 'Core Syllabus Unit 2', 'Core Syllabus Unit 3'];
+}
+

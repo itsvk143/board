@@ -11,7 +11,7 @@ import {
 } from 'lucide-react';
 import {
   SUBJECTS_BY_CLASS
-} from '../data/papersData';
+} from '../data/subjectsCatalog';
 
 export default function SubjectDirectory({
   filters,

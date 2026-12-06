@@ -1,4 +1,10 @@
 {
+  "rewrites": [
+    {
+      "source": "/api/papers/:paperId",
+      "destination": "/api/papers/:paperId.json"
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",
