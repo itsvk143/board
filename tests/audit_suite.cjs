@@ -16,7 +16,7 @@ async function runTestSuite() {
   const { VERIFIED_PYQ_BANK } = await import('../src/data/verifiedPyqBank.js');
 
   let passedTests = 0;
-  let totalTests = 20;
+  let totalTests = 21;
 
   // -------------------------------------------------------------
   // Test 1: Class 10 Science Isolation
@@ -679,6 +679,70 @@ async function runTestSuite() {
       crossPaperExactDups,
       crossPaperSemDups,
       maxMatrixOverlap
+    });
+  }
+
+  // -------------------------------------------------------------
+  // Test 21: CBSE Class 10 Mathematics 40-Paper Cross-Paper Zero Duplication & 40x40 Matrix
+  // -------------------------------------------------------------
+  console.log('\n[RUNNING TEST 21] CBSE Class 10 Mathematics 40-Paper Cross-Paper Zero Duplication & 40x40 Matrix...');
+  const globalMathIds = new Set();
+  const globalMathNorms = new Set();
+  let mathIdDups = 0;
+  let mathExactDups = 0;
+  let mathMaxMatrixOverlap = 0;
+
+  const mathPaperSets = cbseC10MathPapers.map(p => {
+    const idSet = new Set();
+    const normSet = new Set();
+    p.sections.forEach(sec => {
+      sec.questions.forEach(q => {
+        if (q.sourceQuestionId) {
+          if (globalMathIds.has(q.sourceQuestionId)) mathIdDups++;
+          globalMathIds.add(q.sourceQuestionId);
+          idSet.add(q.sourceQuestionId);
+        }
+        const norm = normalizeQuestionText(q.questionText);
+        if (globalMathNorms.has(norm)) {
+          mathExactDups++;
+        } else {
+          globalMathNorms.add(norm);
+        }
+        normSet.add(norm);
+      });
+    });
+    return { id: p.id, idSet, normSet };
+  });
+
+  for (let i = 0; i < mathPaperSets.length; i++) {
+    for (let j = i + 1; j < mathPaperSets.length; j++) {
+      let shared = 0;
+      for (const qid of mathPaperSets[i].idSet) {
+        if (mathPaperSets[j].idSet.has(qid)) shared++;
+      }
+      for (const nm of mathPaperSets[i].normSet) {
+        if (mathPaperSets[j].normSet.has(nm)) shared++;
+      }
+      if (shared > mathMaxMatrixOverlap) mathMaxMatrixOverlap = shared;
+    }
+  }
+
+  if (
+    cbseC10MathPapers.length === 40 &&
+    globalMathNorms.size === 1520 &&
+    mathIdDups === 0 &&
+    mathExactDups === 0 &&
+    mathMaxMatrixOverlap === 0
+  ) {
+    console.log(`  ✓ PASSED: All 40 CBSE Class 10 Mathematics papers contain 1,520 unique questions. 40x40 similarity matrix off-diagonal max overlap = 0%.`);
+    passedTests++;
+  } else {
+    console.error(`  ✗ FAILED: Math cross-paper duplication detected!`, {
+      papers: cbseC10MathPapers.length,
+      uniqueNorms: globalMathNorms.size,
+      mathIdDups,
+      mathExactDups,
+      mathMaxMatrixOverlap
     });
   }
 

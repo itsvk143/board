@@ -806,12 +806,13 @@ export function generate2026AlignedSections(subjectId, classLevel, paperNumber, 
   const defaultSubject = classKey === '10' ? (subjectId === 'hindi-a' ? 'hindi-a' : (subjectId === 'hindi-b' ? 'hindi-b' : (subjectId === 'english-184' ? 'english-184' : (subjectId === 'english-101' ? 'english-101' : 'science')))) : 'physics';
   const conceptTemplates = CURRICULUM_CONCEPTS[classKey]?.[subjectId] || {};
 
-  const rawMcqs = [...(templates?.mcqs || classBank[defaultSubject]?.mcqs || []), ...(conceptTemplates.mcqs || [])];
-  const rawArs = [...(templates?.ars || classBank[defaultSubject]?.ars || []), ...(conceptTemplates.ars || [])];
-  const rawVsa = [...(templates?.vsa || classBank[defaultSubject]?.vsa || []), ...(conceptTemplates.vsa || [])];
-  const rawSa = [...(templates?.sa || classBank[defaultSubject]?.sa || []), ...(conceptTemplates.sa || [])];
-  const rawLa = [...(templates?.la || classBank[defaultSubject]?.la || []), ...(conceptTemplates.la || [])];
-  const rawCases = [...(templates?.caseStudies || classBank[defaultSubject]?.caseStudies || []), ...(conceptTemplates.caseStudies || [])];
+  const mergePool = (primary, concept) => (primary && concept && primary === concept) ? primary : [...(primary || []), ...(concept || [])];
+  const rawMcqs = mergePool(templates?.mcqs || classBank[defaultSubject]?.mcqs, conceptTemplates.mcqs);
+  const rawArs = mergePool(templates?.ars || classBank[defaultSubject]?.ars, conceptTemplates.ars);
+  const rawVsa = mergePool(templates?.vsa || classBank[defaultSubject]?.vsa, conceptTemplates.vsa);
+  const rawSa = mergePool(templates?.sa || classBank[defaultSubject]?.sa, conceptTemplates.sa);
+  const rawLa = mergePool(templates?.la || classBank[defaultSubject]?.la, conceptTemplates.la);
+  const rawCases = mergePool(templates?.caseStudies || classBank[defaultSubject]?.caseStudies, conceptTemplates.caseStudies);
 
   const mcqs = rawMcqs.length > 0 ? rawMcqs : classBank[defaultSubject].mcqs;
   const ars = rawArs.length > 0 ? rawArs : (rawMcqs.length > 0 ? rawMcqs : classBank[defaultSubject].ars);
@@ -824,7 +825,7 @@ export function generate2026AlignedSections(subjectId, classLevel, paperNumber, 
   const subjectCode = (subjectId === 'hindi-a') ? '002' : ((subjectId === 'hindi-b') ? '085' : ((subjectId === 'english-184') ? '184' : ((subjectId === 'english-101') ? '101' : null)));
 
   const paperId = `${board.toLowerCase()}-${classLevel}-${subjectId}-${tier}-${paperNumber}`;
-  const isSstDisjoint = board === 'CBSE' && classKey === '10' && subjectId === 'social-science';
+  const isSstDisjoint = board === 'CBSE' && classKey === '10' && (subjectId === 'social-science' || subjectId === 'mathematics');
   const sstSlot = (tier === 'model' ? 20 : (tier === 'pyq' ? 30 : 0)) + (paperNumber - 1);
   const sections = [];
   let globalQNum = 1;
@@ -838,6 +839,17 @@ export function generate2026AlignedSections(subjectId, classLevel, paperNumber, 
       pool = mcqs;
     }
     const n = pool.length;
+
+    // 0. Strict 40-paper disjoint slot allocation (pre-deduplicated banks)
+    if (isSstDisjoint && pool[preferredIndex % n]) {
+      const candidate = pool[preferredIndex % n];
+      const norm = normalizeQuestionText(candidate.text);
+      if (!usedNormalizedTexts.has(norm)) {
+        usedNormalizedTexts.add(norm);
+        usedQuestionStems.push(candidate.text);
+        return { ...candidate };
+      }
+    }
 
     // 1. Scan pool for an unused candidate starting at preferredIndex
     for (let attempt = 0; attempt < n; attempt++) {
