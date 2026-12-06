@@ -16,7 +16,7 @@ async function runTestSuite() {
   const { VERIFIED_PYQ_BANK } = await import('../src/data/verifiedPyqBank.js');
 
   let passedTests = 0;
-  let totalTests = 22;
+  let totalTests = 23;
 
   // -------------------------------------------------------------
   // Test 1: Class 10 Science Isolation
@@ -807,6 +807,71 @@ async function runTestSuite() {
       sciIdDups,
       sciExactDups,
       sciMaxMatrixOverlap
+    });
+  }
+
+  // -------------------------------------------------------------
+  // Test 23: CBSE Class 10 English (Code 184) 40-Paper Cross-Paper Zero Duplication & 40x40 Matrix
+  // -------------------------------------------------------------
+  console.log('\n[RUNNING TEST 23] CBSE Class 10 English (Code 184) 40-Paper Cross-Paper Zero Duplication & 40x40 Matrix...');
+  const cbseC10Eng184Papers = ALL_PAPERS.filter(p => (p.board === 'CBSE' || p.board === 'cbse') && p.classLevel === '10' && p.subjectId === 'english-184');
+  const globalEng184Ids = new Set();
+  const globalEng184Norms = new Set();
+  let eng184IdDups = 0;
+  let eng184ExactDups = 0;
+  let eng184MaxMatrixOverlap = 0;
+
+  const eng184PaperSets = cbseC10Eng184Papers.map(p => {
+    const idSet = new Set();
+    const normSet = new Set();
+    p.sections.forEach(sec => {
+      sec.questions.forEach(q => {
+        if (q.sourceQuestionId) {
+          if (globalEng184Ids.has(q.sourceQuestionId)) eng184IdDups++;
+          globalEng184Ids.add(q.sourceQuestionId);
+          idSet.add(q.sourceQuestionId);
+        }
+        const norm = normalizeQuestionText(q.questionText);
+        if (globalEng184Norms.has(norm)) {
+          eng184ExactDups++;
+        } else {
+          globalEng184Norms.add(norm);
+        }
+        normSet.add(norm);
+      });
+    });
+    return { id: p.id, idSet, normSet };
+  });
+
+  for (let i = 0; i < eng184PaperSets.length; i++) {
+    for (let j = i + 1; j < eng184PaperSets.length; j++) {
+      let shared = 0;
+      for (const qid of eng184PaperSets[i].idSet) {
+        if (eng184PaperSets[j].idSet.has(qid)) shared++;
+      }
+      for (const nm of eng184PaperSets[i].normSet) {
+        if (eng184PaperSets[j].normSet.has(nm)) shared++;
+      }
+      if (shared > eng184MaxMatrixOverlap) eng184MaxMatrixOverlap = shared;
+    }
+  }
+
+  if (
+    cbseC10Eng184Papers.length === 40 &&
+    globalEng184Norms.size === 1520 &&
+    eng184IdDups === 0 &&
+    eng184ExactDups === 0 &&
+    eng184MaxMatrixOverlap === 0
+  ) {
+    console.log(`  ✓ PASSED: All 40 CBSE Class 10 English (Code 184) papers contain 1,520 unique questions. 40x40 similarity matrix off-diagonal max overlap = 0%.`);
+    passedTests++;
+  } else {
+    console.error(`  ✗ FAILED: English 184 cross-paper duplication detected!`, {
+      papers: cbseC10Eng184Papers.length,
+      uniqueNorms: globalEng184Norms.size,
+      eng184IdDups,
+      eng184ExactDups,
+      eng184MaxMatrixOverlap
     });
   }
 

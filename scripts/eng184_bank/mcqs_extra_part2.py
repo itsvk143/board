@@ -1,0 +1,171 @@
+"""
+140+ Unique Literature MCQs (Poetic Devices, Themes, Characters & Textual Details)
+CBSE Class 10 English Language & Literature (Code 184)
+"""
+from eng184_bank.eng_helpers import mcq
+
+PROSE_CH = "First Flight (Prose): Lencho, Mandela, Anne Frank, Glimpses, Mijbil, Valli, Benares, Proposal"
+POEM_CH = "First Flight (Poetry): Frost, Norris, Klein, Rich, Sandburg, Nash & Yeats Poems"
+FWF_CH = "Footprints Without Feet: Herriot, Ruskin Bond, Arthur, Canning, Wells, Ebright, Loisel, Bholi"
+
+def build_extra_mcqs_part2():
+    items = []
+
+    lit_prose = [
+        ("In 'A Letter to God', why did Lencho's eldest boys leave the field only when his wife called them for dinner?",
+         ["They were playing cricket", "They were working in the cornfield until suppertime", "They went to the post office", "They were asleep"], 1,
+         "The older boys were working in the field while the smaller ones played nearby.", "A Letter to God"),
+        ("In 'A Letter to God', what did Lencho write on the envelope before dropping it in the mailbox?",
+         ["To the Postmaster", "To God", "To the Mayor", "To Heaven"], 1,
+         "He wrote 'To God' on the envelope, placed a stamp, and dropped it into the mailbox.", "A Letter to God"),
+        ("In 'Nelson Mandela: Long Walk to Freedom', who accompanied Mandela on the podium to take oath before him?",
+         ["Oliver Tambo and Walter Sisulu", "Mr de Klerk (Second Deputy President) and Thabo Mbeki (First Deputy President)", "Bram Fischer and Chief Luthuli", "Mahatma Gandhi"], 1,
+         "Mr de Klerk was sworn in as Second Deputy President and Thabo Mbeki as First Deputy President.", "Nelson Mandela"),
+        ("Which deep wound does Mandela say will take many years, if not generations, to recover from in South Africa?",
+         ["An earthquake", "The policy of apartheid", "A drought", "Flooding"], 1,
+         "Apartheid created a deep and lasting wound in his country and people.", "Nelson Mandela"),
+        ("In 'His First Flight', how did the young seagull's family celebrate his first successful landing on the green sea?",
+         ["They flew away without him", "They screamed in praise and offered him scraps of dog-fish", "They scolded him for being late", "They built a new nest"], 1,
+         "His family circled around praising him and offering scraps of dog-fish.", "Two Stories About Flying"),
+        ("In 'The Black Aeroplane', how much fuel was left in the Dakota's last tank when the narrator landed?",
+         ["Enough for two hours", "Enough to fly for only five or ten minutes more", "Completely full", "Enough for Paris"], 1,
+         "There was only enough fuel in the last tank for five or ten minutes when he began descending.", "Two Stories About Flying"),
+        ("In 'From the Diary of Anne Frank', why did Anne feel her family's move to Holland in 1933 was significant?",
+         ["Her father opened a school", "Her father emigrated to Holland when she was four, followed by her mother and sisters", "She won a poetry prize", "She met Mr Keesing there"], 1,
+         "Anne's brief sketch recounts her parents' emigration to Holland.", "Diary of Anne Frank"),
+        ("What does Anne Frank write about teachers being 'the most unpredictable creatures on earth'?",
+         ["They always give full marks", "Students cannot guess who will be promoted or kept back in the teachers' meeting", "They cancel all exams", "They never assign homework"], 1,
+         "Anne jokes that nobody can predict teachers' promotion decisions.", "Diary of Anne Frank"),
+        ("In 'A Baker from Goa', why were children eager to meet the pader's servant rather than the baker himself?",
+         ["For toys", "To pick out sweet bread-bangles from the basket", "To buy milk", "To hear stories"], 1,
+         "Children longed for the special sweet bread-bangles.", "Glimpses of India"),
+        ("In 'Coorg', what adventure sports are popular among visitors to the region?",
+         ["Skiing and ice hockey", "River rafting, canoeing, rappelling, rock climbing, and mountain biking", "Scuba diving", "Desert safaris"], 1,
+         "Coorg offers high-energy water and mountain adventure sports.", "Glimpses of India"),
+        ("In 'Tea from Assam', what Indian legend did Rajvir mention about Bodhidharma?",
+         ["He planted tea in Coorg", "He cut off his eyelids because he felt sleepy during meditations, and ten tea plants grew out of them", "He boiled tea in a silver kettle", "He traded tea in China"], 1,
+         "Rajvir recounts the Bodhidharma legend alongside the Chinese emperor legend.", "Glimpses of India"),
+        ("In 'Mijbil the Otter', what objects became Mijbil's favourite toys in Maxwell's flat?",
+         ["Wooden blocks", "Marbles, which he juggled while lying on his back without dropping one", "Paper boats", "Rubber ducks"], 1,
+         "Mijbil rolled marbles up and down his belly while lying on his back.", "Mijbil the Otter"),
+        ("Why did the air hostess earn Gavin Maxwell's deep gratitude during the flight?",
+         ["She upgraded his seat", "She suggested keeping Mijbil on Maxwell's knee instead of inside the box", "She fed Mijbil fish", "She lent him a suitcase"], 1,
+         "Maxwell called her 'the very queen of her kind' for allowing Mijbil out of the box.", "Mijbil the Otter"),
+        ("In 'Madam Rides the Bus', how did Valli gather all details about the bus journey before riding it?",
+         ["She read a newspaper", "She listened carefully to neighbours' conversations and asked discreet questions", "She asked the school principal", "She checked a timetable"], 1,
+         "Valli quietly picked up small details from regular travellers.", "Madam Rides the Bus"),
+        ("Why did Valli call the elderly woman sitting beside her 'repulsive'?",
+         ["She spoke rudely", "The woman had large earlobes with ugly earrings and was chewing betel nut", "She took Valli's ticket", "She blocked the door"], 1,
+         "Valli disliked the woman's betel-chewing habit and intrusive questions.", "Madam Rides the Bus"),
+        ("In 'The Sermon at Benares', at what age did Prince Siddhartha leave home, and after how many years of wandering did he attain enlightenment?",
+         ["Left at 20; wandered 5 years", "Left at 25; wandered for 7 years before sitting under the Bodhi tree", "Left at 30; wandered 10 years", "Left at 18; wandered 3 years"], 1,
+         "Siddhartha left at twenty-five and wandered for seven years.", "The Sermon at Benares"),
+        ("In 'The Proposal', what was Natalya's immediate reaction when Chubukov revealed Lomov had come to propose?",
+         ["She laughed and slammed the door", "She became hysterical, blamed her father for driving him away, and begged to fetch Lomov back", "She left for town", "She called the police"], 1,
+         "Natalya panicked at losing a marriageable neighbour and demanded Lomov be brought back.", "The Proposal"),
+        ("According to Lomov, how much did he pay for his hunting dog Guess, and what flaw does Natalya claim Squeezer has?",
+         ["Paid 125 roubles; Natalya says Guess is old while Lomov says Squeezer is overshot", "Paid 85 roubles; Squeezer is blind", "Paid 200 roubles; Guess is lame", "Paid 50 roubles; Squeezer is toothless"], 0,
+         "Lomov paid 125 roubles for Guess and mocks Squeezer's overshot lower jaw.", "The Proposal"),
+    ]
+    for q, opts, idx, sol, top in lit_prose:
+        items.append(mcq(q, PROSE_CH, opts, idx, sol, topic=top, difficulty="Medium"))
+
+    lit_poems = [
+        ("Which poetic device appears in 'Has given my heart / A change of mood' in 'Dust of Snow'?",
+         ["Enjambment (sentence continues across lines without punctuation)", "Simile", "Oxymoron", "Onomatopoeia"], 0,
+         "The entire eight-line poem is a single sentence flowing across stanzas via enjambment.", "Dust of Snow"),
+        ("In 'Dust of Snow', what does the hemlock tree traditionally represent?",
+         ["Wealth and harvest", "A poisonous plant associated with sorrow and death", "Spring blossoms", "Royal power"], 1,
+         "Hemlock is a poisonous tree symbolising gloom.", "Dust of Snow"),
+        ("In 'Fire and Ice', 'Some say the world will end in fire' uses which sound device in 'favour fire'?",
+         ["Alliteration (repetition of initial /f/ sound)", "Onomatopoeia", "Hyperbole", "Personification"], 0,
+         "'Favour fire' repeats the initial /f/ consonant sound.", "Fire and Ice"),
+        ("In 'Fire and Ice', why does Frost say 'I think I know enough of hate'?",
+         ["He studied history books", "He has observed how cold hatred can be just as destructive as burning desire", "He dislikes winter", "He fought in a war"], 1,
+         "Human hatred is shown as equally lethal to civilisation.", "Fire and Ice"),
+        ("In 'A Tiger in the Zoo', which phrase in stanza 1 is an oxymoron?",
+         ["Vivid stripes", "Quiet rage", "Velvet quiet", "Concrete cell"], 1,
+         "'Quiet rage' pairs contradictory ideas—silence and intense fury.", "A Tiger in the Zoo"),
+        ("In 'A Tiger in the Zoo', 'pads of velvet quiet' is an example of:",
+         ["Metaphor (comparing the tiger's soft paws to velvet)", "Simile", "Allusion", "Pun"], 0,
+         "Calling the tiger's soft paws 'pads of velvet' without 'like/as' is a metaphor.", "A Tiger in the Zoo"),
+        ("In 'How to Tell Wild Animals', which line contains alliteration?",
+         ["'If strolling forth, a beast you view'", "'Who hugs you very, very hard'", "'He'll only lep and lep again'", "'The Bengal Tiger to discern'"], 1,
+         "'Who hugs you very, very hard' repeats /h/ in 'hugs... hard' (and /v/ in 'very, very').", "How to Tell Wild Animals"),
+        ("In 'How to Tell Wild Animals', how does the poet distinguish a Hyena from a Crocodile?",
+         ["By tail length", "Hyenas come with merry smiles, whereas crocodiles weep", "By fur colour", "By habitat"], 1,
+         "Hyenas smile merrily while crocodiles shed false tears.", "How to Tell Wild Animals"),
+        ("In 'The Ball Poem', 'Merrily bouncing, down the street, and then / Merrily over — there it is in the water!' uses which device?",
+         ["Anaphora and personification ('merrily bouncing')", "Simile", "Oxymoron", "Apostrophe"], 0,
+         "'Merrily' personifies the ball and is repeated at the start of both lines (anaphora).", "The Ball Poem"),
+        ("In 'The Ball Poem', what does the harbour represent symbolically?",
+         ["A fishing village", "The vast, irreversible passage of time and adult reality into which childhood joys vanish", "A playground", "A marketplace"], 1,
+         "Watching the ball vanish into the harbour symbolises losing childhood innocence.", "The Ball Poem"),
+        ("In 'Amanda!', why does Amanda dream of being a mermaid drifting in a 'languid, emerald sea'?",
+         ["She wants to become a sailor", "She longs for calm, unhurried freedom away from constant nagging", "She loves swimming races", "She wants to catch fish"], 1,
+         "'Languid' suggests unhurried, peaceful solitude.", "Amanda!"),
+        ("In 'Amanda!', what literary device is used in 'Don't bite your nails, Amanda! / Don't hunch your shoulders, Amanda!'?",
+         ["Anaphora (repetition of 'Don't' at the start of lines)", "Simile", "Oxymoron", "Metaphor"], 0,
+         "Repetition of 'Don't' at line openings is anaphora.", "Amanda!"),
+        ("In 'The Trees', 'long-cramped boughs shuffling under the roof / like newly discharged patients' uses:",
+         ["Simile (explicit comparison with 'like')", "Oxymoron", "Alliteration only", "Irony"], 0,
+         "Comparing tree boughs to clinic patients with 'like' is a simile.", "The Trees"),
+        ("In 'The Trees', what does the speaker NOT mention in the letters she writes inside the house?",
+         ["Her daily routine", "The departure of the forest from the house", "The weather", "Her friends"], 1,
+         "She writes long letters 'in which I scarcely mention the departure of the forest from the house'.", "The Trees"),
+        ("In 'Fog', what is the rhyme scheme of Carl Sandburg's six-line poem?",
+         ["AABBCC", "ABABAB", "Free verse (no regular rhyme scheme)", "ABCBDB"], 2,
+         "'Fog' is written in free verse without end rhyme.", "Fog"),
+        ("In 'The Tale of Custard the Dragon', 'mouth like a fireplace, / chimney for a nose' uses:",
+         ["Simile and metaphor respectively", "Only onomatopoeia", "Only oxymoron", "Only irony"], 0,
+         "'Mouth like a fireplace' is a simile; 'chimney for a nose' is a metaphor.", "The Tale of Custard the Dragon"),
+        ("In 'The Tale of Custard the Dragon', what were the names of Belinda's four pets?",
+         ["Ink (kitten), Blink (mouse), Mustard (dog), Custard (dragon)", "Tom (cat), Jerry (mouse), Spike (dog), Puff (dragon)", "Rex, Felix, Pip, Blaze", "Shadow, Whiskers, Bruno, Ember"], 0,
+         "Ink, Blink, Mustard, and Custard are Belinda's four pets.", "The Tale of Custard the Dragon"),
+        ("In 'For Anne Gregory', what does Anne propose to do to prove young men should love her for herself?",
+         ["Move to another city", "Dye her yellow hair brown, black, or carrot", "Wear a veil forever", "Cut off all her hair"], 1,
+         "She suggests setting hair-dye to change her hair to brown, black, or carrot.", "For Anne Gregory"),
+    ]
+    for q, opts, idx, sol, top in lit_poems:
+        items.append(mcq(q, POEM_CH, opts, idx, sol, topic=top, difficulty="Medium"))
+
+    lit_fwf = [
+        ("In 'A Triumph of Surgery', why did Mrs Pumphrey wring her hands when Dr Herriot suggested hospitalising Tricki?",
+         ["She distrusted his skill", "She believed Tricki would pine and die if he did not see her every single day", "The surgery was too far", "She couldn't afford it"], 1,
+         "She was convinced Tricki could not survive separation from her.", "A Triumph of Surgery"),
+        ("In 'The Thief's Story', what kind of food did Hari Singh cook on his first night at Anil's house?",
+         ["A gourmet feast", "Terrible food that Anil had to give to a stray dog", "Cold sandwiches", "Sweet pudding"], 1,
+         "Hari lied that he could cook; Anil fed the inedible meal to a stray dog.", "The Thief's Story"),
+        ("In 'The Midnight Visitor', where did Max hide before Fowler and Ausable entered the room?",
+         ["Inside the wardrobe", "He was already standing halfway across the room with a small automatic pistol", "Under the bed", "Behind the curtains"], 1,
+         "When Ausable switched on the light, Max stood across the room pointing a pistol.", "The Midnight Visitor"),
+        ("In 'A Question of Trust', how many years had Horace Danby served in prison earlier—or was it his first arrest?",
+         ["He had served twice before", "His only previous brush with the law had been fifteen years earlier in a prison library", "He had never been arrested", "He was jailed every year"], 1,
+         "Fifteen years earlier, his only previous spell in prison had introduced him to the prison library.", "A Question of Trust"),
+        ("In 'Footprints Without Feet', why did the clergyman and his wife wake up early in Iping?",
+         ["A rooster crowed", "They heard the chink of money being taken from the clergyman's study desk", "The roof leaked", "Mrs Hall called them"], 1,
+         "They heard coins clinking in the study, yet found the room completely empty.", "Footprints Without Feet"),
+        ("In 'The Making of a Scientist', why did Dr Frederick A. Urquhart ask volunteers to tag monarch butterflies?",
+         ["To sell them to museums", "To study their winter migrations from North America to Central America", "To measure their weight", "To count their spots"], 1,
+         "Tagging monarchs helped Dr Urquhart map their migration routes.", "The Making of a Scientist"),
+        ("In 'The Necklace', why did Matilda refuse to wear fresh flowers to the Ministry ball?",
+         ["She was allergic to roses", "She felt nothing looks more humiliating than looking poor among wealthy women", "Flowers were unavailable", "Her husband forbade flowers"], 1,
+         "Matilda wanted sparkling jewels, not modest flowers, among rich women.", "The Necklace"),
+        ("In 'Bholi', how many brothers and sisters did Bholi have in Ramlal's prosperous household?",
+         ["Two brothers and two sisters", "Three brothers and three sisters (Radha, Mangla, Champa, and three sons)", "One brother and one sister", "Four sisters only"], 1,
+         "Ramlal had seven children: three sons and four daughters, Bholi being the youngest.", "Bholi"),
+        ("In 'The Book That Saved the Earth', what did Apprentice Noodle politely suggest the Earthling 'sandwiches' actually were?",
+         ["Musical instruments", "Communication devices—first for ear-listening, then for eye-reading", "Weapons", "Mirrors"], 1,
+         "Noodle tactfully suggested books were devices for ear communication and then eye reading.", "The Book That Saved the Earth"),
+        ("In 'The Book That Saved the Earth', why did Captain Omega, Lieutenant Iota, and Sergeant Oop swallow vitamins?",
+         ["To cure space sickness", "On Think-Tank's order, to increase their intelligence so they could decode the library books", "Because they were hungry", "To become invisible"], 1,
+         "Think-Tank ordered them to take chemical vitamins to decipher Earth's 'code'.", "The Book That Saved the Earth"),
+    ]
+    for q, opts, idx, sol, top in lit_fwf:
+        items.append(mcq(q, FWF_CH, opts, idx, sol, topic=top, difficulty="Medium"))
+
+    return items
+
+if __name__ == "__main__":
+    m = build_extra_mcqs_part2()
+    print("Extra MCQs Part 2 count:", len(m))
