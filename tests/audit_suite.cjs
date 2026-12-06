@@ -16,7 +16,7 @@ async function runTestSuite() {
   const { VERIFIED_PYQ_BANK } = await import('../src/data/verifiedPyqBank.js');
 
   let passedTests = 0;
-  let totalTests = 23;
+  let totalTests = 24;
 
   // -------------------------------------------------------------
   // Test 1: Class 10 Science Isolation
@@ -872,6 +872,71 @@ async function runTestSuite() {
       eng184IdDups,
       eng184ExactDups,
       eng184MaxMatrixOverlap
+    });
+  }
+
+  // -------------------------------------------------------------
+  // Test 24: CBSE Class 10 English Communicative (Code 101) 40-Paper Cross-Paper Zero Duplication & 40x40 Matrix
+  // -------------------------------------------------------------
+  console.log('\n[RUNNING TEST 24] CBSE Class 10 English Communicative (Code 101) 40-Paper Cross-Paper Zero Duplication & 40x40 Matrix...');
+  const cbseC10Eng101Papers = ALL_PAPERS.filter(p => p.board === 'CBSE' && p.classLevel === '10' && p.subjectId === 'english-101');
+  const globalEng101Ids = new Set();
+  const globalEng101Norms = new Set();
+  let eng101IdDups = 0;
+  let eng101ExactDups = 0;
+  let eng101MaxMatrixOverlap = 0;
+
+  const eng101PaperSets = cbseC10Eng101Papers.map(p => {
+    const idSet = new Set();
+    const normSet = new Set();
+    p.sections.forEach(sec => {
+      sec.questions.forEach(q => {
+        if (q.sourceQuestionId) {
+          if (globalEng101Ids.has(q.sourceQuestionId)) eng101IdDups++;
+          globalEng101Ids.add(q.sourceQuestionId);
+          idSet.add(q.sourceQuestionId);
+        }
+        const norm = normalizeQuestionText(q.questionText);
+        if (globalEng101Norms.has(norm)) {
+          eng101ExactDups++;
+        } else {
+          globalEng101Norms.add(norm);
+        }
+        normSet.add(norm);
+      });
+    });
+    return { id: p.id, idSet, normSet };
+  });
+
+  for (let i = 0; i < eng101PaperSets.length; i++) {
+    for (let j = i + 1; j < eng101PaperSets.length; j++) {
+      let shared = 0;
+      for (const qid of eng101PaperSets[i].idSet) {
+        if (eng101PaperSets[j].idSet.has(qid)) shared++;
+      }
+      for (const nm of eng101PaperSets[i].normSet) {
+        if (eng101PaperSets[j].normSet.has(nm)) shared++;
+      }
+      if (shared > eng101MaxMatrixOverlap) eng101MaxMatrixOverlap = shared;
+    }
+  }
+
+  if (
+    cbseC10Eng101Papers.length === 40 &&
+    globalEng101Norms.size === 1520 &&
+    eng101IdDups === 0 &&
+    eng101ExactDups === 0 &&
+    eng101MaxMatrixOverlap === 0
+  ) {
+    console.log(`  ✓ PASSED: All 40 CBSE Class 10 English Communicative (Code 101) papers contain 1,520 unique questions. 40x40 similarity matrix off-diagonal max overlap = 0%.`);
+    passedTests++;
+  } else {
+    console.error(`  ✗ FAILED: English 101 cross-paper duplication detected!`, {
+      papers: cbseC10Eng101Papers.length,
+      uniqueNorms: globalEng101Norms.size,
+      eng101IdDups,
+      eng101ExactDups,
+      eng101MaxMatrixOverlap
     });
   }
 
