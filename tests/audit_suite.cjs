@@ -16,7 +16,7 @@ async function runTestSuite() {
   const { VERIFIED_PYQ_BANK } = await import('../src/data/verifiedPyqBank.js');
 
   let passedTests = 0;
-  let totalTests = 25;
+  let totalTests = 26;
 
   // -------------------------------------------------------------
   // Test 1: Class 10 Science Isolation
@@ -1011,6 +1011,81 @@ async function runTestSuite() {
       hindiAExactDups,
       hindiAMaxMatrixOverlap,
       hindiAExcludedCount
+    });
+  }
+
+  // -------------------------------------------------------------
+  // Test 26: CBSE Class 10 Hindi Course B (Code 085) 40-Paper Cross-Paper Zero Duplication, Exclusions & 40x40 Matrix
+  // -------------------------------------------------------------
+  console.log('\n[RUNNING TEST 26] CBSE Class 10 Hindi Course B (085) 40-Paper Cross-Paper Zero Duplication & 40x40 Matrix...');
+  const cbseC10HindiBPapers = ALL_PAPERS.filter(p => p.board === 'CBSE' && p.classLevel === '10' && p.subjectId === 'hindi-b');
+  const globalHindiBIds = new Set();
+  const globalHindiBNorms = new Set();
+  let hindiBIdDups = 0;
+  let hindiBExactDups = 0;
+  let hindiBMaxMatrixOverlap = 0;
+  let hindiBExcludedCount = 0;
+  const bannedHindiBTerms = ['बिहारी', 'महादेवी वर्मा', 'मधुर-मधुर मेरे दीपक जल', 'अंतोन चेखव', 'गिरगिट', 'क्षितिज', 'कृतिका', 'सूरदास', 'तुलसीदास', 'बालगोबिन', 'लखनवी', 'बिस्मिल्ला', 'नौबतखाने', 'भोलानाथ', 'अज्ञेय', 'अलंकार', 'वाच्य'];
+
+  const hindiBPaperSets = cbseC10HindiBPapers.map(p => {
+    const idSet = new Set();
+    const normSet = new Set();
+    p.sections.forEach(sec => {
+      sec.questions.forEach(q => {
+        if (q.sourceQuestionId) {
+          if (globalHindiBIds.has(q.sourceQuestionId)) hindiBIdDups++;
+          globalHindiBIds.add(q.sourceQuestionId);
+          idSet.add(q.sourceQuestionId);
+        }
+        const norm = normalizeQuestionText(q.questionText);
+        if (globalHindiBNorms.has(norm)) {
+          hindiBExactDups++;
+        } else {
+          globalHindiBNorms.add(norm);
+        }
+        normSet.add(norm);
+        const fullStr = `${q.questionText || ''} ${q.chapter || ''} ${(q.options || []).join(' ')}`;
+        for (const term of bannedHindiBTerms) {
+          if (new RegExp(`(?:^|[^\\u0900-\\u097F])${term}(?:[^\\u0900-\\u097F]|$)`).test(fullStr)) {
+            hindiBExcludedCount++;
+          }
+        }
+      });
+    });
+    return { id: p.id, idSet, normSet };
+  });
+
+  for (let i = 0; i < hindiBPaperSets.length; i++) {
+    for (let j = i + 1; j < hindiBPaperSets.length; j++) {
+      let shared = 0;
+      for (const qid of hindiBPaperSets[i].idSet) {
+        if (hindiBPaperSets[j].idSet.has(qid)) shared++;
+      }
+      for (const nm of hindiBPaperSets[i].normSet) {
+        if (hindiBPaperSets[j].normSet.has(nm)) shared++;
+      }
+      if (shared > hindiBMaxMatrixOverlap) hindiBMaxMatrixOverlap = shared;
+    }
+  }
+
+  if (
+    cbseC10HindiBPapers.length === 40 &&
+    globalHindiBNorms.size === 1520 &&
+    hindiBIdDups === 0 &&
+    hindiBExactDups === 0 &&
+    hindiBMaxMatrixOverlap === 0 &&
+    hindiBExcludedCount === 0
+  ) {
+    console.log(`  ✓ PASSED: All 40 CBSE Class 10 Hindi Course B (Code 085) papers contain 1,520 unique questions, 0 excluded texts/Course A terms, and 40x40 similarity matrix off-diagonal max overlap = 0%.`);
+    passedTests++;
+  } else {
+    console.error(`  ✗ FAILED: Hindi Course B audit check failed!`, {
+      papers: cbseC10HindiBPapers.length,
+      uniqueNorms: globalHindiBNorms.size,
+      hindiBIdDups,
+      hindiBExactDups,
+      hindiBMaxMatrixOverlap,
+      hindiBExcludedCount
     });
   }
 
