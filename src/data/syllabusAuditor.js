@@ -615,11 +615,34 @@ export const SYLLABUS_MASTER_TOPIC_REGISTRY = {
         'IUPAC Nomenclature and Isomerism in Coordination Complexes',
         'Valence Bond Theory & Crystal Field Splitting in Octahedral Fields'
       ],
+      'Haloalkanes and Haloarenes': [
+        'SN1 and SN2 Mechanisms, Stereochemistry and Optical Activity',
+        'Preparation, Physical Properties and Electrophilic Substitution in Haloarenes'
+      ],
+      'Alcohols, Phenols and Ethers': [
+        'Acidity of Alcohols and Phenols, Lucas Test and Dehydration Mechanisms',
+        'Kolbe, Reimer–Tiemann, Williamson Ether Synthesis and HI Cleavage'
+      ],
+      'Aldehydes, Ketones and Carboxylic Acids': [
+        'Nomenclature and Preparation of Aldehydes and Ketones',
+        'Nucleophilic Addition Reactions and Carbonyl Reactivity Trends',
+        'Aldol Condensation, Cannizzaro Reaction and Tollens\'/Fehling\'s Tests',
+        'Acidity of Carboxylic Acids and Effect of Substituents'
+      ],
       'Aldehydes, Ketones & Carboxylic Acids': [
         'Nomenclature and Preparation of Aldehydes and Ketones',
         'Nucleophilic Addition Reactions and Carbonyl Reactivity Trends',
         'Aldol Condensation, Cannizzaro Reaction and Tollens\'/Fehling\'s Tests',
         'Acidity of Carboxylic Acids and Effect of Substituents'
+      ],
+      'Amines': [
+        'Basicity Trends (Gas vs Aqueous), Gabriel Phthalimide and Hoffmann Bromamide',
+        'Hinsberg Test, Carbylamine Reaction and Diazonium Salt Coupling'
+      ],
+      'Biomolecules': [
+        'Carbohydrates Classification (Glucose, Fructose, Disaccharides)',
+        'Amino Acids, Peptide Bond Formation and Protein Denaturation',
+        'Vitamins, Enzymes, Hormones and Nucleic Acids (DNA/RNA)'
       ],
       'Biomolecules & Polymers': [
         'Carbohydrates Classification (Glucose, Fructose, Disaccharides)',

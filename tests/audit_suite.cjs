@@ -16,7 +16,7 @@ async function runTestSuite() {
   const { VERIFIED_PYQ_BANK } = await import('../src/data/verifiedPyqBank.js');
 
   let passedTests = 0;
-  let totalTests = 26;
+  let totalTests = 27;
 
   // -------------------------------------------------------------
   // Test 1: Class 10 Science Isolation
@@ -1086,6 +1086,86 @@ async function runTestSuite() {
       hindiBExactDups,
       hindiBMaxMatrixOverlap,
       hindiBExcludedCount
+    });
+  }
+
+  // -------------------------------------------------------------
+  // Test 27: CBSE Class 12 Chemistry (Code 043) 40-Paper Cross-Paper Zero Duplication, Exclusions & 40x40 Matrix
+  // -------------------------------------------------------------
+  console.log('\n[RUNNING TEST 27] CBSE Class 12 Chemistry (043) 40-Paper Cross-Paper Zero Duplication & 40x40 Matrix...');
+  const cbseC12ChemPapers = ALL_PAPERS.filter(p => p.board === 'CBSE' && p.classLevel === '12' && p.subjectId === 'chemistry');
+  const globalChemIds = new Set();
+  const globalChemNorms = new Set();
+  let chemIdDups = 0;
+  let chemExactDups = 0;
+  let chemMaxMatrixOverlap = 0;
+  let chemExcludedCount = 0;
+  const bannedChemTerms = [
+    'surface chemistry', 'physisorption', 'chemisorption', 'freundlich', 'colloid', 'tyndall effect',
+    'metallurgy', 'ellingham', 'froth flotation', 'zone refining',
+    'bakelite', 'nylon-6', 'buna-s', 'buna-n', 'teflon', 'novolac', 'dacron',
+    'chemistry in everyday life', 'analgesic', 'tranquilizer', 'antifertility', 'aspartame', 'saccharin', 'sucralose',
+    'solid state', 'schottky defect', 'frenkel defect', 'bragg', 'unit cell',
+    'p-block', 'ostwald process', 'haber process', 'contact process', 'xenon fluoride'
+  ];
+
+  const chemPaperSets = cbseC12ChemPapers.map(p => {
+    const idSet = new Set();
+    const normSet = new Set();
+    p.sections.forEach(sec => {
+      sec.questions.forEach(q => {
+        if (q.sourceQuestionId) {
+          if (globalChemIds.has(q.sourceQuestionId)) chemIdDups++;
+          globalChemIds.add(q.sourceQuestionId);
+          idSet.add(q.sourceQuestionId);
+        }
+        const norm = normalizeQuestionText(q.questionText);
+        if (globalChemNorms.has(norm)) {
+          chemExactDups++;
+        } else {
+          globalChemNorms.add(norm);
+        }
+        normSet.add(norm);
+        const fullStr = `${q.questionText || ''} ${q.chapter || ''} ${(q.options || []).join(' ')}`.toLowerCase();
+        for (const term of bannedChemTerms) {
+          if (fullStr.includes(term)) chemExcludedCount++;
+        }
+      });
+    });
+    return { id: p.id, idSet, normSet };
+  });
+
+  for (let i = 0; i < chemPaperSets.length; i++) {
+    for (let j = i + 1; j < chemPaperSets.length; j++) {
+      let shared = 0;
+      for (const qid of chemPaperSets[i].idSet) {
+        if (chemPaperSets[j].idSet.has(qid)) shared++;
+      }
+      for (const nm of chemPaperSets[i].normSet) {
+        if (chemPaperSets[j].normSet.has(nm)) shared++;
+      }
+      if (shared > chemMaxMatrixOverlap) chemMaxMatrixOverlap = shared;
+    }
+  }
+
+  if (
+    cbseC12ChemPapers.length === 40 &&
+    globalChemNorms.size === 1320 &&
+    chemIdDups === 0 &&
+    chemExactDups === 0 &&
+    chemMaxMatrixOverlap === 0 &&
+    chemExcludedCount === 0
+  ) {
+    console.log(`  ✓ PASSED: All 40 CBSE Class 12 Chemistry (Code 043) papers contain 1,320 unique questions, 0 formative-only/deleted topics, and 40x40 similarity matrix off-diagonal max overlap = 0%.`);
+    passedTests++;
+  } else {
+    console.error(`  ✗ FAILED: Class 12 Chemistry audit check failed!`, {
+      papers: cbseC12ChemPapers.length,
+      uniqueNorms: globalChemNorms.size,
+      chemIdDups,
+      chemExactDups,
+      chemMaxMatrixOverlap,
+      chemExcludedCount
     });
   }
 
