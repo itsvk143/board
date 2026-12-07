@@ -822,12 +822,14 @@ export function generate2026AlignedSections(subjectId, classLevel, paperNumber, 
   const caseStudies = rawCases.length > 0 ? rawCases : (rawLa.length > 0 ? rawLa : classBank[defaultSubject].caseStudies || []);
 
   const courseId = (subjectId === 'hindi-a') ? 'HINDI_A' : ((subjectId === 'hindi-b') ? 'HINDI_B' : ((subjectId === 'english-184') ? 'ENGLISH_184' : ((subjectId === 'english-101') ? 'ENGLISH_101' : null)));
-  const subjectCode = (subjectId === 'hindi-a') ? '002' : ((subjectId === 'hindi-b') ? '085' : ((subjectId === 'english-184') ? '184' : ((subjectId === 'english-101') ? '101' : ((classKey === '12' && subjectId === 'chemistry') ? '043' : null))));
+  const subjectCode = (subjectId === 'hindi-a') ? '002' : ((subjectId === 'hindi-b') ? '085' : ((subjectId === 'english-184') ? '184' : ((subjectId === 'english-101') ? '101' : ((classKey === '12' && subjectId === 'chemistry') ? '043' : ((classKey === '12' && subjectId === 'physics') ? '042' : ((classKey === '12' && subjectId === 'biology') ? '044' : ((classKey === '12' && subjectId === 'mathematics') ? '041' : null)))))));
 
   const paperId = `${board.toLowerCase()}-${classLevel}-${subjectId}-${tier}-${paperNumber}`;
   const isSstDisjoint = board === 'CBSE' && classKey === '10' && (subjectId === 'social-science' || subjectId === 'mathematics' || subjectId === 'science' || subjectId === 'english-184' || subjectId === 'english-101' || subjectId === 'hindi-a' || subjectId === 'hindi-b');
-  const isClass12ChemDisjoint = board === 'CBSE' && classKey === '12' && subjectId === 'chemistry';
-  const isDisjointSlot = isSstDisjoint || isClass12ChemDisjoint;
+  const isClass12Sci33Disjoint = board === 'CBSE' && classKey === '12' && (subjectId === 'chemistry' || subjectId === 'physics' || subjectId === 'biology');
+  const isClass12MathDisjoint = board === 'CBSE' && classKey === '12' && subjectId === 'mathematics';
+  const isSstOrMathDisjoint = isSstDisjoint || isClass12MathDisjoint;
+  const isDisjointSlot = isSstOrMathDisjoint || isClass12Sci33Disjoint;
   const sstSlot = (tier === 'model' ? 20 : (tier === 'pyq' ? 30 : 0)) + (paperNumber - 1);
   const sections = [];
   let globalQNum = 1;
@@ -1097,9 +1099,9 @@ export function generate2026AlignedSections(subjectId, classLevel, paperNumber, 
           const isAR = secSpec.hasAR && qNum >= secSpec.arRange[0] && qNum <= secSpec.arRange[1];
 
           if (isAR) {
-            const preferredIndex = isClass12ChemDisjoint
+            const preferredIndex = isClass12Sci33Disjoint
               ? (sstSlot * 4 + (qNum - secSpec.arRange[0]))
-              : (isSstDisjoint
+              : (isSstOrMathDisjoint
                 ? (sstSlot * 2 + (qNum - secSpec.arRange[0]))
                 : (qNum + paperNumber) % ars.length);
             const t = pickUniqueItem(ars, preferredIndex, 'Assertion-Reason', qNum, secSpec);
@@ -1123,9 +1125,9 @@ export function generate2026AlignedSections(subjectId, classLevel, paperNumber, 
               solution: t.sol
             };
           } else {
-            const preferredIndex = isClass12ChemDisjoint
+            const preferredIndex = isClass12Sci33Disjoint
               ? (sstSlot * 12 + i)
-              : (isSstDisjoint
+              : (isSstOrMathDisjoint
                 ? (sstSlot * 18 + i)
                 : (i * 2 + paperNumber * 3) % mcqs.length);
             const t = pickUniqueItem(mcqs, preferredIndex, 'MCQ', qNum, secSpec);
@@ -1173,9 +1175,9 @@ export function generate2026AlignedSections(subjectId, classLevel, paperNumber, 
             solution: t.sol
           };
         } else if (secSpec.sectionId === 'C') {
-          const preferredIndex = isClass12ChemDisjoint
+          const preferredIndex = isClass12Sci33Disjoint
             ? (sstSlot * 7 + i)
-            : (isSstDisjoint
+            : (isSstOrMathDisjoint
               ? (sstSlot * 6 + i)
               : (i + paperNumber) % sa.length);
           const t = pickUniqueItem(sa, preferredIndex, 'Short Answer', qNum, secSpec);
@@ -1199,9 +1201,9 @@ export function generate2026AlignedSections(subjectId, classLevel, paperNumber, 
           };
         } else if (secSpec.sectionId === 'D') {
           if (secSpec.marksPerQ === 4) {
-            const preferredIndex = isClass12ChemDisjoint
+            const preferredIndex = isClass12Sci33Disjoint
               ? (sstSlot * 2 + i)
-              : (isSstDisjoint
+              : (isSstOrMathDisjoint
                 ? (sstSlot * 3 + i)
                 : (i + paperNumber) % caseStudies.length);
             const t = pickUniqueItem(caseStudies, preferredIndex, 'Case-Based', qNum, secSpec);
@@ -1225,7 +1227,7 @@ export function generate2026AlignedSections(subjectId, classLevel, paperNumber, 
               solution: t.sol || 'Detailed sub-question solutions provided.'
             };
           } else {
-            const preferredIndex = isSstDisjoint
+            const preferredIndex = isSstOrMathDisjoint
               ? (sstSlot * 4 + i)
               : (i + paperNumber) % la.length;
             const t = pickUniqueItem(la, preferredIndex, 'Long Answer', qNum, secSpec);
@@ -1250,7 +1252,7 @@ export function generate2026AlignedSections(subjectId, classLevel, paperNumber, 
           }
         } else if (secSpec.sectionId === 'E') {
           if (secSpec.marksPerQ === 4) {
-            const preferredIndex = isSstDisjoint
+            const preferredIndex = isSstOrMathDisjoint
               ? (sstSlot * 3 + i)
               : (i + paperNumber) % caseStudies.length;
             const t = pickUniqueItem(caseStudies, preferredIndex, 'Case-Based', qNum, secSpec);
@@ -1274,7 +1276,7 @@ export function generate2026AlignedSections(subjectId, classLevel, paperNumber, 
               solution: t.sol || 'Detailed step-by-step case analysis provided.'
             };
           } else {
-            const preferredIndex = isClass12ChemDisjoint
+            const preferredIndex = isClass12Sci33Disjoint
               ? (sstSlot * 3 + i)
               : (i + paperNumber) % la.length;
             const t = pickUniqueItem(la, preferredIndex, 'Long Answer', qNum, secSpec);

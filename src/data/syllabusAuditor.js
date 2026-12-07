@@ -715,22 +715,19 @@ export const SYLLABUS_MASTER_TOPIC_REGISTRY = {
       ]
     },
     'biology': {
-      'Reproduction in Organisms': [
-        'Modes of Reproduction in Flowering Plants (Double Fertilization)',
-        'Human Gametogenesis (Spermatogenesis and Oogenesis)',
-        'Menstrual Cycle and Embryonic Development Milestones'
-      ],
-      'Genetics & Molecular Basis': [
-        'Mendelian Dihybrid Cross and Chromosomal Theory of Inheritance',
-        'Structure of DNA Double Helix and Nucleosome Packaging',
-        'DNA Replication, Transcription and Genetic Code Characteristics',
-        'Translation and Lac Operon Gene Regulation'
-      ],
-      'Biotechnology & Applications': [
-        'Restriction Enzymes, Cloning Vectors and Recombinant DNA Steps',
-        'Polymerase Chain Reaction (PCR) and Gel Electrophoresis',
-        'Applications in Agriculture (Bt Cotton) and Medicine (Human Insulin)'
-      ]
+      'Sexual Reproduction in Flowering Plants': ['Microsporogenesis, Megasporogenesis, Double Fertilisation, Seed & Apomixis'],
+      'Human Reproduction': ['Spermatogenesis, Oogenesis, Menstrual Cycle, Fertilisation & Parturition'],
+      'Reproductive Health': ['Contraception, IUDs, MTP, Amniocentesis, STIs & ART (IVF/ZIFT/GIFT/ICSI)'],
+      'Principles of Inheritance and Variation': ['Mendelian Genetics, Linkage, Sex Determination & Genetic/Chromosomal Disorders'],
+      'Molecular Basis of Inheritance': ['DNA Structure, Replication, Transcription, Genetic Code, Translation, Lac Operon & DNA Fingerprinting'],
+      'Evolution': ['Chemical Evolution, Homology/Analogy, Hardy-Weinberg Principle, Adaptive Radiation & Human Evolution'],
+      'Human Health and Disease': ['Innate/Acquired Immunity, Malaria/HIV/Cancer, Lymphoid Organs & Drug Abuse'],
+      'Microbes in Human Welfare': ['Household/Industrial Microbes, Sewage Treatment (BOD), Biogas, Biocontrol & Biofertilisers'],
+      'Biotechnology: Principles and Processes': ['Restriction Enzymes, Cloning Vectors (pBR322), Gel Electrophoresis, PCR & Bioreactors'],
+      'Biotechnology and its Applications': ['Bt Cotton, RNAi, Recombinant Insulin, ADA Gene Therapy, Transgenic Animals & Biopiracy'],
+      'Organisms and Populations': ['Population Density, Exponential & Logistic Growth, Predation, Competition & Mutualism'],
+      'Ecosystem': ['GPP/NPP Productivity, Decomposition, 10% Energy Flow, GFC/DFC & Ecological Pyramids'],
+      'Biodiversity and Conservation': ['Species-Area Relationship, Evil Quartet, Biodiversity Hotspots, In-Situ & Ex-Situ Conservation']
     },
     'computer-science': {
       'Python Functions & File Handling': [

@@ -16,7 +16,7 @@ async function runTestSuite() {
   const { VERIFIED_PYQ_BANK } = await import('../src/data/verifiedPyqBank.js');
 
   let passedTests = 0;
-  let totalTests = 27;
+  let totalTests = 30;
 
   // -------------------------------------------------------------
   // Test 1: Class 10 Science Isolation
@@ -1167,6 +1167,108 @@ async function runTestSuite() {
       chemMaxMatrixOverlap,
       chemExcludedCount
     });
+  }
+
+  // -------------------------------------------------------------
+  // Test 28-30: CBSE Class 12 Physics (042), Biology (044) & Mathematics (041) 40-Paper Zero Duplication & 40x40 Matrix
+  // -------------------------------------------------------------
+  const c12AuditSpecs = [
+    {
+      testNum: 28,
+      subjectId: 'physics',
+      code: '042',
+      label: 'Physics',
+      expectedUnique: 1320,
+      bannedTerms: ['potentiometer', 'metre bridge', 'meter bridge', 'cyclotron', 'davisson-germer', 'davisson germer', 'zener diode', 'logic gate', 'nand gate', 'nor gate', 'transistor', 'van de graaff']
+    },
+    {
+      testNum: 29,
+      subjectId: 'biology',
+      code: '044',
+      label: 'Biology',
+      expectedUnique: 1320,
+      bannedTerms: ['reproduction in organisms', 'strategies for enhancement in food production', 'environmental issues', 'biofortification', 'single cell protein', 'somatic hybridisation', 'eutrophication', 'polyblend', 'chipko movement', 'e-wastes', 'ozone depletion']
+    },
+    {
+      testNum: 30,
+      subjectId: 'mathematics',
+      code: '041',
+      label: 'Mathematics',
+      expectedUnique: 1520,
+      bannedTerms: ['binary operation', "rolle's theorem", "lagrange's mean value", 'mean value theorem', 'limit of a sum', 'scalar triple product', 'equation of a plane', 'angle between two planes', 'bernoulli trial', 'binomial distribution']
+    }
+  ];
+
+  for (const spec of c12AuditSpecs) {
+    console.log(`\n[RUNNING TEST ${spec.testNum}] CBSE Class 12 ${spec.label} (${spec.code}) 40-Paper Cross-Paper Zero Duplication & 40x40 Matrix...`);
+    const papers = ALL_PAPERS.filter(p => p.board === 'CBSE' && p.classLevel === '12' && p.subjectId === spec.subjectId);
+    const globalIds = new Set();
+    const globalNorms = new Set();
+    let idDups = 0;
+    let exactDups = 0;
+    let maxMatrixOverlap = 0;
+    let excludedCount = 0;
+
+    const paperSets = papers.map(p => {
+      const idSet = new Set();
+      const normSet = new Set();
+      p.sections.forEach(sec => {
+        sec.questions.forEach(q => {
+          if (q.sourceQuestionId) {
+            if (globalIds.has(q.sourceQuestionId)) idDups++;
+            globalIds.add(q.sourceQuestionId);
+            idSet.add(q.sourceQuestionId);
+          }
+          const norm = normalizeQuestionText(q.questionText);
+          if (globalNorms.has(norm)) {
+            exactDups++;
+          } else {
+            globalNorms.add(norm);
+          }
+          normSet.add(norm);
+          const fullStr = `${q.questionText || ''} ${q.chapter || ''} ${(q.options || []).join(' ')}`.toLowerCase();
+          for (const term of spec.bannedTerms) {
+            if (fullStr.includes(term)) excludedCount++;
+          }
+        });
+      });
+      return { id: p.id, idSet, normSet };
+    });
+
+    for (let i = 0; i < paperSets.length; i++) {
+      for (let j = i + 1; j < paperSets.length; j++) {
+        let shared = 0;
+        for (const qid of paperSets[i].idSet) {
+          if (paperSets[j].idSet.has(qid)) shared++;
+        }
+        for (const nm of paperSets[i].normSet) {
+          if (paperSets[j].normSet.has(nm)) shared++;
+        }
+        if (shared > maxMatrixOverlap) maxMatrixOverlap = shared;
+      }
+    }
+
+    if (
+      papers.length === 40 &&
+      globalNorms.size === spec.expectedUnique &&
+      idDups === 0 &&
+      exactDups === 0 &&
+      maxMatrixOverlap === 0 &&
+      excludedCount === 0
+    ) {
+      console.log(`  ✓ PASSED: All 40 CBSE Class 12 ${spec.label} (Code ${spec.code}) papers contain ${spec.expectedUnique.toLocaleString()} unique questions, 0 deleted topics, and 40x40 similarity matrix off-diagonal max overlap = 0%.`);
+      passedTests++;
+    } else {
+      console.error(`  ✗ FAILED: Class 12 ${spec.label} audit check failed!`, {
+        papers: papers.length,
+        uniqueNorms: globalNorms.size,
+        expectedUnique: spec.expectedUnique,
+        idDups,
+        exactDups,
+        maxMatrixOverlap,
+        excludedCount
+      });
+    }
   }
 
   console.log('\n===============================================================');
