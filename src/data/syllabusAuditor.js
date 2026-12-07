@@ -730,24 +730,18 @@ export const SYLLABUS_MASTER_TOPIC_REGISTRY = {
       'Biodiversity and Conservation': ['Species-Area Relationship, Evil Quartet, Biodiversity Hotspots, In-Situ & Ex-Situ Conservation']
     },
     'computer-science': {
-      'Python Functions & File Handling': [
+      'Computational Thinking and Programming - 2': [
         'User-Defined Functions, Parameters and Scope of Variables',
-        'Text File Handling (read, write, append, with statement)',
-        'Binary File Operations using Pickle Module (dump, load)'
+        'Text, Binary (Pickle) and CSV File Handling Operations',
+        'Data Structures: Stack Operations (Push and Pop) using Python Lists'
       ],
-      'Data Structures (Stack/Queue)': [
-        'Stack Operations (Push and Pop) using Python Lists',
-        'Queue Implementation and Evaluation of Expressions'
+      'Computer Networks': [
+        'Evolution of Networking, Data Communication Terminologies & Transmission Media',
+        'Network Topologies, Devices (Switch, Router, Gateway) & Protocols (HTTP, FTP, SMTP, TCP/IP)'
       ],
-      'Computer Networks & Protocols': [
-        'Network Transmission Media (Twisted Pair, Coaxial, Optical Fiber)',
-        'Network Topologies (Bus, Star, Tree) and Connecting Devices (Switch, Router)',
-        'Network Security Concepts: Firewalls, Cyber Safety and Protocols (HTTP, DNS)'
-      ],
-      'Database Concepts & SQL Queries': [
-        'Relational Data Model Concepts and Keys (Primary, Candidate, Foreign)',
-        'SQL Queries with WHERE, ORDER BY, GROUP BY and HAVING Clauses',
-        'SQL Aggregate Functions (COUNT, SUM, AVG, MIN, MAX) and Joins'
+      'Database Management': [
+        'Relational Data Model Concepts, Keys (Primary, Candidate, Alternate, Foreign) & SQL',
+        'SQL Queries (WHERE, ORDER BY, GROUP BY, HAVING, Aggregate Functions, Joins & Python-MySQL Connectivity)'
       ]
     },
     'english': {
@@ -774,93 +768,147 @@ export const SYLLABUS_MASTER_TOPIC_REGISTRY = {
         'Concepts of GDP, GNP, NNP at Market Price and Factor Cost',
         'Measurement Methods: Value Added, Income and Expenditure Methods'
       ],
-      'Money and Banking (Credit Creation, Central Bank)': [
+      'Money and Banking': [
         'Money Creation and Credit Multiplier Process by Commercial Banks',
         'Functions of Central Bank (Lender of Last Resort, Monetary Policy Tools)'
       ],
-      'Determination of Income and Employment (AD-AS & Multiplier)': [
+      'Determination of Income and Employment': [
         'Aggregate Demand (AD) and Aggregate Supply (AS) Components',
         'Propensity to Consume and Save (MPC, MPS, APC, APS)',
         'Investment Multiplier Mechanism and Full Employment Equilibrium'
       ],
-      'Government Budget and the Economy (Fiscal Deficits)': [
+      'Government Budget and the Economy': [
         'Objectives and Structure of Government Budget (Revenue & Capital)',
         'Fiscal Deficit, Revenue Deficit and Primary Deficit Measures'
       ],
-      'Indian Economic Development (1947-1990 & 1991 Reforms)': [
+      'Balance of Payments': [
+        'Current Account vs Capital Account and Autonomous vs Accommodating Items',
+        'Foreign Exchange Rate Determination and Managed Floating'
+      ],
+      'Development Experience (1947-90) and Economic Reforms since 1991': [
         'State of Indian Economy on the Eve of Independence and Five-Year Plans',
         'Economic Reforms of 1991: Liberalisation, Privatisation, Globalisation'
+      ],
+      'Human Capital Formation in India': [
+        'Sources of Human Capital Formation and Education/Health Indicators'
+      ],
+      'Rural Development': [
+        'Rural Credit (NABARD, SHGs), Agricultural Marketing and Diversification'
+      ],
+      'Employment: Growth, Informalisation and Other Issues': [
+        'Workforce Participation, Informalisation and Unemployment Types'
+      ],
+      'Environment and Sustainable Development': [
+        'Carrying Capacity, Absorptive Capacity and Sustainable Development Strategies'
+      ],
+      'Comparative Development Experiences of India and its Neighbours': [
+        'India, China and Pakistan: Growth, Sectoral Shift and Human Development Indicators'
       ]
     },
     'accountancy': {
-      'Accounting for Partnership Firms: Fundamentals & Goodwill': [
+      'Accounting for Partnership: Basic Concepts': [
         'Partnership Deed Provisions, Profit & Loss Appropriation Account',
+        'Past Adjustments and Guarantee of Profit'
+      ],
+      'Goodwill: Nature and Valuation': [
         'Methods of Valuation of Goodwill (Average, Super Profit, Capitalization)'
       ],
-      'Reconstitution: Admission of a Partner': [
+      'Reconstitution of a Partnership Firm - Admission of a Partner': [
         'Calculation of New Profit Sharing Ratio and Sacrificing Ratio',
         'Revaluation Account and Treatment of Goodwill on Admission'
       ],
-      'Accounting for Share Capital (Issue & Forfeiture)': [
+      'Reconstitution of a Partnership Firm - Retirement and Death of a Partner': [
+        'Gaining Ratio, Goodwill Adjustment and Deceased Partner Executor Account'
+      ],
+      'Dissolution of Partnership Firm': [
+        'Realisation Account and Settlement of Accounts under Section 48'
+      ],
+      'Accounting for Share Capital': [
         'Issue of Shares at Par and Premium, Pro-Rata Allotment',
         'Forfeiture of Shares and Re-issue of Forfeited Shares'
       ],
-      'Financial Statement Analysis & Accounting Ratios': [
-        'Tools of Financial Analysis: Comparative and Common-Size Statements',
+      'Issue and Redemption of Debentures': [
+        'Issue of Debentures at Par, Discount and Premium; Collateral Security'
+      ],
+      'Analysis of Financial Statements': [
+        'Comparative and Common-Size Financial Statements'
+      ],
+      'Accounting Ratios': [
         'Liquidity, Solvency, Turnover and Profitability Ratios Calculations'
+      ],
+      'Cash Flow Statement': [
+        'Operating, Investing and Financing Activities under AS-3 (Revised)'
       ]
     },
     'business-studies': {
-      'Principles of Management (Fayol & Taylor)': [
+      'Nature and Significance of Management': [
+        'Effectiveness vs Efficiency, Levels of Management and Coordination'
+      ],
+      'Principles of Management': [
         'Henri Fayol\'s 14 Principles of General Management',
         'F.W. Taylor\'s Scientific Management Principles and Techniques'
       ],
-      'Planning and Organizing (Types of Organization & Delegation)': [
-        'Planning Process, Importance and Limitations',
-        'Organizational Structures (Functional and Divisional)',
-        'Delegation of Authority: Elements (Responsibility, Authority, Accountability)'
+      'Business Environment': [
+        'Dimensions of Business Environment and Impact of Economic Policy Changes'
       ],
-      'Controlling (Relationship with Planning)': [
-        'Relationship Between Planning and Controlling in Organizations',
-        'Steps in the Controlling Process and Corrective Actions'
+      'Planning': [
+        'Planning Process, Types of Plans, Importance and Limitations'
       ],
-      'Financial Management & Capital Structure Planning': [
-        'Financial Decisions: Investment, Financing and Dividend Decisions',
-        'Capital Structure Determinants and Financial Leverage Analysis'
+      'Organising': [
+        'Functional and Divisional Structures; Delegation and Decentralisation'
       ],
-      'Financial Markets (Money Market, Capital Market & SEBI)': [
-        'Money Market Instruments vs Capital Market (Primary & Secondary)',
-        'Stock Exchanges, Dematerialization and Regulatory Functions of SEBI'
+      'Staffing': [
+        'Recruitment Sources, Selection Process and Training Methods'
       ],
-      'Marketing Management & Consumer Protection Act 2019': [
-        'Marketing Mix: 4 Ps (Product, Price, Place, Promotion)',
-        'Consumer Rights, Consumer Responsibilities and Redressal Agencies'
+      'Directing': [
+        'Maslow\'s Need Hierarchy, Leadership Styles and Communication Barriers'
+      ],
+      'Controlling': [
+        'Relationship Between Planning and Controlling, CPC and MBE'
+      ],
+      'Financial Management': [
+        'Investment, Financing and Dividend Decisions; Trading on Equity & Working Capital'
+      ],
+      'Financial Markets': [
+        'Money Market Instruments, Capital Market, Trading & SEBI Functions'
+      ],
+      'Marketing Management': [
+        'Marketing Philosophies and 4 Ps (Product, Price, Place, Promotion)'
+      ],
+      'Consumer Protection': [
+        'Consumer Rights, Responsibilities and CPA 2019 3-Tier Redressal Agencies'
       ]
     },
     'physical-education': {
-      'Management of Sporting Events (Fixtures, Knockout & League)': [
-        'Planning, Organizing and Directing Committees in Sports',
-        'Fixtures Preparation: Knock-out (Bye System) and League (Round Robin)'
+      'Management of Sporting Events': [
+        'Committees and Fixtures Preparation: Knock-out (Bye System) and League'
       ],
-      'Children and Women in Sports (Special Considerations)': [
-        'Common Postural Deformities (Knock Knee, Flat Foot, Scoliosis) & Remedies',
-        'Female Athlete Triad (Osteoporosis, Amenorrhea, Eating Disorders)'
+      'Children and Women in Sports': [
+        'WHO Exercise Guidelines, Postural Deformities & Remedies, Female Athlete Triad'
       ],
-      'Yoga as Preventive Measure for Lifestyle Diseases': [
-        'Asanas for Prevention and Management of Obesity and Diabetes',
-        'Asanas for Asthma and Hypertension Prevention'
+      'Yoga as Preventive Measure for Lifestyle Disease': [
+        'Asanas for Obesity, Diabetes, Asthma, Hypertension and Back Pain'
       ],
-      'Sports and Nutrition (Balanced Diet & Macronutrients)': [
-        'Macro and Micronutrients: Functions and Food Sources',
-        'Nutritive and Non-Nutritive Components of Diet'
+      'Physical Education and Sports for CWSN': [
+        'Paralympics, Deaflympics, Special Olympics Bharat & Inclusive PE Strategies'
       ],
-      'Physiology, Injuries in Sports & Biomechanics': [
-        'Physiological Factors Determining Fitness Components (Strength, Speed, Endurance)',
-        'Classification of Sports Injuries (Soft Tissue & Bone) and First Aid (PRICE)'
+      'Sports and Nutrition': [
+        'Macro/Micronutrients, BMI, Healthy Weight, Food Intolerance vs Allergy'
       ],
-      'Test and Measurement in Sports (SAI Khelo India Test)': [
-        'Fitness Tests: SAI Khelo India Fitness Assessment Protocols',
-        'Senior Citizen Fitness Test Protocols (Fullerton Test)'
+      'Test and Measurement in Sports': [
+        'SAI Khelo India Fitness Test, Rikli & Jones Senior Test, Harvard Step Test & BMR'
+      ],
+      'Physiology and Injuries in Sport': [
+        'Physiological Factors, Cardiorespiratory Adaptations, Soft-Tissue & Bone Injuries'
+      ],
+      'Biomechanics and Sports': [
+        'Newton\'s Laws, Levers, Equilibrium, Friction, Projectile & Magnus Effect'
+      ],
+      'Psychology and Sports': [
+        'Jung & Big Five Personality, Motivation, Aggression, Imagery & Self-Talk'
+      ],
+      'Training in Sports': [
+        'Periodization Cycles, Strength, Endurance, Speed, Flexibility & Circuit Training'
       ]
     },
     'political-science': {

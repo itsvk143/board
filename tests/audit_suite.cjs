@@ -16,7 +16,7 @@ async function runTestSuite() {
   const { VERIFIED_PYQ_BANK } = await import('../src/data/verifiedPyqBank.js');
 
   let passedTests = 0;
-  let totalTests = 30;
+  let totalTests = 36;
 
   // -------------------------------------------------------------
   // Test 1: Class 10 Science Isolation
@@ -278,7 +278,7 @@ async function runTestSuite() {
     totalMappedQuestions += paperSum;
   });
 
-  if (syllabusFailures === 0 && totalMappedQuestions === 71160) {
+  if (syllabusFailures === 0 && totalMappedQuestions === 69840) {
     console.log(`  ✓ PASSED: 100% of 2,640 papers have verified, question-derived syllabus coverage with granular chapter & topic trees (${totalMappedQuestions} questions, ${totalAuditedTopics} topic instances mapped).`);
     passedTests++;
   } else {
@@ -1196,6 +1196,54 @@ async function runTestSuite() {
       label: 'Mathematics',
       expectedUnique: 1520,
       bannedTerms: ['binary operation', "rolle's theorem", "lagrange's mean value", 'mean value theorem', 'limit of a sum', 'scalar triple product', 'equation of a plane', 'angle between two planes', 'bernoulli trial', 'binomial distribution']
+    },
+    {
+      testNum: 31,
+      subjectId: 'english',
+      code: '301',
+      label: 'English Core',
+      expectedUnique: 520,
+      bannedTerms: ['an elementary school classroom', 'should wizard hit mommy', 'evans tries an o-level', 'evans tries an o level']
+    },
+    {
+      testNum: 32,
+      subjectId: 'computer-science',
+      code: '083',
+      label: 'Computer Science',
+      expectedUnique: 1480,
+      bannedTerms: ['cyber ethics', 'plagiarism', 'queue']
+    },
+    {
+      testNum: 33,
+      subjectId: 'physical-education',
+      code: '048',
+      label: 'Physical Education',
+      expectedUnique: 1480,
+      bannedTerms: []
+    },
+    {
+      testNum: 34,
+      subjectId: 'economics',
+      code: '030',
+      label: 'Economics',
+      expectedUnique: 1360,
+      bannedTerms: ['poverty', 'below poverty line']
+    },
+    {
+      testNum: 35,
+      subjectId: 'accountancy',
+      code: '055',
+      label: 'Accountancy',
+      expectedUnique: 1360,
+      bannedTerms: []
+    },
+    {
+      testNum: 36,
+      subjectId: 'business-studies',
+      code: '054',
+      label: 'Business Studies',
+      expectedUnique: 1360,
+      bannedTerms: []
     }
   ];
 

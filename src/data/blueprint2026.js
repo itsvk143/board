@@ -240,6 +240,267 @@ export const BLUEPRINT_2026 = {
           qRange: [33, 35]
         }
       ]
+    },
+    '12-eng-core': {
+      name: 'CBSE Class 12 English Core (301) Official Blueprint (2027)',
+      board: 'CBSE',
+      classLevel: '12',
+      totalQuestions: 13,
+      maxMarks: 80,
+      durationMinutes: 180,
+      competencyPercent: 50,
+      instructionsSummary: '3 Sections (13 Qs, 80M): Section A Reading (22M: Q1 12M, Q2 10M), Section B Creative Writing (18M: Q3 4M, Q4 4M, Q5 5M, Q6 5M), Section C Literature (40M: Q7 6M, Q8 4M, Q9 6M, Q10 10M, Q11 4M, Q12 5M, Q13 5M).',
+      sections: [
+        {
+          sectionId: 'A',
+          title: 'Section A: Reading Skills (22 Marks)',
+          instructions: 'Q1 (12 marks) & Q2 (10 marks) — Unseen Passages.',
+          questionCount: 2,
+          marksPerQ: 11,
+          marksList: [12, 10],
+          totalMarks: 22,
+          qRange: [1, 2],
+          hasAR: false
+        },
+        {
+          sectionId: 'B',
+          title: 'Section B: Creative Writing Skills (18 Marks)',
+          instructions: 'Q3 (4M), Q4 (4M), Q5 (5M), Q6 (5M).',
+          questionCount: 4,
+          marksPerQ: 4.5,
+          marksList: [4, 4, 5, 5],
+          totalMarks: 18,
+          qRange: [3, 6]
+        },
+        {
+          sectionId: 'C',
+          title: 'Section C: Literature Textbooks & Supplementary Reading (40 Marks)',
+          instructions: 'Q7 (6M), Q8 (4M), Q9 (6M), Q10 (10M: 5×2M), Q11 (4M: 2×2M), Q12 (5M), Q13 (5M).',
+          questionCount: 7,
+          marksPerQ: 5.7,
+          marksList: [6, 4, 6, 10, 4, 5, 5],
+          totalMarks: 40,
+          qRange: [7, 13]
+        }
+      ]
+    },
+    '12-cs-2027': {
+      name: 'CBSE Class 12 Computer Science (083) Official Blueprint (2027)',
+      board: 'CBSE',
+      classLevel: '12',
+      totalQuestions: 37,
+      maxMarks: 70,
+      durationMinutes: 180,
+      competencyPercent: 50,
+      instructionsSummary: '5 Sections (37 Qs, 70M): A (21 Qs × 1M), B (7 Qs × 2M), C (3 Qs × 3M), D (4 Qs × 4M), E (2 Qs × 5M).',
+      sections: [
+        {
+          sectionId: 'A',
+          title: 'Section A (Objective MCQs & A-R — 1 Mark each)',
+          instructions: 'Questions 1 to 21 carry 1 mark each (19 MCQs + 2 A-R).',
+          questionCount: 21,
+          marksPerQ: 1,
+          totalMarks: 21,
+          qRange: [1, 21],
+          hasAR: true,
+          arRange: [20, 21]
+        },
+        {
+          sectionId: 'B',
+          title: 'Section B (Very Short Answer — 2 Marks each)',
+          instructions: 'Questions 22 to 28 carry 2 marks each.',
+          questionCount: 7,
+          marksPerQ: 2,
+          totalMarks: 14,
+          qRange: [22, 28]
+        },
+        {
+          sectionId: 'C',
+          title: 'Section C (Short Answer — 3 Marks each)',
+          instructions: 'Questions 29 to 31 carry 3 marks each.',
+          questionCount: 3,
+          marksPerQ: 3,
+          totalMarks: 9,
+          qRange: [29, 31]
+        },
+        {
+          sectionId: 'D',
+          title: 'Section D (Case-Based / SQL / Python — 4 Marks each)',
+          instructions: 'Questions 32 to 35 carry 4 marks each.',
+          questionCount: 4,
+          marksPerQ: 4,
+          totalMarks: 16,
+          qRange: [32, 35]
+        },
+        {
+          sectionId: 'E',
+          title: 'Section E (Long Answer — 5 Marks each)',
+          instructions: 'Questions 36 and 37 carry 5 marks each.',
+          questionCount: 2,
+          marksPerQ: 5,
+          totalMarks: 10,
+          qRange: [36, 37]
+        }
+      ]
+    },
+    '12-pe-2027': {
+      name: 'CBSE Class 12 Physical Education (048) Official Blueprint (2027)',
+      board: 'CBSE',
+      classLevel: '12',
+      totalQuestions: 37,
+      maxMarks: 70,
+      durationMinutes: 180,
+      competencyPercent: 50,
+      instructionsSummary: '5 Sections (37 Qs, 70M): A (18 Qs × 1M), B (6 Qs × 2M, attempt 5), C (6 Qs × 3M, attempt 5), D (3 Case × 4M), E (4 Qs × 5M, attempt 3).',
+      sections: [
+        {
+          sectionId: 'A',
+          title: 'Section A (Objective MCQs & A-R — 1 Mark each)',
+          instructions: 'Questions 1 to 18 carry 1 mark each (16 MCQs + 2 A-R).',
+          questionCount: 18,
+          marksPerQ: 1,
+          totalMarks: 18,
+          qRange: [1, 18],
+          hasAR: true,
+          arRange: [17, 18]
+        },
+        {
+          sectionId: 'B',
+          title: 'Section B (Very Short Answer — 2 Marks each, Attempt any 5)',
+          instructions: 'Questions 19 to 24 carry 2 marks each (attempt any 5 for 10 marks).',
+          questionCount: 6,
+          marksPerQ: 2,
+          totalMarks: 10,
+          qRange: [19, 24]
+        },
+        {
+          sectionId: 'C',
+          title: 'Section C (Short Answer — 3 Marks each, Attempt any 5)',
+          instructions: 'Questions 25 to 30 carry 3 marks each (attempt any 5 for 15 marks).',
+          questionCount: 6,
+          marksPerQ: 3,
+          totalMarks: 15,
+          qRange: [25, 30]
+        },
+        {
+          sectionId: 'D',
+          title: 'Section D (Case-Based Studies — 4 Marks each)',
+          instructions: 'Questions 31 to 33 carry 4 marks each.',
+          questionCount: 3,
+          marksPerQ: 4,
+          totalMarks: 12,
+          qRange: [31, 33]
+        },
+        {
+          sectionId: 'E',
+          title: 'Section E (Long Answer — 5 Marks each, Attempt any 3)',
+          instructions: 'Questions 34 to 37 carry 5 marks each (attempt any 3 for 15 marks).',
+          questionCount: 4,
+          marksPerQ: 5,
+          totalMarks: 15,
+          qRange: [34, 37]
+        }
+      ]
+    },
+    '12-eco-bst-2027': {
+      name: 'CBSE Class 12 Economics / Business Studies Official Blueprint (2027)',
+      board: 'CBSE',
+      classLevel: '12',
+      totalQuestions: 34,
+      maxMarks: 80,
+      durationMinutes: 180,
+      competencyPercent: 50,
+      instructionsSummary: '4 Sections (34 Qs, 80M): A (20 Qs × 1M), B (4 Qs × 3M), C (6 Qs × 4M), D (4 Qs × 6M).',
+      sections: [
+        {
+          sectionId: 'A',
+          title: 'Section A (Objective MCQs & A-R — 1 Mark each)',
+          instructions: 'Questions 1 to 20 carry 1 mark each (16 MCQs + 4 A-R).',
+          questionCount: 20,
+          marksPerQ: 1,
+          totalMarks: 20,
+          qRange: [1, 20],
+          hasAR: true,
+          arRange: [17, 20]
+        },
+        {
+          sectionId: 'B',
+          title: 'Section B (Short Answer I — 3 Marks each)',
+          instructions: 'Questions 21 to 24 carry 3 marks each.',
+          questionCount: 4,
+          marksPerQ: 3,
+          totalMarks: 12,
+          qRange: [21, 24]
+        },
+        {
+          sectionId: 'C',
+          title: 'Section C (Short Answer II / Case-Based — 4 Marks each)',
+          instructions: 'Questions 25 to 30 carry 4 marks each.',
+          questionCount: 6,
+          marksPerQ: 4,
+          totalMarks: 24,
+          qRange: [25, 30]
+        },
+        {
+          sectionId: 'D',
+          title: 'Section D (Long Answer — 6 Marks each)',
+          instructions: 'Questions 31 to 34 carry 6 marks each.',
+          questionCount: 4,
+          marksPerQ: 6,
+          totalMarks: 24,
+          qRange: [31, 34]
+        }
+      ]
+    },
+    '12-acc-2027': {
+      name: 'CBSE Class 12 Accountancy (055) Official Blueprint (2027)',
+      board: 'CBSE',
+      classLevel: '12',
+      totalQuestions: 34,
+      maxMarks: 80,
+      durationMinutes: 180,
+      competencyPercent: 50,
+      instructionsSummary: '4 Sections (34 Qs, 80M): A (20 Qs × 1M), B (6 Qs × 3M), C (3 Qs × 4M), D (5 Qs × 6M).',
+      sections: [
+        {
+          sectionId: 'A',
+          title: 'Section A (Objective MCQs & A-R — 1 Mark each)',
+          instructions: 'Questions 1 to 20 carry 1 mark each (16 MCQs + 4 A-R).',
+          questionCount: 20,
+          marksPerQ: 1,
+          totalMarks: 20,
+          qRange: [1, 20],
+          hasAR: true,
+          arRange: [17, 20]
+        },
+        {
+          sectionId: 'B',
+          title: 'Section B (Short Answer I — 3 Marks each)',
+          instructions: 'Questions 21 to 26 carry 3 marks each.',
+          questionCount: 6,
+          marksPerQ: 3,
+          totalMarks: 18,
+          qRange: [21, 26]
+        },
+        {
+          sectionId: 'C',
+          title: 'Section C (Short Answer II — 4 Marks each)',
+          instructions: 'Questions 27 to 29 carry 4 marks each.',
+          questionCount: 3,
+          marksPerQ: 4,
+          totalMarks: 12,
+          qRange: [27, 29]
+        },
+        {
+          sectionId: 'D',
+          title: 'Section D (Long Answer — 6 Marks each)',
+          instructions: 'Questions 30 to 34 carry 6 marks each.',
+          questionCount: 5,
+          marksPerQ: 6,
+          totalMarks: 30,
+          qRange: [30, 34]
+        }
+      ]
     }
   },
 
@@ -389,11 +650,23 @@ export function getBlueprint(board, classLevel, subjectId) {
     if (classLevel === '10') {
       return BLUEPRINT_2026.CBSE['10'];
     }
-    if (['mathematics', 'economics', 'accountancy', 'business-studies', 'english', 'political-science', 'history'].includes(subjectId)) {
-      return BLUEPRINT_2026.CBSE['12-math'];
+    if (subjectId === 'english') {
+      return BLUEPRINT_2026.CBSE['12-eng-core'];
     }
-    if (subjectId === 'computer-science' || subjectId === 'physical-education') {
-      return BLUEPRINT_2026.CBSE['12-cs'];
+    if (subjectId === 'computer-science') {
+      return BLUEPRINT_2026.CBSE['12-cs-2027'];
+    }
+    if (subjectId === 'physical-education') {
+      return BLUEPRINT_2026.CBSE['12-pe-2027'];
+    }
+    if (subjectId === 'economics' || subjectId === 'business-studies') {
+      return BLUEPRINT_2026.CBSE['12-eco-bst-2027'];
+    }
+    if (subjectId === 'accountancy') {
+      return BLUEPRINT_2026.CBSE['12-acc-2027'];
+    }
+    if (['mathematics', 'political-science', 'history'].includes(subjectId)) {
+      return BLUEPRINT_2026.CBSE['12-math'];
     }
     return BLUEPRINT_2026.CBSE['12-science'];
   }
