@@ -420,7 +420,7 @@ button, input, select {
 .subject-directory-section {
   background: linear-gradient(180deg, rgba(15, 23, 42, 0.6) 0%, rgba(9, 13, 22, 0.95) 100%);
   border-bottom: 1px solid var(--border-subtle);
-  padding: 48px 24px 40px;
+  padding: 20px 24px 20px;
 }
 
 .subject-directory-container {
@@ -428,7 +428,7 @@ button, input, select {
   margin: 0 auto;
   display: flex;
   flex-direction: column;
-  gap: 32px;
+  gap: 14px;
 }
 
 .subject-directory-header {
@@ -444,24 +444,24 @@ button, input, select {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  padding: 5px 14px;
+  padding: 4px 12px;
   border-radius: var(--radius-full);
   background: rgba(99, 102, 241, 0.15);
   border: 1px solid rgba(99, 102, 241, 0.3);
   color: #c7d2fe;
   font-size: 0.78rem;
   font-weight: 600;
-  margin-bottom: 12px;
+  margin-bottom: 6px;
   text-transform: uppercase;
   letter-spacing: 0.05em;
 }
 
 .subject-dir-title {
   font-family: var(--font-heading);
-  font-size: 2.1rem;
+  font-size: 1.65rem;
   font-weight: 800;
   line-height: 1.2;
-  margin-bottom: 10px;
+  margin-bottom: 0;
   letter-spacing: -0.02em;
 }
 
@@ -548,14 +548,14 @@ button, input, select {
 .class-subject-group {
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: 12px;
 }
 
 .class-group-header {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding-bottom: 10px;
+  padding-bottom: 8px;
   border-bottom: 1px solid var(--border-subtle);
   flex-wrap: wrap;
   gap: 10px;
