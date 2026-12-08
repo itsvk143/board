@@ -336,14 +336,27 @@ export default function App() {
     });
 
     return list.sort((a, b) => {
-      if (sortBy === 'newest') return parseInt(b.year) - parseInt(a.year);
-      if (sortBy === 'marks') return b.maxMarks - a.maxMarks;
+      if (sortBy === 'newest') {
+        const yrDiff = (parseInt(b.year, 10) || 0) - (parseInt(a.year, 10) || 0);
+        if (yrDiff !== 0) return yrDiff;
+      }
       if (sortBy === 'difficulty') {
         const order = { 'Easy': 1, 'Medium': 2, 'Hard': 3 };
-        return (order[b.difficulty] || 0) - (order[a.difficulty] || 0);
+        const dDiff = (order[b.difficulty] || 0) - (order[a.difficulty] || 0);
+        if (dDiff !== 0) return dDiff;
       }
-      // default: recommended score
-      return b.recommendationScore - a.recommendationScore;
+      // Sequential order: Practice (#1..#20) -> Model (#1..#10) -> PYQ (#1..#10)
+      const tierOrder = { practice: 1, model: 2, pyq: 3 };
+      const tDiff = (tierOrder[a.tier] || 9) - (tierOrder[b.tier] || 9);
+      if (tDiff !== 0) return tDiff;
+      if (a.subjectId !== b.subjectId) {
+        return (a.subject || '').localeCompare(b.subject || '');
+      }
+      if (a.tier === 'pyq') {
+        const pyqYrDiff = (parseInt(b.year, 10) || 0) - (parseInt(a.year, 10) || 0);
+        if (pyqYrDiff !== 0) return pyqYrDiff;
+      }
+      return (a.paperNumber || 0) - (b.paperNumber || 0);
     });
   }, [metadataPapers, filters, bookmarks, favorites, sortBy]);
 
