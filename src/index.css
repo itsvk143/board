@@ -4461,46 +4461,11 @@ button, input, select {
   pointer-events: none;
 }
 
-.mobile-search-row {
-  display: none;
-  position: relative;
-  align-items: center;
+.mobile-subject-row {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
   margin-top: 8px;
-}
-
-.mobile-search-icon {
-  position: absolute;
-  left: 12px;
-  color: var(--text-muted);
-  pointer-events: none;
-}
-
-.mobile-search-input {
-  width: 100%;
-  min-height: 44px;
-  background: #101729;
-  border: 1px solid var(--border-medium);
-  border-radius: 10px;
-  padding: 0 36px 0 36px;
-  color: var(--text-primary);
-  font-size: 0.86rem;
-}
-
-.mobile-search-input:focus {
-  outline: none;
-  border-color: var(--accent-indigo);
-  box-shadow: 0 0 0 3px rgba(102, 87, 245, 0.22);
-}
-
-.mobile-search-clear {
-  position: absolute;
-  right: 10px;
-  background: none;
-  border: none;
-  color: var(--text-muted);
-  font-size: 1.15rem;
-  cursor: pointer;
-  padding: 6px;
 }
 
 [data-theme="light"] .mobile-curriculum-bar {
@@ -4508,8 +4473,7 @@ button, input, select {
   border-bottom-color: rgba(15, 23, 42, 0.1);
 }
 
-[data-theme="light"] .mobile-select-control,
-[data-theme="light"] .mobile-search-input {
+[data-theme="light"] .mobile-select-control {
   background: #ffffff;
   border-color: rgba(15, 23, 42, 0.16);
   color: #0f172a;
@@ -4535,10 +4499,6 @@ button, input, select {
 @media (max-width: 640px) {
   .navbar-search-wrapper {
     display: none;
-  }
-
-  .mobile-search-row {
-    display: flex;
   }
 
   .navbar-container {

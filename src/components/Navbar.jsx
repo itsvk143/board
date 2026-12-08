@@ -1,6 +1,6 @@
 import React from 'react';
 import { Bookmark, Heart, Search, SlidersHorizontal, Sun, Moon, ShieldCheck, Lock, LogOut, ChevronDown } from 'lucide-react';
-import { BOARDS, getClassesForBoard } from '../data/subjectsCatalog';
+import { BOARDS, getClassesForBoard, getSubjectsForBoardClass } from '../data/subjectsCatalog';
 
 export default function Navbar({
   filters,
@@ -18,6 +18,7 @@ export default function Navbar({
   adminUser,
 }) {
   const availableClasses = getClassesForBoard(filters.board);
+  const availableSubjects = getSubjectsForBoardClass(filters.board, filters.classLevel);
 
   const handleBoardSelect = (nextBoard) => {
     setFilters(prev => {
@@ -242,27 +243,32 @@ export default function Navbar({
           </div>
         </div>
 
-        {/* Responsive Search Field for <= 640px where desktop search hides */}
-        <div className="mobile-search-row">
-          <Search className="mobile-search-icon" size={16} />
-          <input
-            type="text"
-            className="mobile-search-input"
-            placeholder="Search papers, chapters, topics..."
-            value={filters.searchQuery || ''}
-            onChange={(e) => setFilters(prev => ({ ...prev, searchQuery: e.target.value }))}
-            aria-label="Search papers"
-          />
-          {filters.searchQuery && (
-            <button
-              type="button"
-              className="mobile-search-clear"
-              onClick={() => setFilters(prev => ({ ...prev, searchQuery: '' }))}
-              aria-label="Clear search"
+        {/* Dynamic Subject Dropdown based on selected Board & Class */}
+        <div className="mobile-subject-row">
+          <label htmlFor="mobile-subject-select" className="mobile-select-label">
+            SELECT SUBJECT
+          </label>
+          <div className="mobile-select-wrap">
+            <select
+              id="mobile-subject-select"
+              className="mobile-select-control"
+              value={filters.subjectId || 'ALL'}
+              onChange={(e) => setFilters(prev => ({
+                ...prev,
+                subjectId: e.target.value,
+                chapter: 'ALL',
+              }))}
+              aria-label="Select Subject"
             >
-              ×
-            </button>
-          )}
+              <option value="ALL">All {filters.board} Class {filters.classLevel} Subjects ({availableSubjects.length})</option>
+              {availableSubjects.map((sub) => (
+                <option key={sub.id} value={sub.id}>
+                  {sub.name}{sub.code ? ` (Code ${sub.code})` : ''}
+                </option>
+              ))}
+            </select>
+            <ChevronDown size={16} className="mobile-select-arrow" aria-hidden="true" />
+          </div>
         </div>
       </div>
     </div>
