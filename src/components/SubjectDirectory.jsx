@@ -66,16 +66,6 @@ export default function SubjectDirectory({
           const subjects = getSubjectsForBoardClass(filters.board, cls);
           return (
             <div key={cls} className="class-subject-group">
-              <div className="class-group-header">
-                <div className="class-group-title">
-                  <span className="class-badge-pill">Class {cls}th Curriculum</span>
-                  <span className="class-group-count">{subjects.length} Subjects Available</span>
-                </div>
-                <div className="class-group-note">
-                  CBSE • ICSE • ISC • IB Standards
-                </div>
-              </div>
-
               <div className="subject-cards-grid">
                 {subjects.map((subj) => {
                   const isSelected =
