@@ -64,6 +64,159 @@ export const BLUEPRINT_2026 = {
         }
       ]
     },
+    '10-ai-it-2027': {
+      name: 'CBSE Class 10 Skill Education (AI 417 / IT 402) Blueprint (2027)',
+      board: 'CBSE',
+      classLevel: '10',
+      totalQuestions: 21,
+      maxMarks: 50,
+      durationMinutes: 120,
+      competencyPercent: 50,
+      instructionsSummary: '2 Sections (21 Qs, 50M, 2 Hrs): Section A Objective (24M: Q1 Emp Skills 4M + Q2-Q5 Subject-Specific 20M), Section B Subjective (26M: Q6-Q16 11x2M attempt 7 = 14M + Q17-Q21 5x4M attempt 3 = 12M).',
+      sections: [
+        {
+          sectionId: 'A',
+          title: 'Section A: Objective Type Questions (24 Marks)',
+          instructions: 'Q1 Employability Skills (answer any 4/6 = 4M); Q2–Q5 Subject-Specific (answer any 5/6 each = 20M).',
+          questionCount: 5,
+          marksPerQ: 5,
+          marksList: [4, 5, 5, 5, 5],
+          totalMarks: 24,
+          qRange: [1, 5],
+          hasAR: false
+        },
+        {
+          sectionId: 'B',
+          title: 'Section B: Subjective Type — Short Answer (14 Marks)',
+          instructions: 'Questions 6 to 16 carry 2 marks each (attempt any 7 out of 11 for 14 marks).',
+          questionCount: 11,
+          marksPerQ: 2,
+          totalMarks: 14,
+          qRange: [6, 16]
+        },
+        {
+          sectionId: 'C',
+          title: 'Section B (Part II): Subjective Type — Descriptive / Practical (12 Marks)',
+          instructions: 'Questions 17 to 21 carry 4 marks each (attempt any 3 out of 5 for 12 marks).',
+          questionCount: 5,
+          marksPerQ: 4,
+          totalMarks: 12,
+          qRange: [17, 21]
+        }
+      ]
+    },
+    '10-ca-2027': {
+      name: 'CBSE Class 10 Computer Applications (165) Official Blueprint (2027)',
+      board: 'CBSE',
+      classLevel: '10',
+      totalQuestions: 26,
+      maxMarks: 50,
+      durationMinutes: 120,
+      competencyPercent: 50,
+      instructionsSummary: '5 Sections (26 Qs, 50M, 2 Hrs): A (12x1M), B (7x2M), C (4x3M), D (1x4M), E (2x4M Case-Based).',
+      sections: [
+        {
+          sectionId: 'A',
+          title: 'Section A (Objective MCQs & A-R — 1 Mark each)',
+          instructions: 'Questions 1 to 12 carry 1 mark each (10 MCQs + 2 A-R).',
+          questionCount: 12,
+          marksPerQ: 1,
+          totalMarks: 12,
+          qRange: [1, 12],
+          hasAR: true,
+          arRange: [11, 12]
+        },
+        {
+          sectionId: 'B',
+          title: 'Section B (Short Answer I — 2 Marks each)',
+          instructions: 'Questions 13 to 19 carry 2 marks each.',
+          questionCount: 7,
+          marksPerQ: 2,
+          totalMarks: 14,
+          qRange: [13, 19]
+        },
+        {
+          sectionId: 'C',
+          title: 'Section C (Short Answer II — 3 Marks each)',
+          instructions: 'Questions 20 to 23 carry 3 marks each.',
+          questionCount: 4,
+          marksPerQ: 3,
+          totalMarks: 12,
+          qRange: [20, 23]
+        },
+        {
+          sectionId: 'D',
+          title: 'Section D (Long Answer HTML/CSS — 4 Marks)',
+          instructions: 'Question 24 carries 4 marks.',
+          questionCount: 1,
+          marksPerQ: 4,
+          totalMarks: 4,
+          qRange: [24, 24]
+        },
+        {
+          sectionId: 'E',
+          title: 'Section E (Case-Based / Source-Based — 4 Marks each)',
+          instructions: 'Questions 25 and 26 carry 4 marks each.',
+          questionCount: 2,
+          marksPerQ: 4,
+          totalMarks: 8,
+          qRange: [25, 26]
+        }
+      ]
+    },
+    '10-sanskrit-2027': {
+      name: 'CBSE Class 10 Sanskrit (122) Official SQP Blueprint (2027)',
+      board: 'CBSE',
+      classLevel: '10',
+      totalQuestions: 18,
+      maxMarks: 80,
+      durationMinutes: 180,
+      competencyPercent: 50,
+      instructionsSummary: '4 Sections (18 Qs, 80M, 3 Hrs): क अपठितावबोधनम् (10M), ख रचनात्मकं कार्यम् (15M), ग अनुप्रयुक्तव्याकरणम् (25M), घ पठितावबोधनम् (30M).',
+      sections: [
+        {
+          sectionId: 'A',
+          title: 'खण्डः क — अपठितावबोधनम् (10 अङ्काः)',
+          instructions: 'प्रश्नः 1 (10 अङ्काः) — अपठित-गद्यांशः।',
+          questionCount: 1,
+          marksPerQ: 10,
+          marksList: [10],
+          totalMarks: 10,
+          qRange: [1, 1],
+          hasAR: false
+        },
+        {
+          sectionId: 'B',
+          title: 'खण्डः ख — रचनात्मकं कार्यम् (15 अङ्काः)',
+          instructions: 'प्रश्नाः 2–4 (पत्रम् 5M, चित्रवर्णनम्/अनुच्छेदः 5M, अनुवादः 5M)।',
+          questionCount: 3,
+          marksPerQ: 5,
+          marksList: [5, 5, 5],
+          totalMarks: 15,
+          qRange: [2, 4]
+        },
+        {
+          sectionId: 'C',
+          title: 'खण्डः ग — अनुप्रयुक्तव्याकरणम् (25 अङ्काः)',
+          instructions: 'प्रश्नाः 5–11 (सन्धि 4M, समास 4M, प्रत्यय 4M, वाच्य 3M, समय 4M, अव्यय 3M, अशुद्धि-संशोधन 3M)।',
+          questionCount: 7,
+          marksPerQ: 3.57,
+          marksList: [4, 4, 4, 3, 4, 3, 3],
+          totalMarks: 25,
+          qRange: [5, 11]
+        },
+        {
+          sectionId: 'D',
+          title: 'खण्डः घ — पठितावबोधनम् (30 अङ्काः)',
+          instructions: 'प्रश्नाः 12–18 (गद्यांश 5M, पद्यांश 5M, नाट्यांश 5M, प्रश्ननिर्माण 4M, अन्वय/भावार्थ 4M, घटनाक्रम 4M, प्रसङ्गार्थ 3M)।',
+          questionCount: 7,
+          marksPerQ: 4.28,
+          marksList: [5, 5, 5, 4, 4, 4, 3],
+          totalMarks: 30,
+          qRange: [12, 18]
+        }
+      ]
+    },
     '12-science': {
       name: 'CBSE Class 12 Science (Physics / Chemistry / Biology) Blueprint (2027)',
       board: 'CBSE',
@@ -179,6 +332,159 @@ export const BLUEPRINT_2026 = {
           marksPerQ: 4,
           totalMarks: 12,
           qRange: [36, 38]
+        }
+      ]
+    },
+    '10-ai-it-2027': {
+      name: 'CBSE Class 10 Skill Education (AI 417 / IT 402) Blueprint (2027)',
+      board: 'CBSE',
+      classLevel: '10',
+      totalQuestions: 21,
+      maxMarks: 50,
+      durationMinutes: 120,
+      competencyPercent: 50,
+      instructionsSummary: '2 Sections (21 Qs, 50M, 2 Hrs): Section A Objective (24M: Q1 Emp Skills 4M + Q2-Q5 Subject-Specific 20M), Section B Subjective (26M: Q6-Q16 11x2M attempt 7 = 14M + Q17-Q21 5x4M attempt 3 = 12M).',
+      sections: [
+        {
+          sectionId: 'A',
+          title: 'Section A: Objective Type Questions (24 Marks)',
+          instructions: 'Q1 Employability Skills (answer any 4/6 = 4M); Q2–Q5 Subject-Specific (answer any 5/6 each = 20M).',
+          questionCount: 5,
+          marksPerQ: 5,
+          marksList: [4, 5, 5, 5, 5],
+          totalMarks: 24,
+          qRange: [1, 5],
+          hasAR: false
+        },
+        {
+          sectionId: 'B',
+          title: 'Section B: Subjective Type — Short Answer (14 Marks)',
+          instructions: 'Questions 6 to 16 carry 2 marks each (attempt any 7 out of 11 for 14 marks).',
+          questionCount: 11,
+          marksPerQ: 2,
+          totalMarks: 14,
+          qRange: [6, 16]
+        },
+        {
+          sectionId: 'C',
+          title: 'Section B (Part II): Subjective Type — Descriptive / Practical (12 Marks)',
+          instructions: 'Questions 17 to 21 carry 4 marks each (attempt any 3 out of 5 for 12 marks).',
+          questionCount: 5,
+          marksPerQ: 4,
+          totalMarks: 12,
+          qRange: [17, 21]
+        }
+      ]
+    },
+    '10-ca-2027': {
+      name: 'CBSE Class 10 Computer Applications (165) Official Blueprint (2027)',
+      board: 'CBSE',
+      classLevel: '10',
+      totalQuestions: 26,
+      maxMarks: 50,
+      durationMinutes: 120,
+      competencyPercent: 50,
+      instructionsSummary: '5 Sections (26 Qs, 50M, 2 Hrs): A (12x1M), B (7x2M), C (4x3M), D (1x4M), E (2x4M Case-Based).',
+      sections: [
+        {
+          sectionId: 'A',
+          title: 'Section A (Objective MCQs & A-R — 1 Mark each)',
+          instructions: 'Questions 1 to 12 carry 1 mark each (10 MCQs + 2 A-R).',
+          questionCount: 12,
+          marksPerQ: 1,
+          totalMarks: 12,
+          qRange: [1, 12],
+          hasAR: true,
+          arRange: [11, 12]
+        },
+        {
+          sectionId: 'B',
+          title: 'Section B (Short Answer I — 2 Marks each)',
+          instructions: 'Questions 13 to 19 carry 2 marks each.',
+          questionCount: 7,
+          marksPerQ: 2,
+          totalMarks: 14,
+          qRange: [13, 19]
+        },
+        {
+          sectionId: 'C',
+          title: 'Section C (Short Answer II — 3 Marks each)',
+          instructions: 'Questions 20 to 23 carry 3 marks each.',
+          questionCount: 4,
+          marksPerQ: 3,
+          totalMarks: 12,
+          qRange: [20, 23]
+        },
+        {
+          sectionId: 'D',
+          title: 'Section D (Long Answer HTML/CSS — 4 Marks)',
+          instructions: 'Question 24 carries 4 marks.',
+          questionCount: 1,
+          marksPerQ: 4,
+          totalMarks: 4,
+          qRange: [24, 24]
+        },
+        {
+          sectionId: 'E',
+          title: 'Section E (Case-Based / Source-Based — 4 Marks each)',
+          instructions: 'Questions 25 and 26 carry 4 marks each.',
+          questionCount: 2,
+          marksPerQ: 4,
+          totalMarks: 8,
+          qRange: [25, 26]
+        }
+      ]
+    },
+    '10-sanskrit-2027': {
+      name: 'CBSE Class 10 Sanskrit (122) Official SQP Blueprint (2027)',
+      board: 'CBSE',
+      classLevel: '10',
+      totalQuestions: 18,
+      maxMarks: 80,
+      durationMinutes: 180,
+      competencyPercent: 50,
+      instructionsSummary: '4 Sections (18 Qs, 80M, 3 Hrs): क अपठितावबोधनम् (10M), ख रचनात्मकं कार्यम् (15M), ग अनुप्रयुक्तव्याकरणम् (25M), घ पठितावबोधनम् (30M).',
+      sections: [
+        {
+          sectionId: 'A',
+          title: 'खण्डः क — अपठितावबोधनम् (10 अङ्काः)',
+          instructions: 'प्रश्नः 1 (10 अङ्काः) — अपठित-गद्यांशः।',
+          questionCount: 1,
+          marksPerQ: 10,
+          marksList: [10],
+          totalMarks: 10,
+          qRange: [1, 1],
+          hasAR: false
+        },
+        {
+          sectionId: 'B',
+          title: 'खण्डः ख — रचनात्मकं कार्यम् (15 अङ्काः)',
+          instructions: 'प्रश्नाः 2–4 (पत्रम् 5M, चित्रवर्णनम्/अनुच्छेदः 5M, अनुवादः 5M)।',
+          questionCount: 3,
+          marksPerQ: 5,
+          marksList: [5, 5, 5],
+          totalMarks: 15,
+          qRange: [2, 4]
+        },
+        {
+          sectionId: 'C',
+          title: 'खण्डः ग — अनुप्रयुक्तव्याकरणम् (25 अङ्काः)',
+          instructions: 'प्रश्नाः 5–11 (सन्धि 4M, समास 4M, प्रत्यय 4M, वाच्य 3M, समय 4M, अव्यय 3M, अशुद्धि-संशोधन 3M)।',
+          questionCount: 7,
+          marksPerQ: 3.57,
+          marksList: [4, 4, 4, 3, 4, 3, 3],
+          totalMarks: 25,
+          qRange: [5, 11]
+        },
+        {
+          sectionId: 'D',
+          title: 'खण्डः घ — पठितावबोधनम् (30 अङ्काः)',
+          instructions: 'प्रश्नाः 12–18 (गद्यांश 5M, पद्यांश 5M, नाट्यांश 5M, प्रश्ननिर्माण 4M, अन्वय/भावार्थ 4M, घटनाक्रम 4M, प्रसङ्गार्थ 3M)।',
+          questionCount: 7,
+          marksPerQ: 4.28,
+          marksList: [5, 5, 5, 4, 4, 4, 3],
+          totalMarks: 30,
+          qRange: [12, 18]
         }
       ]
     },
@@ -648,6 +954,15 @@ export const BLUEPRINT_2026 = {
 export function getBlueprint(board, classLevel, subjectId) {
   if (board === 'CBSE') {
     if (classLevel === '10') {
+      if (subjectId === 'artificial-intelligence' || subjectId === 'information-technology') {
+        return BLUEPRINT_2026.CBSE['10-ai-it-2027'];
+      }
+      if (subjectId === 'computer-applications') {
+        return BLUEPRINT_2026.CBSE['10-ca-2027'];
+      }
+      if (subjectId === 'sanskrit') {
+        return BLUEPRINT_2026.CBSE['10-sanskrit-2027'];
+      }
       return BLUEPRINT_2026.CBSE['10'];
     }
     if (subjectId === 'english') {

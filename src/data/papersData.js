@@ -25,9 +25,10 @@ export const SUBJECTS_BY_CLASS = {
     { id: 'english-101', name: 'English Communicative', code: '101', icon: '🗣️', textbooks: 'Interact in English' },
     { id: 'hindi-a', name: 'Hindi Course A', code: '002', icon: '✍️', textbooks: 'Kshitij & Kritika' },
     { id: 'hindi-b', name: 'Hindi Course B', code: '085', icon: '📖', textbooks: 'Sparsh & Sanchayan' },
-    { id: 'computer-applications', name: 'Computer Applications & IT', icon: '💻' },
-    { id: 'artificial-intelligence', name: 'Artificial Intelligence', icon: '🤖' },
-    { id: 'sanskrit', name: 'Sanskrit', icon: '📜' },
+    { id: 'computer-applications', name: 'Computer Applications', code: '165', icon: '💻' },
+    { id: 'information-technology', name: 'Information Technology', code: '402', icon: '🖥️' },
+    { id: 'artificial-intelligence', name: 'Artificial Intelligence', code: '417', icon: '🤖' },
+    { id: 'sanskrit', name: 'Sanskrit', code: '122', icon: '📜' },
   ],
   '12': [
     { id: 'physics', name: 'Physics', icon: '⚡' },
@@ -166,29 +167,38 @@ export const CHAPTERS_BY_CLASS_SUBJECT = {
       'व्यावहारिक व्याकरण: रचना के आधार पर वाक्य भेद व रूपांतरण'
     ],
     'computer-applications': [
-      'Networking Basics & Internet Protocols (HTTP, FTP, TCP/IP)',
-      'HTML5 Essentials & Web Designing (Tables, Forms, CSS)',
-      'Cyber Ethics, Open Source Software & Digital Footprints',
-      'Python Programming & Problem Solving (Loops, Conditionals, Lists)',
-      'Database Management System (DBMS) & SQL Queries',
-      'Office Automation Tools & Safe Computing Practices'
+      'Networking',
+      'HTML and CSS',
+      'Cyber Ethics'
+    ],
+    'information-technology': [
+      'Communication Skills-II',
+      'Self-Management Skills-II',
+      'ICT Skills-II',
+      'Entrepreneurial Skills-II',
+      'Green Skills-II',
+      'Digital Documentation (Advanced) using LibreOffice Writer',
+      'Electronic Spreadsheet (Advanced) using LibreOffice Calc',
+      'Database Management System using LibreOffice Base',
+      'Maintain Healthy, Safe and Secure Working Environment'
     ],
     'artificial-intelligence': [
-      'Introduction to AI & 3 Domains (Data, Computer Vision, NLP)',
-      'AI Project Cycle (Problem Scoping, Data Acquisition, Exploration)',
-      'Modelling & Machine Learning (Rule-based vs Learning-based)',
-      'Evaluation Metrics (Confusion Matrix, Accuracy, Precision, Recall, F1)',
-      'Computer Vision (Image Processing, Features & Pixel Grids)',
-      'Natural Language Processing (Text Normalization, Bag of Words, TF-IDF)',
-      'Ethics, Bias & Sustainable Development Goals (SDGs) in AI'
+      'Communication Skills-II',
+      'Self-Management Skills-II',
+      'ICT Skills-II',
+      'Entrepreneurial Skills-II',
+      'Green Skills-II',
+      'Revisiting AI Project Cycle and Ethical Frameworks for AI',
+      'Advanced Concepts of Modeling in AI',
+      'Evaluating Models',
+      'Computer Vision',
+      'Natural Language Processing'
     ],
     'sanskrit': [
-      'शेमुषी (प्रथमो भागः/द्वितीयो भागः - पाठाधारित प्रश्नाः)',
-      'सन्धिकार्यम् (स्वरसन्धिः, व्यञ्जनसन्धिः, विसर्गसन्धिः)',
-      'समास-प्रकरणम् (तत्पुरुषः, कर्मधारयः, द्वन्द्वः, अव्ययीभावः)',
-      'प्रत्ययाः (क्त, क्तवतु, मतुप्, ठक्, त्व, तल्, टाप्)',
-      'शब्दरूपाणि व धातुरूपाणि (सर्वलकारेषु रूपाणि)',
-      'अपठित-अवबोधनम्, पत्रलेखनम् व चित्रवर्णनम्'
+      'अपठितावबोधनम्',
+      'रचनात्मकं कार्यम्',
+      'अनुप्रयुक्तव्याकरणम्',
+      'पठितावबोधनम् (शेमुषी भाग-2)'
     ]
   },
   '12': {
@@ -466,29 +476,28 @@ export const CHAPTERS_BY_SUBJECT = {
     'व्यावहारिक व्याकरण (रचना के आधार पर वाक्य भेद, वाच्य, पद-परिचय)'
   ],
   'computer-applications': [
-    'Networking Basics & Internet Protocols (HTTP, FTP, TCP/IP)',
-    'HTML5 Essentials & Web Designing (Tables, Forms, CSS)',
-    'Cyber Ethics, Open Source Software & Digital Footprints',
-    'Python Programming & Problem Solving (Loops, Conditionals, Lists)',
-    'Database Management System (DBMS) & SQL Queries',
-    'Office Automation Tools & Safe Computing Practices'
+    'Networking',
+    'HTML and CSS',
+    'Cyber Ethics'
+  ],
+  'information-technology': [
+    'Digital Documentation (Advanced) using LibreOffice Writer',
+    'Electronic Spreadsheet (Advanced) using LibreOffice Calc',
+    'Database Management System using LibreOffice Base',
+    'Maintain Healthy, Safe and Secure Working Environment'
   ],
   'artificial-intelligence': [
-    'Introduction to AI & 3 Domains (Data, Computer Vision, NLP)',
-    'AI Project Cycle (Problem Scoping, Data Acquisition, Exploration)',
-    'Modelling & Machine Learning (Rule-based vs Learning-based)',
-    'Evaluation Metrics (Confusion Matrix, Accuracy, Precision, Recall, F1)',
-    'Computer Vision (Image Processing, Features & Pixel Grids)',
-    'Natural Language Processing (Text Normalization, Bag of Words, TF-IDF)',
-    'Ethics, Bias & Sustainable Development Goals (SDGs) in AI'
+    'Revisiting AI Project Cycle and Ethical Frameworks for AI',
+    'Advanced Concepts of Modeling in AI',
+    'Evaluating Models',
+    'Computer Vision',
+    'Natural Language Processing'
   ],
   'sanskrit': [
-    'शेमुषी (प्रथमो भागः/द्वितीयो भागः - पाठाधारित प्रश्नाः)',
-    'सन्धिकार्यम् (स्वरसन्धिः, व्यञ्जनसन्धिः, विसर्गसन्धिः)',
-    'समास-प्रकरणम् (तत्पुरुषः, कर्मधारयः, द्वन्द्वः, अव्ययीभावः)',
-    'प्रत्ययाः (क्त, क्तवतु, मतुप्, ठक्, त्व, तल्, टाप्)',
-    'शब्दरूपाणि व धातुरूपाणि (सर्वलकारेषु रूपाणि)',
-    'अपठित-अवबोधनम्, पत्रलेखनम् व चित्रवर्णनम्'
+    'अपठितावबोधनम्',
+    'रचनात्मकं कार्यम्',
+    'अनुप्रयुक्तव्याकरणम्',
+    'पठितावबोधनम् (शेमुषी भाग-2)'
   ],
   'economics': [
     'National Income and Related Aggregates',

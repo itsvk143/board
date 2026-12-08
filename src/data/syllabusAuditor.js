@@ -446,80 +446,80 @@ export const SYLLABUS_MASTER_TOPIC_REGISTRY = {
       ]
     },
     'computer-applications': {
-      'HTML5 Essentials & Web Designing (Tables, Forms, CSS)': [
-        'Semantic HTML5 Tags and Document Structure',
-        'Table Construction (rowspan, colspan, borders)',
-        'HTML Form Controls (input, select, textarea, submit)',
-        'Inline, Internal, and External CSS Styling'
+      'Networking': [
+        'Internet Fundamentals, Web Services & Mobile Technologies (SMS, MMS, 3G, 4G, 5G)',
+        'Internet Protocols: TCP/IP, HTTP/HTTPS, FTP, SFTP, SCP, SSH, TELNET, SMTP, POP3'
       ],
-      'Networking Basics & Internet Protocols (HTTP, FTP, TCP/IP)': [
-        'Computer Network Types (LAN, MAN, WAN) and Topologies',
-        'Internet Protocols: TCP/IP, HTTP/HTTPS, FTP, SMTP',
-        'Web Services: Cloud Computing, Email, Video Conferencing'
+      'HTML and CSS': [
+        'HTML Document Structure, Text Formatting, Lists (ul, ol, dl), Images & Links',
+        'Tables (rowspan, colspan), Forms (textbox, radio, checkbox, password, select) & CSS Styling'
       ],
-      'Cyber Ethics, Open Source Software & Digital Footprints': [
-        'Netiquettes, Cyber Safety and Digital Footprint Tracking',
-        'Intellectual Property Rights, Plagiarism and Open Source Licenses',
-        'Cyber Crimes, Phishing, Malware and Protective Firewalls'
+      'Cyber Ethics': [
+        'Netiquette, Software Licences, Open-Source Software & Intellectual Property Rights',
+        'Plagiarism, Digital Divide, Online Privacy, E-Commerce & Secure Data Transmission'
+      ]
+    },
+    'information-technology': {
+      'Communication Skills-II': ['Methods, Cycle, Feedback, Active Listening & Barriers'],
+      'Self-Management Skills-II': ['Stress Management, Self-Awareness, Self-Motivation & SMART Goals'],
+      'ICT Skills-II': ['Operating Systems, File/Folder Management, Maintenance & Safe ICT'],
+      'Entrepreneurial Skills-II': ['Entrepreneurial Qualities, Functions, Innovation & Business Types'],
+      'Green Skills-II': ['Sustainable Development, 3Rs, Green Economy & UN SDGs'],
+      'Digital Documentation (Advanced) using LibreOffice Writer': [
+        'Styles, Fill Format, Templates (.ott), Images, Track Changes & Table of Contents',
+        'Mail Merge & Document Organisation in LibreOffice Writer'
       ],
-      'Database Management System (DBMS) & SQL Queries': [
-        'Relational Database Concepts (Tables, Keys, Tuples)',
-        'SQL Data Definition and Manipulation Commands (SELECT, INSERT, UPDATE, DELETE)',
-        'Aggregate Functions and Query Filtering'
+      'Electronic Spreadsheet (Advanced) using LibreOffice Calc': [
+        'Consolidate, Subtotals, Goal Seek, Solver, Scenarios & Cell Referencing',
+        'Macros, Hyperlinks & Collaborative Sharing in LibreOffice Calc'
+      ],
+      'Database Management System using LibreOffice Base': [
+        'RDBMS Concepts, Primary/Foreign Keys, Relationships & Referential Integrity',
+        'SQL Queries (SELECT, WHERE, ORDER BY, GROUP BY), Forms & Reports in LibreOffice Base'
+      ],
+      'Maintain Healthy, Safe and Secure Working Environment': [
+        'Ergonomics, 20-20-20 Eye Care, Fire/Electrical Safety (PASS), First Aid & E-Waste'
       ]
     },
     'artificial-intelligence': {
-      'Introduction to AI & 3 Domains (Data, Computer Vision, NLP)': [
-        'Foundational AI Concepts and Intelligence Types',
-        'The Three Domains of AI: Data, Computer Vision, and NLP',
-        'Smart Cities and AI Integration in Daily Life'
+      'Communication Skills-II': ['Methods, Cycle, Feedback, Active Listening & Barriers'],
+      'Self-Management Skills-II': ['Stress Management, Self-Awareness, Self-Motivation & SMART Goals'],
+      'ICT Skills-II': ['Operating Systems, File/Folder Management, Maintenance & Safe ICT'],
+      'Entrepreneurial Skills-II': ['Entrepreneurial Qualities, Functions, Innovation & Business Types'],
+      'Green Skills-II': ['Sustainable Development, 3Rs, Green Economy & UN SDGs'],
+      'Revisiting AI Project Cycle and Ethical Frameworks for AI': [
+        '5-Stage AI Project Cycle & 4Ws Problem Canvas',
+        'Ethical Frameworks, AI Bias, Privacy, Transparency & Responsible AI'
       ],
-      'AI Project Cycle (Problem Scoping, Data Acquisition, Exploration)': [
-        '4Ws Problem Canvas (Who, What, Where, Why)',
-        'Data Acquisition, Features and Data Cleaning',
-        'Data Visualization and Trend Exploration'
+      'Advanced Concepts of Modeling in AI': [
+        'Rule-Based vs Learning-Based AI; Supervised, Unsupervised & Reinforcement Learning',
+        'Classification, Regression, Clustering, Decision Trees & Neural Networks'
       ],
-      'Modelling & Machine Learning (Rule-based vs Learning-based)': [
-        'Rule-Based vs Learning-Based AI Systems',
-        'Supervised, Unsupervised and Reinforcement Learning',
-        'Classification, Regression and Clustering Algorithms'
+      'Evaluating Models': [
+        'Train-Test Split, Overfitting vs Underfitting',
+        'Confusion Matrix (TP, TN, FP, FN) & Accuracy, Precision, Recall, F1 Score'
       ],
-      'Evaluation Metrics (Confusion Matrix, Accuracy, Precision, Recall, F1)': [
-        'Confusion Matrix (TP, TN, FP, FN Structure)',
-        'Calculation of Accuracy, Precision, Recall and F1-Score',
-        'Trade-off Between Precision and Recall'
+      'Computer Vision': [
+        'Pixels, 8-bit Grayscale (0-255) & RGB Channels',
+        'Image Classification vs Object Detection & CV Ethics'
       ],
-      'Computer Vision (Image Processing, Features & Pixel Grids)': [
-        'Pixels, Grayscale and RGB Color Channels',
-        'Image Processing, Convolution and Edge Detection',
-        'Object Recognition and Facial Detection Pipelines'
-      ],
-      'Natural Language Processing (Text Normalization, Bag of Words, TF-IDF)': [
-        'Text Normalization: Tokenization, Stopwords, Stemming, Lemmatization',
-        'Bag of Words (BoW) Vector Model',
-        'TF-IDF Weighting and Sentiment Analysis'
+      'Natural Language Processing': [
+        'Text Normalisation (Tokenisation, Stopwords, Stemming, Lemmatisation)',
+        'Bag of Words (BoW), TF-IDF, Sentiment Analysis & Script vs Smart Bots'
       ]
     },
     'sanskrit': {
-      'शेमुषी (प्रथमो भागः/द्वितीयो भागः - पाठाधारित प्रश्नाः)': [
-        'पाठाधारित गद्यांश, पद्यांश एवं नाट्यांश अवबोधनम्',
-        'प्रश्ननिर्माणम्, अन्वयलेखनम् एवं भावार्थलेखनम्'
+      'अपठितावबोधनम्': [
+        'अपठित-गद्यांशः (एकपदेन, पूर्णवाक्येन, शीर्षकलेखनम्, भाषिककार्यम्)'
       ],
-      'सन्धिकार्यम् (स्वरसन्धिः, व्यञ्जनसन्धिः, विसर्गसन्धिः)': [
-        'स्वरसन्धिः (दीर्घ, गुण, वृद्धि, यण्, अयादि)',
-        'व्यञ्जनसन्धिः (परसवर्ण, श्चुत्व, जश्त्व) एवं विसर्गसन्धिः'
+      'रचनात्मकं कार्यम्': [
+        'औपचारिकम् अनौपचारिकं च पत्रलेखनम्, चित्रवर्णनम्/अनुच्छेदः, संस्कृतानुवादः'
       ],
-      'समास-प्रकरणम् (तत्पुरुषः, कर्मधारयः, द्वन्द्वः, अव्ययीभावः)': [
-        'तत्पुरुष समास एवं कर्मधारय समास विग्रह',
-        'द्वन्द्व एवं अव्ययीभाव समास निर्माण'
+      'अनुप्रयुक्तव्याकरणम्': [
+        'सन्धिः, समासः, प्रत्ययाः, वाच्यपरिवर्तनम्, समयलेखनम्, अव्ययपदानि, अशुद्धि-संशोधनम्'
       ],
-      'प्रत्ययाः (क्त, क्तवतु, मतुप्, ठक्, त्व, तल्, टाप्)': [
-        'कृदन्त प्रत्ययाः (क्त, क्तवतु, क्त्वा, ल्यप्, तुमुन्)',
-        'तद्धित एवं स्त्रीप्रत्ययाः (मतुप्, ठक्, त्व, तल्, टाप्)'
-      ],
-      'अपठित-अवबोधनम्, पत्रलेखनम् व चित्रवर्णनम्': [
-        'अपठित-गद्यांश अवबोधनम् एवं शीर्षाभिधानम्',
-        'औपचारिक/अनौपचारिक पत्रलेखनम् एवं मञ्जूषाधारित चित्रवर्णनम्'
+      'पठितावबोधनम् (शेमुषी भाग-2)': [
+        'गद्यांशः, पद्यांशः, नाट्यांशः, प्रश्ननिर्माणम्, अन्वयः/भावार्थः, घटनाक्रमः, प्रसङ्गानुकूल अर्थलेखनम्'
       ]
     }
   },

@@ -786,7 +786,11 @@ export function generate2026AlignedSections(subjectId, classLevel, paperNumber, 
       else if (subjectId === 'english-101') templates = classBank['english-101'];
       else if (subjectId.includes('math')) templates = classBank['mathematics'];
       else if (subjectId.includes('sci')) templates = classBank['science'];
-      else if (subjectId.includes('comp') || subjectId.includes('it')) templates = classBank['computer-applications'];
+      else if (subjectId === 'information-technology') templates = classBank['information-technology'];
+      else if (subjectId === 'computer-applications') templates = classBank['computer-applications'];
+      else if (subjectId === 'artificial-intelligence') templates = classBank['artificial-intelligence'];
+      else if (subjectId === 'sanskrit') templates = classBank['sanskrit'];
+      else if (subjectId.includes('comp')) templates = classBank['computer-applications'];
       else if (subjectId.includes('eng')) templates = classBank['english'];
       else if (subjectId.includes('soc')) templates = classBank['social-science'];
       else if (subjectId.includes('art') || subjectId.includes('ai')) templates = classBank['artificial-intelligence'];
@@ -813,7 +817,8 @@ export function generate2026AlignedSections(subjectId, classLevel, paperNumber, 
 
   const isEngCore12 = classKey === '12' && subjectId === 'english' && templates?.q1Reading12;
 
-  const mergePool = (primary, concept) => (primary && concept && primary === concept) ? primary : [...(primary || []), ...(concept || [])];
+  const skipConceptMerge = (classKey === '10' && (subjectId === 'sanskrit' || subjectId === 'computer-applications' || subjectId === 'information-technology' || subjectId === 'artificial-intelligence'));
+  const mergePool = (primary, concept) => (skipConceptMerge || (primary && concept && primary === concept)) ? primary : [...(primary || []), ...(concept || [])];
   const rawMcqs = mergePool(templates?.mcqs || classBank[defaultSubject]?.mcqs, conceptTemplates.mcqs);
   const rawArs = mergePool(templates?.ars || classBank[defaultSubject]?.ars, conceptTemplates.ars);
   const rawVsa = mergePool(templates?.vsa || templates?.sa3 || classBank[defaultSubject]?.vsa, conceptTemplates.vsa);
@@ -841,9 +846,22 @@ export function generate2026AlignedSections(subjectId, classLevel, paperNumber, 
     accountancy: '055',
     'business-studies': '054'
   };
-  const subjectCode = (subjectId === 'hindi-a') ? '002' : ((subjectId === 'hindi-b') ? '085' : ((subjectId === 'english-184') ? '184' : ((subjectId === 'english-101') ? '101' : ((classKey === '12' && c12Codes[subjectId]) ? c12Codes[subjectId] : null))));
+  const c10Codes = {
+    'hindi-a': '002',
+    'hindi-b': '085',
+    'english-184': '184',
+    'english-101': '101',
+    'computer-applications': '165',
+    'information-technology': '402',
+    'artificial-intelligence': '417',
+    'sanskrit': '122'
+  };
+  const subjectCode = (classKey === '10' && c10Codes[subjectId]) ? c10Codes[subjectId] : ((classKey === '12' && c12Codes[subjectId]) ? c12Codes[subjectId] : null);
 
   const paperId = `${board.toLowerCase()}-${classLevel}-${subjectId}-${tier}-${paperNumber}`;
+  const isClass10AiOrIt = board === 'CBSE' && classKey === '10' && (subjectId === 'artificial-intelligence' || subjectId === 'information-technology') && templates?.q1EmpObj;
+  const isClass10CaDisjoint = board === 'CBSE' && classKey === '10' && subjectId === 'computer-applications';
+  const isClass10SktDisjoint = board === 'CBSE' && classKey === '10' && subjectId === 'sanskrit' && templates?.q1Apathita10;
   const isSstDisjoint = board === 'CBSE' && classKey === '10' && (subjectId === 'social-science' || subjectId === 'mathematics' || subjectId === 'science' || subjectId === 'english-184' || subjectId === 'english-101' || subjectId === 'hindi-a' || subjectId === 'hindi-b');
   const isClass12Sci33Disjoint = board === 'CBSE' && classKey === '12' && (subjectId === 'chemistry' || subjectId === 'physics' || subjectId === 'biology');
   const isClass12MathDisjoint = board === 'CBSE' && classKey === '12' && subjectId === 'mathematics';
@@ -853,7 +871,7 @@ export function generate2026AlignedSections(subjectId, classLevel, paperNumber, 
   const isClass12AccDisjoint = board === 'CBSE' && classKey === '12' && subjectId === 'accountancy';
   const isClass12NewDisjoint = isClass12CsDisjoint || isClass12PeDisjoint || isClass12EcoBstDisjoint || isClass12AccDisjoint;
   const isSstOrMathDisjoint = isSstDisjoint || isClass12MathDisjoint;
-  const isDisjointSlot = isSstOrMathDisjoint || isClass12Sci33Disjoint || isClass12NewDisjoint;
+  const isDisjointSlot = isSstOrMathDisjoint || isClass12Sci33Disjoint || isClass12NewDisjoint || isClass10CaDisjoint;
   const sstSlot = (tier === 'model' ? 20 : (tier === 'pyq' ? 30 : 0)) + (paperNumber - 1);
   const sections = [];
   let globalQNum = 1;
@@ -1047,8 +1065,9 @@ export function generate2026AlignedSections(subjectId, classLevel, paperNumber, 
               };
             }
           } else if (secSpec.sectionId === 'B') {
-            const pool = (caseStudies.length >= 6) ? caseStudies : (la.length >= 6 ? la : sa);
-            const preferredIndex = (i + paperNumber) % pool.length;
+            const primaryLen = (caseStudies.length >= 6) ? caseStudies.length : (la.length >= 6 ? la.length : sa.length);
+            const pool = (caseStudies.length >= 6) ? [...caseStudies, ...la, ...sa] : (la.length >= 6 ? [...la, ...sa] : sa);
+            const preferredIndex = (i + paperNumber) % primaryLen;
             const t = pickUniqueItem(pool, preferredIndex, 'Structured Long Answer', qNum, secSpec);
             qObj = {
               id: `${paperId}-q${qNum}`,
@@ -1117,6 +1136,67 @@ export function generate2026AlignedSections(subjectId, classLevel, paperNumber, 
             solution: t.sol
           };
         }
+      } else if (board === 'CBSE' && isClass10AiOrIt) {
+        let t;
+        if (qNum === 1) {
+          t = templates.q1EmpObj[sstSlot % templates.q1EmpObj.length];
+        } else if (qNum >= 2 && qNum <= 5) {
+          t = templates.q2Toq5SubjObj[(sstSlot * 4 + (qNum - 2)) % templates.q2Toq5SubjObj.length];
+        } else if (qNum >= 6 && qNum <= 16) {
+          t = templates.vsa[(sstSlot * 11 + i) % templates.vsa.length];
+        } else {
+          t = templates.la[(sstSlot * 5 + i) % templates.la.length];
+        }
+        const qMarks = (secSpec.marksList && secSpec.marksList[i]) || secSpec.marksPerQ || t.marks || 2;
+        qObj = {
+          id: `${paperId}-q${qNum}`,
+          sourceQuestionId: t.id || null,
+          qNumber: qNum,
+          type: t.type || (t.subQuestions ? 'Case-Based' : (qMarks === 4 ? 'Long Answer' : 'Very Short Answer')),
+          marks: qMarks,
+          classLevel: classKey,
+          subjectId,
+          course: courseId,
+          subjectCode,
+          book: t.book || null,
+          board,
+          chapter: t.chapter,
+          questionText: t.text,
+          subQuestions: t.subQuestions || undefined,
+          correctAnswer: t.ans,
+          markingRubric: t.rubric,
+          solution: t.sol
+        };
+      } else if (board === 'CBSE' && isClass10SktDisjoint) {
+        const sktSlotKeys = {
+          1: 'q1Apathita10', 2: 'q2Patram5', 3: 'q3ChitraAnuchhed5', 4: 'q4Anuvada5',
+          5: 'q5Sandhi4', 6: 'q6Samasa4', 7: 'q7Pratyaya4', 8: 'q8Vachya3',
+          9: 'q9Samaya4', 10: 'q10Avyaya3', 11: 'q11Ashuddhi3',
+          12: 'q12Gadyamsha5', 13: 'q13Padyamsha5', 14: 'q14Natyamsha5',
+          15: 'q15Prashna4', 16: 'q16AnvayaBhava4', 17: 'q17Ghatanakrama4', 18: 'q18Prasanga3'
+        };
+        const pool = templates[sktSlotKeys[qNum]] || [];
+        const t = pool[sstSlot % pool.length] || pool[0];
+        const qMarks = (secSpec.marksList && secSpec.marksList[i]) || t.marks || 4;
+        qObj = {
+          id: `${paperId}-q${qNum}`,
+          sourceQuestionId: t.id || null,
+          qNumber: qNum,
+          type: t.type || (t.subQuestions ? 'Case-Based' : 'Short Answer'),
+          marks: qMarks,
+          classLevel: classKey,
+          subjectId,
+          course: courseId,
+          subjectCode: subjectCode || '122',
+          book: 'शेमुषी भाग-2',
+          board,
+          chapter: t.chapter,
+          questionText: t.text,
+          subQuestions: t.subQuestions || undefined,
+          correctAnswer: t.ans,
+          markingRubric: t.rubric,
+          solution: t.sol
+        };
       } else if (board === 'CBSE' && isEngCore12) {
         const engSlotKeys = {
           1: 'q1Reading12',
@@ -1187,7 +1267,7 @@ export function generate2026AlignedSections(subjectId, classLevel, paperNumber, 
               solution: t.sol
             };
           } else {
-            const mcqStride = isClass12Sci33Disjoint ? 12 : (isClass12CsDisjoint ? 19 : ((isClass12PeDisjoint || isClass12EcoBstDisjoint || isClass12AccDisjoint) ? 16 : 18));
+            const mcqStride = isClass12Sci33Disjoint ? 12 : (isClass12CsDisjoint ? 19 : ((isClass12PeDisjoint || isClass12EcoBstDisjoint || isClass12AccDisjoint) ? 16 : (isClass10CaDisjoint ? 10 : 18)));
             const preferredIndex = isDisjointSlot
               ? (sstSlot * mcqStride + i)
               : (i * 2 + paperNumber * 3) % mcqs.length;
@@ -1238,7 +1318,7 @@ export function generate2026AlignedSections(subjectId, classLevel, paperNumber, 
               solution: t.sol
             };
           } else {
-            const vsaStride = isClass12CsDisjoint ? 7 : (isClass12PeDisjoint ? 6 : 5);
+            const vsaStride = isClass12CsDisjoint ? 7 : (isClass12PeDisjoint ? 6 : (isClass10CaDisjoint ? 7 : 5));
             const preferredIndex = isDisjointSlot
               ? (sstSlot * vsaStride + i)
               : (i + paperNumber * 2) % vsa.length;
@@ -1263,7 +1343,7 @@ export function generate2026AlignedSections(subjectId, classLevel, paperNumber, 
             };
           }
         } else if (secSpec.sectionId === 'C') {
-          if (secSpec.marksPerQ === 4) {
+          if (secSpec.marksPerQ === 4 && !isClass10CaDisjoint) {
             const sa4Stride = isClass12AccDisjoint ? 3 : 6;
             const preferredIndex = isDisjointSlot
               ? (sstSlot * sa4Stride + i)
@@ -1289,7 +1369,7 @@ export function generate2026AlignedSections(subjectId, classLevel, paperNumber, 
               solution: t.sol
             };
           } else {
-            const saStrideC = isClass12Sci33Disjoint ? 7 : (isClass12CsDisjoint ? 3 : 6);
+            const saStrideC = isClass12Sci33Disjoint ? 7 : (isClass12CsDisjoint ? 3 : (isClass10CaDisjoint ? 4 : 6));
             const preferredIndex = isDisjointSlot
               ? (sstSlot * saStrideC + i)
               : (i + paperNumber) % sa.length;
@@ -1314,7 +1394,7 @@ export function generate2026AlignedSections(subjectId, classLevel, paperNumber, 
             };
           }
         } else if (secSpec.sectionId === 'D') {
-          if (secSpec.marksPerQ === 4) {
+          if (secSpec.marksPerQ === 4 && !isClass10CaDisjoint) {
             const dCaseStride = isClass12Sci33Disjoint ? 2 : (isClass12CsDisjoint ? 4 : 3);
             const preferredIndex = isDisjointSlot
               ? (sstSlot * dCaseStride + i)
@@ -1340,7 +1420,7 @@ export function generate2026AlignedSections(subjectId, classLevel, paperNumber, 
               solution: t.sol || 'Detailed sub-question solutions provided.'
             };
           } else {
-            const dLaStride = isClass12AccDisjoint ? 5 : 4;
+            const dLaStride = isClass12AccDisjoint ? 5 : (isClass10CaDisjoint ? 1 : 4);
             const preferredIndex = isDisjointSlot
               ? (sstSlot * dLaStride + i)
               : (i + paperNumber) % la.length;
@@ -1366,8 +1446,9 @@ export function generate2026AlignedSections(subjectId, classLevel, paperNumber, 
           }
         } else if (secSpec.sectionId === 'E') {
           if (secSpec.marksPerQ === 4) {
-            const preferredIndex = isSstOrMathDisjoint
-              ? (sstSlot * 3 + i)
+            const eCaseStride = isClass10CaDisjoint ? 2 : 3;
+            const preferredIndex = isSstOrMathDisjoint || isClass10CaDisjoint
+              ? (sstSlot * eCaseStride + i)
               : (i + paperNumber) % caseStudies.length;
             const t = pickUniqueItem(caseStudies, preferredIndex, 'Case-Based', qNum, secSpec);
             qObj = {

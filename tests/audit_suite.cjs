@@ -16,7 +16,7 @@ async function runTestSuite() {
   const { VERIFIED_PYQ_BANK } = await import('../src/data/verifiedPyqBank.js');
 
   let passedTests = 0;
-  let totalTests = 36;
+  let totalTests = 40;
 
   // -------------------------------------------------------------
   // Test 1: Class 10 Science Isolation
@@ -149,12 +149,12 @@ async function runTestSuite() {
   const icsePapers = ALL_PAPERS.filter(p => p.board === 'ICSE');
   const ibPapers = ALL_PAPERS.filter(p => p.board === 'IB');
 
-  const cbseOk = cbsePapers.length === 880;
-  const icseOk = icsePapers.length === 880;
-  const ibOk = ibPapers.length === 880;
+  const cbseOk = cbsePapers.length === 920;
+  const icseOk = icsePapers.length === 920;
+  const ibOk = ibPapers.length === 920;
 
   if (cbseOk && icseOk && ibOk) {
-    console.log(`  ✓ PASSED: CBSE (880 papers), ICSE (880 papers), and IB (880 papers) strictly separated with board blueprints.`);
+    console.log(`  ✓ PASSED: CBSE (920 papers), ICSE (920 papers), and IB (920 papers) strictly separated with board blueprints.`);
     passedTests++;
   } else {
     console.error('  ✗ FAILED: Board paper distribution is skewed!');
@@ -278,7 +278,7 @@ async function runTestSuite() {
     totalMappedQuestions += paperSum;
   });
 
-  if (syllabusFailures === 0 && totalMappedQuestions === 69840) {
+  if (syllabusFailures === 0 && totalMappedQuestions === 70320) {
     console.log(`  ✓ PASSED: 100% of 2,640 papers have verified, question-derived syllabus coverage with granular chapter & topic trees (${totalMappedQuestions} questions, ${totalAuditedTopics} topic instances mapped).`);
     passedTests++;
   } else {
@@ -1244,12 +1244,49 @@ async function runTestSuite() {
       label: 'Business Studies',
       expectedUnique: 1360,
       bannedTerms: []
+    },
+    {
+      testNum: 37,
+      classLevel: '10',
+      subjectId: 'artificial-intelligence',
+      code: '417',
+      label: 'Artificial Intelligence',
+      expectedUnique: 840,
+      bannedTerms: []
+    },
+    {
+      testNum: 38,
+      classLevel: '10',
+      subjectId: 'computer-applications',
+      code: '165',
+      label: 'Computer Applications',
+      expectedUnique: 1040,
+      bannedTerms: ['libreoffice', 'sql query', 'goal seek']
+    },
+    {
+      testNum: 39,
+      classLevel: '10',
+      subjectId: 'information-technology',
+      code: '402',
+      label: 'Information Technology',
+      expectedUnique: 840,
+      bannedTerms: ['microsoft word', 'ms excel', 'ms access']
+    },
+    {
+      testNum: 40,
+      classLevel: '10',
+      subjectId: 'sanskrit',
+      code: '122',
+      label: 'Sanskrit',
+      expectedUnique: 720,
+      bannedTerms: ['मणिका', 'संस्कृत संप्रेषणात्मक']
     }
   ];
 
   for (const spec of c12AuditSpecs) {
-    console.log(`\n[RUNNING TEST ${spec.testNum}] CBSE Class 12 ${spec.label} (${spec.code}) 40-Paper Cross-Paper Zero Duplication & 40x40 Matrix...`);
-    const papers = ALL_PAPERS.filter(p => p.board === 'CBSE' && p.classLevel === '12' && p.subjectId === spec.subjectId);
+    const clsLvl = spec.classLevel || '12';
+    console.log(`\n[RUNNING TEST ${spec.testNum}] CBSE Class ${clsLvl} ${spec.label} (${spec.code}) 40-Paper Cross-Paper Zero Duplication & 40x40 Matrix...`);
+    const papers = ALL_PAPERS.filter(p => p.board === 'CBSE' && p.classLevel === clsLvl && p.subjectId === spec.subjectId);
     const globalIds = new Set();
     const globalNorms = new Set();
     let idDups = 0;
