@@ -63,6 +63,31 @@ export const ICSE_10_SUBJECTS = [
   { id: 'icse-commercial-applications', name: 'Commercial Applications', code: '88', group: 'Group III (Section A)', externalMarks: 100, internalMarks: 100, icon: '🏪', textbooks: 'CISCE Class X Commercial Applications' },
   { id: 'icse-physical-education', name: 'Physical Education', code: '72', group: 'Group III (Section A)', externalMarks: 100, internalMarks: 100, icon: '🏃', textbooks: 'CISCE Class X Physical Education' },
   { id: 'icse-home-science', name: 'Home Science', code: '68', group: 'Group III (Section A)', externalMarks: 100, internalMarks: 100, icon: '🏠', textbooks: 'CISCE Class X Home Science' },
+  // Option B — Additional Languages & Group II Environmental Science (80 External + 20 Internal)
+  { id: 'icse-bengali', name: 'Bengali (Second Language)', code: '02', group: 'Group I', externalMarks: 80, internalMarks: 20, icon: '✍️', textbooks: 'CISCE Sankalita & Chander Pahar' },
+  { id: 'icse-sanskrit', name: 'Sanskrit (Classical / 2nd Lang)', code: '19', group: 'Group II', externalMarks: 80, internalMarks: 20, icon: '📜', textbooks: 'CISCE ICSE Sanskrit Grammar & Prose/Poetry' },
+  { id: 'icse-french', name: 'French (Modern Foreign Lang)', code: '27', group: 'Group II', externalMarks: 80, internalMarks: 20, icon: '🇫🇷', textbooks: 'CISCE ICSE French Grammar, Comprehension & Composition' },
+  { id: 'icse-german', name: 'German (Modern Foreign Lang)', code: '28', group: 'Group II', externalMarks: 80, internalMarks: 20, icon: '🇩🇪', textbooks: 'CISCE ICSE German Grammar, Comprehension & Composition' },
+  { id: 'icse-spanish', name: 'Spanish (Modern Foreign Lang)', code: '29', group: 'Group II', externalMarks: 80, internalMarks: 20, icon: '🇪🇸', textbooks: 'CISCE ICSE Spanish Grammar, Comprehension & Composition' },
+  { id: 'icse-environmental-science', name: 'Environmental Science', code: '82', group: 'Group II', externalMarks: 80, internalMarks: 20, icon: '🌱', textbooks: 'CISCE Class X Environmental Science' },
+  // Option B — Remaining Group III Section A Electives (100 External + 100 Internal, scaled 50:50)
+  { id: 'icse-art', name: 'Art', code: '60', group: 'Group III (Section A)', externalMarks: 100, internalMarks: 100, icon: '🎨', textbooks: 'CISCE Art Papers 1–4 (Still Life, Nature, Composition, Applied Art)' },
+  { id: 'icse-performing-arts', name: 'Performing Arts', code: '61', group: 'Group III (Section A)', externalMarks: 100, internalMarks: 100, icon: '🎶', textbooks: 'CISCE Performing Arts (Vocal/Instrumental/Dance/Drama)' },
+  { id: 'icse-cookery', name: 'Cookery', code: '67', group: 'Group III (Section A)', externalMarks: 100, internalMarks: 100, icon: '🍳', textbooks: 'CISCE Class X Cookery (Nutrition, Meal Planning & Food Prep)' },
+  { id: 'icse-fashion-designing', name: 'Fashion Designing', code: '70', group: 'Group III (Section A)', externalMarks: 100, internalMarks: 100, icon: '👗', textbooks: 'CISCE Class X Fashion Designing (Fibres, Pattern Drafting & Garments)' },
+  { id: 'icse-yoga', name: 'Yoga', code: '73', group: 'Group III (Section A)', externalMarks: 100, internalMarks: 100, icon: '🧘', textbooks: 'CISCE Class X Yoga (Asanas, Pranayama, Anatomy & Patanjali)' },
+  { id: 'icse-technical-drawing', name: 'Technical Drawing Applications', code: '69', group: 'Group III (Section A)', externalMarks: 100, internalMarks: 100, icon: '📏', textbooks: 'CISCE Technical Drawing Applications (Orthographic, Isometric, Sections)' },
+  { id: 'icse-environmental-applications', name: 'Environmental Applications', code: '89', group: 'Group III (Section A)', externalMarks: 100, internalMarks: 100, icon: '♻️', textbooks: 'CISCE Class X Environmental Applications' },
+  { id: 'icse-mass-media', name: 'Mass Media & Communication', code: '90', group: 'Group III (Section A)', externalMarks: 100, internalMarks: 100, icon: '📺', textbooks: 'CISCE Class X Mass Media & Communication' },
+  { id: 'icse-hospitality-management', name: 'Hospitality Management', code: '91', group: 'Group III (Section A)', externalMarks: 100, internalMarks: 100, icon: '🏨', textbooks: 'CISCE Class X Hospitality Management' },
+  // Option B — Remaining 7 Group III Section B Vocational Trades (100 External + 100 Internal, scaled 50:50)
+  { id: 'icse-assistant-beauty-therapist', name: 'Assistant Beauty Therapist', code: '92', group: 'Group III (Section B - Vocational)', externalMarks: 100, internalMarks: 100, icon: '💆', textbooks: 'CISCE Vocational Syllabus: Assistant Beauty Therapist' },
+  { id: 'icse-assistant-hair-stylist', name: 'Assistant Hair Stylist', code: '93', group: 'Group III (Section B - Vocational)', externalMarks: 100, internalMarks: 100, icon: '💇', textbooks: 'CISCE Vocational Syllabus: Assistant Hair Stylist' },
+  { id: 'icse-basic-data-entry', name: 'Basic Data Entry Operator', code: '94', group: 'Group III (Section B - Vocational)', externalMarks: 100, internalMarks: 100, icon: '⌨️', textbooks: 'CISCE Vocational Syllabus: Basic Data Entry Operator' },
+  { id: 'icse-dietetic-aide', name: 'Dietetic Aide', code: '95', group: 'Group III (Section B - Vocational)', externalMarks: 100, internalMarks: 100, icon: '🥗', textbooks: 'CISCE Vocational Syllabus: Dietetic Aide' },
+  { id: 'icse-cashier', name: 'Cashier', code: '96', group: 'Group III (Section B - Vocational)', externalMarks: 100, internalMarks: 100, icon: '🧾', textbooks: 'CISCE Vocational Syllabus: Cashier (POS & Reconciliation)' },
+  { id: 'icse-early-years-facilitator', name: 'Early Years Physical Activity Facilitator', code: '97', group: 'Group III (Section B - Vocational)', externalMarks: 100, internalMarks: 100, icon: '🤸', textbooks: 'CISCE Vocational Syllabus: Early Years Physical Activity Facilitator' },
+  { id: 'icse-auto-service-technician', name: 'Auto Service Technician', code: '98', group: 'Group III (Section B - Vocational)', externalMarks: 100, internalMarks: 100, icon: '🔧', textbooks: 'CISCE Vocational Syllabus: Auto Service Technician' },
 ];
 
 export const ISC_12_SUBJECTS = [
@@ -410,6 +435,135 @@ export const CHAPTERS_BY_CLASS_SUBJECT = {
       'Meal Planning and Balanced Nutrition for Different Age Groups',
       'Food Preservation, Storage and Kitchen Hygiene',
       'Textiles, Fabric Selection, Laundering and Stain Removal'
+    ],
+    'icse-bengali': [
+      'ব্যাকরণ ও নির্মিতি (প্রবন্ধ, पत्र, বোধপরীক্ষণ, বাগধারা)',
+      'সঙ্কলিতা — গদ্য (গিন্নি, লালু, বামা, ক্যানভাসার)',
+      'সঙ্কলিতা — পদ্য (বঙ্গভূমির প্রতি, সভ্যতার প্রতি, আবার আসিব ফিরে)',
+      'চাঁদের পাহাড় (শঙ্কর ও আলভারেজের অভিযান)'
+    ],
+    'icse-sanskrit': [
+      'अपठितावबोधनम् एवं रचनात्मकं लेखनम् (पत्रम्, अनुच्छेदः)',
+      'व्याकरणम् (सन्धिः, समासः, प्रत्ययाः, शब्द-धातुरूपाणि)',
+      'पठित-गद्यांशः एवं पद्यांशः (सन्दर्भ-सहित-व्याख्या)',
+      'संस्कृतानुवादः एवं कथाक्रमसंयोजनम्'
+    ],
+    'icse-french': [
+      'Compréhension Écrite & Expression Écrite (Essai, Lettre)',
+      'Grammaire (Temps verbaux, Pronoms relatifs, Subjonctif, Discours indirect)',
+      'Culture et Civilisation Francophone'
+    ],
+    'icse-german': [
+      'Leseverständnis & Textproduktion (Aufsatz, Brief, E-Mail)',
+      'Grammatik (Konjunktiv II, Passiv, Relativsätze, Präpositionen)',
+      'Landeskunde und Alltagskultur'
+    ],
+    'icse-spanish': [
+      'Comprensión de Lectura y Expresión Escrita (Carta, Ensayo)',
+      'Gramática (Pretérito Indefinido/Imperfecto, Subjuntivo, Pronombres)',
+      'Cultura del Mundo Hispano'
+    ],
+    'icse-environmental-science': [
+      'Controlling Air, Water and Soil Pollution',
+      'Addressing Population Growth & Urbanisation',
+      'Managing the Urban Environment & Sustainable Agriculture',
+      'Biodiversity Conservation & International Environmental Treaties'
+    ],
+    'icse-art': [
+      'Drawing and Painting from Still Life',
+      'Drawing and Painting from Nature (Botanical & Natural Forms)',
+      'Original Imaginative Composition in Colour',
+      'Applied Art (Poster, Book Cover, Packaging & Typography)'
+    ],
+    'icse-performing-arts': [
+      'Theory of Ragas, Talas and Musical Notation',
+      'Classical & Folk Dance Traditions of India',
+      'Stagecraft, Dramatic Expression and Voice Modulation',
+      'Biographies and Contributions of Great Masters'
+    ],
+    'icse-cookery': [
+      'Choice, Purchase and Storage of Foods',
+      'Balanced Diet, Meal Planning & Therapeutic Nutrition',
+      'Methods of Cooking and Nutrient Preservation',
+      'Food Preservation, Kitchen Hygiene and Convenience Foods'
+    ],
+    'icse-fashion-designing': [
+      'Natural & Man-Made Fibres, Yarns and Fabric Finishes',
+      'Elements and Principles of Design in Fashion',
+      'Body Measurements, Pattern Drafting and Paper Patterns',
+      'Garment Construction, Seams, Fasteners and Care Labels'
+    ],
+    'icse-yoga': [
+      'Ashtanga Yoga (Yama, Niyama, Asana, Pranayama, Pratyahara, Dharana, Dhyana, Samadhi)',
+      'Anatomy & Physiology of Yogic Practices',
+      'Therapeutic Asanas & Pranayama for Lifestyle Health',
+      'Yogic Diet (Mitahara) and Mental Well-being'
+    ],
+    'icse-technical-drawing': [
+      'Geometrical Constructions, Scales & Conic Sections (Ellipse, Parabola)',
+      'Orthographic Projections (First Angle & Third Angle)',
+      'Isometric Views and Oblique Projections',
+      'Sectional Views and Development of Surfaces'
+    ],
+    'icse-environmental-applications': [
+      'Caring for Basic Resources: Soil, Water and Forests',
+      'Resource Conservation & Alternative Energy Systems',
+      'Urban Planning, Eco-Tourism and Waste Minimisation',
+      'Environmental Impact Assessment (EIA) & Case Studies'
+    ],
+    'icse-mass-media': [
+      'Communication Models & Media Literacy',
+      'Print Media: Newspapers, Reporting, Editing and Layout',
+      'Electronic & Digital Media: Radio, Television, Cinema & New Media',
+      'Advertising, Public Relations and Media Ethics'
+    ],
+    'icse-hospitality-management': [
+      'Introduction to Hospitality & Tourism Industry',
+      'Front Office Operations & Guest Cycle',
+      'Housekeeping, Hygiene and Guest Safety Standards',
+      'Food & Beverage Service and Etiquette'
+    ],
+    'icse-assistant-beauty-therapist': [
+      'Personal Grooming, Salon Hygiene & Sterilisation',
+      'Basic Skin Anatomy, Cleansing & Facial Care Procedures',
+      'Manicure, Pedicure, Waxing & Client Consultation',
+      'Workplace Safety, Waste Disposal & Customer Service'
+    ],
+    'icse-assistant-hair-stylist': [
+      'Hair Structure, Scalp Types & Hygiene Precautions',
+      'Shampooing, Conditioning, Blow-Drying & Sectioning',
+      'Basic Haircuts, Styling Tools & Chemical Safety',
+      'Salon Etiquette & Client Care'
+    ],
+    'icse-basic-data-entry': [
+      'Touch Typing Accuracy, Ergonomics & Keyboarding Speed',
+      'Word Processing, Formatting & Document Verification',
+      'Spreadsheet Data Entry, Formulas & Validation Rules',
+      'Database Record Entry, Data Privacy & Backup'
+    ],
+    'icse-dietetic-aide': [
+      'Food Groups, Macronutrients & Micronutrients',
+      'Hospital Meal Tray Assembly & Therapeutic Diets',
+      'Food Safety, HACCP Principles & Kitchen Sanitation',
+      'Patient Communication & Portion Control'
+    ],
+    'icse-cashier': [
+      'Point-of-Sale (POS) Billing, Barcode Scanning & Pricing',
+      'Cash Handling, Counterfeit Detection & Digital Payments (UPI/Cards)',
+      'End-of-Day Cash Drawer Reconciliation & Receipts',
+      'Customer Service, Refunds & Store Security'
+    ],
+    'icse-early-years-facilitator': [
+      'Early Childhood Motor Development (Ages 3–8)',
+      'Designing Age-Appropriate Play & Movement Activities',
+      'Playground Safety, Equipment Inspection & First Aid',
+      'Inclusive Play & Observation Assessment'
+    ],
+    'icse-auto-service-technician': [
+      'Automotive Workshop Safety, Hand Tools & Measuring Instruments',
+      'Four-Stroke Engine Subsystems, Lubrication & Cooling',
+      'Braking, Suspension, Wheel Alignment & Battery Care',
+      'Routine Periodic Maintenance & Customer Job Cards'
     ],
     // IB MYP Year 5 (Class 10) Chapters
     'ib-myp-lang-lit': [

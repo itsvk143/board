@@ -33,6 +33,28 @@ import { IB_10_MYP_SCIENCES_BANK } from './ib10/sciences.js';
 import { IB_10_MYP_MATH_BANK } from './ib10/mathStd.js';
 import { IB_10_MYP_DESIGN_BANK } from './ib10/design.js';
 import { IB_10_MYP_IDU_BANK } from './ib10/idu.js';
+import { ICSE_10_BENGALI_BANK } from './icse10b/bengali.js';
+import { ICSE_10_SANSKRIT_BANK } from './icse10b/sanskrit.js';
+import { ICSE_10_FRENCH_BANK } from './icse10b/french.js';
+import { ICSE_10_GERMAN_BANK } from './icse10b/german.js';
+import { ICSE_10_SPANISH_BANK } from './icse10b/spanish.js';
+import { ICSE_10_ENV_SCI_BANK } from './icse10b/envScience.js';
+import { ICSE_10_ART_BANK } from './icse10b/art.js';
+import { ICSE_10_PERF_ARTS_BANK } from './icse10b/performingArts.js';
+import { ICSE_10_COOKERY_BANK } from './icse10b/cookery.js';
+import { ICSE_10_FASHION_BANK } from './icse10b/fashionDesigning.js';
+import { ICSE_10_YOGA_BANK } from './icse10b/yoga.js';
+import { ICSE_10_TECH_DRAW_BANK } from './icse10b/technicalDrawing.js';
+import { ICSE_10_ENV_APP_BANK } from './icse10b/envApp.js';
+import { ICSE_10_MASS_MEDIA_BANK } from './icse10b/massMedia.js';
+import { ICSE_10_HOSPITALITY_BANK } from './icse10b/hospitality.js';
+import { ICSE_10_BEAUTY_THERAPIST_BANK } from './icse10b/beautyTherapist.js';
+import { ICSE_10_HAIR_STYLIST_BANK } from './icse10b/hairStylist.js';
+import { ICSE_10_DATA_ENTRY_BANK } from './icse10b/dataEntry.js';
+import { ICSE_10_DIETETIC_AIDE_BANK } from './icse10b/dieteticAide.js';
+import { ICSE_10_CASHIER_BANK } from './icse10b/cashier.js';
+import { ICSE_10_EARLY_YEARS_BANK } from './icse10b/earlyYears.js';
+import { ICSE_10_AUTO_SERVICE_BANK } from './icse10b/autoService.js';
 /**
  * Class 10 Authentic Question Bank Repository
  * LV Institute Board Examination System
@@ -100,4 +122,28 @@ export const CLASS_10_QUESTIONS = {
   'ib-myp-math-std': IB_10_MYP_MATH_BANK,
   'ib-myp-design': IB_10_MYP_DESIGN_BANK,
   'ib-myp-id': IB_10_MYP_IDU_BANK,
+
+  // 14. ICSE CLASS 10 (2027) Option B — Additional Languages, Group III Sec A & Sec B Vocational
+  'icse-bengali': ICSE_10_BENGALI_BANK,
+  'icse-sanskrit': ICSE_10_SANSKRIT_BANK,
+  'icse-french': ICSE_10_FRENCH_BANK,
+  'icse-german': ICSE_10_GERMAN_BANK,
+  'icse-spanish': ICSE_10_SPANISH_BANK,
+  'icse-environmental-science': ICSE_10_ENV_SCI_BANK,
+  'icse-art': ICSE_10_ART_BANK,
+  'icse-performing-arts': ICSE_10_PERF_ARTS_BANK,
+  'icse-cookery': ICSE_10_COOKERY_BANK,
+  'icse-fashion-designing': ICSE_10_FASHION_BANK,
+  'icse-yoga': ICSE_10_YOGA_BANK,
+  'icse-technical-drawing': ICSE_10_TECH_DRAW_BANK,
+  'icse-environmental-applications': ICSE_10_ENV_APP_BANK,
+  'icse-mass-media': ICSE_10_MASS_MEDIA_BANK,
+  'icse-hospitality-management': ICSE_10_HOSPITALITY_BANK,
+  'icse-assistant-beauty-therapist': ICSE_10_BEAUTY_THERAPIST_BANK,
+  'icse-assistant-hair-stylist': ICSE_10_HAIR_STYLIST_BANK,
+  'icse-basic-data-entry': ICSE_10_DATA_ENTRY_BANK,
+  'icse-dietetic-aide': ICSE_10_DIETETIC_AIDE_BANK,
+  'icse-cashier': ICSE_10_CASHIER_BANK,
+  'icse-early-years-facilitator': ICSE_10_EARLY_YEARS_BANK,
+  'icse-auto-service-technician': ICSE_10_AUTO_SERVICE_BANK,
 };

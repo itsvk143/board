@@ -164,7 +164,7 @@ async function runTestSuite() {
   });
 
   if (subjectAuditFailures === 0) {
-    console.log(`  ✓ PASSED: CBSE (23×40), ICSE (17×40), ISC (13×40), IB MYP (7×40), and IB DP (10×40) all verified (2,800 papers).`);
+    console.log(`  ✓ PASSED: CBSE (23×40), ICSE (39×40), ISC (13×40), IB MYP (7×40), and IB DP (10×40) all verified (3,680 papers).`);
     passedTests++;
   } else {
     console.error(`  ✗ FAILED: ${subjectAuditFailures} subjects failed paper count check!`);
@@ -180,12 +180,12 @@ async function runTestSuite() {
   const ibPapers = ALL_PAPERS.filter(p => p.board === 'IB');
 
   const cbseOk = cbsePapers.length === 920;
-  const icseOk = icsePapers.length === 680;
+  const icseOk = icsePapers.length === 1560;
   const iscOk = iscPapers.length === 520;
   const ibOk = ibPapers.length === 680;
 
   if (cbseOk && icseOk && iscOk && ibOk) {
-    console.log(`  ✓ PASSED: CBSE (920), ICSE (680), ISC (520), and IB (680) strictly separated with board blueprints (2,800 papers).`);
+    console.log(`  ✓ PASSED: CBSE (920), ICSE (1,560), ISC (520), and IB (680) strictly separated with board blueprints (3,680 papers).`);
     passedTests++;
   } else {
     console.error('  ✗ FAILED: Board paper distribution is skewed!', { cbse: cbsePapers.length, icse: icsePapers.length, isc: iscPapers.length, ib: ibPapers.length });
@@ -309,7 +309,7 @@ async function runTestSuite() {
     totalMappedQuestions += paperSum;
   });
 
-  if (syllabusFailures === 0 && totalMappedQuestions === 73240) {
+  if (syllabusFailures === 0 && totalMappedQuestions === 94360) {
     console.log(`  ✓ PASSED: 100% of 2,640 papers have verified, question-derived syllabus coverage with granular chapter & topic trees (${totalMappedQuestions} questions, ${totalAuditedTopics} topic instances mapped).`);
     passedTests++;
   } else {
@@ -1388,9 +1388,9 @@ async function runTestSuite() {
   }
 
   // -------------------------------------------------------------
-  // Test 41: ICSE Class 10 (2027) 17-Subject Group I/II/III Audit
+  // Test 41: ICSE Class 10 (2027) 39-Subject Group I/II/III Audit
   // -------------------------------------------------------------
-  console.log('\n[RUNNING TEST 41] ICSE Class 10 (2027) 17-Subject Group I/II/III Blueprint & Zero-Duplication Audit...');
+  console.log('\n[RUNNING TEST 41] ICSE Class 10 (2027) 39-Subject Group I/II/III Blueprint & Zero-Duplication Audit...');
   let icse10TotalPapers = 0;
   let icse10UniqueTotal = 0;
   let icse10MaxOverlap = 0;
@@ -1431,13 +1431,13 @@ async function runTestSuite() {
   }
 
   if (
-    icse10TotalPapers === 680 &&
-    icse10UniqueTotal === 16320 &&
+    icse10TotalPapers === 1560 &&
+    icse10UniqueTotal === 37440 &&
     icse10MaxOverlap === 0 &&
     icse10MarkErrors === 0 &&
     icse10Contam === 0
   ) {
-    console.log(`  ✓ PASSED: All 17 ICSE Class 10 (2027) subjects (680 papers, 16,320 unique questions) verified with 0% overlap, accurate Group I/II (80M) vs Group III (100M) marks, and 0 CBSE contamination.`);
+    console.log(`  ✓ PASSED: All 39 ICSE Class 10 (2027) subjects (1,560 papers, 37,440 unique questions) verified with 0% overlap, accurate Group I/II (80M) vs Group III (100M) marks, and 0 CBSE contamination.`);
     passedTests++;
   } else {
     console.error(`  ✗ FAILED: ICSE Class 10 audit failed!`, {

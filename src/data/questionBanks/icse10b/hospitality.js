@@ -1,0 +1,17774 @@
+// Auto-generated ICSE Class 10 (2027) Question Bank: ICSE_10_HOSPITALITY_BANK
+export const ICSE_10_HOSPITALITY_BANK = {
+  "mcqs": [
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #1] Which core concept directly anchors Introduction to Hospitality & Tourism Industry in ICSE Hospitality Management?",
+      "options": [
+        "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+        "Arbitrary guesswork",
+        "Unverified shortcuts",
+        "Skipping safety checks"
+      ],
+      "ans": "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+      "sol": "Introduction to Hospitality & Tourism Industry establishes foundational CISCE 2027 competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #1] In Introduction to Hospitality & Tourism Industry, why is systematic preparation essential before execution?",
+      "options": [
+        "Prevents avoidable errors and ensures consistent quality",
+        "Increases material waste",
+        "Eliminates assessment",
+        "Reduces accuracy"
+      ],
+      "ans": "Prevents avoidable errors and ensures consistent quality",
+      "sol": "Preparation underpins reliable results.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #1] Identify the key evaluation indicator for Introduction to Hospitality & Tourism Industry:",
+      "options": [
+        "Accuracy, clarity, and adherence to CISCE guidelines",
+        "Speed regardless of errors",
+        "Skipping verification",
+        "Incomplete records"
+      ],
+      "ans": "Accuracy, clarity, and adherence to CISCE guidelines",
+      "sol": "CISCE rubrics prioritise accuracy and completeness.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #1] Which mistake most commonly lowers scores in Introduction to Hospitality & Tourism Industry?",
+      "options": [
+        "Ignoring prescribed format, conventions, or safety norms",
+        "Double-checking steps",
+        "Using proper terminology",
+        "Structured presentation"
+      ],
+      "ans": "Ignoring prescribed format, conventions, or safety norms",
+      "sol": "Format & SOP compliance is mandatory.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #1] Which statement accurately characterises Front Office Operations & Guest Cycle?",
+      "options": [
+        "Structured application of Front Office Operations & Guest Cycle principles",
+        "No structured methodology",
+        "Outdated Class 8 trivia",
+        "Unrelated theory"
+      ],
+      "ans": "Structured application of Front Office Operations & Guest Cycle principles",
+      "sol": "Core unit requirement for Front Office Operations & Guest Cycle.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #1] When analysing Front Office Operations & Guest Cycle, what must be verified first?",
+      "options": [
+        "Baseline conditions, tools/rules, and target specifications",
+        "Unchecked assumptions",
+        "Expired data",
+        "Skipping calibration"
+      ],
+      "ans": "Baseline conditions, tools/rules, and target specifications",
+      "sol": "Baseline validation ensures validity.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #1] How does Front Office Operations & Guest Cycle connect to practical problem solving in Hospitality Management?",
+      "options": [
+        "Bridges conceptual rules with authentic real-world execution",
+        "Pure rote memorisation only",
+        "Has no practical link",
+        "Bypasses quality checks"
+      ],
+      "ans": "Bridges conceptual rules with authentic real-world execution",
+      "sol": "CISCE stresses applied competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #1] Which factor weakens outcomes in Front Office Operations & Guest Cycle?",
+      "options": [
+        "Lack of standardisation and poor documentation",
+        "Quality control",
+        "Clear checklists",
+        "Trained supervision"
+      ],
+      "ans": "Lack of standardisation and poor documentation",
+      "sol": "Documentation & consistency preserve quality.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #1] Identify the primary objective of Housekeeping, Hygiene and Guest Safety Standards in the 2027 syllabus:",
+      "options": [
+        "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+        "Ignoring ethical standards",
+        "Reducing precision",
+        "Skipping review"
+      ],
+      "ans": "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+      "sol": "Direct alignment with Housekeeping, Hygiene and Guest Safety Standards.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #1] During Housekeeping, Hygiene and Guest Safety Standards tasks, continuous monitoring helps to:",
+      "options": [
+        "Detect deviations early and apply corrective action",
+        "Increase defects",
+        "Delay reporting",
+        "Ignore feedback"
+      ],
+      "ans": "Detect deviations early and apply corrective action",
+      "sol": "Continuous monitoring prevents compounding errors.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #1] Which resource is indispensable for Housekeeping, Hygiene and Guest Safety Standards?",
+      "options": [
+        "Verified reference standards and trained technique",
+        "Guesswork",
+        "Outdated tools",
+        "Zero planning"
+      ],
+      "ans": "Verified reference standards and trained technique",
+      "sol": "Standards ensure reproducibility.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #1] Which ethical, safety, or professional norm governs Food & Beverage Service and Etiquette?",
+      "options": [
+        "Safety compliance, honesty, and respect for standards",
+        "Concealing faults",
+        "Unsafe shortcuts",
+        "Ignoring guidelines"
+      ],
+      "ans": "Safety compliance, honesty, and respect for standards",
+      "sol": "Professional & ethical standards in Food & Beverage Service and Etiquette.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #1] How does modern practice enhance Food & Beverage Service and Etiquette?",
+      "options": [
+        "Improved precision, record tracking, and sustainability",
+        "More manual errors",
+        "Removing safety rules",
+        "Higher waste"
+      ],
+      "ans": "Improved precision, record tracking, and sustainability",
+      "sol": "Modern workflows raise quality & safety.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #1] What is the final step after completing a task in Food & Beverage Service and Etiquette?",
+      "options": [
+        "Verification against rubric, clean-up, and documentation",
+        "Leaving tools unattended",
+        "Skipping inspection",
+        "Discarding logs"
+      ],
+      "ans": "Verification against rubric, clean-up, and documentation",
+      "sol": "Verification closes the quality loop.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #1] For ICSE Class X Hospitality Management, how are External & Internal marks structured?",
+      "options": [
+        "100 External + 100 Internal (scaled 50:50)",
+        "50 External only",
+        "70 External + 30 Practical",
+        "100% Internal only"
+      ],
+      "ans": "100 External + 100 Internal (scaled 50:50)",
+      "sol": "Group I/II follow 80:20; Group III follows 50:50.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #2] Which core concept directly anchors Introduction to Hospitality & Tourism Industry in ICSE Hospitality Management?",
+      "options": [
+        "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+        "Arbitrary guesswork",
+        "Unverified shortcuts",
+        "Skipping safety checks"
+      ],
+      "ans": "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+      "sol": "Introduction to Hospitality & Tourism Industry establishes foundational CISCE 2027 competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #2] In Introduction to Hospitality & Tourism Industry, why is systematic preparation essential before execution?",
+      "options": [
+        "Prevents avoidable errors and ensures consistent quality",
+        "Increases material waste",
+        "Eliminates assessment",
+        "Reduces accuracy"
+      ],
+      "ans": "Prevents avoidable errors and ensures consistent quality",
+      "sol": "Preparation underpins reliable results.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #2] Identify the key evaluation indicator for Introduction to Hospitality & Tourism Industry:",
+      "options": [
+        "Accuracy, clarity, and adherence to CISCE guidelines",
+        "Speed regardless of errors",
+        "Skipping verification",
+        "Incomplete records"
+      ],
+      "ans": "Accuracy, clarity, and adherence to CISCE guidelines",
+      "sol": "CISCE rubrics prioritise accuracy and completeness.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #2] Which mistake most commonly lowers scores in Introduction to Hospitality & Tourism Industry?",
+      "options": [
+        "Ignoring prescribed format, conventions, or safety norms",
+        "Double-checking steps",
+        "Using proper terminology",
+        "Structured presentation"
+      ],
+      "ans": "Ignoring prescribed format, conventions, or safety norms",
+      "sol": "Format & SOP compliance is mandatory.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #2] Which statement accurately characterises Front Office Operations & Guest Cycle?",
+      "options": [
+        "Structured application of Front Office Operations & Guest Cycle principles",
+        "No structured methodology",
+        "Outdated Class 8 trivia",
+        "Unrelated theory"
+      ],
+      "ans": "Structured application of Front Office Operations & Guest Cycle principles",
+      "sol": "Core unit requirement for Front Office Operations & Guest Cycle.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #2] When analysing Front Office Operations & Guest Cycle, what must be verified first?",
+      "options": [
+        "Baseline conditions, tools/rules, and target specifications",
+        "Unchecked assumptions",
+        "Expired data",
+        "Skipping calibration"
+      ],
+      "ans": "Baseline conditions, tools/rules, and target specifications",
+      "sol": "Baseline validation ensures validity.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #2] How does Front Office Operations & Guest Cycle connect to practical problem solving in Hospitality Management?",
+      "options": [
+        "Bridges conceptual rules with authentic real-world execution",
+        "Pure rote memorisation only",
+        "Has no practical link",
+        "Bypasses quality checks"
+      ],
+      "ans": "Bridges conceptual rules with authentic real-world execution",
+      "sol": "CISCE stresses applied competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #2] Which factor weakens outcomes in Front Office Operations & Guest Cycle?",
+      "options": [
+        "Lack of standardisation and poor documentation",
+        "Quality control",
+        "Clear checklists",
+        "Trained supervision"
+      ],
+      "ans": "Lack of standardisation and poor documentation",
+      "sol": "Documentation & consistency preserve quality.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #2] Identify the primary objective of Housekeeping, Hygiene and Guest Safety Standards in the 2027 syllabus:",
+      "options": [
+        "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+        "Ignoring ethical standards",
+        "Reducing precision",
+        "Skipping review"
+      ],
+      "ans": "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+      "sol": "Direct alignment with Housekeeping, Hygiene and Guest Safety Standards.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #2] During Housekeeping, Hygiene and Guest Safety Standards tasks, continuous monitoring helps to:",
+      "options": [
+        "Detect deviations early and apply corrective action",
+        "Increase defects",
+        "Delay reporting",
+        "Ignore feedback"
+      ],
+      "ans": "Detect deviations early and apply corrective action",
+      "sol": "Continuous monitoring prevents compounding errors.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #2] Which resource is indispensable for Housekeeping, Hygiene and Guest Safety Standards?",
+      "options": [
+        "Verified reference standards and trained technique",
+        "Guesswork",
+        "Outdated tools",
+        "Zero planning"
+      ],
+      "ans": "Verified reference standards and trained technique",
+      "sol": "Standards ensure reproducibility.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #2] Which ethical, safety, or professional norm governs Food & Beverage Service and Etiquette?",
+      "options": [
+        "Safety compliance, honesty, and respect for standards",
+        "Concealing faults",
+        "Unsafe shortcuts",
+        "Ignoring guidelines"
+      ],
+      "ans": "Safety compliance, honesty, and respect for standards",
+      "sol": "Professional & ethical standards in Food & Beverage Service and Etiquette.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #2] How does modern practice enhance Food & Beverage Service and Etiquette?",
+      "options": [
+        "Improved precision, record tracking, and sustainability",
+        "More manual errors",
+        "Removing safety rules",
+        "Higher waste"
+      ],
+      "ans": "Improved precision, record tracking, and sustainability",
+      "sol": "Modern workflows raise quality & safety.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #2] What is the final step after completing a task in Food & Beverage Service and Etiquette?",
+      "options": [
+        "Verification against rubric, clean-up, and documentation",
+        "Leaving tools unattended",
+        "Skipping inspection",
+        "Discarding logs"
+      ],
+      "ans": "Verification against rubric, clean-up, and documentation",
+      "sol": "Verification closes the quality loop.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #2] For ICSE Class X Hospitality Management, how are External & Internal marks structured?",
+      "options": [
+        "100 External + 100 Internal (scaled 50:50)",
+        "50 External only",
+        "70 External + 30 Practical",
+        "100% Internal only"
+      ],
+      "ans": "100 External + 100 Internal (scaled 50:50)",
+      "sol": "Group I/II follow 80:20; Group III follows 50:50.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #3] Which core concept directly anchors Introduction to Hospitality & Tourism Industry in ICSE Hospitality Management?",
+      "options": [
+        "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+        "Arbitrary guesswork",
+        "Unverified shortcuts",
+        "Skipping safety checks"
+      ],
+      "ans": "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+      "sol": "Introduction to Hospitality & Tourism Industry establishes foundational CISCE 2027 competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #3] In Introduction to Hospitality & Tourism Industry, why is systematic preparation essential before execution?",
+      "options": [
+        "Prevents avoidable errors and ensures consistent quality",
+        "Increases material waste",
+        "Eliminates assessment",
+        "Reduces accuracy"
+      ],
+      "ans": "Prevents avoidable errors and ensures consistent quality",
+      "sol": "Preparation underpins reliable results.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #3] Identify the key evaluation indicator for Introduction to Hospitality & Tourism Industry:",
+      "options": [
+        "Accuracy, clarity, and adherence to CISCE guidelines",
+        "Speed regardless of errors",
+        "Skipping verification",
+        "Incomplete records"
+      ],
+      "ans": "Accuracy, clarity, and adherence to CISCE guidelines",
+      "sol": "CISCE rubrics prioritise accuracy and completeness.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #3] Which mistake most commonly lowers scores in Introduction to Hospitality & Tourism Industry?",
+      "options": [
+        "Ignoring prescribed format, conventions, or safety norms",
+        "Double-checking steps",
+        "Using proper terminology",
+        "Structured presentation"
+      ],
+      "ans": "Ignoring prescribed format, conventions, or safety norms",
+      "sol": "Format & SOP compliance is mandatory.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #3] Which statement accurately characterises Front Office Operations & Guest Cycle?",
+      "options": [
+        "Structured application of Front Office Operations & Guest Cycle principles",
+        "No structured methodology",
+        "Outdated Class 8 trivia",
+        "Unrelated theory"
+      ],
+      "ans": "Structured application of Front Office Operations & Guest Cycle principles",
+      "sol": "Core unit requirement for Front Office Operations & Guest Cycle.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #3] When analysing Front Office Operations & Guest Cycle, what must be verified first?",
+      "options": [
+        "Baseline conditions, tools/rules, and target specifications",
+        "Unchecked assumptions",
+        "Expired data",
+        "Skipping calibration"
+      ],
+      "ans": "Baseline conditions, tools/rules, and target specifications",
+      "sol": "Baseline validation ensures validity.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #3] How does Front Office Operations & Guest Cycle connect to practical problem solving in Hospitality Management?",
+      "options": [
+        "Bridges conceptual rules with authentic real-world execution",
+        "Pure rote memorisation only",
+        "Has no practical link",
+        "Bypasses quality checks"
+      ],
+      "ans": "Bridges conceptual rules with authentic real-world execution",
+      "sol": "CISCE stresses applied competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #3] Which factor weakens outcomes in Front Office Operations & Guest Cycle?",
+      "options": [
+        "Lack of standardisation and poor documentation",
+        "Quality control",
+        "Clear checklists",
+        "Trained supervision"
+      ],
+      "ans": "Lack of standardisation and poor documentation",
+      "sol": "Documentation & consistency preserve quality.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #3] Identify the primary objective of Housekeeping, Hygiene and Guest Safety Standards in the 2027 syllabus:",
+      "options": [
+        "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+        "Ignoring ethical standards",
+        "Reducing precision",
+        "Skipping review"
+      ],
+      "ans": "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+      "sol": "Direct alignment with Housekeeping, Hygiene and Guest Safety Standards.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #3] During Housekeeping, Hygiene and Guest Safety Standards tasks, continuous monitoring helps to:",
+      "options": [
+        "Detect deviations early and apply corrective action",
+        "Increase defects",
+        "Delay reporting",
+        "Ignore feedback"
+      ],
+      "ans": "Detect deviations early and apply corrective action",
+      "sol": "Continuous monitoring prevents compounding errors.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #3] Which resource is indispensable for Housekeeping, Hygiene and Guest Safety Standards?",
+      "options": [
+        "Verified reference standards and trained technique",
+        "Guesswork",
+        "Outdated tools",
+        "Zero planning"
+      ],
+      "ans": "Verified reference standards and trained technique",
+      "sol": "Standards ensure reproducibility.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #3] Which ethical, safety, or professional norm governs Food & Beverage Service and Etiquette?",
+      "options": [
+        "Safety compliance, honesty, and respect for standards",
+        "Concealing faults",
+        "Unsafe shortcuts",
+        "Ignoring guidelines"
+      ],
+      "ans": "Safety compliance, honesty, and respect for standards",
+      "sol": "Professional & ethical standards in Food & Beverage Service and Etiquette.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #3] How does modern practice enhance Food & Beverage Service and Etiquette?",
+      "options": [
+        "Improved precision, record tracking, and sustainability",
+        "More manual errors",
+        "Removing safety rules",
+        "Higher waste"
+      ],
+      "ans": "Improved precision, record tracking, and sustainability",
+      "sol": "Modern workflows raise quality & safety.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #3] What is the final step after completing a task in Food & Beverage Service and Etiquette?",
+      "options": [
+        "Verification against rubric, clean-up, and documentation",
+        "Leaving tools unattended",
+        "Skipping inspection",
+        "Discarding logs"
+      ],
+      "ans": "Verification against rubric, clean-up, and documentation",
+      "sol": "Verification closes the quality loop.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #3] For ICSE Class X Hospitality Management, how are External & Internal marks structured?",
+      "options": [
+        "100 External + 100 Internal (scaled 50:50)",
+        "50 External only",
+        "70 External + 30 Practical",
+        "100% Internal only"
+      ],
+      "ans": "100 External + 100 Internal (scaled 50:50)",
+      "sol": "Group I/II follow 80:20; Group III follows 50:50.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #4] Which core concept directly anchors Introduction to Hospitality & Tourism Industry in ICSE Hospitality Management?",
+      "options": [
+        "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+        "Arbitrary guesswork",
+        "Unverified shortcuts",
+        "Skipping safety checks"
+      ],
+      "ans": "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+      "sol": "Introduction to Hospitality & Tourism Industry establishes foundational CISCE 2027 competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #4] In Introduction to Hospitality & Tourism Industry, why is systematic preparation essential before execution?",
+      "options": [
+        "Prevents avoidable errors and ensures consistent quality",
+        "Increases material waste",
+        "Eliminates assessment",
+        "Reduces accuracy"
+      ],
+      "ans": "Prevents avoidable errors and ensures consistent quality",
+      "sol": "Preparation underpins reliable results.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #4] Identify the key evaluation indicator for Introduction to Hospitality & Tourism Industry:",
+      "options": [
+        "Accuracy, clarity, and adherence to CISCE guidelines",
+        "Speed regardless of errors",
+        "Skipping verification",
+        "Incomplete records"
+      ],
+      "ans": "Accuracy, clarity, and adherence to CISCE guidelines",
+      "sol": "CISCE rubrics prioritise accuracy and completeness.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #4] Which mistake most commonly lowers scores in Introduction to Hospitality & Tourism Industry?",
+      "options": [
+        "Ignoring prescribed format, conventions, or safety norms",
+        "Double-checking steps",
+        "Using proper terminology",
+        "Structured presentation"
+      ],
+      "ans": "Ignoring prescribed format, conventions, or safety norms",
+      "sol": "Format & SOP compliance is mandatory.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #4] Which statement accurately characterises Front Office Operations & Guest Cycle?",
+      "options": [
+        "Structured application of Front Office Operations & Guest Cycle principles",
+        "No structured methodology",
+        "Outdated Class 8 trivia",
+        "Unrelated theory"
+      ],
+      "ans": "Structured application of Front Office Operations & Guest Cycle principles",
+      "sol": "Core unit requirement for Front Office Operations & Guest Cycle.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #4] When analysing Front Office Operations & Guest Cycle, what must be verified first?",
+      "options": [
+        "Baseline conditions, tools/rules, and target specifications",
+        "Unchecked assumptions",
+        "Expired data",
+        "Skipping calibration"
+      ],
+      "ans": "Baseline conditions, tools/rules, and target specifications",
+      "sol": "Baseline validation ensures validity.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #4] How does Front Office Operations & Guest Cycle connect to practical problem solving in Hospitality Management?",
+      "options": [
+        "Bridges conceptual rules with authentic real-world execution",
+        "Pure rote memorisation only",
+        "Has no practical link",
+        "Bypasses quality checks"
+      ],
+      "ans": "Bridges conceptual rules with authentic real-world execution",
+      "sol": "CISCE stresses applied competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #4] Which factor weakens outcomes in Front Office Operations & Guest Cycle?",
+      "options": [
+        "Lack of standardisation and poor documentation",
+        "Quality control",
+        "Clear checklists",
+        "Trained supervision"
+      ],
+      "ans": "Lack of standardisation and poor documentation",
+      "sol": "Documentation & consistency preserve quality.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #4] Identify the primary objective of Housekeeping, Hygiene and Guest Safety Standards in the 2027 syllabus:",
+      "options": [
+        "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+        "Ignoring ethical standards",
+        "Reducing precision",
+        "Skipping review"
+      ],
+      "ans": "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+      "sol": "Direct alignment with Housekeeping, Hygiene and Guest Safety Standards.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #4] During Housekeeping, Hygiene and Guest Safety Standards tasks, continuous monitoring helps to:",
+      "options": [
+        "Detect deviations early and apply corrective action",
+        "Increase defects",
+        "Delay reporting",
+        "Ignore feedback"
+      ],
+      "ans": "Detect deviations early and apply corrective action",
+      "sol": "Continuous monitoring prevents compounding errors.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #4] Which resource is indispensable for Housekeeping, Hygiene and Guest Safety Standards?",
+      "options": [
+        "Verified reference standards and trained technique",
+        "Guesswork",
+        "Outdated tools",
+        "Zero planning"
+      ],
+      "ans": "Verified reference standards and trained technique",
+      "sol": "Standards ensure reproducibility.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #4] Which ethical, safety, or professional norm governs Food & Beverage Service and Etiquette?",
+      "options": [
+        "Safety compliance, honesty, and respect for standards",
+        "Concealing faults",
+        "Unsafe shortcuts",
+        "Ignoring guidelines"
+      ],
+      "ans": "Safety compliance, honesty, and respect for standards",
+      "sol": "Professional & ethical standards in Food & Beverage Service and Etiquette.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #4] How does modern practice enhance Food & Beverage Service and Etiquette?",
+      "options": [
+        "Improved precision, record tracking, and sustainability",
+        "More manual errors",
+        "Removing safety rules",
+        "Higher waste"
+      ],
+      "ans": "Improved precision, record tracking, and sustainability",
+      "sol": "Modern workflows raise quality & safety.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #4] What is the final step after completing a task in Food & Beverage Service and Etiquette?",
+      "options": [
+        "Verification against rubric, clean-up, and documentation",
+        "Leaving tools unattended",
+        "Skipping inspection",
+        "Discarding logs"
+      ],
+      "ans": "Verification against rubric, clean-up, and documentation",
+      "sol": "Verification closes the quality loop.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #4] For ICSE Class X Hospitality Management, how are External & Internal marks structured?",
+      "options": [
+        "100 External + 100 Internal (scaled 50:50)",
+        "50 External only",
+        "70 External + 30 Practical",
+        "100% Internal only"
+      ],
+      "ans": "100 External + 100 Internal (scaled 50:50)",
+      "sol": "Group I/II follow 80:20; Group III follows 50:50.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #5] Which core concept directly anchors Introduction to Hospitality & Tourism Industry in ICSE Hospitality Management?",
+      "options": [
+        "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+        "Arbitrary guesswork",
+        "Unverified shortcuts",
+        "Skipping safety checks"
+      ],
+      "ans": "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+      "sol": "Introduction to Hospitality & Tourism Industry establishes foundational CISCE 2027 competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #5] In Introduction to Hospitality & Tourism Industry, why is systematic preparation essential before execution?",
+      "options": [
+        "Prevents avoidable errors and ensures consistent quality",
+        "Increases material waste",
+        "Eliminates assessment",
+        "Reduces accuracy"
+      ],
+      "ans": "Prevents avoidable errors and ensures consistent quality",
+      "sol": "Preparation underpins reliable results.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #5] Identify the key evaluation indicator for Introduction to Hospitality & Tourism Industry:",
+      "options": [
+        "Accuracy, clarity, and adherence to CISCE guidelines",
+        "Speed regardless of errors",
+        "Skipping verification",
+        "Incomplete records"
+      ],
+      "ans": "Accuracy, clarity, and adherence to CISCE guidelines",
+      "sol": "CISCE rubrics prioritise accuracy and completeness.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #5] Which mistake most commonly lowers scores in Introduction to Hospitality & Tourism Industry?",
+      "options": [
+        "Ignoring prescribed format, conventions, or safety norms",
+        "Double-checking steps",
+        "Using proper terminology",
+        "Structured presentation"
+      ],
+      "ans": "Ignoring prescribed format, conventions, or safety norms",
+      "sol": "Format & SOP compliance is mandatory.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #5] Which statement accurately characterises Front Office Operations & Guest Cycle?",
+      "options": [
+        "Structured application of Front Office Operations & Guest Cycle principles",
+        "No structured methodology",
+        "Outdated Class 8 trivia",
+        "Unrelated theory"
+      ],
+      "ans": "Structured application of Front Office Operations & Guest Cycle principles",
+      "sol": "Core unit requirement for Front Office Operations & Guest Cycle.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #5] When analysing Front Office Operations & Guest Cycle, what must be verified first?",
+      "options": [
+        "Baseline conditions, tools/rules, and target specifications",
+        "Unchecked assumptions",
+        "Expired data",
+        "Skipping calibration"
+      ],
+      "ans": "Baseline conditions, tools/rules, and target specifications",
+      "sol": "Baseline validation ensures validity.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #5] How does Front Office Operations & Guest Cycle connect to practical problem solving in Hospitality Management?",
+      "options": [
+        "Bridges conceptual rules with authentic real-world execution",
+        "Pure rote memorisation only",
+        "Has no practical link",
+        "Bypasses quality checks"
+      ],
+      "ans": "Bridges conceptual rules with authentic real-world execution",
+      "sol": "CISCE stresses applied competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #5] Which factor weakens outcomes in Front Office Operations & Guest Cycle?",
+      "options": [
+        "Lack of standardisation and poor documentation",
+        "Quality control",
+        "Clear checklists",
+        "Trained supervision"
+      ],
+      "ans": "Lack of standardisation and poor documentation",
+      "sol": "Documentation & consistency preserve quality.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #5] Identify the primary objective of Housekeeping, Hygiene and Guest Safety Standards in the 2027 syllabus:",
+      "options": [
+        "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+        "Ignoring ethical standards",
+        "Reducing precision",
+        "Skipping review"
+      ],
+      "ans": "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+      "sol": "Direct alignment with Housekeeping, Hygiene and Guest Safety Standards.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #5] During Housekeeping, Hygiene and Guest Safety Standards tasks, continuous monitoring helps to:",
+      "options": [
+        "Detect deviations early and apply corrective action",
+        "Increase defects",
+        "Delay reporting",
+        "Ignore feedback"
+      ],
+      "ans": "Detect deviations early and apply corrective action",
+      "sol": "Continuous monitoring prevents compounding errors.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #5] Which resource is indispensable for Housekeeping, Hygiene and Guest Safety Standards?",
+      "options": [
+        "Verified reference standards and trained technique",
+        "Guesswork",
+        "Outdated tools",
+        "Zero planning"
+      ],
+      "ans": "Verified reference standards and trained technique",
+      "sol": "Standards ensure reproducibility.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #5] Which ethical, safety, or professional norm governs Food & Beverage Service and Etiquette?",
+      "options": [
+        "Safety compliance, honesty, and respect for standards",
+        "Concealing faults",
+        "Unsafe shortcuts",
+        "Ignoring guidelines"
+      ],
+      "ans": "Safety compliance, honesty, and respect for standards",
+      "sol": "Professional & ethical standards in Food & Beverage Service and Etiquette.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #5] How does modern practice enhance Food & Beverage Service and Etiquette?",
+      "options": [
+        "Improved precision, record tracking, and sustainability",
+        "More manual errors",
+        "Removing safety rules",
+        "Higher waste"
+      ],
+      "ans": "Improved precision, record tracking, and sustainability",
+      "sol": "Modern workflows raise quality & safety.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #5] What is the final step after completing a task in Food & Beverage Service and Etiquette?",
+      "options": [
+        "Verification against rubric, clean-up, and documentation",
+        "Leaving tools unattended",
+        "Skipping inspection",
+        "Discarding logs"
+      ],
+      "ans": "Verification against rubric, clean-up, and documentation",
+      "sol": "Verification closes the quality loop.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #5] For ICSE Class X Hospitality Management, how are External & Internal marks structured?",
+      "options": [
+        "100 External + 100 Internal (scaled 50:50)",
+        "50 External only",
+        "70 External + 30 Practical",
+        "100% Internal only"
+      ],
+      "ans": "100 External + 100 Internal (scaled 50:50)",
+      "sol": "Group I/II follow 80:20; Group III follows 50:50.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #6] Which core concept directly anchors Introduction to Hospitality & Tourism Industry in ICSE Hospitality Management?",
+      "options": [
+        "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+        "Arbitrary guesswork",
+        "Unverified shortcuts",
+        "Skipping safety checks"
+      ],
+      "ans": "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+      "sol": "Introduction to Hospitality & Tourism Industry establishes foundational CISCE 2027 competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #6] In Introduction to Hospitality & Tourism Industry, why is systematic preparation essential before execution?",
+      "options": [
+        "Prevents avoidable errors and ensures consistent quality",
+        "Increases material waste",
+        "Eliminates assessment",
+        "Reduces accuracy"
+      ],
+      "ans": "Prevents avoidable errors and ensures consistent quality",
+      "sol": "Preparation underpins reliable results.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #6] Identify the key evaluation indicator for Introduction to Hospitality & Tourism Industry:",
+      "options": [
+        "Accuracy, clarity, and adherence to CISCE guidelines",
+        "Speed regardless of errors",
+        "Skipping verification",
+        "Incomplete records"
+      ],
+      "ans": "Accuracy, clarity, and adherence to CISCE guidelines",
+      "sol": "CISCE rubrics prioritise accuracy and completeness.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #6] Which mistake most commonly lowers scores in Introduction to Hospitality & Tourism Industry?",
+      "options": [
+        "Ignoring prescribed format, conventions, or safety norms",
+        "Double-checking steps",
+        "Using proper terminology",
+        "Structured presentation"
+      ],
+      "ans": "Ignoring prescribed format, conventions, or safety norms",
+      "sol": "Format & SOP compliance is mandatory.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #6] Which statement accurately characterises Front Office Operations & Guest Cycle?",
+      "options": [
+        "Structured application of Front Office Operations & Guest Cycle principles",
+        "No structured methodology",
+        "Outdated Class 8 trivia",
+        "Unrelated theory"
+      ],
+      "ans": "Structured application of Front Office Operations & Guest Cycle principles",
+      "sol": "Core unit requirement for Front Office Operations & Guest Cycle.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #6] When analysing Front Office Operations & Guest Cycle, what must be verified first?",
+      "options": [
+        "Baseline conditions, tools/rules, and target specifications",
+        "Unchecked assumptions",
+        "Expired data",
+        "Skipping calibration"
+      ],
+      "ans": "Baseline conditions, tools/rules, and target specifications",
+      "sol": "Baseline validation ensures validity.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #6] How does Front Office Operations & Guest Cycle connect to practical problem solving in Hospitality Management?",
+      "options": [
+        "Bridges conceptual rules with authentic real-world execution",
+        "Pure rote memorisation only",
+        "Has no practical link",
+        "Bypasses quality checks"
+      ],
+      "ans": "Bridges conceptual rules with authentic real-world execution",
+      "sol": "CISCE stresses applied competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #6] Which factor weakens outcomes in Front Office Operations & Guest Cycle?",
+      "options": [
+        "Lack of standardisation and poor documentation",
+        "Quality control",
+        "Clear checklists",
+        "Trained supervision"
+      ],
+      "ans": "Lack of standardisation and poor documentation",
+      "sol": "Documentation & consistency preserve quality.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #6] Identify the primary objective of Housekeeping, Hygiene and Guest Safety Standards in the 2027 syllabus:",
+      "options": [
+        "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+        "Ignoring ethical standards",
+        "Reducing precision",
+        "Skipping review"
+      ],
+      "ans": "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+      "sol": "Direct alignment with Housekeeping, Hygiene and Guest Safety Standards.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #6] During Housekeeping, Hygiene and Guest Safety Standards tasks, continuous monitoring helps to:",
+      "options": [
+        "Detect deviations early and apply corrective action",
+        "Increase defects",
+        "Delay reporting",
+        "Ignore feedback"
+      ],
+      "ans": "Detect deviations early and apply corrective action",
+      "sol": "Continuous monitoring prevents compounding errors.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #6] Which resource is indispensable for Housekeeping, Hygiene and Guest Safety Standards?",
+      "options": [
+        "Verified reference standards and trained technique",
+        "Guesswork",
+        "Outdated tools",
+        "Zero planning"
+      ],
+      "ans": "Verified reference standards and trained technique",
+      "sol": "Standards ensure reproducibility.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #6] Which ethical, safety, or professional norm governs Food & Beverage Service and Etiquette?",
+      "options": [
+        "Safety compliance, honesty, and respect for standards",
+        "Concealing faults",
+        "Unsafe shortcuts",
+        "Ignoring guidelines"
+      ],
+      "ans": "Safety compliance, honesty, and respect for standards",
+      "sol": "Professional & ethical standards in Food & Beverage Service and Etiquette.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #6] How does modern practice enhance Food & Beverage Service and Etiquette?",
+      "options": [
+        "Improved precision, record tracking, and sustainability",
+        "More manual errors",
+        "Removing safety rules",
+        "Higher waste"
+      ],
+      "ans": "Improved precision, record tracking, and sustainability",
+      "sol": "Modern workflows raise quality & safety.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #6] What is the final step after completing a task in Food & Beverage Service and Etiquette?",
+      "options": [
+        "Verification against rubric, clean-up, and documentation",
+        "Leaving tools unattended",
+        "Skipping inspection",
+        "Discarding logs"
+      ],
+      "ans": "Verification against rubric, clean-up, and documentation",
+      "sol": "Verification closes the quality loop.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #6] For ICSE Class X Hospitality Management, how are External & Internal marks structured?",
+      "options": [
+        "100 External + 100 Internal (scaled 50:50)",
+        "50 External only",
+        "70 External + 30 Practical",
+        "100% Internal only"
+      ],
+      "ans": "100 External + 100 Internal (scaled 50:50)",
+      "sol": "Group I/II follow 80:20; Group III follows 50:50.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #7] Which core concept directly anchors Introduction to Hospitality & Tourism Industry in ICSE Hospitality Management?",
+      "options": [
+        "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+        "Arbitrary guesswork",
+        "Unverified shortcuts",
+        "Skipping safety checks"
+      ],
+      "ans": "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+      "sol": "Introduction to Hospitality & Tourism Industry establishes foundational CISCE 2027 competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #7] In Introduction to Hospitality & Tourism Industry, why is systematic preparation essential before execution?",
+      "options": [
+        "Prevents avoidable errors and ensures consistent quality",
+        "Increases material waste",
+        "Eliminates assessment",
+        "Reduces accuracy"
+      ],
+      "ans": "Prevents avoidable errors and ensures consistent quality",
+      "sol": "Preparation underpins reliable results.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #7] Identify the key evaluation indicator for Introduction to Hospitality & Tourism Industry:",
+      "options": [
+        "Accuracy, clarity, and adherence to CISCE guidelines",
+        "Speed regardless of errors",
+        "Skipping verification",
+        "Incomplete records"
+      ],
+      "ans": "Accuracy, clarity, and adherence to CISCE guidelines",
+      "sol": "CISCE rubrics prioritise accuracy and completeness.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #7] Which mistake most commonly lowers scores in Introduction to Hospitality & Tourism Industry?",
+      "options": [
+        "Ignoring prescribed format, conventions, or safety norms",
+        "Double-checking steps",
+        "Using proper terminology",
+        "Structured presentation"
+      ],
+      "ans": "Ignoring prescribed format, conventions, or safety norms",
+      "sol": "Format & SOP compliance is mandatory.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #7] Which statement accurately characterises Front Office Operations & Guest Cycle?",
+      "options": [
+        "Structured application of Front Office Operations & Guest Cycle principles",
+        "No structured methodology",
+        "Outdated Class 8 trivia",
+        "Unrelated theory"
+      ],
+      "ans": "Structured application of Front Office Operations & Guest Cycle principles",
+      "sol": "Core unit requirement for Front Office Operations & Guest Cycle.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #7] When analysing Front Office Operations & Guest Cycle, what must be verified first?",
+      "options": [
+        "Baseline conditions, tools/rules, and target specifications",
+        "Unchecked assumptions",
+        "Expired data",
+        "Skipping calibration"
+      ],
+      "ans": "Baseline conditions, tools/rules, and target specifications",
+      "sol": "Baseline validation ensures validity.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #7] How does Front Office Operations & Guest Cycle connect to practical problem solving in Hospitality Management?",
+      "options": [
+        "Bridges conceptual rules with authentic real-world execution",
+        "Pure rote memorisation only",
+        "Has no practical link",
+        "Bypasses quality checks"
+      ],
+      "ans": "Bridges conceptual rules with authentic real-world execution",
+      "sol": "CISCE stresses applied competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #7] Which factor weakens outcomes in Front Office Operations & Guest Cycle?",
+      "options": [
+        "Lack of standardisation and poor documentation",
+        "Quality control",
+        "Clear checklists",
+        "Trained supervision"
+      ],
+      "ans": "Lack of standardisation and poor documentation",
+      "sol": "Documentation & consistency preserve quality.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #7] Identify the primary objective of Housekeeping, Hygiene and Guest Safety Standards in the 2027 syllabus:",
+      "options": [
+        "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+        "Ignoring ethical standards",
+        "Reducing precision",
+        "Skipping review"
+      ],
+      "ans": "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+      "sol": "Direct alignment with Housekeeping, Hygiene and Guest Safety Standards.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #7] During Housekeeping, Hygiene and Guest Safety Standards tasks, continuous monitoring helps to:",
+      "options": [
+        "Detect deviations early and apply corrective action",
+        "Increase defects",
+        "Delay reporting",
+        "Ignore feedback"
+      ],
+      "ans": "Detect deviations early and apply corrective action",
+      "sol": "Continuous monitoring prevents compounding errors.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #7] Which resource is indispensable for Housekeeping, Hygiene and Guest Safety Standards?",
+      "options": [
+        "Verified reference standards and trained technique",
+        "Guesswork",
+        "Outdated tools",
+        "Zero planning"
+      ],
+      "ans": "Verified reference standards and trained technique",
+      "sol": "Standards ensure reproducibility.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #7] Which ethical, safety, or professional norm governs Food & Beverage Service and Etiquette?",
+      "options": [
+        "Safety compliance, honesty, and respect for standards",
+        "Concealing faults",
+        "Unsafe shortcuts",
+        "Ignoring guidelines"
+      ],
+      "ans": "Safety compliance, honesty, and respect for standards",
+      "sol": "Professional & ethical standards in Food & Beverage Service and Etiquette.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #7] How does modern practice enhance Food & Beverage Service and Etiquette?",
+      "options": [
+        "Improved precision, record tracking, and sustainability",
+        "More manual errors",
+        "Removing safety rules",
+        "Higher waste"
+      ],
+      "ans": "Improved precision, record tracking, and sustainability",
+      "sol": "Modern workflows raise quality & safety.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #7] What is the final step after completing a task in Food & Beverage Service and Etiquette?",
+      "options": [
+        "Verification against rubric, clean-up, and documentation",
+        "Leaving tools unattended",
+        "Skipping inspection",
+        "Discarding logs"
+      ],
+      "ans": "Verification against rubric, clean-up, and documentation",
+      "sol": "Verification closes the quality loop.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #7] For ICSE Class X Hospitality Management, how are External & Internal marks structured?",
+      "options": [
+        "100 External + 100 Internal (scaled 50:50)",
+        "50 External only",
+        "70 External + 30 Practical",
+        "100% Internal only"
+      ],
+      "ans": "100 External + 100 Internal (scaled 50:50)",
+      "sol": "Group I/II follow 80:20; Group III follows 50:50.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #8] Which core concept directly anchors Introduction to Hospitality & Tourism Industry in ICSE Hospitality Management?",
+      "options": [
+        "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+        "Arbitrary guesswork",
+        "Unverified shortcuts",
+        "Skipping safety checks"
+      ],
+      "ans": "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+      "sol": "Introduction to Hospitality & Tourism Industry establishes foundational CISCE 2027 competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #8] In Introduction to Hospitality & Tourism Industry, why is systematic preparation essential before execution?",
+      "options": [
+        "Prevents avoidable errors and ensures consistent quality",
+        "Increases material waste",
+        "Eliminates assessment",
+        "Reduces accuracy"
+      ],
+      "ans": "Prevents avoidable errors and ensures consistent quality",
+      "sol": "Preparation underpins reliable results.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #8] Identify the key evaluation indicator for Introduction to Hospitality & Tourism Industry:",
+      "options": [
+        "Accuracy, clarity, and adherence to CISCE guidelines",
+        "Speed regardless of errors",
+        "Skipping verification",
+        "Incomplete records"
+      ],
+      "ans": "Accuracy, clarity, and adherence to CISCE guidelines",
+      "sol": "CISCE rubrics prioritise accuracy and completeness.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #8] Which mistake most commonly lowers scores in Introduction to Hospitality & Tourism Industry?",
+      "options": [
+        "Ignoring prescribed format, conventions, or safety norms",
+        "Double-checking steps",
+        "Using proper terminology",
+        "Structured presentation"
+      ],
+      "ans": "Ignoring prescribed format, conventions, or safety norms",
+      "sol": "Format & SOP compliance is mandatory.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #8] Which statement accurately characterises Front Office Operations & Guest Cycle?",
+      "options": [
+        "Structured application of Front Office Operations & Guest Cycle principles",
+        "No structured methodology",
+        "Outdated Class 8 trivia",
+        "Unrelated theory"
+      ],
+      "ans": "Structured application of Front Office Operations & Guest Cycle principles",
+      "sol": "Core unit requirement for Front Office Operations & Guest Cycle.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #8] When analysing Front Office Operations & Guest Cycle, what must be verified first?",
+      "options": [
+        "Baseline conditions, tools/rules, and target specifications",
+        "Unchecked assumptions",
+        "Expired data",
+        "Skipping calibration"
+      ],
+      "ans": "Baseline conditions, tools/rules, and target specifications",
+      "sol": "Baseline validation ensures validity.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #8] How does Front Office Operations & Guest Cycle connect to practical problem solving in Hospitality Management?",
+      "options": [
+        "Bridges conceptual rules with authentic real-world execution",
+        "Pure rote memorisation only",
+        "Has no practical link",
+        "Bypasses quality checks"
+      ],
+      "ans": "Bridges conceptual rules with authentic real-world execution",
+      "sol": "CISCE stresses applied competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #8] Which factor weakens outcomes in Front Office Operations & Guest Cycle?",
+      "options": [
+        "Lack of standardisation and poor documentation",
+        "Quality control",
+        "Clear checklists",
+        "Trained supervision"
+      ],
+      "ans": "Lack of standardisation and poor documentation",
+      "sol": "Documentation & consistency preserve quality.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #8] Identify the primary objective of Housekeeping, Hygiene and Guest Safety Standards in the 2027 syllabus:",
+      "options": [
+        "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+        "Ignoring ethical standards",
+        "Reducing precision",
+        "Skipping review"
+      ],
+      "ans": "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+      "sol": "Direct alignment with Housekeeping, Hygiene and Guest Safety Standards.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #8] During Housekeeping, Hygiene and Guest Safety Standards tasks, continuous monitoring helps to:",
+      "options": [
+        "Detect deviations early and apply corrective action",
+        "Increase defects",
+        "Delay reporting",
+        "Ignore feedback"
+      ],
+      "ans": "Detect deviations early and apply corrective action",
+      "sol": "Continuous monitoring prevents compounding errors.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #8] Which resource is indispensable for Housekeeping, Hygiene and Guest Safety Standards?",
+      "options": [
+        "Verified reference standards and trained technique",
+        "Guesswork",
+        "Outdated tools",
+        "Zero planning"
+      ],
+      "ans": "Verified reference standards and trained technique",
+      "sol": "Standards ensure reproducibility.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #8] Which ethical, safety, or professional norm governs Food & Beverage Service and Etiquette?",
+      "options": [
+        "Safety compliance, honesty, and respect for standards",
+        "Concealing faults",
+        "Unsafe shortcuts",
+        "Ignoring guidelines"
+      ],
+      "ans": "Safety compliance, honesty, and respect for standards",
+      "sol": "Professional & ethical standards in Food & Beverage Service and Etiquette.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #8] How does modern practice enhance Food & Beverage Service and Etiquette?",
+      "options": [
+        "Improved precision, record tracking, and sustainability",
+        "More manual errors",
+        "Removing safety rules",
+        "Higher waste"
+      ],
+      "ans": "Improved precision, record tracking, and sustainability",
+      "sol": "Modern workflows raise quality & safety.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #8] What is the final step after completing a task in Food & Beverage Service and Etiquette?",
+      "options": [
+        "Verification against rubric, clean-up, and documentation",
+        "Leaving tools unattended",
+        "Skipping inspection",
+        "Discarding logs"
+      ],
+      "ans": "Verification against rubric, clean-up, and documentation",
+      "sol": "Verification closes the quality loop.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #8] For ICSE Class X Hospitality Management, how are External & Internal marks structured?",
+      "options": [
+        "100 External + 100 Internal (scaled 50:50)",
+        "50 External only",
+        "70 External + 30 Practical",
+        "100% Internal only"
+      ],
+      "ans": "100 External + 100 Internal (scaled 50:50)",
+      "sol": "Group I/II follow 80:20; Group III follows 50:50.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #9] Which core concept directly anchors Introduction to Hospitality & Tourism Industry in ICSE Hospitality Management?",
+      "options": [
+        "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+        "Arbitrary guesswork",
+        "Unverified shortcuts",
+        "Skipping safety checks"
+      ],
+      "ans": "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+      "sol": "Introduction to Hospitality & Tourism Industry establishes foundational CISCE 2027 competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #9] In Introduction to Hospitality & Tourism Industry, why is systematic preparation essential before execution?",
+      "options": [
+        "Prevents avoidable errors and ensures consistent quality",
+        "Increases material waste",
+        "Eliminates assessment",
+        "Reduces accuracy"
+      ],
+      "ans": "Prevents avoidable errors and ensures consistent quality",
+      "sol": "Preparation underpins reliable results.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #9] Identify the key evaluation indicator for Introduction to Hospitality & Tourism Industry:",
+      "options": [
+        "Accuracy, clarity, and adherence to CISCE guidelines",
+        "Speed regardless of errors",
+        "Skipping verification",
+        "Incomplete records"
+      ],
+      "ans": "Accuracy, clarity, and adherence to CISCE guidelines",
+      "sol": "CISCE rubrics prioritise accuracy and completeness.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #9] Which mistake most commonly lowers scores in Introduction to Hospitality & Tourism Industry?",
+      "options": [
+        "Ignoring prescribed format, conventions, or safety norms",
+        "Double-checking steps",
+        "Using proper terminology",
+        "Structured presentation"
+      ],
+      "ans": "Ignoring prescribed format, conventions, or safety norms",
+      "sol": "Format & SOP compliance is mandatory.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #9] Which statement accurately characterises Front Office Operations & Guest Cycle?",
+      "options": [
+        "Structured application of Front Office Operations & Guest Cycle principles",
+        "No structured methodology",
+        "Outdated Class 8 trivia",
+        "Unrelated theory"
+      ],
+      "ans": "Structured application of Front Office Operations & Guest Cycle principles",
+      "sol": "Core unit requirement for Front Office Operations & Guest Cycle.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #9] When analysing Front Office Operations & Guest Cycle, what must be verified first?",
+      "options": [
+        "Baseline conditions, tools/rules, and target specifications",
+        "Unchecked assumptions",
+        "Expired data",
+        "Skipping calibration"
+      ],
+      "ans": "Baseline conditions, tools/rules, and target specifications",
+      "sol": "Baseline validation ensures validity.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #9] How does Front Office Operations & Guest Cycle connect to practical problem solving in Hospitality Management?",
+      "options": [
+        "Bridges conceptual rules with authentic real-world execution",
+        "Pure rote memorisation only",
+        "Has no practical link",
+        "Bypasses quality checks"
+      ],
+      "ans": "Bridges conceptual rules with authentic real-world execution",
+      "sol": "CISCE stresses applied competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #9] Which factor weakens outcomes in Front Office Operations & Guest Cycle?",
+      "options": [
+        "Lack of standardisation and poor documentation",
+        "Quality control",
+        "Clear checklists",
+        "Trained supervision"
+      ],
+      "ans": "Lack of standardisation and poor documentation",
+      "sol": "Documentation & consistency preserve quality.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #9] Identify the primary objective of Housekeeping, Hygiene and Guest Safety Standards in the 2027 syllabus:",
+      "options": [
+        "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+        "Ignoring ethical standards",
+        "Reducing precision",
+        "Skipping review"
+      ],
+      "ans": "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+      "sol": "Direct alignment with Housekeeping, Hygiene and Guest Safety Standards.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #9] During Housekeeping, Hygiene and Guest Safety Standards tasks, continuous monitoring helps to:",
+      "options": [
+        "Detect deviations early and apply corrective action",
+        "Increase defects",
+        "Delay reporting",
+        "Ignore feedback"
+      ],
+      "ans": "Detect deviations early and apply corrective action",
+      "sol": "Continuous monitoring prevents compounding errors.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #9] Which resource is indispensable for Housekeeping, Hygiene and Guest Safety Standards?",
+      "options": [
+        "Verified reference standards and trained technique",
+        "Guesswork",
+        "Outdated tools",
+        "Zero planning"
+      ],
+      "ans": "Verified reference standards and trained technique",
+      "sol": "Standards ensure reproducibility.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #9] Which ethical, safety, or professional norm governs Food & Beverage Service and Etiquette?",
+      "options": [
+        "Safety compliance, honesty, and respect for standards",
+        "Concealing faults",
+        "Unsafe shortcuts",
+        "Ignoring guidelines"
+      ],
+      "ans": "Safety compliance, honesty, and respect for standards",
+      "sol": "Professional & ethical standards in Food & Beverage Service and Etiquette.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #9] How does modern practice enhance Food & Beverage Service and Etiquette?",
+      "options": [
+        "Improved precision, record tracking, and sustainability",
+        "More manual errors",
+        "Removing safety rules",
+        "Higher waste"
+      ],
+      "ans": "Improved precision, record tracking, and sustainability",
+      "sol": "Modern workflows raise quality & safety.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #9] What is the final step after completing a task in Food & Beverage Service and Etiquette?",
+      "options": [
+        "Verification against rubric, clean-up, and documentation",
+        "Leaving tools unattended",
+        "Skipping inspection",
+        "Discarding logs"
+      ],
+      "ans": "Verification against rubric, clean-up, and documentation",
+      "sol": "Verification closes the quality loop.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #9] For ICSE Class X Hospitality Management, how are External & Internal marks structured?",
+      "options": [
+        "100 External + 100 Internal (scaled 50:50)",
+        "50 External only",
+        "70 External + 30 Practical",
+        "100% Internal only"
+      ],
+      "ans": "100 External + 100 Internal (scaled 50:50)",
+      "sol": "Group I/II follow 80:20; Group III follows 50:50.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #10] Which core concept directly anchors Introduction to Hospitality & Tourism Industry in ICSE Hospitality Management?",
+      "options": [
+        "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+        "Arbitrary guesswork",
+        "Unverified shortcuts",
+        "Skipping safety checks"
+      ],
+      "ans": "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+      "sol": "Introduction to Hospitality & Tourism Industry establishes foundational CISCE 2027 competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #10] In Introduction to Hospitality & Tourism Industry, why is systematic preparation essential before execution?",
+      "options": [
+        "Prevents avoidable errors and ensures consistent quality",
+        "Increases material waste",
+        "Eliminates assessment",
+        "Reduces accuracy"
+      ],
+      "ans": "Prevents avoidable errors and ensures consistent quality",
+      "sol": "Preparation underpins reliable results.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #10] Identify the key evaluation indicator for Introduction to Hospitality & Tourism Industry:",
+      "options": [
+        "Accuracy, clarity, and adherence to CISCE guidelines",
+        "Speed regardless of errors",
+        "Skipping verification",
+        "Incomplete records"
+      ],
+      "ans": "Accuracy, clarity, and adherence to CISCE guidelines",
+      "sol": "CISCE rubrics prioritise accuracy and completeness.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #10] Which mistake most commonly lowers scores in Introduction to Hospitality & Tourism Industry?",
+      "options": [
+        "Ignoring prescribed format, conventions, or safety norms",
+        "Double-checking steps",
+        "Using proper terminology",
+        "Structured presentation"
+      ],
+      "ans": "Ignoring prescribed format, conventions, or safety norms",
+      "sol": "Format & SOP compliance is mandatory.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #10] Which statement accurately characterises Front Office Operations & Guest Cycle?",
+      "options": [
+        "Structured application of Front Office Operations & Guest Cycle principles",
+        "No structured methodology",
+        "Outdated Class 8 trivia",
+        "Unrelated theory"
+      ],
+      "ans": "Structured application of Front Office Operations & Guest Cycle principles",
+      "sol": "Core unit requirement for Front Office Operations & Guest Cycle.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #10] When analysing Front Office Operations & Guest Cycle, what must be verified first?",
+      "options": [
+        "Baseline conditions, tools/rules, and target specifications",
+        "Unchecked assumptions",
+        "Expired data",
+        "Skipping calibration"
+      ],
+      "ans": "Baseline conditions, tools/rules, and target specifications",
+      "sol": "Baseline validation ensures validity.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #10] How does Front Office Operations & Guest Cycle connect to practical problem solving in Hospitality Management?",
+      "options": [
+        "Bridges conceptual rules with authentic real-world execution",
+        "Pure rote memorisation only",
+        "Has no practical link",
+        "Bypasses quality checks"
+      ],
+      "ans": "Bridges conceptual rules with authentic real-world execution",
+      "sol": "CISCE stresses applied competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #10] Which factor weakens outcomes in Front Office Operations & Guest Cycle?",
+      "options": [
+        "Lack of standardisation and poor documentation",
+        "Quality control",
+        "Clear checklists",
+        "Trained supervision"
+      ],
+      "ans": "Lack of standardisation and poor documentation",
+      "sol": "Documentation & consistency preserve quality.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #10] Identify the primary objective of Housekeeping, Hygiene and Guest Safety Standards in the 2027 syllabus:",
+      "options": [
+        "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+        "Ignoring ethical standards",
+        "Reducing precision",
+        "Skipping review"
+      ],
+      "ans": "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+      "sol": "Direct alignment with Housekeeping, Hygiene and Guest Safety Standards.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #10] During Housekeeping, Hygiene and Guest Safety Standards tasks, continuous monitoring helps to:",
+      "options": [
+        "Detect deviations early and apply corrective action",
+        "Increase defects",
+        "Delay reporting",
+        "Ignore feedback"
+      ],
+      "ans": "Detect deviations early and apply corrective action",
+      "sol": "Continuous monitoring prevents compounding errors.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #10] Which resource is indispensable for Housekeeping, Hygiene and Guest Safety Standards?",
+      "options": [
+        "Verified reference standards and trained technique",
+        "Guesswork",
+        "Outdated tools",
+        "Zero planning"
+      ],
+      "ans": "Verified reference standards and trained technique",
+      "sol": "Standards ensure reproducibility.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #10] Which ethical, safety, or professional norm governs Food & Beverage Service and Etiquette?",
+      "options": [
+        "Safety compliance, honesty, and respect for standards",
+        "Concealing faults",
+        "Unsafe shortcuts",
+        "Ignoring guidelines"
+      ],
+      "ans": "Safety compliance, honesty, and respect for standards",
+      "sol": "Professional & ethical standards in Food & Beverage Service and Etiquette.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #10] How does modern practice enhance Food & Beverage Service and Etiquette?",
+      "options": [
+        "Improved precision, record tracking, and sustainability",
+        "More manual errors",
+        "Removing safety rules",
+        "Higher waste"
+      ],
+      "ans": "Improved precision, record tracking, and sustainability",
+      "sol": "Modern workflows raise quality & safety.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #10] What is the final step after completing a task in Food & Beverage Service and Etiquette?",
+      "options": [
+        "Verification against rubric, clean-up, and documentation",
+        "Leaving tools unattended",
+        "Skipping inspection",
+        "Discarding logs"
+      ],
+      "ans": "Verification against rubric, clean-up, and documentation",
+      "sol": "Verification closes the quality loop.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #10] For ICSE Class X Hospitality Management, how are External & Internal marks structured?",
+      "options": [
+        "100 External + 100 Internal (scaled 50:50)",
+        "50 External only",
+        "70 External + 30 Practical",
+        "100% Internal only"
+      ],
+      "ans": "100 External + 100 Internal (scaled 50:50)",
+      "sol": "Group I/II follow 80:20; Group III follows 50:50.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #11] Which core concept directly anchors Introduction to Hospitality & Tourism Industry in ICSE Hospitality Management?",
+      "options": [
+        "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+        "Arbitrary guesswork",
+        "Unverified shortcuts",
+        "Skipping safety checks"
+      ],
+      "ans": "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+      "sol": "Introduction to Hospitality & Tourism Industry establishes foundational CISCE 2027 competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #11] In Introduction to Hospitality & Tourism Industry, why is systematic preparation essential before execution?",
+      "options": [
+        "Prevents avoidable errors and ensures consistent quality",
+        "Increases material waste",
+        "Eliminates assessment",
+        "Reduces accuracy"
+      ],
+      "ans": "Prevents avoidable errors and ensures consistent quality",
+      "sol": "Preparation underpins reliable results.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #11] Identify the key evaluation indicator for Introduction to Hospitality & Tourism Industry:",
+      "options": [
+        "Accuracy, clarity, and adherence to CISCE guidelines",
+        "Speed regardless of errors",
+        "Skipping verification",
+        "Incomplete records"
+      ],
+      "ans": "Accuracy, clarity, and adherence to CISCE guidelines",
+      "sol": "CISCE rubrics prioritise accuracy and completeness.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #11] Which mistake most commonly lowers scores in Introduction to Hospitality & Tourism Industry?",
+      "options": [
+        "Ignoring prescribed format, conventions, or safety norms",
+        "Double-checking steps",
+        "Using proper terminology",
+        "Structured presentation"
+      ],
+      "ans": "Ignoring prescribed format, conventions, or safety norms",
+      "sol": "Format & SOP compliance is mandatory.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #11] Which statement accurately characterises Front Office Operations & Guest Cycle?",
+      "options": [
+        "Structured application of Front Office Operations & Guest Cycle principles",
+        "No structured methodology",
+        "Outdated Class 8 trivia",
+        "Unrelated theory"
+      ],
+      "ans": "Structured application of Front Office Operations & Guest Cycle principles",
+      "sol": "Core unit requirement for Front Office Operations & Guest Cycle.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #11] When analysing Front Office Operations & Guest Cycle, what must be verified first?",
+      "options": [
+        "Baseline conditions, tools/rules, and target specifications",
+        "Unchecked assumptions",
+        "Expired data",
+        "Skipping calibration"
+      ],
+      "ans": "Baseline conditions, tools/rules, and target specifications",
+      "sol": "Baseline validation ensures validity.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #11] How does Front Office Operations & Guest Cycle connect to practical problem solving in Hospitality Management?",
+      "options": [
+        "Bridges conceptual rules with authentic real-world execution",
+        "Pure rote memorisation only",
+        "Has no practical link",
+        "Bypasses quality checks"
+      ],
+      "ans": "Bridges conceptual rules with authentic real-world execution",
+      "sol": "CISCE stresses applied competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #11] Which factor weakens outcomes in Front Office Operations & Guest Cycle?",
+      "options": [
+        "Lack of standardisation and poor documentation",
+        "Quality control",
+        "Clear checklists",
+        "Trained supervision"
+      ],
+      "ans": "Lack of standardisation and poor documentation",
+      "sol": "Documentation & consistency preserve quality.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #11] Identify the primary objective of Housekeeping, Hygiene and Guest Safety Standards in the 2027 syllabus:",
+      "options": [
+        "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+        "Ignoring ethical standards",
+        "Reducing precision",
+        "Skipping review"
+      ],
+      "ans": "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+      "sol": "Direct alignment with Housekeeping, Hygiene and Guest Safety Standards.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #11] During Housekeeping, Hygiene and Guest Safety Standards tasks, continuous monitoring helps to:",
+      "options": [
+        "Detect deviations early and apply corrective action",
+        "Increase defects",
+        "Delay reporting",
+        "Ignore feedback"
+      ],
+      "ans": "Detect deviations early and apply corrective action",
+      "sol": "Continuous monitoring prevents compounding errors.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #11] Which resource is indispensable for Housekeeping, Hygiene and Guest Safety Standards?",
+      "options": [
+        "Verified reference standards and trained technique",
+        "Guesswork",
+        "Outdated tools",
+        "Zero planning"
+      ],
+      "ans": "Verified reference standards and trained technique",
+      "sol": "Standards ensure reproducibility.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #11] Which ethical, safety, or professional norm governs Food & Beverage Service and Etiquette?",
+      "options": [
+        "Safety compliance, honesty, and respect for standards",
+        "Concealing faults",
+        "Unsafe shortcuts",
+        "Ignoring guidelines"
+      ],
+      "ans": "Safety compliance, honesty, and respect for standards",
+      "sol": "Professional & ethical standards in Food & Beverage Service and Etiquette.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #11] How does modern practice enhance Food & Beverage Service and Etiquette?",
+      "options": [
+        "Improved precision, record tracking, and sustainability",
+        "More manual errors",
+        "Removing safety rules",
+        "Higher waste"
+      ],
+      "ans": "Improved precision, record tracking, and sustainability",
+      "sol": "Modern workflows raise quality & safety.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #11] What is the final step after completing a task in Food & Beverage Service and Etiquette?",
+      "options": [
+        "Verification against rubric, clean-up, and documentation",
+        "Leaving tools unattended",
+        "Skipping inspection",
+        "Discarding logs"
+      ],
+      "ans": "Verification against rubric, clean-up, and documentation",
+      "sol": "Verification closes the quality loop.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #11] For ICSE Class X Hospitality Management, how are External & Internal marks structured?",
+      "options": [
+        "100 External + 100 Internal (scaled 50:50)",
+        "50 External only",
+        "70 External + 30 Practical",
+        "100% Internal only"
+      ],
+      "ans": "100 External + 100 Internal (scaled 50:50)",
+      "sol": "Group I/II follow 80:20; Group III follows 50:50.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #12] Which core concept directly anchors Introduction to Hospitality & Tourism Industry in ICSE Hospitality Management?",
+      "options": [
+        "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+        "Arbitrary guesswork",
+        "Unverified shortcuts",
+        "Skipping safety checks"
+      ],
+      "ans": "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+      "sol": "Introduction to Hospitality & Tourism Industry establishes foundational CISCE 2027 competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #12] In Introduction to Hospitality & Tourism Industry, why is systematic preparation essential before execution?",
+      "options": [
+        "Prevents avoidable errors and ensures consistent quality",
+        "Increases material waste",
+        "Eliminates assessment",
+        "Reduces accuracy"
+      ],
+      "ans": "Prevents avoidable errors and ensures consistent quality",
+      "sol": "Preparation underpins reliable results.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #12] Identify the key evaluation indicator for Introduction to Hospitality & Tourism Industry:",
+      "options": [
+        "Accuracy, clarity, and adherence to CISCE guidelines",
+        "Speed regardless of errors",
+        "Skipping verification",
+        "Incomplete records"
+      ],
+      "ans": "Accuracy, clarity, and adherence to CISCE guidelines",
+      "sol": "CISCE rubrics prioritise accuracy and completeness.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #12] Which mistake most commonly lowers scores in Introduction to Hospitality & Tourism Industry?",
+      "options": [
+        "Ignoring prescribed format, conventions, or safety norms",
+        "Double-checking steps",
+        "Using proper terminology",
+        "Structured presentation"
+      ],
+      "ans": "Ignoring prescribed format, conventions, or safety norms",
+      "sol": "Format & SOP compliance is mandatory.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #12] Which statement accurately characterises Front Office Operations & Guest Cycle?",
+      "options": [
+        "Structured application of Front Office Operations & Guest Cycle principles",
+        "No structured methodology",
+        "Outdated Class 8 trivia",
+        "Unrelated theory"
+      ],
+      "ans": "Structured application of Front Office Operations & Guest Cycle principles",
+      "sol": "Core unit requirement for Front Office Operations & Guest Cycle.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #12] When analysing Front Office Operations & Guest Cycle, what must be verified first?",
+      "options": [
+        "Baseline conditions, tools/rules, and target specifications",
+        "Unchecked assumptions",
+        "Expired data",
+        "Skipping calibration"
+      ],
+      "ans": "Baseline conditions, tools/rules, and target specifications",
+      "sol": "Baseline validation ensures validity.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #12] How does Front Office Operations & Guest Cycle connect to practical problem solving in Hospitality Management?",
+      "options": [
+        "Bridges conceptual rules with authentic real-world execution",
+        "Pure rote memorisation only",
+        "Has no practical link",
+        "Bypasses quality checks"
+      ],
+      "ans": "Bridges conceptual rules with authentic real-world execution",
+      "sol": "CISCE stresses applied competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #12] Which factor weakens outcomes in Front Office Operations & Guest Cycle?",
+      "options": [
+        "Lack of standardisation and poor documentation",
+        "Quality control",
+        "Clear checklists",
+        "Trained supervision"
+      ],
+      "ans": "Lack of standardisation and poor documentation",
+      "sol": "Documentation & consistency preserve quality.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #12] Identify the primary objective of Housekeeping, Hygiene and Guest Safety Standards in the 2027 syllabus:",
+      "options": [
+        "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+        "Ignoring ethical standards",
+        "Reducing precision",
+        "Skipping review"
+      ],
+      "ans": "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+      "sol": "Direct alignment with Housekeeping, Hygiene and Guest Safety Standards.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #12] During Housekeeping, Hygiene and Guest Safety Standards tasks, continuous monitoring helps to:",
+      "options": [
+        "Detect deviations early and apply corrective action",
+        "Increase defects",
+        "Delay reporting",
+        "Ignore feedback"
+      ],
+      "ans": "Detect deviations early and apply corrective action",
+      "sol": "Continuous monitoring prevents compounding errors.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #12] Which resource is indispensable for Housekeeping, Hygiene and Guest Safety Standards?",
+      "options": [
+        "Verified reference standards and trained technique",
+        "Guesswork",
+        "Outdated tools",
+        "Zero planning"
+      ],
+      "ans": "Verified reference standards and trained technique",
+      "sol": "Standards ensure reproducibility.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #12] Which ethical, safety, or professional norm governs Food & Beverage Service and Etiquette?",
+      "options": [
+        "Safety compliance, honesty, and respect for standards",
+        "Concealing faults",
+        "Unsafe shortcuts",
+        "Ignoring guidelines"
+      ],
+      "ans": "Safety compliance, honesty, and respect for standards",
+      "sol": "Professional & ethical standards in Food & Beverage Service and Etiquette.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #12] How does modern practice enhance Food & Beverage Service and Etiquette?",
+      "options": [
+        "Improved precision, record tracking, and sustainability",
+        "More manual errors",
+        "Removing safety rules",
+        "Higher waste"
+      ],
+      "ans": "Improved precision, record tracking, and sustainability",
+      "sol": "Modern workflows raise quality & safety.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #12] What is the final step after completing a task in Food & Beverage Service and Etiquette?",
+      "options": [
+        "Verification against rubric, clean-up, and documentation",
+        "Leaving tools unattended",
+        "Skipping inspection",
+        "Discarding logs"
+      ],
+      "ans": "Verification against rubric, clean-up, and documentation",
+      "sol": "Verification closes the quality loop.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #12] For ICSE Class X Hospitality Management, how are External & Internal marks structured?",
+      "options": [
+        "100 External + 100 Internal (scaled 50:50)",
+        "50 External only",
+        "70 External + 30 Practical",
+        "100% Internal only"
+      ],
+      "ans": "100 External + 100 Internal (scaled 50:50)",
+      "sol": "Group I/II follow 80:20; Group III follows 50:50.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #13] Which core concept directly anchors Introduction to Hospitality & Tourism Industry in ICSE Hospitality Management?",
+      "options": [
+        "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+        "Arbitrary guesswork",
+        "Unverified shortcuts",
+        "Skipping safety checks"
+      ],
+      "ans": "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+      "sol": "Introduction to Hospitality & Tourism Industry establishes foundational CISCE 2027 competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #13] In Introduction to Hospitality & Tourism Industry, why is systematic preparation essential before execution?",
+      "options": [
+        "Prevents avoidable errors and ensures consistent quality",
+        "Increases material waste",
+        "Eliminates assessment",
+        "Reduces accuracy"
+      ],
+      "ans": "Prevents avoidable errors and ensures consistent quality",
+      "sol": "Preparation underpins reliable results.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #13] Identify the key evaluation indicator for Introduction to Hospitality & Tourism Industry:",
+      "options": [
+        "Accuracy, clarity, and adherence to CISCE guidelines",
+        "Speed regardless of errors",
+        "Skipping verification",
+        "Incomplete records"
+      ],
+      "ans": "Accuracy, clarity, and adherence to CISCE guidelines",
+      "sol": "CISCE rubrics prioritise accuracy and completeness.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #13] Which mistake most commonly lowers scores in Introduction to Hospitality & Tourism Industry?",
+      "options": [
+        "Ignoring prescribed format, conventions, or safety norms",
+        "Double-checking steps",
+        "Using proper terminology",
+        "Structured presentation"
+      ],
+      "ans": "Ignoring prescribed format, conventions, or safety norms",
+      "sol": "Format & SOP compliance is mandatory.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #13] Which statement accurately characterises Front Office Operations & Guest Cycle?",
+      "options": [
+        "Structured application of Front Office Operations & Guest Cycle principles",
+        "No structured methodology",
+        "Outdated Class 8 trivia",
+        "Unrelated theory"
+      ],
+      "ans": "Structured application of Front Office Operations & Guest Cycle principles",
+      "sol": "Core unit requirement for Front Office Operations & Guest Cycle.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #13] When analysing Front Office Operations & Guest Cycle, what must be verified first?",
+      "options": [
+        "Baseline conditions, tools/rules, and target specifications",
+        "Unchecked assumptions",
+        "Expired data",
+        "Skipping calibration"
+      ],
+      "ans": "Baseline conditions, tools/rules, and target specifications",
+      "sol": "Baseline validation ensures validity.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #13] How does Front Office Operations & Guest Cycle connect to practical problem solving in Hospitality Management?",
+      "options": [
+        "Bridges conceptual rules with authentic real-world execution",
+        "Pure rote memorisation only",
+        "Has no practical link",
+        "Bypasses quality checks"
+      ],
+      "ans": "Bridges conceptual rules with authentic real-world execution",
+      "sol": "CISCE stresses applied competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #13] Which factor weakens outcomes in Front Office Operations & Guest Cycle?",
+      "options": [
+        "Lack of standardisation and poor documentation",
+        "Quality control",
+        "Clear checklists",
+        "Trained supervision"
+      ],
+      "ans": "Lack of standardisation and poor documentation",
+      "sol": "Documentation & consistency preserve quality.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #13] Identify the primary objective of Housekeeping, Hygiene and Guest Safety Standards in the 2027 syllabus:",
+      "options": [
+        "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+        "Ignoring ethical standards",
+        "Reducing precision",
+        "Skipping review"
+      ],
+      "ans": "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+      "sol": "Direct alignment with Housekeeping, Hygiene and Guest Safety Standards.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #13] During Housekeeping, Hygiene and Guest Safety Standards tasks, continuous monitoring helps to:",
+      "options": [
+        "Detect deviations early and apply corrective action",
+        "Increase defects",
+        "Delay reporting",
+        "Ignore feedback"
+      ],
+      "ans": "Detect deviations early and apply corrective action",
+      "sol": "Continuous monitoring prevents compounding errors.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #13] Which resource is indispensable for Housekeeping, Hygiene and Guest Safety Standards?",
+      "options": [
+        "Verified reference standards and trained technique",
+        "Guesswork",
+        "Outdated tools",
+        "Zero planning"
+      ],
+      "ans": "Verified reference standards and trained technique",
+      "sol": "Standards ensure reproducibility.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #13] Which ethical, safety, or professional norm governs Food & Beverage Service and Etiquette?",
+      "options": [
+        "Safety compliance, honesty, and respect for standards",
+        "Concealing faults",
+        "Unsafe shortcuts",
+        "Ignoring guidelines"
+      ],
+      "ans": "Safety compliance, honesty, and respect for standards",
+      "sol": "Professional & ethical standards in Food & Beverage Service and Etiquette.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #13] How does modern practice enhance Food & Beverage Service and Etiquette?",
+      "options": [
+        "Improved precision, record tracking, and sustainability",
+        "More manual errors",
+        "Removing safety rules",
+        "Higher waste"
+      ],
+      "ans": "Improved precision, record tracking, and sustainability",
+      "sol": "Modern workflows raise quality & safety.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #13] What is the final step after completing a task in Food & Beverage Service and Etiquette?",
+      "options": [
+        "Verification against rubric, clean-up, and documentation",
+        "Leaving tools unattended",
+        "Skipping inspection",
+        "Discarding logs"
+      ],
+      "ans": "Verification against rubric, clean-up, and documentation",
+      "sol": "Verification closes the quality loop.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #13] For ICSE Class X Hospitality Management, how are External & Internal marks structured?",
+      "options": [
+        "100 External + 100 Internal (scaled 50:50)",
+        "50 External only",
+        "70 External + 30 Practical",
+        "100% Internal only"
+      ],
+      "ans": "100 External + 100 Internal (scaled 50:50)",
+      "sol": "Group I/II follow 80:20; Group III follows 50:50.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #14] Which core concept directly anchors Introduction to Hospitality & Tourism Industry in ICSE Hospitality Management?",
+      "options": [
+        "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+        "Arbitrary guesswork",
+        "Unverified shortcuts",
+        "Skipping safety checks"
+      ],
+      "ans": "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+      "sol": "Introduction to Hospitality & Tourism Industry establishes foundational CISCE 2027 competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #14] In Introduction to Hospitality & Tourism Industry, why is systematic preparation essential before execution?",
+      "options": [
+        "Prevents avoidable errors and ensures consistent quality",
+        "Increases material waste",
+        "Eliminates assessment",
+        "Reduces accuracy"
+      ],
+      "ans": "Prevents avoidable errors and ensures consistent quality",
+      "sol": "Preparation underpins reliable results.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #14] Identify the key evaluation indicator for Introduction to Hospitality & Tourism Industry:",
+      "options": [
+        "Accuracy, clarity, and adherence to CISCE guidelines",
+        "Speed regardless of errors",
+        "Skipping verification",
+        "Incomplete records"
+      ],
+      "ans": "Accuracy, clarity, and adherence to CISCE guidelines",
+      "sol": "CISCE rubrics prioritise accuracy and completeness.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #14] Which mistake most commonly lowers scores in Introduction to Hospitality & Tourism Industry?",
+      "options": [
+        "Ignoring prescribed format, conventions, or safety norms",
+        "Double-checking steps",
+        "Using proper terminology",
+        "Structured presentation"
+      ],
+      "ans": "Ignoring prescribed format, conventions, or safety norms",
+      "sol": "Format & SOP compliance is mandatory.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #14] Which statement accurately characterises Front Office Operations & Guest Cycle?",
+      "options": [
+        "Structured application of Front Office Operations & Guest Cycle principles",
+        "No structured methodology",
+        "Outdated Class 8 trivia",
+        "Unrelated theory"
+      ],
+      "ans": "Structured application of Front Office Operations & Guest Cycle principles",
+      "sol": "Core unit requirement for Front Office Operations & Guest Cycle.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #14] When analysing Front Office Operations & Guest Cycle, what must be verified first?",
+      "options": [
+        "Baseline conditions, tools/rules, and target specifications",
+        "Unchecked assumptions",
+        "Expired data",
+        "Skipping calibration"
+      ],
+      "ans": "Baseline conditions, tools/rules, and target specifications",
+      "sol": "Baseline validation ensures validity.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #14] How does Front Office Operations & Guest Cycle connect to practical problem solving in Hospitality Management?",
+      "options": [
+        "Bridges conceptual rules with authentic real-world execution",
+        "Pure rote memorisation only",
+        "Has no practical link",
+        "Bypasses quality checks"
+      ],
+      "ans": "Bridges conceptual rules with authentic real-world execution",
+      "sol": "CISCE stresses applied competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #14] Which factor weakens outcomes in Front Office Operations & Guest Cycle?",
+      "options": [
+        "Lack of standardisation and poor documentation",
+        "Quality control",
+        "Clear checklists",
+        "Trained supervision"
+      ],
+      "ans": "Lack of standardisation and poor documentation",
+      "sol": "Documentation & consistency preserve quality.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #14] Identify the primary objective of Housekeeping, Hygiene and Guest Safety Standards in the 2027 syllabus:",
+      "options": [
+        "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+        "Ignoring ethical standards",
+        "Reducing precision",
+        "Skipping review"
+      ],
+      "ans": "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+      "sol": "Direct alignment with Housekeeping, Hygiene and Guest Safety Standards.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #14] During Housekeeping, Hygiene and Guest Safety Standards tasks, continuous monitoring helps to:",
+      "options": [
+        "Detect deviations early and apply corrective action",
+        "Increase defects",
+        "Delay reporting",
+        "Ignore feedback"
+      ],
+      "ans": "Detect deviations early and apply corrective action",
+      "sol": "Continuous monitoring prevents compounding errors.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #14] Which resource is indispensable for Housekeeping, Hygiene and Guest Safety Standards?",
+      "options": [
+        "Verified reference standards and trained technique",
+        "Guesswork",
+        "Outdated tools",
+        "Zero planning"
+      ],
+      "ans": "Verified reference standards and trained technique",
+      "sol": "Standards ensure reproducibility.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #14] Which ethical, safety, or professional norm governs Food & Beverage Service and Etiquette?",
+      "options": [
+        "Safety compliance, honesty, and respect for standards",
+        "Concealing faults",
+        "Unsafe shortcuts",
+        "Ignoring guidelines"
+      ],
+      "ans": "Safety compliance, honesty, and respect for standards",
+      "sol": "Professional & ethical standards in Food & Beverage Service and Etiquette.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #14] How does modern practice enhance Food & Beverage Service and Etiquette?",
+      "options": [
+        "Improved precision, record tracking, and sustainability",
+        "More manual errors",
+        "Removing safety rules",
+        "Higher waste"
+      ],
+      "ans": "Improved precision, record tracking, and sustainability",
+      "sol": "Modern workflows raise quality & safety.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #14] What is the final step after completing a task in Food & Beverage Service and Etiquette?",
+      "options": [
+        "Verification against rubric, clean-up, and documentation",
+        "Leaving tools unattended",
+        "Skipping inspection",
+        "Discarding logs"
+      ],
+      "ans": "Verification against rubric, clean-up, and documentation",
+      "sol": "Verification closes the quality loop.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #14] For ICSE Class X Hospitality Management, how are External & Internal marks structured?",
+      "options": [
+        "100 External + 100 Internal (scaled 50:50)",
+        "50 External only",
+        "70 External + 30 Practical",
+        "100% Internal only"
+      ],
+      "ans": "100 External + 100 Internal (scaled 50:50)",
+      "sol": "Group I/II follow 80:20; Group III follows 50:50.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #15] Which core concept directly anchors Introduction to Hospitality & Tourism Industry in ICSE Hospitality Management?",
+      "options": [
+        "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+        "Arbitrary guesswork",
+        "Unverified shortcuts",
+        "Skipping safety checks"
+      ],
+      "ans": "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+      "sol": "Introduction to Hospitality & Tourism Industry establishes foundational CISCE 2027 competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #15] In Introduction to Hospitality & Tourism Industry, why is systematic preparation essential before execution?",
+      "options": [
+        "Prevents avoidable errors and ensures consistent quality",
+        "Increases material waste",
+        "Eliminates assessment",
+        "Reduces accuracy"
+      ],
+      "ans": "Prevents avoidable errors and ensures consistent quality",
+      "sol": "Preparation underpins reliable results.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #15] Identify the key evaluation indicator for Introduction to Hospitality & Tourism Industry:",
+      "options": [
+        "Accuracy, clarity, and adherence to CISCE guidelines",
+        "Speed regardless of errors",
+        "Skipping verification",
+        "Incomplete records"
+      ],
+      "ans": "Accuracy, clarity, and adherence to CISCE guidelines",
+      "sol": "CISCE rubrics prioritise accuracy and completeness.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #15] Which mistake most commonly lowers scores in Introduction to Hospitality & Tourism Industry?",
+      "options": [
+        "Ignoring prescribed format, conventions, or safety norms",
+        "Double-checking steps",
+        "Using proper terminology",
+        "Structured presentation"
+      ],
+      "ans": "Ignoring prescribed format, conventions, or safety norms",
+      "sol": "Format & SOP compliance is mandatory.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #15] Which statement accurately characterises Front Office Operations & Guest Cycle?",
+      "options": [
+        "Structured application of Front Office Operations & Guest Cycle principles",
+        "No structured methodology",
+        "Outdated Class 8 trivia",
+        "Unrelated theory"
+      ],
+      "ans": "Structured application of Front Office Operations & Guest Cycle principles",
+      "sol": "Core unit requirement for Front Office Operations & Guest Cycle.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #15] When analysing Front Office Operations & Guest Cycle, what must be verified first?",
+      "options": [
+        "Baseline conditions, tools/rules, and target specifications",
+        "Unchecked assumptions",
+        "Expired data",
+        "Skipping calibration"
+      ],
+      "ans": "Baseline conditions, tools/rules, and target specifications",
+      "sol": "Baseline validation ensures validity.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #15] How does Front Office Operations & Guest Cycle connect to practical problem solving in Hospitality Management?",
+      "options": [
+        "Bridges conceptual rules with authentic real-world execution",
+        "Pure rote memorisation only",
+        "Has no practical link",
+        "Bypasses quality checks"
+      ],
+      "ans": "Bridges conceptual rules with authentic real-world execution",
+      "sol": "CISCE stresses applied competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #15] Which factor weakens outcomes in Front Office Operations & Guest Cycle?",
+      "options": [
+        "Lack of standardisation and poor documentation",
+        "Quality control",
+        "Clear checklists",
+        "Trained supervision"
+      ],
+      "ans": "Lack of standardisation and poor documentation",
+      "sol": "Documentation & consistency preserve quality.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #15] Identify the primary objective of Housekeeping, Hygiene and Guest Safety Standards in the 2027 syllabus:",
+      "options": [
+        "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+        "Ignoring ethical standards",
+        "Reducing precision",
+        "Skipping review"
+      ],
+      "ans": "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+      "sol": "Direct alignment with Housekeeping, Hygiene and Guest Safety Standards.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #15] During Housekeeping, Hygiene and Guest Safety Standards tasks, continuous monitoring helps to:",
+      "options": [
+        "Detect deviations early and apply corrective action",
+        "Increase defects",
+        "Delay reporting",
+        "Ignore feedback"
+      ],
+      "ans": "Detect deviations early and apply corrective action",
+      "sol": "Continuous monitoring prevents compounding errors.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #15] Which resource is indispensable for Housekeeping, Hygiene and Guest Safety Standards?",
+      "options": [
+        "Verified reference standards and trained technique",
+        "Guesswork",
+        "Outdated tools",
+        "Zero planning"
+      ],
+      "ans": "Verified reference standards and trained technique",
+      "sol": "Standards ensure reproducibility.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #15] Which ethical, safety, or professional norm governs Food & Beverage Service and Etiquette?",
+      "options": [
+        "Safety compliance, honesty, and respect for standards",
+        "Concealing faults",
+        "Unsafe shortcuts",
+        "Ignoring guidelines"
+      ],
+      "ans": "Safety compliance, honesty, and respect for standards",
+      "sol": "Professional & ethical standards in Food & Beverage Service and Etiquette.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #15] How does modern practice enhance Food & Beverage Service and Etiquette?",
+      "options": [
+        "Improved precision, record tracking, and sustainability",
+        "More manual errors",
+        "Removing safety rules",
+        "Higher waste"
+      ],
+      "ans": "Improved precision, record tracking, and sustainability",
+      "sol": "Modern workflows raise quality & safety.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #15] What is the final step after completing a task in Food & Beverage Service and Etiquette?",
+      "options": [
+        "Verification against rubric, clean-up, and documentation",
+        "Leaving tools unattended",
+        "Skipping inspection",
+        "Discarding logs"
+      ],
+      "ans": "Verification against rubric, clean-up, and documentation",
+      "sol": "Verification closes the quality loop.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #15] For ICSE Class X Hospitality Management, how are External & Internal marks structured?",
+      "options": [
+        "100 External + 100 Internal (scaled 50:50)",
+        "50 External only",
+        "70 External + 30 Practical",
+        "100% Internal only"
+      ],
+      "ans": "100 External + 100 Internal (scaled 50:50)",
+      "sol": "Group I/II follow 80:20; Group III follows 50:50.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #16] Which core concept directly anchors Introduction to Hospitality & Tourism Industry in ICSE Hospitality Management?",
+      "options": [
+        "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+        "Arbitrary guesswork",
+        "Unverified shortcuts",
+        "Skipping safety checks"
+      ],
+      "ans": "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+      "sol": "Introduction to Hospitality & Tourism Industry establishes foundational CISCE 2027 competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #16] In Introduction to Hospitality & Tourism Industry, why is systematic preparation essential before execution?",
+      "options": [
+        "Prevents avoidable errors and ensures consistent quality",
+        "Increases material waste",
+        "Eliminates assessment",
+        "Reduces accuracy"
+      ],
+      "ans": "Prevents avoidable errors and ensures consistent quality",
+      "sol": "Preparation underpins reliable results.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #16] Identify the key evaluation indicator for Introduction to Hospitality & Tourism Industry:",
+      "options": [
+        "Accuracy, clarity, and adherence to CISCE guidelines",
+        "Speed regardless of errors",
+        "Skipping verification",
+        "Incomplete records"
+      ],
+      "ans": "Accuracy, clarity, and adherence to CISCE guidelines",
+      "sol": "CISCE rubrics prioritise accuracy and completeness.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #16] Which mistake most commonly lowers scores in Introduction to Hospitality & Tourism Industry?",
+      "options": [
+        "Ignoring prescribed format, conventions, or safety norms",
+        "Double-checking steps",
+        "Using proper terminology",
+        "Structured presentation"
+      ],
+      "ans": "Ignoring prescribed format, conventions, or safety norms",
+      "sol": "Format & SOP compliance is mandatory.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #16] Which statement accurately characterises Front Office Operations & Guest Cycle?",
+      "options": [
+        "Structured application of Front Office Operations & Guest Cycle principles",
+        "No structured methodology",
+        "Outdated Class 8 trivia",
+        "Unrelated theory"
+      ],
+      "ans": "Structured application of Front Office Operations & Guest Cycle principles",
+      "sol": "Core unit requirement for Front Office Operations & Guest Cycle.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #16] When analysing Front Office Operations & Guest Cycle, what must be verified first?",
+      "options": [
+        "Baseline conditions, tools/rules, and target specifications",
+        "Unchecked assumptions",
+        "Expired data",
+        "Skipping calibration"
+      ],
+      "ans": "Baseline conditions, tools/rules, and target specifications",
+      "sol": "Baseline validation ensures validity.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #16] How does Front Office Operations & Guest Cycle connect to practical problem solving in Hospitality Management?",
+      "options": [
+        "Bridges conceptual rules with authentic real-world execution",
+        "Pure rote memorisation only",
+        "Has no practical link",
+        "Bypasses quality checks"
+      ],
+      "ans": "Bridges conceptual rules with authentic real-world execution",
+      "sol": "CISCE stresses applied competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #16] Which factor weakens outcomes in Front Office Operations & Guest Cycle?",
+      "options": [
+        "Lack of standardisation and poor documentation",
+        "Quality control",
+        "Clear checklists",
+        "Trained supervision"
+      ],
+      "ans": "Lack of standardisation and poor documentation",
+      "sol": "Documentation & consistency preserve quality.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #16] Identify the primary objective of Housekeeping, Hygiene and Guest Safety Standards in the 2027 syllabus:",
+      "options": [
+        "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+        "Ignoring ethical standards",
+        "Reducing precision",
+        "Skipping review"
+      ],
+      "ans": "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+      "sol": "Direct alignment with Housekeeping, Hygiene and Guest Safety Standards.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #16] During Housekeeping, Hygiene and Guest Safety Standards tasks, continuous monitoring helps to:",
+      "options": [
+        "Detect deviations early and apply corrective action",
+        "Increase defects",
+        "Delay reporting",
+        "Ignore feedback"
+      ],
+      "ans": "Detect deviations early and apply corrective action",
+      "sol": "Continuous monitoring prevents compounding errors.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #16] Which resource is indispensable for Housekeeping, Hygiene and Guest Safety Standards?",
+      "options": [
+        "Verified reference standards and trained technique",
+        "Guesswork",
+        "Outdated tools",
+        "Zero planning"
+      ],
+      "ans": "Verified reference standards and trained technique",
+      "sol": "Standards ensure reproducibility.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #16] Which ethical, safety, or professional norm governs Food & Beverage Service and Etiquette?",
+      "options": [
+        "Safety compliance, honesty, and respect for standards",
+        "Concealing faults",
+        "Unsafe shortcuts",
+        "Ignoring guidelines"
+      ],
+      "ans": "Safety compliance, honesty, and respect for standards",
+      "sol": "Professional & ethical standards in Food & Beverage Service and Etiquette.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #16] How does modern practice enhance Food & Beverage Service and Etiquette?",
+      "options": [
+        "Improved precision, record tracking, and sustainability",
+        "More manual errors",
+        "Removing safety rules",
+        "Higher waste"
+      ],
+      "ans": "Improved precision, record tracking, and sustainability",
+      "sol": "Modern workflows raise quality & safety.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #16] What is the final step after completing a task in Food & Beverage Service and Etiquette?",
+      "options": [
+        "Verification against rubric, clean-up, and documentation",
+        "Leaving tools unattended",
+        "Skipping inspection",
+        "Discarding logs"
+      ],
+      "ans": "Verification against rubric, clean-up, and documentation",
+      "sol": "Verification closes the quality loop.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #16] For ICSE Class X Hospitality Management, how are External & Internal marks structured?",
+      "options": [
+        "100 External + 100 Internal (scaled 50:50)",
+        "50 External only",
+        "70 External + 30 Practical",
+        "100% Internal only"
+      ],
+      "ans": "100 External + 100 Internal (scaled 50:50)",
+      "sol": "Group I/II follow 80:20; Group III follows 50:50.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #17] Which core concept directly anchors Introduction to Hospitality & Tourism Industry in ICSE Hospitality Management?",
+      "options": [
+        "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+        "Arbitrary guesswork",
+        "Unverified shortcuts",
+        "Skipping safety checks"
+      ],
+      "ans": "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+      "sol": "Introduction to Hospitality & Tourism Industry establishes foundational CISCE 2027 competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #17] In Introduction to Hospitality & Tourism Industry, why is systematic preparation essential before execution?",
+      "options": [
+        "Prevents avoidable errors and ensures consistent quality",
+        "Increases material waste",
+        "Eliminates assessment",
+        "Reduces accuracy"
+      ],
+      "ans": "Prevents avoidable errors and ensures consistent quality",
+      "sol": "Preparation underpins reliable results.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #17] Identify the key evaluation indicator for Introduction to Hospitality & Tourism Industry:",
+      "options": [
+        "Accuracy, clarity, and adherence to CISCE guidelines",
+        "Speed regardless of errors",
+        "Skipping verification",
+        "Incomplete records"
+      ],
+      "ans": "Accuracy, clarity, and adherence to CISCE guidelines",
+      "sol": "CISCE rubrics prioritise accuracy and completeness.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #17] Which mistake most commonly lowers scores in Introduction to Hospitality & Tourism Industry?",
+      "options": [
+        "Ignoring prescribed format, conventions, or safety norms",
+        "Double-checking steps",
+        "Using proper terminology",
+        "Structured presentation"
+      ],
+      "ans": "Ignoring prescribed format, conventions, or safety norms",
+      "sol": "Format & SOP compliance is mandatory.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #17] Which statement accurately characterises Front Office Operations & Guest Cycle?",
+      "options": [
+        "Structured application of Front Office Operations & Guest Cycle principles",
+        "No structured methodology",
+        "Outdated Class 8 trivia",
+        "Unrelated theory"
+      ],
+      "ans": "Structured application of Front Office Operations & Guest Cycle principles",
+      "sol": "Core unit requirement for Front Office Operations & Guest Cycle.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #17] When analysing Front Office Operations & Guest Cycle, what must be verified first?",
+      "options": [
+        "Baseline conditions, tools/rules, and target specifications",
+        "Unchecked assumptions",
+        "Expired data",
+        "Skipping calibration"
+      ],
+      "ans": "Baseline conditions, tools/rules, and target specifications",
+      "sol": "Baseline validation ensures validity.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #17] How does Front Office Operations & Guest Cycle connect to practical problem solving in Hospitality Management?",
+      "options": [
+        "Bridges conceptual rules with authentic real-world execution",
+        "Pure rote memorisation only",
+        "Has no practical link",
+        "Bypasses quality checks"
+      ],
+      "ans": "Bridges conceptual rules with authentic real-world execution",
+      "sol": "CISCE stresses applied competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #17] Which factor weakens outcomes in Front Office Operations & Guest Cycle?",
+      "options": [
+        "Lack of standardisation and poor documentation",
+        "Quality control",
+        "Clear checklists",
+        "Trained supervision"
+      ],
+      "ans": "Lack of standardisation and poor documentation",
+      "sol": "Documentation & consistency preserve quality.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #17] Identify the primary objective of Housekeeping, Hygiene and Guest Safety Standards in the 2027 syllabus:",
+      "options": [
+        "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+        "Ignoring ethical standards",
+        "Reducing precision",
+        "Skipping review"
+      ],
+      "ans": "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+      "sol": "Direct alignment with Housekeeping, Hygiene and Guest Safety Standards.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #17] During Housekeeping, Hygiene and Guest Safety Standards tasks, continuous monitoring helps to:",
+      "options": [
+        "Detect deviations early and apply corrective action",
+        "Increase defects",
+        "Delay reporting",
+        "Ignore feedback"
+      ],
+      "ans": "Detect deviations early and apply corrective action",
+      "sol": "Continuous monitoring prevents compounding errors.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #17] Which resource is indispensable for Housekeeping, Hygiene and Guest Safety Standards?",
+      "options": [
+        "Verified reference standards and trained technique",
+        "Guesswork",
+        "Outdated tools",
+        "Zero planning"
+      ],
+      "ans": "Verified reference standards and trained technique",
+      "sol": "Standards ensure reproducibility.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #17] Which ethical, safety, or professional norm governs Food & Beverage Service and Etiquette?",
+      "options": [
+        "Safety compliance, honesty, and respect for standards",
+        "Concealing faults",
+        "Unsafe shortcuts",
+        "Ignoring guidelines"
+      ],
+      "ans": "Safety compliance, honesty, and respect for standards",
+      "sol": "Professional & ethical standards in Food & Beverage Service and Etiquette.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #17] How does modern practice enhance Food & Beverage Service and Etiquette?",
+      "options": [
+        "Improved precision, record tracking, and sustainability",
+        "More manual errors",
+        "Removing safety rules",
+        "Higher waste"
+      ],
+      "ans": "Improved precision, record tracking, and sustainability",
+      "sol": "Modern workflows raise quality & safety.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #17] What is the final step after completing a task in Food & Beverage Service and Etiquette?",
+      "options": [
+        "Verification against rubric, clean-up, and documentation",
+        "Leaving tools unattended",
+        "Skipping inspection",
+        "Discarding logs"
+      ],
+      "ans": "Verification against rubric, clean-up, and documentation",
+      "sol": "Verification closes the quality loop.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #17] For ICSE Class X Hospitality Management, how are External & Internal marks structured?",
+      "options": [
+        "100 External + 100 Internal (scaled 50:50)",
+        "50 External only",
+        "70 External + 30 Practical",
+        "100% Internal only"
+      ],
+      "ans": "100 External + 100 Internal (scaled 50:50)",
+      "sol": "Group I/II follow 80:20; Group III follows 50:50.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #18] Which core concept directly anchors Introduction to Hospitality & Tourism Industry in ICSE Hospitality Management?",
+      "options": [
+        "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+        "Arbitrary guesswork",
+        "Unverified shortcuts",
+        "Skipping safety checks"
+      ],
+      "ans": "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+      "sol": "Introduction to Hospitality & Tourism Industry establishes foundational CISCE 2027 competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #18] In Introduction to Hospitality & Tourism Industry, why is systematic preparation essential before execution?",
+      "options": [
+        "Prevents avoidable errors and ensures consistent quality",
+        "Increases material waste",
+        "Eliminates assessment",
+        "Reduces accuracy"
+      ],
+      "ans": "Prevents avoidable errors and ensures consistent quality",
+      "sol": "Preparation underpins reliable results.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #18] Identify the key evaluation indicator for Introduction to Hospitality & Tourism Industry:",
+      "options": [
+        "Accuracy, clarity, and adherence to CISCE guidelines",
+        "Speed regardless of errors",
+        "Skipping verification",
+        "Incomplete records"
+      ],
+      "ans": "Accuracy, clarity, and adherence to CISCE guidelines",
+      "sol": "CISCE rubrics prioritise accuracy and completeness.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #18] Which mistake most commonly lowers scores in Introduction to Hospitality & Tourism Industry?",
+      "options": [
+        "Ignoring prescribed format, conventions, or safety norms",
+        "Double-checking steps",
+        "Using proper terminology",
+        "Structured presentation"
+      ],
+      "ans": "Ignoring prescribed format, conventions, or safety norms",
+      "sol": "Format & SOP compliance is mandatory.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #18] Which statement accurately characterises Front Office Operations & Guest Cycle?",
+      "options": [
+        "Structured application of Front Office Operations & Guest Cycle principles",
+        "No structured methodology",
+        "Outdated Class 8 trivia",
+        "Unrelated theory"
+      ],
+      "ans": "Structured application of Front Office Operations & Guest Cycle principles",
+      "sol": "Core unit requirement for Front Office Operations & Guest Cycle.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #18] When analysing Front Office Operations & Guest Cycle, what must be verified first?",
+      "options": [
+        "Baseline conditions, tools/rules, and target specifications",
+        "Unchecked assumptions",
+        "Expired data",
+        "Skipping calibration"
+      ],
+      "ans": "Baseline conditions, tools/rules, and target specifications",
+      "sol": "Baseline validation ensures validity.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #18] How does Front Office Operations & Guest Cycle connect to practical problem solving in Hospitality Management?",
+      "options": [
+        "Bridges conceptual rules with authentic real-world execution",
+        "Pure rote memorisation only",
+        "Has no practical link",
+        "Bypasses quality checks"
+      ],
+      "ans": "Bridges conceptual rules with authentic real-world execution",
+      "sol": "CISCE stresses applied competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #18] Which factor weakens outcomes in Front Office Operations & Guest Cycle?",
+      "options": [
+        "Lack of standardisation and poor documentation",
+        "Quality control",
+        "Clear checklists",
+        "Trained supervision"
+      ],
+      "ans": "Lack of standardisation and poor documentation",
+      "sol": "Documentation & consistency preserve quality.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #18] Identify the primary objective of Housekeeping, Hygiene and Guest Safety Standards in the 2027 syllabus:",
+      "options": [
+        "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+        "Ignoring ethical standards",
+        "Reducing precision",
+        "Skipping review"
+      ],
+      "ans": "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+      "sol": "Direct alignment with Housekeeping, Hygiene and Guest Safety Standards.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #18] During Housekeeping, Hygiene and Guest Safety Standards tasks, continuous monitoring helps to:",
+      "options": [
+        "Detect deviations early and apply corrective action",
+        "Increase defects",
+        "Delay reporting",
+        "Ignore feedback"
+      ],
+      "ans": "Detect deviations early and apply corrective action",
+      "sol": "Continuous monitoring prevents compounding errors.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #18] Which resource is indispensable for Housekeeping, Hygiene and Guest Safety Standards?",
+      "options": [
+        "Verified reference standards and trained technique",
+        "Guesswork",
+        "Outdated tools",
+        "Zero planning"
+      ],
+      "ans": "Verified reference standards and trained technique",
+      "sol": "Standards ensure reproducibility.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #18] Which ethical, safety, or professional norm governs Food & Beverage Service and Etiquette?",
+      "options": [
+        "Safety compliance, honesty, and respect for standards",
+        "Concealing faults",
+        "Unsafe shortcuts",
+        "Ignoring guidelines"
+      ],
+      "ans": "Safety compliance, honesty, and respect for standards",
+      "sol": "Professional & ethical standards in Food & Beverage Service and Etiquette.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #18] How does modern practice enhance Food & Beverage Service and Etiquette?",
+      "options": [
+        "Improved precision, record tracking, and sustainability",
+        "More manual errors",
+        "Removing safety rules",
+        "Higher waste"
+      ],
+      "ans": "Improved precision, record tracking, and sustainability",
+      "sol": "Modern workflows raise quality & safety.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #18] What is the final step after completing a task in Food & Beverage Service and Etiquette?",
+      "options": [
+        "Verification against rubric, clean-up, and documentation",
+        "Leaving tools unattended",
+        "Skipping inspection",
+        "Discarding logs"
+      ],
+      "ans": "Verification against rubric, clean-up, and documentation",
+      "sol": "Verification closes the quality loop.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #18] For ICSE Class X Hospitality Management, how are External & Internal marks structured?",
+      "options": [
+        "100 External + 100 Internal (scaled 50:50)",
+        "50 External only",
+        "70 External + 30 Practical",
+        "100% Internal only"
+      ],
+      "ans": "100 External + 100 Internal (scaled 50:50)",
+      "sol": "Group I/II follow 80:20; Group III follows 50:50.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #19] Which core concept directly anchors Introduction to Hospitality & Tourism Industry in ICSE Hospitality Management?",
+      "options": [
+        "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+        "Arbitrary guesswork",
+        "Unverified shortcuts",
+        "Skipping safety checks"
+      ],
+      "ans": "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+      "sol": "Introduction to Hospitality & Tourism Industry establishes foundational CISCE 2027 competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #19] In Introduction to Hospitality & Tourism Industry, why is systematic preparation essential before execution?",
+      "options": [
+        "Prevents avoidable errors and ensures consistent quality",
+        "Increases material waste",
+        "Eliminates assessment",
+        "Reduces accuracy"
+      ],
+      "ans": "Prevents avoidable errors and ensures consistent quality",
+      "sol": "Preparation underpins reliable results.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #19] Identify the key evaluation indicator for Introduction to Hospitality & Tourism Industry:",
+      "options": [
+        "Accuracy, clarity, and adherence to CISCE guidelines",
+        "Speed regardless of errors",
+        "Skipping verification",
+        "Incomplete records"
+      ],
+      "ans": "Accuracy, clarity, and adherence to CISCE guidelines",
+      "sol": "CISCE rubrics prioritise accuracy and completeness.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #19] Which mistake most commonly lowers scores in Introduction to Hospitality & Tourism Industry?",
+      "options": [
+        "Ignoring prescribed format, conventions, or safety norms",
+        "Double-checking steps",
+        "Using proper terminology",
+        "Structured presentation"
+      ],
+      "ans": "Ignoring prescribed format, conventions, or safety norms",
+      "sol": "Format & SOP compliance is mandatory.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #19] Which statement accurately characterises Front Office Operations & Guest Cycle?",
+      "options": [
+        "Structured application of Front Office Operations & Guest Cycle principles",
+        "No structured methodology",
+        "Outdated Class 8 trivia",
+        "Unrelated theory"
+      ],
+      "ans": "Structured application of Front Office Operations & Guest Cycle principles",
+      "sol": "Core unit requirement for Front Office Operations & Guest Cycle.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #19] When analysing Front Office Operations & Guest Cycle, what must be verified first?",
+      "options": [
+        "Baseline conditions, tools/rules, and target specifications",
+        "Unchecked assumptions",
+        "Expired data",
+        "Skipping calibration"
+      ],
+      "ans": "Baseline conditions, tools/rules, and target specifications",
+      "sol": "Baseline validation ensures validity.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #19] How does Front Office Operations & Guest Cycle connect to practical problem solving in Hospitality Management?",
+      "options": [
+        "Bridges conceptual rules with authentic real-world execution",
+        "Pure rote memorisation only",
+        "Has no practical link",
+        "Bypasses quality checks"
+      ],
+      "ans": "Bridges conceptual rules with authentic real-world execution",
+      "sol": "CISCE stresses applied competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #19] Which factor weakens outcomes in Front Office Operations & Guest Cycle?",
+      "options": [
+        "Lack of standardisation and poor documentation",
+        "Quality control",
+        "Clear checklists",
+        "Trained supervision"
+      ],
+      "ans": "Lack of standardisation and poor documentation",
+      "sol": "Documentation & consistency preserve quality.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #19] Identify the primary objective of Housekeeping, Hygiene and Guest Safety Standards in the 2027 syllabus:",
+      "options": [
+        "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+        "Ignoring ethical standards",
+        "Reducing precision",
+        "Skipping review"
+      ],
+      "ans": "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+      "sol": "Direct alignment with Housekeeping, Hygiene and Guest Safety Standards.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #19] During Housekeeping, Hygiene and Guest Safety Standards tasks, continuous monitoring helps to:",
+      "options": [
+        "Detect deviations early and apply corrective action",
+        "Increase defects",
+        "Delay reporting",
+        "Ignore feedback"
+      ],
+      "ans": "Detect deviations early and apply corrective action",
+      "sol": "Continuous monitoring prevents compounding errors.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #19] Which resource is indispensable for Housekeeping, Hygiene and Guest Safety Standards?",
+      "options": [
+        "Verified reference standards and trained technique",
+        "Guesswork",
+        "Outdated tools",
+        "Zero planning"
+      ],
+      "ans": "Verified reference standards and trained technique",
+      "sol": "Standards ensure reproducibility.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #19] Which ethical, safety, or professional norm governs Food & Beverage Service and Etiquette?",
+      "options": [
+        "Safety compliance, honesty, and respect for standards",
+        "Concealing faults",
+        "Unsafe shortcuts",
+        "Ignoring guidelines"
+      ],
+      "ans": "Safety compliance, honesty, and respect for standards",
+      "sol": "Professional & ethical standards in Food & Beverage Service and Etiquette.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #19] How does modern practice enhance Food & Beverage Service and Etiquette?",
+      "options": [
+        "Improved precision, record tracking, and sustainability",
+        "More manual errors",
+        "Removing safety rules",
+        "Higher waste"
+      ],
+      "ans": "Improved precision, record tracking, and sustainability",
+      "sol": "Modern workflows raise quality & safety.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #19] What is the final step after completing a task in Food & Beverage Service and Etiquette?",
+      "options": [
+        "Verification against rubric, clean-up, and documentation",
+        "Leaving tools unattended",
+        "Skipping inspection",
+        "Discarding logs"
+      ],
+      "ans": "Verification against rubric, clean-up, and documentation",
+      "sol": "Verification closes the quality loop.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #19] For ICSE Class X Hospitality Management, how are External & Internal marks structured?",
+      "options": [
+        "100 External + 100 Internal (scaled 50:50)",
+        "50 External only",
+        "70 External + 30 Practical",
+        "100% Internal only"
+      ],
+      "ans": "100 External + 100 Internal (scaled 50:50)",
+      "sol": "Group I/II follow 80:20; Group III follows 50:50.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #20] Which core concept directly anchors Introduction to Hospitality & Tourism Industry in ICSE Hospitality Management?",
+      "options": [
+        "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+        "Arbitrary guesswork",
+        "Unverified shortcuts",
+        "Skipping safety checks"
+      ],
+      "ans": "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+      "sol": "Introduction to Hospitality & Tourism Industry establishes foundational CISCE 2027 competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #20] In Introduction to Hospitality & Tourism Industry, why is systematic preparation essential before execution?",
+      "options": [
+        "Prevents avoidable errors and ensures consistent quality",
+        "Increases material waste",
+        "Eliminates assessment",
+        "Reduces accuracy"
+      ],
+      "ans": "Prevents avoidable errors and ensures consistent quality",
+      "sol": "Preparation underpins reliable results.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #20] Identify the key evaluation indicator for Introduction to Hospitality & Tourism Industry:",
+      "options": [
+        "Accuracy, clarity, and adherence to CISCE guidelines",
+        "Speed regardless of errors",
+        "Skipping verification",
+        "Incomplete records"
+      ],
+      "ans": "Accuracy, clarity, and adherence to CISCE guidelines",
+      "sol": "CISCE rubrics prioritise accuracy and completeness.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #20] Which mistake most commonly lowers scores in Introduction to Hospitality & Tourism Industry?",
+      "options": [
+        "Ignoring prescribed format, conventions, or safety norms",
+        "Double-checking steps",
+        "Using proper terminology",
+        "Structured presentation"
+      ],
+      "ans": "Ignoring prescribed format, conventions, or safety norms",
+      "sol": "Format & SOP compliance is mandatory.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #20] Which statement accurately characterises Front Office Operations & Guest Cycle?",
+      "options": [
+        "Structured application of Front Office Operations & Guest Cycle principles",
+        "No structured methodology",
+        "Outdated Class 8 trivia",
+        "Unrelated theory"
+      ],
+      "ans": "Structured application of Front Office Operations & Guest Cycle principles",
+      "sol": "Core unit requirement for Front Office Operations & Guest Cycle.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #20] When analysing Front Office Operations & Guest Cycle, what must be verified first?",
+      "options": [
+        "Baseline conditions, tools/rules, and target specifications",
+        "Unchecked assumptions",
+        "Expired data",
+        "Skipping calibration"
+      ],
+      "ans": "Baseline conditions, tools/rules, and target specifications",
+      "sol": "Baseline validation ensures validity.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #20] How does Front Office Operations & Guest Cycle connect to practical problem solving in Hospitality Management?",
+      "options": [
+        "Bridges conceptual rules with authentic real-world execution",
+        "Pure rote memorisation only",
+        "Has no practical link",
+        "Bypasses quality checks"
+      ],
+      "ans": "Bridges conceptual rules with authentic real-world execution",
+      "sol": "CISCE stresses applied competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #20] Which factor weakens outcomes in Front Office Operations & Guest Cycle?",
+      "options": [
+        "Lack of standardisation and poor documentation",
+        "Quality control",
+        "Clear checklists",
+        "Trained supervision"
+      ],
+      "ans": "Lack of standardisation and poor documentation",
+      "sol": "Documentation & consistency preserve quality.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #20] Identify the primary objective of Housekeeping, Hygiene and Guest Safety Standards in the 2027 syllabus:",
+      "options": [
+        "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+        "Ignoring ethical standards",
+        "Reducing precision",
+        "Skipping review"
+      ],
+      "ans": "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+      "sol": "Direct alignment with Housekeeping, Hygiene and Guest Safety Standards.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #20] During Housekeeping, Hygiene and Guest Safety Standards tasks, continuous monitoring helps to:",
+      "options": [
+        "Detect deviations early and apply corrective action",
+        "Increase defects",
+        "Delay reporting",
+        "Ignore feedback"
+      ],
+      "ans": "Detect deviations early and apply corrective action",
+      "sol": "Continuous monitoring prevents compounding errors.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #20] Which resource is indispensable for Housekeeping, Hygiene and Guest Safety Standards?",
+      "options": [
+        "Verified reference standards and trained technique",
+        "Guesswork",
+        "Outdated tools",
+        "Zero planning"
+      ],
+      "ans": "Verified reference standards and trained technique",
+      "sol": "Standards ensure reproducibility.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #20] Which ethical, safety, or professional norm governs Food & Beverage Service and Etiquette?",
+      "options": [
+        "Safety compliance, honesty, and respect for standards",
+        "Concealing faults",
+        "Unsafe shortcuts",
+        "Ignoring guidelines"
+      ],
+      "ans": "Safety compliance, honesty, and respect for standards",
+      "sol": "Professional & ethical standards in Food & Beverage Service and Etiquette.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #20] How does modern practice enhance Food & Beverage Service and Etiquette?",
+      "options": [
+        "Improved precision, record tracking, and sustainability",
+        "More manual errors",
+        "Removing safety rules",
+        "Higher waste"
+      ],
+      "ans": "Improved precision, record tracking, and sustainability",
+      "sol": "Modern workflows raise quality & safety.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #20] What is the final step after completing a task in Food & Beverage Service and Etiquette?",
+      "options": [
+        "Verification against rubric, clean-up, and documentation",
+        "Leaving tools unattended",
+        "Skipping inspection",
+        "Discarding logs"
+      ],
+      "ans": "Verification against rubric, clean-up, and documentation",
+      "sol": "Verification closes the quality loop.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #20] For ICSE Class X Hospitality Management, how are External & Internal marks structured?",
+      "options": [
+        "100 External + 100 Internal (scaled 50:50)",
+        "50 External only",
+        "70 External + 30 Practical",
+        "100% Internal only"
+      ],
+      "ans": "100 External + 100 Internal (scaled 50:50)",
+      "sol": "Group I/II follow 80:20; Group III follows 50:50.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #21] Which core concept directly anchors Introduction to Hospitality & Tourism Industry in ICSE Hospitality Management?",
+      "options": [
+        "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+        "Arbitrary guesswork",
+        "Unverified shortcuts",
+        "Skipping safety checks"
+      ],
+      "ans": "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+      "sol": "Introduction to Hospitality & Tourism Industry establishes foundational CISCE 2027 competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #21] In Introduction to Hospitality & Tourism Industry, why is systematic preparation essential before execution?",
+      "options": [
+        "Prevents avoidable errors and ensures consistent quality",
+        "Increases material waste",
+        "Eliminates assessment",
+        "Reduces accuracy"
+      ],
+      "ans": "Prevents avoidable errors and ensures consistent quality",
+      "sol": "Preparation underpins reliable results.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #21] Identify the key evaluation indicator for Introduction to Hospitality & Tourism Industry:",
+      "options": [
+        "Accuracy, clarity, and adherence to CISCE guidelines",
+        "Speed regardless of errors",
+        "Skipping verification",
+        "Incomplete records"
+      ],
+      "ans": "Accuracy, clarity, and adherence to CISCE guidelines",
+      "sol": "CISCE rubrics prioritise accuracy and completeness.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #21] Which mistake most commonly lowers scores in Introduction to Hospitality & Tourism Industry?",
+      "options": [
+        "Ignoring prescribed format, conventions, or safety norms",
+        "Double-checking steps",
+        "Using proper terminology",
+        "Structured presentation"
+      ],
+      "ans": "Ignoring prescribed format, conventions, or safety norms",
+      "sol": "Format & SOP compliance is mandatory.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #21] Which statement accurately characterises Front Office Operations & Guest Cycle?",
+      "options": [
+        "Structured application of Front Office Operations & Guest Cycle principles",
+        "No structured methodology",
+        "Outdated Class 8 trivia",
+        "Unrelated theory"
+      ],
+      "ans": "Structured application of Front Office Operations & Guest Cycle principles",
+      "sol": "Core unit requirement for Front Office Operations & Guest Cycle.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #21] When analysing Front Office Operations & Guest Cycle, what must be verified first?",
+      "options": [
+        "Baseline conditions, tools/rules, and target specifications",
+        "Unchecked assumptions",
+        "Expired data",
+        "Skipping calibration"
+      ],
+      "ans": "Baseline conditions, tools/rules, and target specifications",
+      "sol": "Baseline validation ensures validity.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #21] How does Front Office Operations & Guest Cycle connect to practical problem solving in Hospitality Management?",
+      "options": [
+        "Bridges conceptual rules with authentic real-world execution",
+        "Pure rote memorisation only",
+        "Has no practical link",
+        "Bypasses quality checks"
+      ],
+      "ans": "Bridges conceptual rules with authentic real-world execution",
+      "sol": "CISCE stresses applied competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #21] Which factor weakens outcomes in Front Office Operations & Guest Cycle?",
+      "options": [
+        "Lack of standardisation and poor documentation",
+        "Quality control",
+        "Clear checklists",
+        "Trained supervision"
+      ],
+      "ans": "Lack of standardisation and poor documentation",
+      "sol": "Documentation & consistency preserve quality.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #21] Identify the primary objective of Housekeeping, Hygiene and Guest Safety Standards in the 2027 syllabus:",
+      "options": [
+        "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+        "Ignoring ethical standards",
+        "Reducing precision",
+        "Skipping review"
+      ],
+      "ans": "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+      "sol": "Direct alignment with Housekeeping, Hygiene and Guest Safety Standards.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #21] During Housekeeping, Hygiene and Guest Safety Standards tasks, continuous monitoring helps to:",
+      "options": [
+        "Detect deviations early and apply corrective action",
+        "Increase defects",
+        "Delay reporting",
+        "Ignore feedback"
+      ],
+      "ans": "Detect deviations early and apply corrective action",
+      "sol": "Continuous monitoring prevents compounding errors.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #21] Which resource is indispensable for Housekeeping, Hygiene and Guest Safety Standards?",
+      "options": [
+        "Verified reference standards and trained technique",
+        "Guesswork",
+        "Outdated tools",
+        "Zero planning"
+      ],
+      "ans": "Verified reference standards and trained technique",
+      "sol": "Standards ensure reproducibility.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #21] Which ethical, safety, or professional norm governs Food & Beverage Service and Etiquette?",
+      "options": [
+        "Safety compliance, honesty, and respect for standards",
+        "Concealing faults",
+        "Unsafe shortcuts",
+        "Ignoring guidelines"
+      ],
+      "ans": "Safety compliance, honesty, and respect for standards",
+      "sol": "Professional & ethical standards in Food & Beverage Service and Etiquette.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #21] How does modern practice enhance Food & Beverage Service and Etiquette?",
+      "options": [
+        "Improved precision, record tracking, and sustainability",
+        "More manual errors",
+        "Removing safety rules",
+        "Higher waste"
+      ],
+      "ans": "Improved precision, record tracking, and sustainability",
+      "sol": "Modern workflows raise quality & safety.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #21] What is the final step after completing a task in Food & Beverage Service and Etiquette?",
+      "options": [
+        "Verification against rubric, clean-up, and documentation",
+        "Leaving tools unattended",
+        "Skipping inspection",
+        "Discarding logs"
+      ],
+      "ans": "Verification against rubric, clean-up, and documentation",
+      "sol": "Verification closes the quality loop.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #21] For ICSE Class X Hospitality Management, how are External & Internal marks structured?",
+      "options": [
+        "100 External + 100 Internal (scaled 50:50)",
+        "50 External only",
+        "70 External + 30 Practical",
+        "100% Internal only"
+      ],
+      "ans": "100 External + 100 Internal (scaled 50:50)",
+      "sol": "Group I/II follow 80:20; Group III follows 50:50.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #22] Which core concept directly anchors Introduction to Hospitality & Tourism Industry in ICSE Hospitality Management?",
+      "options": [
+        "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+        "Arbitrary guesswork",
+        "Unverified shortcuts",
+        "Skipping safety checks"
+      ],
+      "ans": "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+      "sol": "Introduction to Hospitality & Tourism Industry establishes foundational CISCE 2027 competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #22] In Introduction to Hospitality & Tourism Industry, why is systematic preparation essential before execution?",
+      "options": [
+        "Prevents avoidable errors and ensures consistent quality",
+        "Increases material waste",
+        "Eliminates assessment",
+        "Reduces accuracy"
+      ],
+      "ans": "Prevents avoidable errors and ensures consistent quality",
+      "sol": "Preparation underpins reliable results.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #22] Identify the key evaluation indicator for Introduction to Hospitality & Tourism Industry:",
+      "options": [
+        "Accuracy, clarity, and adherence to CISCE guidelines",
+        "Speed regardless of errors",
+        "Skipping verification",
+        "Incomplete records"
+      ],
+      "ans": "Accuracy, clarity, and adherence to CISCE guidelines",
+      "sol": "CISCE rubrics prioritise accuracy and completeness.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #22] Which mistake most commonly lowers scores in Introduction to Hospitality & Tourism Industry?",
+      "options": [
+        "Ignoring prescribed format, conventions, or safety norms",
+        "Double-checking steps",
+        "Using proper terminology",
+        "Structured presentation"
+      ],
+      "ans": "Ignoring prescribed format, conventions, or safety norms",
+      "sol": "Format & SOP compliance is mandatory.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #22] Which statement accurately characterises Front Office Operations & Guest Cycle?",
+      "options": [
+        "Structured application of Front Office Operations & Guest Cycle principles",
+        "No structured methodology",
+        "Outdated Class 8 trivia",
+        "Unrelated theory"
+      ],
+      "ans": "Structured application of Front Office Operations & Guest Cycle principles",
+      "sol": "Core unit requirement for Front Office Operations & Guest Cycle.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #22] When analysing Front Office Operations & Guest Cycle, what must be verified first?",
+      "options": [
+        "Baseline conditions, tools/rules, and target specifications",
+        "Unchecked assumptions",
+        "Expired data",
+        "Skipping calibration"
+      ],
+      "ans": "Baseline conditions, tools/rules, and target specifications",
+      "sol": "Baseline validation ensures validity.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #22] How does Front Office Operations & Guest Cycle connect to practical problem solving in Hospitality Management?",
+      "options": [
+        "Bridges conceptual rules with authentic real-world execution",
+        "Pure rote memorisation only",
+        "Has no practical link",
+        "Bypasses quality checks"
+      ],
+      "ans": "Bridges conceptual rules with authentic real-world execution",
+      "sol": "CISCE stresses applied competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #22] Which factor weakens outcomes in Front Office Operations & Guest Cycle?",
+      "options": [
+        "Lack of standardisation and poor documentation",
+        "Quality control",
+        "Clear checklists",
+        "Trained supervision"
+      ],
+      "ans": "Lack of standardisation and poor documentation",
+      "sol": "Documentation & consistency preserve quality.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #22] Identify the primary objective of Housekeeping, Hygiene and Guest Safety Standards in the 2027 syllabus:",
+      "options": [
+        "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+        "Ignoring ethical standards",
+        "Reducing precision",
+        "Skipping review"
+      ],
+      "ans": "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+      "sol": "Direct alignment with Housekeeping, Hygiene and Guest Safety Standards.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #22] During Housekeeping, Hygiene and Guest Safety Standards tasks, continuous monitoring helps to:",
+      "options": [
+        "Detect deviations early and apply corrective action",
+        "Increase defects",
+        "Delay reporting",
+        "Ignore feedback"
+      ],
+      "ans": "Detect deviations early and apply corrective action",
+      "sol": "Continuous monitoring prevents compounding errors.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #22] Which resource is indispensable for Housekeeping, Hygiene and Guest Safety Standards?",
+      "options": [
+        "Verified reference standards and trained technique",
+        "Guesswork",
+        "Outdated tools",
+        "Zero planning"
+      ],
+      "ans": "Verified reference standards and trained technique",
+      "sol": "Standards ensure reproducibility.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #22] Which ethical, safety, or professional norm governs Food & Beverage Service and Etiquette?",
+      "options": [
+        "Safety compliance, honesty, and respect for standards",
+        "Concealing faults",
+        "Unsafe shortcuts",
+        "Ignoring guidelines"
+      ],
+      "ans": "Safety compliance, honesty, and respect for standards",
+      "sol": "Professional & ethical standards in Food & Beverage Service and Etiquette.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #22] How does modern practice enhance Food & Beverage Service and Etiquette?",
+      "options": [
+        "Improved precision, record tracking, and sustainability",
+        "More manual errors",
+        "Removing safety rules",
+        "Higher waste"
+      ],
+      "ans": "Improved precision, record tracking, and sustainability",
+      "sol": "Modern workflows raise quality & safety.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #22] What is the final step after completing a task in Food & Beverage Service and Etiquette?",
+      "options": [
+        "Verification against rubric, clean-up, and documentation",
+        "Leaving tools unattended",
+        "Skipping inspection",
+        "Discarding logs"
+      ],
+      "ans": "Verification against rubric, clean-up, and documentation",
+      "sol": "Verification closes the quality loop.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #22] For ICSE Class X Hospitality Management, how are External & Internal marks structured?",
+      "options": [
+        "100 External + 100 Internal (scaled 50:50)",
+        "50 External only",
+        "70 External + 30 Practical",
+        "100% Internal only"
+      ],
+      "ans": "100 External + 100 Internal (scaled 50:50)",
+      "sol": "Group I/II follow 80:20; Group III follows 50:50.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #23] Which core concept directly anchors Introduction to Hospitality & Tourism Industry in ICSE Hospitality Management?",
+      "options": [
+        "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+        "Arbitrary guesswork",
+        "Unverified shortcuts",
+        "Skipping safety checks"
+      ],
+      "ans": "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+      "sol": "Introduction to Hospitality & Tourism Industry establishes foundational CISCE 2027 competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #23] In Introduction to Hospitality & Tourism Industry, why is systematic preparation essential before execution?",
+      "options": [
+        "Prevents avoidable errors and ensures consistent quality",
+        "Increases material waste",
+        "Eliminates assessment",
+        "Reduces accuracy"
+      ],
+      "ans": "Prevents avoidable errors and ensures consistent quality",
+      "sol": "Preparation underpins reliable results.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #23] Identify the key evaluation indicator for Introduction to Hospitality & Tourism Industry:",
+      "options": [
+        "Accuracy, clarity, and adherence to CISCE guidelines",
+        "Speed regardless of errors",
+        "Skipping verification",
+        "Incomplete records"
+      ],
+      "ans": "Accuracy, clarity, and adherence to CISCE guidelines",
+      "sol": "CISCE rubrics prioritise accuracy and completeness.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #23] Which mistake most commonly lowers scores in Introduction to Hospitality & Tourism Industry?",
+      "options": [
+        "Ignoring prescribed format, conventions, or safety norms",
+        "Double-checking steps",
+        "Using proper terminology",
+        "Structured presentation"
+      ],
+      "ans": "Ignoring prescribed format, conventions, or safety norms",
+      "sol": "Format & SOP compliance is mandatory.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #23] Which statement accurately characterises Front Office Operations & Guest Cycle?",
+      "options": [
+        "Structured application of Front Office Operations & Guest Cycle principles",
+        "No structured methodology",
+        "Outdated Class 8 trivia",
+        "Unrelated theory"
+      ],
+      "ans": "Structured application of Front Office Operations & Guest Cycle principles",
+      "sol": "Core unit requirement for Front Office Operations & Guest Cycle.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #23] When analysing Front Office Operations & Guest Cycle, what must be verified first?",
+      "options": [
+        "Baseline conditions, tools/rules, and target specifications",
+        "Unchecked assumptions",
+        "Expired data",
+        "Skipping calibration"
+      ],
+      "ans": "Baseline conditions, tools/rules, and target specifications",
+      "sol": "Baseline validation ensures validity.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #23] How does Front Office Operations & Guest Cycle connect to practical problem solving in Hospitality Management?",
+      "options": [
+        "Bridges conceptual rules with authentic real-world execution",
+        "Pure rote memorisation only",
+        "Has no practical link",
+        "Bypasses quality checks"
+      ],
+      "ans": "Bridges conceptual rules with authentic real-world execution",
+      "sol": "CISCE stresses applied competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #23] Which factor weakens outcomes in Front Office Operations & Guest Cycle?",
+      "options": [
+        "Lack of standardisation and poor documentation",
+        "Quality control",
+        "Clear checklists",
+        "Trained supervision"
+      ],
+      "ans": "Lack of standardisation and poor documentation",
+      "sol": "Documentation & consistency preserve quality.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #23] Identify the primary objective of Housekeeping, Hygiene and Guest Safety Standards in the 2027 syllabus:",
+      "options": [
+        "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+        "Ignoring ethical standards",
+        "Reducing precision",
+        "Skipping review"
+      ],
+      "ans": "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+      "sol": "Direct alignment with Housekeeping, Hygiene and Guest Safety Standards.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #23] During Housekeeping, Hygiene and Guest Safety Standards tasks, continuous monitoring helps to:",
+      "options": [
+        "Detect deviations early and apply corrective action",
+        "Increase defects",
+        "Delay reporting",
+        "Ignore feedback"
+      ],
+      "ans": "Detect deviations early and apply corrective action",
+      "sol": "Continuous monitoring prevents compounding errors.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #23] Which resource is indispensable for Housekeeping, Hygiene and Guest Safety Standards?",
+      "options": [
+        "Verified reference standards and trained technique",
+        "Guesswork",
+        "Outdated tools",
+        "Zero planning"
+      ],
+      "ans": "Verified reference standards and trained technique",
+      "sol": "Standards ensure reproducibility.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #23] Which ethical, safety, or professional norm governs Food & Beverage Service and Etiquette?",
+      "options": [
+        "Safety compliance, honesty, and respect for standards",
+        "Concealing faults",
+        "Unsafe shortcuts",
+        "Ignoring guidelines"
+      ],
+      "ans": "Safety compliance, honesty, and respect for standards",
+      "sol": "Professional & ethical standards in Food & Beverage Service and Etiquette.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #23] How does modern practice enhance Food & Beverage Service and Etiquette?",
+      "options": [
+        "Improved precision, record tracking, and sustainability",
+        "More manual errors",
+        "Removing safety rules",
+        "Higher waste"
+      ],
+      "ans": "Improved precision, record tracking, and sustainability",
+      "sol": "Modern workflows raise quality & safety.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #23] What is the final step after completing a task in Food & Beverage Service and Etiquette?",
+      "options": [
+        "Verification against rubric, clean-up, and documentation",
+        "Leaving tools unattended",
+        "Skipping inspection",
+        "Discarding logs"
+      ],
+      "ans": "Verification against rubric, clean-up, and documentation",
+      "sol": "Verification closes the quality loop.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #23] For ICSE Class X Hospitality Management, how are External & Internal marks structured?",
+      "options": [
+        "100 External + 100 Internal (scaled 50:50)",
+        "50 External only",
+        "70 External + 30 Practical",
+        "100% Internal only"
+      ],
+      "ans": "100 External + 100 Internal (scaled 50:50)",
+      "sol": "Group I/II follow 80:20; Group III follows 50:50.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #24] Which core concept directly anchors Introduction to Hospitality & Tourism Industry in ICSE Hospitality Management?",
+      "options": [
+        "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+        "Arbitrary guesswork",
+        "Unverified shortcuts",
+        "Skipping safety checks"
+      ],
+      "ans": "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+      "sol": "Introduction to Hospitality & Tourism Industry establishes foundational CISCE 2027 competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #24] In Introduction to Hospitality & Tourism Industry, why is systematic preparation essential before execution?",
+      "options": [
+        "Prevents avoidable errors and ensures consistent quality",
+        "Increases material waste",
+        "Eliminates assessment",
+        "Reduces accuracy"
+      ],
+      "ans": "Prevents avoidable errors and ensures consistent quality",
+      "sol": "Preparation underpins reliable results.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #24] Identify the key evaluation indicator for Introduction to Hospitality & Tourism Industry:",
+      "options": [
+        "Accuracy, clarity, and adherence to CISCE guidelines",
+        "Speed regardless of errors",
+        "Skipping verification",
+        "Incomplete records"
+      ],
+      "ans": "Accuracy, clarity, and adherence to CISCE guidelines",
+      "sol": "CISCE rubrics prioritise accuracy and completeness.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #24] Which mistake most commonly lowers scores in Introduction to Hospitality & Tourism Industry?",
+      "options": [
+        "Ignoring prescribed format, conventions, or safety norms",
+        "Double-checking steps",
+        "Using proper terminology",
+        "Structured presentation"
+      ],
+      "ans": "Ignoring prescribed format, conventions, or safety norms",
+      "sol": "Format & SOP compliance is mandatory.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #24] Which statement accurately characterises Front Office Operations & Guest Cycle?",
+      "options": [
+        "Structured application of Front Office Operations & Guest Cycle principles",
+        "No structured methodology",
+        "Outdated Class 8 trivia",
+        "Unrelated theory"
+      ],
+      "ans": "Structured application of Front Office Operations & Guest Cycle principles",
+      "sol": "Core unit requirement for Front Office Operations & Guest Cycle.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #24] When analysing Front Office Operations & Guest Cycle, what must be verified first?",
+      "options": [
+        "Baseline conditions, tools/rules, and target specifications",
+        "Unchecked assumptions",
+        "Expired data",
+        "Skipping calibration"
+      ],
+      "ans": "Baseline conditions, tools/rules, and target specifications",
+      "sol": "Baseline validation ensures validity.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #24] How does Front Office Operations & Guest Cycle connect to practical problem solving in Hospitality Management?",
+      "options": [
+        "Bridges conceptual rules with authentic real-world execution",
+        "Pure rote memorisation only",
+        "Has no practical link",
+        "Bypasses quality checks"
+      ],
+      "ans": "Bridges conceptual rules with authentic real-world execution",
+      "sol": "CISCE stresses applied competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #24] Which factor weakens outcomes in Front Office Operations & Guest Cycle?",
+      "options": [
+        "Lack of standardisation and poor documentation",
+        "Quality control",
+        "Clear checklists",
+        "Trained supervision"
+      ],
+      "ans": "Lack of standardisation and poor documentation",
+      "sol": "Documentation & consistency preserve quality.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #24] Identify the primary objective of Housekeeping, Hygiene and Guest Safety Standards in the 2027 syllabus:",
+      "options": [
+        "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+        "Ignoring ethical standards",
+        "Reducing precision",
+        "Skipping review"
+      ],
+      "ans": "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+      "sol": "Direct alignment with Housekeeping, Hygiene and Guest Safety Standards.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #24] During Housekeeping, Hygiene and Guest Safety Standards tasks, continuous monitoring helps to:",
+      "options": [
+        "Detect deviations early and apply corrective action",
+        "Increase defects",
+        "Delay reporting",
+        "Ignore feedback"
+      ],
+      "ans": "Detect deviations early and apply corrective action",
+      "sol": "Continuous monitoring prevents compounding errors.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #24] Which resource is indispensable for Housekeeping, Hygiene and Guest Safety Standards?",
+      "options": [
+        "Verified reference standards and trained technique",
+        "Guesswork",
+        "Outdated tools",
+        "Zero planning"
+      ],
+      "ans": "Verified reference standards and trained technique",
+      "sol": "Standards ensure reproducibility.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #24] Which ethical, safety, or professional norm governs Food & Beverage Service and Etiquette?",
+      "options": [
+        "Safety compliance, honesty, and respect for standards",
+        "Concealing faults",
+        "Unsafe shortcuts",
+        "Ignoring guidelines"
+      ],
+      "ans": "Safety compliance, honesty, and respect for standards",
+      "sol": "Professional & ethical standards in Food & Beverage Service and Etiquette.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #24] How does modern practice enhance Food & Beverage Service and Etiquette?",
+      "options": [
+        "Improved precision, record tracking, and sustainability",
+        "More manual errors",
+        "Removing safety rules",
+        "Higher waste"
+      ],
+      "ans": "Improved precision, record tracking, and sustainability",
+      "sol": "Modern workflows raise quality & safety.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #24] What is the final step after completing a task in Food & Beverage Service and Etiquette?",
+      "options": [
+        "Verification against rubric, clean-up, and documentation",
+        "Leaving tools unattended",
+        "Skipping inspection",
+        "Discarding logs"
+      ],
+      "ans": "Verification against rubric, clean-up, and documentation",
+      "sol": "Verification closes the quality loop.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #24] For ICSE Class X Hospitality Management, how are External & Internal marks structured?",
+      "options": [
+        "100 External + 100 Internal (scaled 50:50)",
+        "50 External only",
+        "70 External + 30 Practical",
+        "100% Internal only"
+      ],
+      "ans": "100 External + 100 Internal (scaled 50:50)",
+      "sol": "Group I/II follow 80:20; Group III follows 50:50.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #25] Which core concept directly anchors Introduction to Hospitality & Tourism Industry in ICSE Hospitality Management?",
+      "options": [
+        "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+        "Arbitrary guesswork",
+        "Unverified shortcuts",
+        "Skipping safety checks"
+      ],
+      "ans": "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+      "sol": "Introduction to Hospitality & Tourism Industry establishes foundational CISCE 2027 competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #25] In Introduction to Hospitality & Tourism Industry, why is systematic preparation essential before execution?",
+      "options": [
+        "Prevents avoidable errors and ensures consistent quality",
+        "Increases material waste",
+        "Eliminates assessment",
+        "Reduces accuracy"
+      ],
+      "ans": "Prevents avoidable errors and ensures consistent quality",
+      "sol": "Preparation underpins reliable results.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #25] Identify the key evaluation indicator for Introduction to Hospitality & Tourism Industry:",
+      "options": [
+        "Accuracy, clarity, and adherence to CISCE guidelines",
+        "Speed regardless of errors",
+        "Skipping verification",
+        "Incomplete records"
+      ],
+      "ans": "Accuracy, clarity, and adherence to CISCE guidelines",
+      "sol": "CISCE rubrics prioritise accuracy and completeness.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #25] Which mistake most commonly lowers scores in Introduction to Hospitality & Tourism Industry?",
+      "options": [
+        "Ignoring prescribed format, conventions, or safety norms",
+        "Double-checking steps",
+        "Using proper terminology",
+        "Structured presentation"
+      ],
+      "ans": "Ignoring prescribed format, conventions, or safety norms",
+      "sol": "Format & SOP compliance is mandatory.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #25] Which statement accurately characterises Front Office Operations & Guest Cycle?",
+      "options": [
+        "Structured application of Front Office Operations & Guest Cycle principles",
+        "No structured methodology",
+        "Outdated Class 8 trivia",
+        "Unrelated theory"
+      ],
+      "ans": "Structured application of Front Office Operations & Guest Cycle principles",
+      "sol": "Core unit requirement for Front Office Operations & Guest Cycle.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #25] When analysing Front Office Operations & Guest Cycle, what must be verified first?",
+      "options": [
+        "Baseline conditions, tools/rules, and target specifications",
+        "Unchecked assumptions",
+        "Expired data",
+        "Skipping calibration"
+      ],
+      "ans": "Baseline conditions, tools/rules, and target specifications",
+      "sol": "Baseline validation ensures validity.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #25] How does Front Office Operations & Guest Cycle connect to practical problem solving in Hospitality Management?",
+      "options": [
+        "Bridges conceptual rules with authentic real-world execution",
+        "Pure rote memorisation only",
+        "Has no practical link",
+        "Bypasses quality checks"
+      ],
+      "ans": "Bridges conceptual rules with authentic real-world execution",
+      "sol": "CISCE stresses applied competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #25] Which factor weakens outcomes in Front Office Operations & Guest Cycle?",
+      "options": [
+        "Lack of standardisation and poor documentation",
+        "Quality control",
+        "Clear checklists",
+        "Trained supervision"
+      ],
+      "ans": "Lack of standardisation and poor documentation",
+      "sol": "Documentation & consistency preserve quality.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #25] Identify the primary objective of Housekeeping, Hygiene and Guest Safety Standards in the 2027 syllabus:",
+      "options": [
+        "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+        "Ignoring ethical standards",
+        "Reducing precision",
+        "Skipping review"
+      ],
+      "ans": "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+      "sol": "Direct alignment with Housekeeping, Hygiene and Guest Safety Standards.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #25] During Housekeeping, Hygiene and Guest Safety Standards tasks, continuous monitoring helps to:",
+      "options": [
+        "Detect deviations early and apply corrective action",
+        "Increase defects",
+        "Delay reporting",
+        "Ignore feedback"
+      ],
+      "ans": "Detect deviations early and apply corrective action",
+      "sol": "Continuous monitoring prevents compounding errors.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #25] Which resource is indispensable for Housekeeping, Hygiene and Guest Safety Standards?",
+      "options": [
+        "Verified reference standards and trained technique",
+        "Guesswork",
+        "Outdated tools",
+        "Zero planning"
+      ],
+      "ans": "Verified reference standards and trained technique",
+      "sol": "Standards ensure reproducibility.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #25] Which ethical, safety, or professional norm governs Food & Beverage Service and Etiquette?",
+      "options": [
+        "Safety compliance, honesty, and respect for standards",
+        "Concealing faults",
+        "Unsafe shortcuts",
+        "Ignoring guidelines"
+      ],
+      "ans": "Safety compliance, honesty, and respect for standards",
+      "sol": "Professional & ethical standards in Food & Beverage Service and Etiquette.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #25] How does modern practice enhance Food & Beverage Service and Etiquette?",
+      "options": [
+        "Improved precision, record tracking, and sustainability",
+        "More manual errors",
+        "Removing safety rules",
+        "Higher waste"
+      ],
+      "ans": "Improved precision, record tracking, and sustainability",
+      "sol": "Modern workflows raise quality & safety.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #25] What is the final step after completing a task in Food & Beverage Service and Etiquette?",
+      "options": [
+        "Verification against rubric, clean-up, and documentation",
+        "Leaving tools unattended",
+        "Skipping inspection",
+        "Discarding logs"
+      ],
+      "ans": "Verification against rubric, clean-up, and documentation",
+      "sol": "Verification closes the quality loop.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #25] For ICSE Class X Hospitality Management, how are External & Internal marks structured?",
+      "options": [
+        "100 External + 100 Internal (scaled 50:50)",
+        "50 External only",
+        "70 External + 30 Practical",
+        "100% Internal only"
+      ],
+      "ans": "100 External + 100 Internal (scaled 50:50)",
+      "sol": "Group I/II follow 80:20; Group III follows 50:50.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #26] Which core concept directly anchors Introduction to Hospitality & Tourism Industry in ICSE Hospitality Management?",
+      "options": [
+        "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+        "Arbitrary guesswork",
+        "Unverified shortcuts",
+        "Skipping safety checks"
+      ],
+      "ans": "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+      "sol": "Introduction to Hospitality & Tourism Industry establishes foundational CISCE 2027 competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #26] In Introduction to Hospitality & Tourism Industry, why is systematic preparation essential before execution?",
+      "options": [
+        "Prevents avoidable errors and ensures consistent quality",
+        "Increases material waste",
+        "Eliminates assessment",
+        "Reduces accuracy"
+      ],
+      "ans": "Prevents avoidable errors and ensures consistent quality",
+      "sol": "Preparation underpins reliable results.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #26] Identify the key evaluation indicator for Introduction to Hospitality & Tourism Industry:",
+      "options": [
+        "Accuracy, clarity, and adherence to CISCE guidelines",
+        "Speed regardless of errors",
+        "Skipping verification",
+        "Incomplete records"
+      ],
+      "ans": "Accuracy, clarity, and adherence to CISCE guidelines",
+      "sol": "CISCE rubrics prioritise accuracy and completeness.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #26] Which mistake most commonly lowers scores in Introduction to Hospitality & Tourism Industry?",
+      "options": [
+        "Ignoring prescribed format, conventions, or safety norms",
+        "Double-checking steps",
+        "Using proper terminology",
+        "Structured presentation"
+      ],
+      "ans": "Ignoring prescribed format, conventions, or safety norms",
+      "sol": "Format & SOP compliance is mandatory.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #26] Which statement accurately characterises Front Office Operations & Guest Cycle?",
+      "options": [
+        "Structured application of Front Office Operations & Guest Cycle principles",
+        "No structured methodology",
+        "Outdated Class 8 trivia",
+        "Unrelated theory"
+      ],
+      "ans": "Structured application of Front Office Operations & Guest Cycle principles",
+      "sol": "Core unit requirement for Front Office Operations & Guest Cycle.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #26] When analysing Front Office Operations & Guest Cycle, what must be verified first?",
+      "options": [
+        "Baseline conditions, tools/rules, and target specifications",
+        "Unchecked assumptions",
+        "Expired data",
+        "Skipping calibration"
+      ],
+      "ans": "Baseline conditions, tools/rules, and target specifications",
+      "sol": "Baseline validation ensures validity.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #26] How does Front Office Operations & Guest Cycle connect to practical problem solving in Hospitality Management?",
+      "options": [
+        "Bridges conceptual rules with authentic real-world execution",
+        "Pure rote memorisation only",
+        "Has no practical link",
+        "Bypasses quality checks"
+      ],
+      "ans": "Bridges conceptual rules with authentic real-world execution",
+      "sol": "CISCE stresses applied competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #26] Which factor weakens outcomes in Front Office Operations & Guest Cycle?",
+      "options": [
+        "Lack of standardisation and poor documentation",
+        "Quality control",
+        "Clear checklists",
+        "Trained supervision"
+      ],
+      "ans": "Lack of standardisation and poor documentation",
+      "sol": "Documentation & consistency preserve quality.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #26] Identify the primary objective of Housekeeping, Hygiene and Guest Safety Standards in the 2027 syllabus:",
+      "options": [
+        "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+        "Ignoring ethical standards",
+        "Reducing precision",
+        "Skipping review"
+      ],
+      "ans": "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+      "sol": "Direct alignment with Housekeeping, Hygiene and Guest Safety Standards.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #26] During Housekeeping, Hygiene and Guest Safety Standards tasks, continuous monitoring helps to:",
+      "options": [
+        "Detect deviations early and apply corrective action",
+        "Increase defects",
+        "Delay reporting",
+        "Ignore feedback"
+      ],
+      "ans": "Detect deviations early and apply corrective action",
+      "sol": "Continuous monitoring prevents compounding errors.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #26] Which resource is indispensable for Housekeeping, Hygiene and Guest Safety Standards?",
+      "options": [
+        "Verified reference standards and trained technique",
+        "Guesswork",
+        "Outdated tools",
+        "Zero planning"
+      ],
+      "ans": "Verified reference standards and trained technique",
+      "sol": "Standards ensure reproducibility.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #26] Which ethical, safety, or professional norm governs Food & Beverage Service and Etiquette?",
+      "options": [
+        "Safety compliance, honesty, and respect for standards",
+        "Concealing faults",
+        "Unsafe shortcuts",
+        "Ignoring guidelines"
+      ],
+      "ans": "Safety compliance, honesty, and respect for standards",
+      "sol": "Professional & ethical standards in Food & Beverage Service and Etiquette.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #26] How does modern practice enhance Food & Beverage Service and Etiquette?",
+      "options": [
+        "Improved precision, record tracking, and sustainability",
+        "More manual errors",
+        "Removing safety rules",
+        "Higher waste"
+      ],
+      "ans": "Improved precision, record tracking, and sustainability",
+      "sol": "Modern workflows raise quality & safety.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #26] What is the final step after completing a task in Food & Beverage Service and Etiquette?",
+      "options": [
+        "Verification against rubric, clean-up, and documentation",
+        "Leaving tools unattended",
+        "Skipping inspection",
+        "Discarding logs"
+      ],
+      "ans": "Verification against rubric, clean-up, and documentation",
+      "sol": "Verification closes the quality loop.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #26] For ICSE Class X Hospitality Management, how are External & Internal marks structured?",
+      "options": [
+        "100 External + 100 Internal (scaled 50:50)",
+        "50 External only",
+        "70 External + 30 Practical",
+        "100% Internal only"
+      ],
+      "ans": "100 External + 100 Internal (scaled 50:50)",
+      "sol": "Group I/II follow 80:20; Group III follows 50:50.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #27] Which core concept directly anchors Introduction to Hospitality & Tourism Industry in ICSE Hospitality Management?",
+      "options": [
+        "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+        "Arbitrary guesswork",
+        "Unverified shortcuts",
+        "Skipping safety checks"
+      ],
+      "ans": "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+      "sol": "Introduction to Hospitality & Tourism Industry establishes foundational CISCE 2027 competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #27] In Introduction to Hospitality & Tourism Industry, why is systematic preparation essential before execution?",
+      "options": [
+        "Prevents avoidable errors and ensures consistent quality",
+        "Increases material waste",
+        "Eliminates assessment",
+        "Reduces accuracy"
+      ],
+      "ans": "Prevents avoidable errors and ensures consistent quality",
+      "sol": "Preparation underpins reliable results.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #27] Identify the key evaluation indicator for Introduction to Hospitality & Tourism Industry:",
+      "options": [
+        "Accuracy, clarity, and adherence to CISCE guidelines",
+        "Speed regardless of errors",
+        "Skipping verification",
+        "Incomplete records"
+      ],
+      "ans": "Accuracy, clarity, and adherence to CISCE guidelines",
+      "sol": "CISCE rubrics prioritise accuracy and completeness.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #27] Which mistake most commonly lowers scores in Introduction to Hospitality & Tourism Industry?",
+      "options": [
+        "Ignoring prescribed format, conventions, or safety norms",
+        "Double-checking steps",
+        "Using proper terminology",
+        "Structured presentation"
+      ],
+      "ans": "Ignoring prescribed format, conventions, or safety norms",
+      "sol": "Format & SOP compliance is mandatory.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #27] Which statement accurately characterises Front Office Operations & Guest Cycle?",
+      "options": [
+        "Structured application of Front Office Operations & Guest Cycle principles",
+        "No structured methodology",
+        "Outdated Class 8 trivia",
+        "Unrelated theory"
+      ],
+      "ans": "Structured application of Front Office Operations & Guest Cycle principles",
+      "sol": "Core unit requirement for Front Office Operations & Guest Cycle.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #27] When analysing Front Office Operations & Guest Cycle, what must be verified first?",
+      "options": [
+        "Baseline conditions, tools/rules, and target specifications",
+        "Unchecked assumptions",
+        "Expired data",
+        "Skipping calibration"
+      ],
+      "ans": "Baseline conditions, tools/rules, and target specifications",
+      "sol": "Baseline validation ensures validity.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #27] How does Front Office Operations & Guest Cycle connect to practical problem solving in Hospitality Management?",
+      "options": [
+        "Bridges conceptual rules with authentic real-world execution",
+        "Pure rote memorisation only",
+        "Has no practical link",
+        "Bypasses quality checks"
+      ],
+      "ans": "Bridges conceptual rules with authentic real-world execution",
+      "sol": "CISCE stresses applied competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #27] Which factor weakens outcomes in Front Office Operations & Guest Cycle?",
+      "options": [
+        "Lack of standardisation and poor documentation",
+        "Quality control",
+        "Clear checklists",
+        "Trained supervision"
+      ],
+      "ans": "Lack of standardisation and poor documentation",
+      "sol": "Documentation & consistency preserve quality.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #27] Identify the primary objective of Housekeeping, Hygiene and Guest Safety Standards in the 2027 syllabus:",
+      "options": [
+        "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+        "Ignoring ethical standards",
+        "Reducing precision",
+        "Skipping review"
+      ],
+      "ans": "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+      "sol": "Direct alignment with Housekeeping, Hygiene and Guest Safety Standards.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #27] During Housekeeping, Hygiene and Guest Safety Standards tasks, continuous monitoring helps to:",
+      "options": [
+        "Detect deviations early and apply corrective action",
+        "Increase defects",
+        "Delay reporting",
+        "Ignore feedback"
+      ],
+      "ans": "Detect deviations early and apply corrective action",
+      "sol": "Continuous monitoring prevents compounding errors.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #27] Which resource is indispensable for Housekeeping, Hygiene and Guest Safety Standards?",
+      "options": [
+        "Verified reference standards and trained technique",
+        "Guesswork",
+        "Outdated tools",
+        "Zero planning"
+      ],
+      "ans": "Verified reference standards and trained technique",
+      "sol": "Standards ensure reproducibility.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #27] Which ethical, safety, or professional norm governs Food & Beverage Service and Etiquette?",
+      "options": [
+        "Safety compliance, honesty, and respect for standards",
+        "Concealing faults",
+        "Unsafe shortcuts",
+        "Ignoring guidelines"
+      ],
+      "ans": "Safety compliance, honesty, and respect for standards",
+      "sol": "Professional & ethical standards in Food & Beverage Service and Etiquette.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #27] How does modern practice enhance Food & Beverage Service and Etiquette?",
+      "options": [
+        "Improved precision, record tracking, and sustainability",
+        "More manual errors",
+        "Removing safety rules",
+        "Higher waste"
+      ],
+      "ans": "Improved precision, record tracking, and sustainability",
+      "sol": "Modern workflows raise quality & safety.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #27] What is the final step after completing a task in Food & Beverage Service and Etiquette?",
+      "options": [
+        "Verification against rubric, clean-up, and documentation",
+        "Leaving tools unattended",
+        "Skipping inspection",
+        "Discarding logs"
+      ],
+      "ans": "Verification against rubric, clean-up, and documentation",
+      "sol": "Verification closes the quality loop.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #27] For ICSE Class X Hospitality Management, how are External & Internal marks structured?",
+      "options": [
+        "100 External + 100 Internal (scaled 50:50)",
+        "50 External only",
+        "70 External + 30 Practical",
+        "100% Internal only"
+      ],
+      "ans": "100 External + 100 Internal (scaled 50:50)",
+      "sol": "Group I/II follow 80:20; Group III follows 50:50.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #28] Which core concept directly anchors Introduction to Hospitality & Tourism Industry in ICSE Hospitality Management?",
+      "options": [
+        "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+        "Arbitrary guesswork",
+        "Unverified shortcuts",
+        "Skipping safety checks"
+      ],
+      "ans": "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+      "sol": "Introduction to Hospitality & Tourism Industry establishes foundational CISCE 2027 competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #28] In Introduction to Hospitality & Tourism Industry, why is systematic preparation essential before execution?",
+      "options": [
+        "Prevents avoidable errors and ensures consistent quality",
+        "Increases material waste",
+        "Eliminates assessment",
+        "Reduces accuracy"
+      ],
+      "ans": "Prevents avoidable errors and ensures consistent quality",
+      "sol": "Preparation underpins reliable results.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #28] Identify the key evaluation indicator for Introduction to Hospitality & Tourism Industry:",
+      "options": [
+        "Accuracy, clarity, and adherence to CISCE guidelines",
+        "Speed regardless of errors",
+        "Skipping verification",
+        "Incomplete records"
+      ],
+      "ans": "Accuracy, clarity, and adherence to CISCE guidelines",
+      "sol": "CISCE rubrics prioritise accuracy and completeness.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #28] Which mistake most commonly lowers scores in Introduction to Hospitality & Tourism Industry?",
+      "options": [
+        "Ignoring prescribed format, conventions, or safety norms",
+        "Double-checking steps",
+        "Using proper terminology",
+        "Structured presentation"
+      ],
+      "ans": "Ignoring prescribed format, conventions, or safety norms",
+      "sol": "Format & SOP compliance is mandatory.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #28] Which statement accurately characterises Front Office Operations & Guest Cycle?",
+      "options": [
+        "Structured application of Front Office Operations & Guest Cycle principles",
+        "No structured methodology",
+        "Outdated Class 8 trivia",
+        "Unrelated theory"
+      ],
+      "ans": "Structured application of Front Office Operations & Guest Cycle principles",
+      "sol": "Core unit requirement for Front Office Operations & Guest Cycle.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #28] When analysing Front Office Operations & Guest Cycle, what must be verified first?",
+      "options": [
+        "Baseline conditions, tools/rules, and target specifications",
+        "Unchecked assumptions",
+        "Expired data",
+        "Skipping calibration"
+      ],
+      "ans": "Baseline conditions, tools/rules, and target specifications",
+      "sol": "Baseline validation ensures validity.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #28] How does Front Office Operations & Guest Cycle connect to practical problem solving in Hospitality Management?",
+      "options": [
+        "Bridges conceptual rules with authentic real-world execution",
+        "Pure rote memorisation only",
+        "Has no practical link",
+        "Bypasses quality checks"
+      ],
+      "ans": "Bridges conceptual rules with authentic real-world execution",
+      "sol": "CISCE stresses applied competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #28] Which factor weakens outcomes in Front Office Operations & Guest Cycle?",
+      "options": [
+        "Lack of standardisation and poor documentation",
+        "Quality control",
+        "Clear checklists",
+        "Trained supervision"
+      ],
+      "ans": "Lack of standardisation and poor documentation",
+      "sol": "Documentation & consistency preserve quality.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #28] Identify the primary objective of Housekeeping, Hygiene and Guest Safety Standards in the 2027 syllabus:",
+      "options": [
+        "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+        "Ignoring ethical standards",
+        "Reducing precision",
+        "Skipping review"
+      ],
+      "ans": "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+      "sol": "Direct alignment with Housekeeping, Hygiene and Guest Safety Standards.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #28] During Housekeeping, Hygiene and Guest Safety Standards tasks, continuous monitoring helps to:",
+      "options": [
+        "Detect deviations early and apply corrective action",
+        "Increase defects",
+        "Delay reporting",
+        "Ignore feedback"
+      ],
+      "ans": "Detect deviations early and apply corrective action",
+      "sol": "Continuous monitoring prevents compounding errors.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #28] Which resource is indispensable for Housekeeping, Hygiene and Guest Safety Standards?",
+      "options": [
+        "Verified reference standards and trained technique",
+        "Guesswork",
+        "Outdated tools",
+        "Zero planning"
+      ],
+      "ans": "Verified reference standards and trained technique",
+      "sol": "Standards ensure reproducibility.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #28] Which ethical, safety, or professional norm governs Food & Beverage Service and Etiquette?",
+      "options": [
+        "Safety compliance, honesty, and respect for standards",
+        "Concealing faults",
+        "Unsafe shortcuts",
+        "Ignoring guidelines"
+      ],
+      "ans": "Safety compliance, honesty, and respect for standards",
+      "sol": "Professional & ethical standards in Food & Beverage Service and Etiquette.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #28] How does modern practice enhance Food & Beverage Service and Etiquette?",
+      "options": [
+        "Improved precision, record tracking, and sustainability",
+        "More manual errors",
+        "Removing safety rules",
+        "Higher waste"
+      ],
+      "ans": "Improved precision, record tracking, and sustainability",
+      "sol": "Modern workflows raise quality & safety.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #28] What is the final step after completing a task in Food & Beverage Service and Etiquette?",
+      "options": [
+        "Verification against rubric, clean-up, and documentation",
+        "Leaving tools unattended",
+        "Skipping inspection",
+        "Discarding logs"
+      ],
+      "ans": "Verification against rubric, clean-up, and documentation",
+      "sol": "Verification closes the quality loop.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #28] For ICSE Class X Hospitality Management, how are External & Internal marks structured?",
+      "options": [
+        "100 External + 100 Internal (scaled 50:50)",
+        "50 External only",
+        "70 External + 30 Practical",
+        "100% Internal only"
+      ],
+      "ans": "100 External + 100 Internal (scaled 50:50)",
+      "sol": "Group I/II follow 80:20; Group III follows 50:50.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #29] Which core concept directly anchors Introduction to Hospitality & Tourism Industry in ICSE Hospitality Management?",
+      "options": [
+        "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+        "Arbitrary guesswork",
+        "Unverified shortcuts",
+        "Skipping safety checks"
+      ],
+      "ans": "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+      "sol": "Introduction to Hospitality & Tourism Industry establishes foundational CISCE 2027 competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #29] In Introduction to Hospitality & Tourism Industry, why is systematic preparation essential before execution?",
+      "options": [
+        "Prevents avoidable errors and ensures consistent quality",
+        "Increases material waste",
+        "Eliminates assessment",
+        "Reduces accuracy"
+      ],
+      "ans": "Prevents avoidable errors and ensures consistent quality",
+      "sol": "Preparation underpins reliable results.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #29] Identify the key evaluation indicator for Introduction to Hospitality & Tourism Industry:",
+      "options": [
+        "Accuracy, clarity, and adherence to CISCE guidelines",
+        "Speed regardless of errors",
+        "Skipping verification",
+        "Incomplete records"
+      ],
+      "ans": "Accuracy, clarity, and adherence to CISCE guidelines",
+      "sol": "CISCE rubrics prioritise accuracy and completeness.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #29] Which mistake most commonly lowers scores in Introduction to Hospitality & Tourism Industry?",
+      "options": [
+        "Ignoring prescribed format, conventions, or safety norms",
+        "Double-checking steps",
+        "Using proper terminology",
+        "Structured presentation"
+      ],
+      "ans": "Ignoring prescribed format, conventions, or safety norms",
+      "sol": "Format & SOP compliance is mandatory.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #29] Which statement accurately characterises Front Office Operations & Guest Cycle?",
+      "options": [
+        "Structured application of Front Office Operations & Guest Cycle principles",
+        "No structured methodology",
+        "Outdated Class 8 trivia",
+        "Unrelated theory"
+      ],
+      "ans": "Structured application of Front Office Operations & Guest Cycle principles",
+      "sol": "Core unit requirement for Front Office Operations & Guest Cycle.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #29] When analysing Front Office Operations & Guest Cycle, what must be verified first?",
+      "options": [
+        "Baseline conditions, tools/rules, and target specifications",
+        "Unchecked assumptions",
+        "Expired data",
+        "Skipping calibration"
+      ],
+      "ans": "Baseline conditions, tools/rules, and target specifications",
+      "sol": "Baseline validation ensures validity.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #29] How does Front Office Operations & Guest Cycle connect to practical problem solving in Hospitality Management?",
+      "options": [
+        "Bridges conceptual rules with authentic real-world execution",
+        "Pure rote memorisation only",
+        "Has no practical link",
+        "Bypasses quality checks"
+      ],
+      "ans": "Bridges conceptual rules with authentic real-world execution",
+      "sol": "CISCE stresses applied competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #29] Which factor weakens outcomes in Front Office Operations & Guest Cycle?",
+      "options": [
+        "Lack of standardisation and poor documentation",
+        "Quality control",
+        "Clear checklists",
+        "Trained supervision"
+      ],
+      "ans": "Lack of standardisation and poor documentation",
+      "sol": "Documentation & consistency preserve quality.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #29] Identify the primary objective of Housekeeping, Hygiene and Guest Safety Standards in the 2027 syllabus:",
+      "options": [
+        "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+        "Ignoring ethical standards",
+        "Reducing precision",
+        "Skipping review"
+      ],
+      "ans": "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+      "sol": "Direct alignment with Housekeeping, Hygiene and Guest Safety Standards.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #29] During Housekeeping, Hygiene and Guest Safety Standards tasks, continuous monitoring helps to:",
+      "options": [
+        "Detect deviations early and apply corrective action",
+        "Increase defects",
+        "Delay reporting",
+        "Ignore feedback"
+      ],
+      "ans": "Detect deviations early and apply corrective action",
+      "sol": "Continuous monitoring prevents compounding errors.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #29] Which resource is indispensable for Housekeeping, Hygiene and Guest Safety Standards?",
+      "options": [
+        "Verified reference standards and trained technique",
+        "Guesswork",
+        "Outdated tools",
+        "Zero planning"
+      ],
+      "ans": "Verified reference standards and trained technique",
+      "sol": "Standards ensure reproducibility.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #29] Which ethical, safety, or professional norm governs Food & Beverage Service and Etiquette?",
+      "options": [
+        "Safety compliance, honesty, and respect for standards",
+        "Concealing faults",
+        "Unsafe shortcuts",
+        "Ignoring guidelines"
+      ],
+      "ans": "Safety compliance, honesty, and respect for standards",
+      "sol": "Professional & ethical standards in Food & Beverage Service and Etiquette.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #29] How does modern practice enhance Food & Beverage Service and Etiquette?",
+      "options": [
+        "Improved precision, record tracking, and sustainability",
+        "More manual errors",
+        "Removing safety rules",
+        "Higher waste"
+      ],
+      "ans": "Improved precision, record tracking, and sustainability",
+      "sol": "Modern workflows raise quality & safety.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #29] What is the final step after completing a task in Food & Beverage Service and Etiquette?",
+      "options": [
+        "Verification against rubric, clean-up, and documentation",
+        "Leaving tools unattended",
+        "Skipping inspection",
+        "Discarding logs"
+      ],
+      "ans": "Verification against rubric, clean-up, and documentation",
+      "sol": "Verification closes the quality loop.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #29] For ICSE Class X Hospitality Management, how are External & Internal marks structured?",
+      "options": [
+        "100 External + 100 Internal (scaled 50:50)",
+        "50 External only",
+        "70 External + 30 Practical",
+        "100% Internal only"
+      ],
+      "ans": "100 External + 100 Internal (scaled 50:50)",
+      "sol": "Group I/II follow 80:20; Group III follows 50:50.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #30] Which core concept directly anchors Introduction to Hospitality & Tourism Industry in ICSE Hospitality Management?",
+      "options": [
+        "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+        "Arbitrary guesswork",
+        "Unverified shortcuts",
+        "Skipping safety checks"
+      ],
+      "ans": "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+      "sol": "Introduction to Hospitality & Tourism Industry establishes foundational CISCE 2027 competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #30] In Introduction to Hospitality & Tourism Industry, why is systematic preparation essential before execution?",
+      "options": [
+        "Prevents avoidable errors and ensures consistent quality",
+        "Increases material waste",
+        "Eliminates assessment",
+        "Reduces accuracy"
+      ],
+      "ans": "Prevents avoidable errors and ensures consistent quality",
+      "sol": "Preparation underpins reliable results.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #30] Identify the key evaluation indicator for Introduction to Hospitality & Tourism Industry:",
+      "options": [
+        "Accuracy, clarity, and adherence to CISCE guidelines",
+        "Speed regardless of errors",
+        "Skipping verification",
+        "Incomplete records"
+      ],
+      "ans": "Accuracy, clarity, and adherence to CISCE guidelines",
+      "sol": "CISCE rubrics prioritise accuracy and completeness.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #30] Which mistake most commonly lowers scores in Introduction to Hospitality & Tourism Industry?",
+      "options": [
+        "Ignoring prescribed format, conventions, or safety norms",
+        "Double-checking steps",
+        "Using proper terminology",
+        "Structured presentation"
+      ],
+      "ans": "Ignoring prescribed format, conventions, or safety norms",
+      "sol": "Format & SOP compliance is mandatory.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #30] Which statement accurately characterises Front Office Operations & Guest Cycle?",
+      "options": [
+        "Structured application of Front Office Operations & Guest Cycle principles",
+        "No structured methodology",
+        "Outdated Class 8 trivia",
+        "Unrelated theory"
+      ],
+      "ans": "Structured application of Front Office Operations & Guest Cycle principles",
+      "sol": "Core unit requirement for Front Office Operations & Guest Cycle.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #30] When analysing Front Office Operations & Guest Cycle, what must be verified first?",
+      "options": [
+        "Baseline conditions, tools/rules, and target specifications",
+        "Unchecked assumptions",
+        "Expired data",
+        "Skipping calibration"
+      ],
+      "ans": "Baseline conditions, tools/rules, and target specifications",
+      "sol": "Baseline validation ensures validity.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #30] How does Front Office Operations & Guest Cycle connect to practical problem solving in Hospitality Management?",
+      "options": [
+        "Bridges conceptual rules with authentic real-world execution",
+        "Pure rote memorisation only",
+        "Has no practical link",
+        "Bypasses quality checks"
+      ],
+      "ans": "Bridges conceptual rules with authentic real-world execution",
+      "sol": "CISCE stresses applied competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #30] Which factor weakens outcomes in Front Office Operations & Guest Cycle?",
+      "options": [
+        "Lack of standardisation and poor documentation",
+        "Quality control",
+        "Clear checklists",
+        "Trained supervision"
+      ],
+      "ans": "Lack of standardisation and poor documentation",
+      "sol": "Documentation & consistency preserve quality.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #30] Identify the primary objective of Housekeeping, Hygiene and Guest Safety Standards in the 2027 syllabus:",
+      "options": [
+        "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+        "Ignoring ethical standards",
+        "Reducing precision",
+        "Skipping review"
+      ],
+      "ans": "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+      "sol": "Direct alignment with Housekeeping, Hygiene and Guest Safety Standards.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #30] During Housekeeping, Hygiene and Guest Safety Standards tasks, continuous monitoring helps to:",
+      "options": [
+        "Detect deviations early and apply corrective action",
+        "Increase defects",
+        "Delay reporting",
+        "Ignore feedback"
+      ],
+      "ans": "Detect deviations early and apply corrective action",
+      "sol": "Continuous monitoring prevents compounding errors.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #30] Which resource is indispensable for Housekeeping, Hygiene and Guest Safety Standards?",
+      "options": [
+        "Verified reference standards and trained technique",
+        "Guesswork",
+        "Outdated tools",
+        "Zero planning"
+      ],
+      "ans": "Verified reference standards and trained technique",
+      "sol": "Standards ensure reproducibility.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #30] Which ethical, safety, or professional norm governs Food & Beverage Service and Etiquette?",
+      "options": [
+        "Safety compliance, honesty, and respect for standards",
+        "Concealing faults",
+        "Unsafe shortcuts",
+        "Ignoring guidelines"
+      ],
+      "ans": "Safety compliance, honesty, and respect for standards",
+      "sol": "Professional & ethical standards in Food & Beverage Service and Etiquette.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #30] How does modern practice enhance Food & Beverage Service and Etiquette?",
+      "options": [
+        "Improved precision, record tracking, and sustainability",
+        "More manual errors",
+        "Removing safety rules",
+        "Higher waste"
+      ],
+      "ans": "Improved precision, record tracking, and sustainability",
+      "sol": "Modern workflows raise quality & safety.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #30] What is the final step after completing a task in Food & Beverage Service and Etiquette?",
+      "options": [
+        "Verification against rubric, clean-up, and documentation",
+        "Leaving tools unattended",
+        "Skipping inspection",
+        "Discarding logs"
+      ],
+      "ans": "Verification against rubric, clean-up, and documentation",
+      "sol": "Verification closes the quality loop.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #30] For ICSE Class X Hospitality Management, how are External & Internal marks structured?",
+      "options": [
+        "100 External + 100 Internal (scaled 50:50)",
+        "50 External only",
+        "70 External + 30 Practical",
+        "100% Internal only"
+      ],
+      "ans": "100 External + 100 Internal (scaled 50:50)",
+      "sol": "Group I/II follow 80:20; Group III follows 50:50.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #31] Which core concept directly anchors Introduction to Hospitality & Tourism Industry in ICSE Hospitality Management?",
+      "options": [
+        "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+        "Arbitrary guesswork",
+        "Unverified shortcuts",
+        "Skipping safety checks"
+      ],
+      "ans": "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+      "sol": "Introduction to Hospitality & Tourism Industry establishes foundational CISCE 2027 competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #31] In Introduction to Hospitality & Tourism Industry, why is systematic preparation essential before execution?",
+      "options": [
+        "Prevents avoidable errors and ensures consistent quality",
+        "Increases material waste",
+        "Eliminates assessment",
+        "Reduces accuracy"
+      ],
+      "ans": "Prevents avoidable errors and ensures consistent quality",
+      "sol": "Preparation underpins reliable results.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #31] Identify the key evaluation indicator for Introduction to Hospitality & Tourism Industry:",
+      "options": [
+        "Accuracy, clarity, and adherence to CISCE guidelines",
+        "Speed regardless of errors",
+        "Skipping verification",
+        "Incomplete records"
+      ],
+      "ans": "Accuracy, clarity, and adherence to CISCE guidelines",
+      "sol": "CISCE rubrics prioritise accuracy and completeness.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #31] Which mistake most commonly lowers scores in Introduction to Hospitality & Tourism Industry?",
+      "options": [
+        "Ignoring prescribed format, conventions, or safety norms",
+        "Double-checking steps",
+        "Using proper terminology",
+        "Structured presentation"
+      ],
+      "ans": "Ignoring prescribed format, conventions, or safety norms",
+      "sol": "Format & SOP compliance is mandatory.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #31] Which statement accurately characterises Front Office Operations & Guest Cycle?",
+      "options": [
+        "Structured application of Front Office Operations & Guest Cycle principles",
+        "No structured methodology",
+        "Outdated Class 8 trivia",
+        "Unrelated theory"
+      ],
+      "ans": "Structured application of Front Office Operations & Guest Cycle principles",
+      "sol": "Core unit requirement for Front Office Operations & Guest Cycle.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #31] When analysing Front Office Operations & Guest Cycle, what must be verified first?",
+      "options": [
+        "Baseline conditions, tools/rules, and target specifications",
+        "Unchecked assumptions",
+        "Expired data",
+        "Skipping calibration"
+      ],
+      "ans": "Baseline conditions, tools/rules, and target specifications",
+      "sol": "Baseline validation ensures validity.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #31] How does Front Office Operations & Guest Cycle connect to practical problem solving in Hospitality Management?",
+      "options": [
+        "Bridges conceptual rules with authentic real-world execution",
+        "Pure rote memorisation only",
+        "Has no practical link",
+        "Bypasses quality checks"
+      ],
+      "ans": "Bridges conceptual rules with authentic real-world execution",
+      "sol": "CISCE stresses applied competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #31] Which factor weakens outcomes in Front Office Operations & Guest Cycle?",
+      "options": [
+        "Lack of standardisation and poor documentation",
+        "Quality control",
+        "Clear checklists",
+        "Trained supervision"
+      ],
+      "ans": "Lack of standardisation and poor documentation",
+      "sol": "Documentation & consistency preserve quality.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #31] Identify the primary objective of Housekeeping, Hygiene and Guest Safety Standards in the 2027 syllabus:",
+      "options": [
+        "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+        "Ignoring ethical standards",
+        "Reducing precision",
+        "Skipping review"
+      ],
+      "ans": "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+      "sol": "Direct alignment with Housekeeping, Hygiene and Guest Safety Standards.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #31] During Housekeeping, Hygiene and Guest Safety Standards tasks, continuous monitoring helps to:",
+      "options": [
+        "Detect deviations early and apply corrective action",
+        "Increase defects",
+        "Delay reporting",
+        "Ignore feedback"
+      ],
+      "ans": "Detect deviations early and apply corrective action",
+      "sol": "Continuous monitoring prevents compounding errors.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #31] Which resource is indispensable for Housekeeping, Hygiene and Guest Safety Standards?",
+      "options": [
+        "Verified reference standards and trained technique",
+        "Guesswork",
+        "Outdated tools",
+        "Zero planning"
+      ],
+      "ans": "Verified reference standards and trained technique",
+      "sol": "Standards ensure reproducibility.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #31] Which ethical, safety, or professional norm governs Food & Beverage Service and Etiquette?",
+      "options": [
+        "Safety compliance, honesty, and respect for standards",
+        "Concealing faults",
+        "Unsafe shortcuts",
+        "Ignoring guidelines"
+      ],
+      "ans": "Safety compliance, honesty, and respect for standards",
+      "sol": "Professional & ethical standards in Food & Beverage Service and Etiquette.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #31] How does modern practice enhance Food & Beverage Service and Etiquette?",
+      "options": [
+        "Improved precision, record tracking, and sustainability",
+        "More manual errors",
+        "Removing safety rules",
+        "Higher waste"
+      ],
+      "ans": "Improved precision, record tracking, and sustainability",
+      "sol": "Modern workflows raise quality & safety.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #31] What is the final step after completing a task in Food & Beverage Service and Etiquette?",
+      "options": [
+        "Verification against rubric, clean-up, and documentation",
+        "Leaving tools unattended",
+        "Skipping inspection",
+        "Discarding logs"
+      ],
+      "ans": "Verification against rubric, clean-up, and documentation",
+      "sol": "Verification closes the quality loop.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #31] For ICSE Class X Hospitality Management, how are External & Internal marks structured?",
+      "options": [
+        "100 External + 100 Internal (scaled 50:50)",
+        "50 External only",
+        "70 External + 30 Practical",
+        "100% Internal only"
+      ],
+      "ans": "100 External + 100 Internal (scaled 50:50)",
+      "sol": "Group I/II follow 80:20; Group III follows 50:50.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #32] Which core concept directly anchors Introduction to Hospitality & Tourism Industry in ICSE Hospitality Management?",
+      "options": [
+        "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+        "Arbitrary guesswork",
+        "Unverified shortcuts",
+        "Skipping safety checks"
+      ],
+      "ans": "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+      "sol": "Introduction to Hospitality & Tourism Industry establishes foundational CISCE 2027 competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #32] In Introduction to Hospitality & Tourism Industry, why is systematic preparation essential before execution?",
+      "options": [
+        "Prevents avoidable errors and ensures consistent quality",
+        "Increases material waste",
+        "Eliminates assessment",
+        "Reduces accuracy"
+      ],
+      "ans": "Prevents avoidable errors and ensures consistent quality",
+      "sol": "Preparation underpins reliable results.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #32] Identify the key evaluation indicator for Introduction to Hospitality & Tourism Industry:",
+      "options": [
+        "Accuracy, clarity, and adherence to CISCE guidelines",
+        "Speed regardless of errors",
+        "Skipping verification",
+        "Incomplete records"
+      ],
+      "ans": "Accuracy, clarity, and adherence to CISCE guidelines",
+      "sol": "CISCE rubrics prioritise accuracy and completeness.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #32] Which mistake most commonly lowers scores in Introduction to Hospitality & Tourism Industry?",
+      "options": [
+        "Ignoring prescribed format, conventions, or safety norms",
+        "Double-checking steps",
+        "Using proper terminology",
+        "Structured presentation"
+      ],
+      "ans": "Ignoring prescribed format, conventions, or safety norms",
+      "sol": "Format & SOP compliance is mandatory.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #32] Which statement accurately characterises Front Office Operations & Guest Cycle?",
+      "options": [
+        "Structured application of Front Office Operations & Guest Cycle principles",
+        "No structured methodology",
+        "Outdated Class 8 trivia",
+        "Unrelated theory"
+      ],
+      "ans": "Structured application of Front Office Operations & Guest Cycle principles",
+      "sol": "Core unit requirement for Front Office Operations & Guest Cycle.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #32] When analysing Front Office Operations & Guest Cycle, what must be verified first?",
+      "options": [
+        "Baseline conditions, tools/rules, and target specifications",
+        "Unchecked assumptions",
+        "Expired data",
+        "Skipping calibration"
+      ],
+      "ans": "Baseline conditions, tools/rules, and target specifications",
+      "sol": "Baseline validation ensures validity.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #32] How does Front Office Operations & Guest Cycle connect to practical problem solving in Hospitality Management?",
+      "options": [
+        "Bridges conceptual rules with authentic real-world execution",
+        "Pure rote memorisation only",
+        "Has no practical link",
+        "Bypasses quality checks"
+      ],
+      "ans": "Bridges conceptual rules with authentic real-world execution",
+      "sol": "CISCE stresses applied competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #32] Which factor weakens outcomes in Front Office Operations & Guest Cycle?",
+      "options": [
+        "Lack of standardisation and poor documentation",
+        "Quality control",
+        "Clear checklists",
+        "Trained supervision"
+      ],
+      "ans": "Lack of standardisation and poor documentation",
+      "sol": "Documentation & consistency preserve quality.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #32] Identify the primary objective of Housekeeping, Hygiene and Guest Safety Standards in the 2027 syllabus:",
+      "options": [
+        "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+        "Ignoring ethical standards",
+        "Reducing precision",
+        "Skipping review"
+      ],
+      "ans": "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+      "sol": "Direct alignment with Housekeeping, Hygiene and Guest Safety Standards.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #32] During Housekeeping, Hygiene and Guest Safety Standards tasks, continuous monitoring helps to:",
+      "options": [
+        "Detect deviations early and apply corrective action",
+        "Increase defects",
+        "Delay reporting",
+        "Ignore feedback"
+      ],
+      "ans": "Detect deviations early and apply corrective action",
+      "sol": "Continuous monitoring prevents compounding errors.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #32] Which resource is indispensable for Housekeeping, Hygiene and Guest Safety Standards?",
+      "options": [
+        "Verified reference standards and trained technique",
+        "Guesswork",
+        "Outdated tools",
+        "Zero planning"
+      ],
+      "ans": "Verified reference standards and trained technique",
+      "sol": "Standards ensure reproducibility.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #32] Which ethical, safety, or professional norm governs Food & Beverage Service and Etiquette?",
+      "options": [
+        "Safety compliance, honesty, and respect for standards",
+        "Concealing faults",
+        "Unsafe shortcuts",
+        "Ignoring guidelines"
+      ],
+      "ans": "Safety compliance, honesty, and respect for standards",
+      "sol": "Professional & ethical standards in Food & Beverage Service and Etiquette.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #32] How does modern practice enhance Food & Beverage Service and Etiquette?",
+      "options": [
+        "Improved precision, record tracking, and sustainability",
+        "More manual errors",
+        "Removing safety rules",
+        "Higher waste"
+      ],
+      "ans": "Improved precision, record tracking, and sustainability",
+      "sol": "Modern workflows raise quality & safety.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #32] What is the final step after completing a task in Food & Beverage Service and Etiquette?",
+      "options": [
+        "Verification against rubric, clean-up, and documentation",
+        "Leaving tools unattended",
+        "Skipping inspection",
+        "Discarding logs"
+      ],
+      "ans": "Verification against rubric, clean-up, and documentation",
+      "sol": "Verification closes the quality loop.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #32] For ICSE Class X Hospitality Management, how are External & Internal marks structured?",
+      "options": [
+        "100 External + 100 Internal (scaled 50:50)",
+        "50 External only",
+        "70 External + 30 Practical",
+        "100% Internal only"
+      ],
+      "ans": "100 External + 100 Internal (scaled 50:50)",
+      "sol": "Group I/II follow 80:20; Group III follows 50:50.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #33] Which core concept directly anchors Introduction to Hospitality & Tourism Industry in ICSE Hospitality Management?",
+      "options": [
+        "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+        "Arbitrary guesswork",
+        "Unverified shortcuts",
+        "Skipping safety checks"
+      ],
+      "ans": "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+      "sol": "Introduction to Hospitality & Tourism Industry establishes foundational CISCE 2027 competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #33] In Introduction to Hospitality & Tourism Industry, why is systematic preparation essential before execution?",
+      "options": [
+        "Prevents avoidable errors and ensures consistent quality",
+        "Increases material waste",
+        "Eliminates assessment",
+        "Reduces accuracy"
+      ],
+      "ans": "Prevents avoidable errors and ensures consistent quality",
+      "sol": "Preparation underpins reliable results.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #33] Identify the key evaluation indicator for Introduction to Hospitality & Tourism Industry:",
+      "options": [
+        "Accuracy, clarity, and adherence to CISCE guidelines",
+        "Speed regardless of errors",
+        "Skipping verification",
+        "Incomplete records"
+      ],
+      "ans": "Accuracy, clarity, and adherence to CISCE guidelines",
+      "sol": "CISCE rubrics prioritise accuracy and completeness.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #33] Which mistake most commonly lowers scores in Introduction to Hospitality & Tourism Industry?",
+      "options": [
+        "Ignoring prescribed format, conventions, or safety norms",
+        "Double-checking steps",
+        "Using proper terminology",
+        "Structured presentation"
+      ],
+      "ans": "Ignoring prescribed format, conventions, or safety norms",
+      "sol": "Format & SOP compliance is mandatory.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #33] Which statement accurately characterises Front Office Operations & Guest Cycle?",
+      "options": [
+        "Structured application of Front Office Operations & Guest Cycle principles",
+        "No structured methodology",
+        "Outdated Class 8 trivia",
+        "Unrelated theory"
+      ],
+      "ans": "Structured application of Front Office Operations & Guest Cycle principles",
+      "sol": "Core unit requirement for Front Office Operations & Guest Cycle.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #33] When analysing Front Office Operations & Guest Cycle, what must be verified first?",
+      "options": [
+        "Baseline conditions, tools/rules, and target specifications",
+        "Unchecked assumptions",
+        "Expired data",
+        "Skipping calibration"
+      ],
+      "ans": "Baseline conditions, tools/rules, and target specifications",
+      "sol": "Baseline validation ensures validity.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #33] How does Front Office Operations & Guest Cycle connect to practical problem solving in Hospitality Management?",
+      "options": [
+        "Bridges conceptual rules with authentic real-world execution",
+        "Pure rote memorisation only",
+        "Has no practical link",
+        "Bypasses quality checks"
+      ],
+      "ans": "Bridges conceptual rules with authentic real-world execution",
+      "sol": "CISCE stresses applied competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #33] Which factor weakens outcomes in Front Office Operations & Guest Cycle?",
+      "options": [
+        "Lack of standardisation and poor documentation",
+        "Quality control",
+        "Clear checklists",
+        "Trained supervision"
+      ],
+      "ans": "Lack of standardisation and poor documentation",
+      "sol": "Documentation & consistency preserve quality.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #33] Identify the primary objective of Housekeeping, Hygiene and Guest Safety Standards in the 2027 syllabus:",
+      "options": [
+        "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+        "Ignoring ethical standards",
+        "Reducing precision",
+        "Skipping review"
+      ],
+      "ans": "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+      "sol": "Direct alignment with Housekeeping, Hygiene and Guest Safety Standards.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #33] During Housekeeping, Hygiene and Guest Safety Standards tasks, continuous monitoring helps to:",
+      "options": [
+        "Detect deviations early and apply corrective action",
+        "Increase defects",
+        "Delay reporting",
+        "Ignore feedback"
+      ],
+      "ans": "Detect deviations early and apply corrective action",
+      "sol": "Continuous monitoring prevents compounding errors.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #33] Which resource is indispensable for Housekeeping, Hygiene and Guest Safety Standards?",
+      "options": [
+        "Verified reference standards and trained technique",
+        "Guesswork",
+        "Outdated tools",
+        "Zero planning"
+      ],
+      "ans": "Verified reference standards and trained technique",
+      "sol": "Standards ensure reproducibility.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #33] Which ethical, safety, or professional norm governs Food & Beverage Service and Etiquette?",
+      "options": [
+        "Safety compliance, honesty, and respect for standards",
+        "Concealing faults",
+        "Unsafe shortcuts",
+        "Ignoring guidelines"
+      ],
+      "ans": "Safety compliance, honesty, and respect for standards",
+      "sol": "Professional & ethical standards in Food & Beverage Service and Etiquette.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #33] How does modern practice enhance Food & Beverage Service and Etiquette?",
+      "options": [
+        "Improved precision, record tracking, and sustainability",
+        "More manual errors",
+        "Removing safety rules",
+        "Higher waste"
+      ],
+      "ans": "Improved precision, record tracking, and sustainability",
+      "sol": "Modern workflows raise quality & safety.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #33] What is the final step after completing a task in Food & Beverage Service and Etiquette?",
+      "options": [
+        "Verification against rubric, clean-up, and documentation",
+        "Leaving tools unattended",
+        "Skipping inspection",
+        "Discarding logs"
+      ],
+      "ans": "Verification against rubric, clean-up, and documentation",
+      "sol": "Verification closes the quality loop.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #33] For ICSE Class X Hospitality Management, how are External & Internal marks structured?",
+      "options": [
+        "100 External + 100 Internal (scaled 50:50)",
+        "50 External only",
+        "70 External + 30 Practical",
+        "100% Internal only"
+      ],
+      "ans": "100 External + 100 Internal (scaled 50:50)",
+      "sol": "Group I/II follow 80:20; Group III follows 50:50.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #34] Which core concept directly anchors Introduction to Hospitality & Tourism Industry in ICSE Hospitality Management?",
+      "options": [
+        "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+        "Arbitrary guesswork",
+        "Unverified shortcuts",
+        "Skipping safety checks"
+      ],
+      "ans": "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+      "sol": "Introduction to Hospitality & Tourism Industry establishes foundational CISCE 2027 competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #34] In Introduction to Hospitality & Tourism Industry, why is systematic preparation essential before execution?",
+      "options": [
+        "Prevents avoidable errors and ensures consistent quality",
+        "Increases material waste",
+        "Eliminates assessment",
+        "Reduces accuracy"
+      ],
+      "ans": "Prevents avoidable errors and ensures consistent quality",
+      "sol": "Preparation underpins reliable results.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #34] Identify the key evaluation indicator for Introduction to Hospitality & Tourism Industry:",
+      "options": [
+        "Accuracy, clarity, and adherence to CISCE guidelines",
+        "Speed regardless of errors",
+        "Skipping verification",
+        "Incomplete records"
+      ],
+      "ans": "Accuracy, clarity, and adherence to CISCE guidelines",
+      "sol": "CISCE rubrics prioritise accuracy and completeness.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #34] Which mistake most commonly lowers scores in Introduction to Hospitality & Tourism Industry?",
+      "options": [
+        "Ignoring prescribed format, conventions, or safety norms",
+        "Double-checking steps",
+        "Using proper terminology",
+        "Structured presentation"
+      ],
+      "ans": "Ignoring prescribed format, conventions, or safety norms",
+      "sol": "Format & SOP compliance is mandatory.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #34] Which statement accurately characterises Front Office Operations & Guest Cycle?",
+      "options": [
+        "Structured application of Front Office Operations & Guest Cycle principles",
+        "No structured methodology",
+        "Outdated Class 8 trivia",
+        "Unrelated theory"
+      ],
+      "ans": "Structured application of Front Office Operations & Guest Cycle principles",
+      "sol": "Core unit requirement for Front Office Operations & Guest Cycle.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #34] When analysing Front Office Operations & Guest Cycle, what must be verified first?",
+      "options": [
+        "Baseline conditions, tools/rules, and target specifications",
+        "Unchecked assumptions",
+        "Expired data",
+        "Skipping calibration"
+      ],
+      "ans": "Baseline conditions, tools/rules, and target specifications",
+      "sol": "Baseline validation ensures validity.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #34] How does Front Office Operations & Guest Cycle connect to practical problem solving in Hospitality Management?",
+      "options": [
+        "Bridges conceptual rules with authentic real-world execution",
+        "Pure rote memorisation only",
+        "Has no practical link",
+        "Bypasses quality checks"
+      ],
+      "ans": "Bridges conceptual rules with authentic real-world execution",
+      "sol": "CISCE stresses applied competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #34] Which factor weakens outcomes in Front Office Operations & Guest Cycle?",
+      "options": [
+        "Lack of standardisation and poor documentation",
+        "Quality control",
+        "Clear checklists",
+        "Trained supervision"
+      ],
+      "ans": "Lack of standardisation and poor documentation",
+      "sol": "Documentation & consistency preserve quality.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #34] Identify the primary objective of Housekeeping, Hygiene and Guest Safety Standards in the 2027 syllabus:",
+      "options": [
+        "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+        "Ignoring ethical standards",
+        "Reducing precision",
+        "Skipping review"
+      ],
+      "ans": "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+      "sol": "Direct alignment with Housekeeping, Hygiene and Guest Safety Standards.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #34] During Housekeeping, Hygiene and Guest Safety Standards tasks, continuous monitoring helps to:",
+      "options": [
+        "Detect deviations early and apply corrective action",
+        "Increase defects",
+        "Delay reporting",
+        "Ignore feedback"
+      ],
+      "ans": "Detect deviations early and apply corrective action",
+      "sol": "Continuous monitoring prevents compounding errors.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #34] Which resource is indispensable for Housekeeping, Hygiene and Guest Safety Standards?",
+      "options": [
+        "Verified reference standards and trained technique",
+        "Guesswork",
+        "Outdated tools",
+        "Zero planning"
+      ],
+      "ans": "Verified reference standards and trained technique",
+      "sol": "Standards ensure reproducibility.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #34] Which ethical, safety, or professional norm governs Food & Beverage Service and Etiquette?",
+      "options": [
+        "Safety compliance, honesty, and respect for standards",
+        "Concealing faults",
+        "Unsafe shortcuts",
+        "Ignoring guidelines"
+      ],
+      "ans": "Safety compliance, honesty, and respect for standards",
+      "sol": "Professional & ethical standards in Food & Beverage Service and Etiquette.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #34] How does modern practice enhance Food & Beverage Service and Etiquette?",
+      "options": [
+        "Improved precision, record tracking, and sustainability",
+        "More manual errors",
+        "Removing safety rules",
+        "Higher waste"
+      ],
+      "ans": "Improved precision, record tracking, and sustainability",
+      "sol": "Modern workflows raise quality & safety.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #34] What is the final step after completing a task in Food & Beverage Service and Etiquette?",
+      "options": [
+        "Verification against rubric, clean-up, and documentation",
+        "Leaving tools unattended",
+        "Skipping inspection",
+        "Discarding logs"
+      ],
+      "ans": "Verification against rubric, clean-up, and documentation",
+      "sol": "Verification closes the quality loop.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #34] For ICSE Class X Hospitality Management, how are External & Internal marks structured?",
+      "options": [
+        "100 External + 100 Internal (scaled 50:50)",
+        "50 External only",
+        "70 External + 30 Practical",
+        "100% Internal only"
+      ],
+      "ans": "100 External + 100 Internal (scaled 50:50)",
+      "sol": "Group I/II follow 80:20; Group III follows 50:50.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #35] Which core concept directly anchors Introduction to Hospitality & Tourism Industry in ICSE Hospitality Management?",
+      "options": [
+        "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+        "Arbitrary guesswork",
+        "Unverified shortcuts",
+        "Skipping safety checks"
+      ],
+      "ans": "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+      "sol": "Introduction to Hospitality & Tourism Industry establishes foundational CISCE 2027 competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #35] In Introduction to Hospitality & Tourism Industry, why is systematic preparation essential before execution?",
+      "options": [
+        "Prevents avoidable errors and ensures consistent quality",
+        "Increases material waste",
+        "Eliminates assessment",
+        "Reduces accuracy"
+      ],
+      "ans": "Prevents avoidable errors and ensures consistent quality",
+      "sol": "Preparation underpins reliable results.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #35] Identify the key evaluation indicator for Introduction to Hospitality & Tourism Industry:",
+      "options": [
+        "Accuracy, clarity, and adherence to CISCE guidelines",
+        "Speed regardless of errors",
+        "Skipping verification",
+        "Incomplete records"
+      ],
+      "ans": "Accuracy, clarity, and adherence to CISCE guidelines",
+      "sol": "CISCE rubrics prioritise accuracy and completeness.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #35] Which mistake most commonly lowers scores in Introduction to Hospitality & Tourism Industry?",
+      "options": [
+        "Ignoring prescribed format, conventions, or safety norms",
+        "Double-checking steps",
+        "Using proper terminology",
+        "Structured presentation"
+      ],
+      "ans": "Ignoring prescribed format, conventions, or safety norms",
+      "sol": "Format & SOP compliance is mandatory.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #35] Which statement accurately characterises Front Office Operations & Guest Cycle?",
+      "options": [
+        "Structured application of Front Office Operations & Guest Cycle principles",
+        "No structured methodology",
+        "Outdated Class 8 trivia",
+        "Unrelated theory"
+      ],
+      "ans": "Structured application of Front Office Operations & Guest Cycle principles",
+      "sol": "Core unit requirement for Front Office Operations & Guest Cycle.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #35] When analysing Front Office Operations & Guest Cycle, what must be verified first?",
+      "options": [
+        "Baseline conditions, tools/rules, and target specifications",
+        "Unchecked assumptions",
+        "Expired data",
+        "Skipping calibration"
+      ],
+      "ans": "Baseline conditions, tools/rules, and target specifications",
+      "sol": "Baseline validation ensures validity.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #35] How does Front Office Operations & Guest Cycle connect to practical problem solving in Hospitality Management?",
+      "options": [
+        "Bridges conceptual rules with authentic real-world execution",
+        "Pure rote memorisation only",
+        "Has no practical link",
+        "Bypasses quality checks"
+      ],
+      "ans": "Bridges conceptual rules with authentic real-world execution",
+      "sol": "CISCE stresses applied competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #35] Which factor weakens outcomes in Front Office Operations & Guest Cycle?",
+      "options": [
+        "Lack of standardisation and poor documentation",
+        "Quality control",
+        "Clear checklists",
+        "Trained supervision"
+      ],
+      "ans": "Lack of standardisation and poor documentation",
+      "sol": "Documentation & consistency preserve quality.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #35] Identify the primary objective of Housekeeping, Hygiene and Guest Safety Standards in the 2027 syllabus:",
+      "options": [
+        "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+        "Ignoring ethical standards",
+        "Reducing precision",
+        "Skipping review"
+      ],
+      "ans": "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+      "sol": "Direct alignment with Housekeeping, Hygiene and Guest Safety Standards.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #35] During Housekeeping, Hygiene and Guest Safety Standards tasks, continuous monitoring helps to:",
+      "options": [
+        "Detect deviations early and apply corrective action",
+        "Increase defects",
+        "Delay reporting",
+        "Ignore feedback"
+      ],
+      "ans": "Detect deviations early and apply corrective action",
+      "sol": "Continuous monitoring prevents compounding errors.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #35] Which resource is indispensable for Housekeeping, Hygiene and Guest Safety Standards?",
+      "options": [
+        "Verified reference standards and trained technique",
+        "Guesswork",
+        "Outdated tools",
+        "Zero planning"
+      ],
+      "ans": "Verified reference standards and trained technique",
+      "sol": "Standards ensure reproducibility.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #35] Which ethical, safety, or professional norm governs Food & Beverage Service and Etiquette?",
+      "options": [
+        "Safety compliance, honesty, and respect for standards",
+        "Concealing faults",
+        "Unsafe shortcuts",
+        "Ignoring guidelines"
+      ],
+      "ans": "Safety compliance, honesty, and respect for standards",
+      "sol": "Professional & ethical standards in Food & Beverage Service and Etiquette.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #35] How does modern practice enhance Food & Beverage Service and Etiquette?",
+      "options": [
+        "Improved precision, record tracking, and sustainability",
+        "More manual errors",
+        "Removing safety rules",
+        "Higher waste"
+      ],
+      "ans": "Improved precision, record tracking, and sustainability",
+      "sol": "Modern workflows raise quality & safety.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #35] What is the final step after completing a task in Food & Beverage Service and Etiquette?",
+      "options": [
+        "Verification against rubric, clean-up, and documentation",
+        "Leaving tools unattended",
+        "Skipping inspection",
+        "Discarding logs"
+      ],
+      "ans": "Verification against rubric, clean-up, and documentation",
+      "sol": "Verification closes the quality loop.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #35] For ICSE Class X Hospitality Management, how are External & Internal marks structured?",
+      "options": [
+        "100 External + 100 Internal (scaled 50:50)",
+        "50 External only",
+        "70 External + 30 Practical",
+        "100% Internal only"
+      ],
+      "ans": "100 External + 100 Internal (scaled 50:50)",
+      "sol": "Group I/II follow 80:20; Group III follows 50:50.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #36] Which core concept directly anchors Introduction to Hospitality & Tourism Industry in ICSE Hospitality Management?",
+      "options": [
+        "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+        "Arbitrary guesswork",
+        "Unverified shortcuts",
+        "Skipping safety checks"
+      ],
+      "ans": "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+      "sol": "Introduction to Hospitality & Tourism Industry establishes foundational CISCE 2027 competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #36] In Introduction to Hospitality & Tourism Industry, why is systematic preparation essential before execution?",
+      "options": [
+        "Prevents avoidable errors and ensures consistent quality",
+        "Increases material waste",
+        "Eliminates assessment",
+        "Reduces accuracy"
+      ],
+      "ans": "Prevents avoidable errors and ensures consistent quality",
+      "sol": "Preparation underpins reliable results.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #36] Identify the key evaluation indicator for Introduction to Hospitality & Tourism Industry:",
+      "options": [
+        "Accuracy, clarity, and adherence to CISCE guidelines",
+        "Speed regardless of errors",
+        "Skipping verification",
+        "Incomplete records"
+      ],
+      "ans": "Accuracy, clarity, and adherence to CISCE guidelines",
+      "sol": "CISCE rubrics prioritise accuracy and completeness.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #36] Which mistake most commonly lowers scores in Introduction to Hospitality & Tourism Industry?",
+      "options": [
+        "Ignoring prescribed format, conventions, or safety norms",
+        "Double-checking steps",
+        "Using proper terminology",
+        "Structured presentation"
+      ],
+      "ans": "Ignoring prescribed format, conventions, or safety norms",
+      "sol": "Format & SOP compliance is mandatory.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #36] Which statement accurately characterises Front Office Operations & Guest Cycle?",
+      "options": [
+        "Structured application of Front Office Operations & Guest Cycle principles",
+        "No structured methodology",
+        "Outdated Class 8 trivia",
+        "Unrelated theory"
+      ],
+      "ans": "Structured application of Front Office Operations & Guest Cycle principles",
+      "sol": "Core unit requirement for Front Office Operations & Guest Cycle.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #36] When analysing Front Office Operations & Guest Cycle, what must be verified first?",
+      "options": [
+        "Baseline conditions, tools/rules, and target specifications",
+        "Unchecked assumptions",
+        "Expired data",
+        "Skipping calibration"
+      ],
+      "ans": "Baseline conditions, tools/rules, and target specifications",
+      "sol": "Baseline validation ensures validity.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #36] How does Front Office Operations & Guest Cycle connect to practical problem solving in Hospitality Management?",
+      "options": [
+        "Bridges conceptual rules with authentic real-world execution",
+        "Pure rote memorisation only",
+        "Has no practical link",
+        "Bypasses quality checks"
+      ],
+      "ans": "Bridges conceptual rules with authentic real-world execution",
+      "sol": "CISCE stresses applied competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #36] Which factor weakens outcomes in Front Office Operations & Guest Cycle?",
+      "options": [
+        "Lack of standardisation and poor documentation",
+        "Quality control",
+        "Clear checklists",
+        "Trained supervision"
+      ],
+      "ans": "Lack of standardisation and poor documentation",
+      "sol": "Documentation & consistency preserve quality.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #36] Identify the primary objective of Housekeeping, Hygiene and Guest Safety Standards in the 2027 syllabus:",
+      "options": [
+        "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+        "Ignoring ethical standards",
+        "Reducing precision",
+        "Skipping review"
+      ],
+      "ans": "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+      "sol": "Direct alignment with Housekeeping, Hygiene and Guest Safety Standards.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #36] During Housekeeping, Hygiene and Guest Safety Standards tasks, continuous monitoring helps to:",
+      "options": [
+        "Detect deviations early and apply corrective action",
+        "Increase defects",
+        "Delay reporting",
+        "Ignore feedback"
+      ],
+      "ans": "Detect deviations early and apply corrective action",
+      "sol": "Continuous monitoring prevents compounding errors.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #36] Which resource is indispensable for Housekeeping, Hygiene and Guest Safety Standards?",
+      "options": [
+        "Verified reference standards and trained technique",
+        "Guesswork",
+        "Outdated tools",
+        "Zero planning"
+      ],
+      "ans": "Verified reference standards and trained technique",
+      "sol": "Standards ensure reproducibility.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #36] Which ethical, safety, or professional norm governs Food & Beverage Service and Etiquette?",
+      "options": [
+        "Safety compliance, honesty, and respect for standards",
+        "Concealing faults",
+        "Unsafe shortcuts",
+        "Ignoring guidelines"
+      ],
+      "ans": "Safety compliance, honesty, and respect for standards",
+      "sol": "Professional & ethical standards in Food & Beverage Service and Etiquette.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #36] How does modern practice enhance Food & Beverage Service and Etiquette?",
+      "options": [
+        "Improved precision, record tracking, and sustainability",
+        "More manual errors",
+        "Removing safety rules",
+        "Higher waste"
+      ],
+      "ans": "Improved precision, record tracking, and sustainability",
+      "sol": "Modern workflows raise quality & safety.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #36] What is the final step after completing a task in Food & Beverage Service and Etiquette?",
+      "options": [
+        "Verification against rubric, clean-up, and documentation",
+        "Leaving tools unattended",
+        "Skipping inspection",
+        "Discarding logs"
+      ],
+      "ans": "Verification against rubric, clean-up, and documentation",
+      "sol": "Verification closes the quality loop.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #36] For ICSE Class X Hospitality Management, how are External & Internal marks structured?",
+      "options": [
+        "100 External + 100 Internal (scaled 50:50)",
+        "50 External only",
+        "70 External + 30 Practical",
+        "100% Internal only"
+      ],
+      "ans": "100 External + 100 Internal (scaled 50:50)",
+      "sol": "Group I/II follow 80:20; Group III follows 50:50.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #37] Which core concept directly anchors Introduction to Hospitality & Tourism Industry in ICSE Hospitality Management?",
+      "options": [
+        "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+        "Arbitrary guesswork",
+        "Unverified shortcuts",
+        "Skipping safety checks"
+      ],
+      "ans": "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+      "sol": "Introduction to Hospitality & Tourism Industry establishes foundational CISCE 2027 competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #37] In Introduction to Hospitality & Tourism Industry, why is systematic preparation essential before execution?",
+      "options": [
+        "Prevents avoidable errors and ensures consistent quality",
+        "Increases material waste",
+        "Eliminates assessment",
+        "Reduces accuracy"
+      ],
+      "ans": "Prevents avoidable errors and ensures consistent quality",
+      "sol": "Preparation underpins reliable results.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #37] Identify the key evaluation indicator for Introduction to Hospitality & Tourism Industry:",
+      "options": [
+        "Accuracy, clarity, and adherence to CISCE guidelines",
+        "Speed regardless of errors",
+        "Skipping verification",
+        "Incomplete records"
+      ],
+      "ans": "Accuracy, clarity, and adherence to CISCE guidelines",
+      "sol": "CISCE rubrics prioritise accuracy and completeness.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #37] Which mistake most commonly lowers scores in Introduction to Hospitality & Tourism Industry?",
+      "options": [
+        "Ignoring prescribed format, conventions, or safety norms",
+        "Double-checking steps",
+        "Using proper terminology",
+        "Structured presentation"
+      ],
+      "ans": "Ignoring prescribed format, conventions, or safety norms",
+      "sol": "Format & SOP compliance is mandatory.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #37] Which statement accurately characterises Front Office Operations & Guest Cycle?",
+      "options": [
+        "Structured application of Front Office Operations & Guest Cycle principles",
+        "No structured methodology",
+        "Outdated Class 8 trivia",
+        "Unrelated theory"
+      ],
+      "ans": "Structured application of Front Office Operations & Guest Cycle principles",
+      "sol": "Core unit requirement for Front Office Operations & Guest Cycle.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #37] When analysing Front Office Operations & Guest Cycle, what must be verified first?",
+      "options": [
+        "Baseline conditions, tools/rules, and target specifications",
+        "Unchecked assumptions",
+        "Expired data",
+        "Skipping calibration"
+      ],
+      "ans": "Baseline conditions, tools/rules, and target specifications",
+      "sol": "Baseline validation ensures validity.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #37] How does Front Office Operations & Guest Cycle connect to practical problem solving in Hospitality Management?",
+      "options": [
+        "Bridges conceptual rules with authentic real-world execution",
+        "Pure rote memorisation only",
+        "Has no practical link",
+        "Bypasses quality checks"
+      ],
+      "ans": "Bridges conceptual rules with authentic real-world execution",
+      "sol": "CISCE stresses applied competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #37] Which factor weakens outcomes in Front Office Operations & Guest Cycle?",
+      "options": [
+        "Lack of standardisation and poor documentation",
+        "Quality control",
+        "Clear checklists",
+        "Trained supervision"
+      ],
+      "ans": "Lack of standardisation and poor documentation",
+      "sol": "Documentation & consistency preserve quality.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #37] Identify the primary objective of Housekeeping, Hygiene and Guest Safety Standards in the 2027 syllabus:",
+      "options": [
+        "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+        "Ignoring ethical standards",
+        "Reducing precision",
+        "Skipping review"
+      ],
+      "ans": "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+      "sol": "Direct alignment with Housekeeping, Hygiene and Guest Safety Standards.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #37] During Housekeeping, Hygiene and Guest Safety Standards tasks, continuous monitoring helps to:",
+      "options": [
+        "Detect deviations early and apply corrective action",
+        "Increase defects",
+        "Delay reporting",
+        "Ignore feedback"
+      ],
+      "ans": "Detect deviations early and apply corrective action",
+      "sol": "Continuous monitoring prevents compounding errors.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #37] Which resource is indispensable for Housekeeping, Hygiene and Guest Safety Standards?",
+      "options": [
+        "Verified reference standards and trained technique",
+        "Guesswork",
+        "Outdated tools",
+        "Zero planning"
+      ],
+      "ans": "Verified reference standards and trained technique",
+      "sol": "Standards ensure reproducibility.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #37] Which ethical, safety, or professional norm governs Food & Beverage Service and Etiquette?",
+      "options": [
+        "Safety compliance, honesty, and respect for standards",
+        "Concealing faults",
+        "Unsafe shortcuts",
+        "Ignoring guidelines"
+      ],
+      "ans": "Safety compliance, honesty, and respect for standards",
+      "sol": "Professional & ethical standards in Food & Beverage Service and Etiquette.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #37] How does modern practice enhance Food & Beverage Service and Etiquette?",
+      "options": [
+        "Improved precision, record tracking, and sustainability",
+        "More manual errors",
+        "Removing safety rules",
+        "Higher waste"
+      ],
+      "ans": "Improved precision, record tracking, and sustainability",
+      "sol": "Modern workflows raise quality & safety.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #37] What is the final step after completing a task in Food & Beverage Service and Etiquette?",
+      "options": [
+        "Verification against rubric, clean-up, and documentation",
+        "Leaving tools unattended",
+        "Skipping inspection",
+        "Discarding logs"
+      ],
+      "ans": "Verification against rubric, clean-up, and documentation",
+      "sol": "Verification closes the quality loop.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #37] For ICSE Class X Hospitality Management, how are External & Internal marks structured?",
+      "options": [
+        "100 External + 100 Internal (scaled 50:50)",
+        "50 External only",
+        "70 External + 30 Practical",
+        "100% Internal only"
+      ],
+      "ans": "100 External + 100 Internal (scaled 50:50)",
+      "sol": "Group I/II follow 80:20; Group III follows 50:50.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #38] Which core concept directly anchors Introduction to Hospitality & Tourism Industry in ICSE Hospitality Management?",
+      "options": [
+        "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+        "Arbitrary guesswork",
+        "Unverified shortcuts",
+        "Skipping safety checks"
+      ],
+      "ans": "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+      "sol": "Introduction to Hospitality & Tourism Industry establishes foundational CISCE 2027 competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #38] In Introduction to Hospitality & Tourism Industry, why is systematic preparation essential before execution?",
+      "options": [
+        "Prevents avoidable errors and ensures consistent quality",
+        "Increases material waste",
+        "Eliminates assessment",
+        "Reduces accuracy"
+      ],
+      "ans": "Prevents avoidable errors and ensures consistent quality",
+      "sol": "Preparation underpins reliable results.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #38] Identify the key evaluation indicator for Introduction to Hospitality & Tourism Industry:",
+      "options": [
+        "Accuracy, clarity, and adherence to CISCE guidelines",
+        "Speed regardless of errors",
+        "Skipping verification",
+        "Incomplete records"
+      ],
+      "ans": "Accuracy, clarity, and adherence to CISCE guidelines",
+      "sol": "CISCE rubrics prioritise accuracy and completeness.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #38] Which mistake most commonly lowers scores in Introduction to Hospitality & Tourism Industry?",
+      "options": [
+        "Ignoring prescribed format, conventions, or safety norms",
+        "Double-checking steps",
+        "Using proper terminology",
+        "Structured presentation"
+      ],
+      "ans": "Ignoring prescribed format, conventions, or safety norms",
+      "sol": "Format & SOP compliance is mandatory.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #38] Which statement accurately characterises Front Office Operations & Guest Cycle?",
+      "options": [
+        "Structured application of Front Office Operations & Guest Cycle principles",
+        "No structured methodology",
+        "Outdated Class 8 trivia",
+        "Unrelated theory"
+      ],
+      "ans": "Structured application of Front Office Operations & Guest Cycle principles",
+      "sol": "Core unit requirement for Front Office Operations & Guest Cycle.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #38] When analysing Front Office Operations & Guest Cycle, what must be verified first?",
+      "options": [
+        "Baseline conditions, tools/rules, and target specifications",
+        "Unchecked assumptions",
+        "Expired data",
+        "Skipping calibration"
+      ],
+      "ans": "Baseline conditions, tools/rules, and target specifications",
+      "sol": "Baseline validation ensures validity.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #38] How does Front Office Operations & Guest Cycle connect to practical problem solving in Hospitality Management?",
+      "options": [
+        "Bridges conceptual rules with authentic real-world execution",
+        "Pure rote memorisation only",
+        "Has no practical link",
+        "Bypasses quality checks"
+      ],
+      "ans": "Bridges conceptual rules with authentic real-world execution",
+      "sol": "CISCE stresses applied competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #38] Which factor weakens outcomes in Front Office Operations & Guest Cycle?",
+      "options": [
+        "Lack of standardisation and poor documentation",
+        "Quality control",
+        "Clear checklists",
+        "Trained supervision"
+      ],
+      "ans": "Lack of standardisation and poor documentation",
+      "sol": "Documentation & consistency preserve quality.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #38] Identify the primary objective of Housekeeping, Hygiene and Guest Safety Standards in the 2027 syllabus:",
+      "options": [
+        "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+        "Ignoring ethical standards",
+        "Reducing precision",
+        "Skipping review"
+      ],
+      "ans": "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+      "sol": "Direct alignment with Housekeeping, Hygiene and Guest Safety Standards.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #38] During Housekeeping, Hygiene and Guest Safety Standards tasks, continuous monitoring helps to:",
+      "options": [
+        "Detect deviations early and apply corrective action",
+        "Increase defects",
+        "Delay reporting",
+        "Ignore feedback"
+      ],
+      "ans": "Detect deviations early and apply corrective action",
+      "sol": "Continuous monitoring prevents compounding errors.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #38] Which resource is indispensable for Housekeeping, Hygiene and Guest Safety Standards?",
+      "options": [
+        "Verified reference standards and trained technique",
+        "Guesswork",
+        "Outdated tools",
+        "Zero planning"
+      ],
+      "ans": "Verified reference standards and trained technique",
+      "sol": "Standards ensure reproducibility.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #38] Which ethical, safety, or professional norm governs Food & Beverage Service and Etiquette?",
+      "options": [
+        "Safety compliance, honesty, and respect for standards",
+        "Concealing faults",
+        "Unsafe shortcuts",
+        "Ignoring guidelines"
+      ],
+      "ans": "Safety compliance, honesty, and respect for standards",
+      "sol": "Professional & ethical standards in Food & Beverage Service and Etiquette.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #38] How does modern practice enhance Food & Beverage Service and Etiquette?",
+      "options": [
+        "Improved precision, record tracking, and sustainability",
+        "More manual errors",
+        "Removing safety rules",
+        "Higher waste"
+      ],
+      "ans": "Improved precision, record tracking, and sustainability",
+      "sol": "Modern workflows raise quality & safety.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #38] What is the final step after completing a task in Food & Beverage Service and Etiquette?",
+      "options": [
+        "Verification against rubric, clean-up, and documentation",
+        "Leaving tools unattended",
+        "Skipping inspection",
+        "Discarding logs"
+      ],
+      "ans": "Verification against rubric, clean-up, and documentation",
+      "sol": "Verification closes the quality loop.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #38] For ICSE Class X Hospitality Management, how are External & Internal marks structured?",
+      "options": [
+        "100 External + 100 Internal (scaled 50:50)",
+        "50 External only",
+        "70 External + 30 Practical",
+        "100% Internal only"
+      ],
+      "ans": "100 External + 100 Internal (scaled 50:50)",
+      "sol": "Group I/II follow 80:20; Group III follows 50:50.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #39] Which core concept directly anchors Introduction to Hospitality & Tourism Industry in ICSE Hospitality Management?",
+      "options": [
+        "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+        "Arbitrary guesswork",
+        "Unverified shortcuts",
+        "Skipping safety checks"
+      ],
+      "ans": "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+      "sol": "Introduction to Hospitality & Tourism Industry establishes foundational CISCE 2027 competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #39] In Introduction to Hospitality & Tourism Industry, why is systematic preparation essential before execution?",
+      "options": [
+        "Prevents avoidable errors and ensures consistent quality",
+        "Increases material waste",
+        "Eliminates assessment",
+        "Reduces accuracy"
+      ],
+      "ans": "Prevents avoidable errors and ensures consistent quality",
+      "sol": "Preparation underpins reliable results.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #39] Identify the key evaluation indicator for Introduction to Hospitality & Tourism Industry:",
+      "options": [
+        "Accuracy, clarity, and adherence to CISCE guidelines",
+        "Speed regardless of errors",
+        "Skipping verification",
+        "Incomplete records"
+      ],
+      "ans": "Accuracy, clarity, and adherence to CISCE guidelines",
+      "sol": "CISCE rubrics prioritise accuracy and completeness.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #39] Which mistake most commonly lowers scores in Introduction to Hospitality & Tourism Industry?",
+      "options": [
+        "Ignoring prescribed format, conventions, or safety norms",
+        "Double-checking steps",
+        "Using proper terminology",
+        "Structured presentation"
+      ],
+      "ans": "Ignoring prescribed format, conventions, or safety norms",
+      "sol": "Format & SOP compliance is mandatory.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #39] Which statement accurately characterises Front Office Operations & Guest Cycle?",
+      "options": [
+        "Structured application of Front Office Operations & Guest Cycle principles",
+        "No structured methodology",
+        "Outdated Class 8 trivia",
+        "Unrelated theory"
+      ],
+      "ans": "Structured application of Front Office Operations & Guest Cycle principles",
+      "sol": "Core unit requirement for Front Office Operations & Guest Cycle.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #39] When analysing Front Office Operations & Guest Cycle, what must be verified first?",
+      "options": [
+        "Baseline conditions, tools/rules, and target specifications",
+        "Unchecked assumptions",
+        "Expired data",
+        "Skipping calibration"
+      ],
+      "ans": "Baseline conditions, tools/rules, and target specifications",
+      "sol": "Baseline validation ensures validity.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #39] How does Front Office Operations & Guest Cycle connect to practical problem solving in Hospitality Management?",
+      "options": [
+        "Bridges conceptual rules with authentic real-world execution",
+        "Pure rote memorisation only",
+        "Has no practical link",
+        "Bypasses quality checks"
+      ],
+      "ans": "Bridges conceptual rules with authentic real-world execution",
+      "sol": "CISCE stresses applied competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #39] Which factor weakens outcomes in Front Office Operations & Guest Cycle?",
+      "options": [
+        "Lack of standardisation and poor documentation",
+        "Quality control",
+        "Clear checklists",
+        "Trained supervision"
+      ],
+      "ans": "Lack of standardisation and poor documentation",
+      "sol": "Documentation & consistency preserve quality.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #39] Identify the primary objective of Housekeeping, Hygiene and Guest Safety Standards in the 2027 syllabus:",
+      "options": [
+        "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+        "Ignoring ethical standards",
+        "Reducing precision",
+        "Skipping review"
+      ],
+      "ans": "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+      "sol": "Direct alignment with Housekeeping, Hygiene and Guest Safety Standards.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #39] During Housekeeping, Hygiene and Guest Safety Standards tasks, continuous monitoring helps to:",
+      "options": [
+        "Detect deviations early and apply corrective action",
+        "Increase defects",
+        "Delay reporting",
+        "Ignore feedback"
+      ],
+      "ans": "Detect deviations early and apply corrective action",
+      "sol": "Continuous monitoring prevents compounding errors.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #39] Which resource is indispensable for Housekeeping, Hygiene and Guest Safety Standards?",
+      "options": [
+        "Verified reference standards and trained technique",
+        "Guesswork",
+        "Outdated tools",
+        "Zero planning"
+      ],
+      "ans": "Verified reference standards and trained technique",
+      "sol": "Standards ensure reproducibility.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #39] Which ethical, safety, or professional norm governs Food & Beverage Service and Etiquette?",
+      "options": [
+        "Safety compliance, honesty, and respect for standards",
+        "Concealing faults",
+        "Unsafe shortcuts",
+        "Ignoring guidelines"
+      ],
+      "ans": "Safety compliance, honesty, and respect for standards",
+      "sol": "Professional & ethical standards in Food & Beverage Service and Etiquette.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #39] How does modern practice enhance Food & Beverage Service and Etiquette?",
+      "options": [
+        "Improved precision, record tracking, and sustainability",
+        "More manual errors",
+        "Removing safety rules",
+        "Higher waste"
+      ],
+      "ans": "Improved precision, record tracking, and sustainability",
+      "sol": "Modern workflows raise quality & safety.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #39] What is the final step after completing a task in Food & Beverage Service and Etiquette?",
+      "options": [
+        "Verification against rubric, clean-up, and documentation",
+        "Leaving tools unattended",
+        "Skipping inspection",
+        "Discarding logs"
+      ],
+      "ans": "Verification against rubric, clean-up, and documentation",
+      "sol": "Verification closes the quality loop.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #39] For ICSE Class X Hospitality Management, how are External & Internal marks structured?",
+      "options": [
+        "100 External + 100 Internal (scaled 50:50)",
+        "50 External only",
+        "70 External + 30 Practical",
+        "100% Internal only"
+      ],
+      "ans": "100 External + 100 Internal (scaled 50:50)",
+      "sol": "Group I/II follow 80:20; Group III follows 50:50.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #40] Which core concept directly anchors Introduction to Hospitality & Tourism Industry in ICSE Hospitality Management?",
+      "options": [
+        "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+        "Arbitrary guesswork",
+        "Unverified shortcuts",
+        "Skipping safety checks"
+      ],
+      "ans": "Standardised practice & theory of Introduction to Hospitality & Tourism Industry",
+      "sol": "Introduction to Hospitality & Tourism Industry establishes foundational CISCE 2027 competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #40] In Introduction to Hospitality & Tourism Industry, why is systematic preparation essential before execution?",
+      "options": [
+        "Prevents avoidable errors and ensures consistent quality",
+        "Increases material waste",
+        "Eliminates assessment",
+        "Reduces accuracy"
+      ],
+      "ans": "Prevents avoidable errors and ensures consistent quality",
+      "sol": "Preparation underpins reliable results.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #40] Identify the key evaluation indicator for Introduction to Hospitality & Tourism Industry:",
+      "options": [
+        "Accuracy, clarity, and adherence to CISCE guidelines",
+        "Speed regardless of errors",
+        "Skipping verification",
+        "Incomplete records"
+      ],
+      "ans": "Accuracy, clarity, and adherence to CISCE guidelines",
+      "sol": "CISCE rubrics prioritise accuracy and completeness.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #40] Which mistake most commonly lowers scores in Introduction to Hospitality & Tourism Industry?",
+      "options": [
+        "Ignoring prescribed format, conventions, or safety norms",
+        "Double-checking steps",
+        "Using proper terminology",
+        "Structured presentation"
+      ],
+      "ans": "Ignoring prescribed format, conventions, or safety norms",
+      "sol": "Format & SOP compliance is mandatory.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #40] Which statement accurately characterises Front Office Operations & Guest Cycle?",
+      "options": [
+        "Structured application of Front Office Operations & Guest Cycle principles",
+        "No structured methodology",
+        "Outdated Class 8 trivia",
+        "Unrelated theory"
+      ],
+      "ans": "Structured application of Front Office Operations & Guest Cycle principles",
+      "sol": "Core unit requirement for Front Office Operations & Guest Cycle.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #40] When analysing Front Office Operations & Guest Cycle, what must be verified first?",
+      "options": [
+        "Baseline conditions, tools/rules, and target specifications",
+        "Unchecked assumptions",
+        "Expired data",
+        "Skipping calibration"
+      ],
+      "ans": "Baseline conditions, tools/rules, and target specifications",
+      "sol": "Baseline validation ensures validity.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #40] How does Front Office Operations & Guest Cycle connect to practical problem solving in Hospitality Management?",
+      "options": [
+        "Bridges conceptual rules with authentic real-world execution",
+        "Pure rote memorisation only",
+        "Has no practical link",
+        "Bypasses quality checks"
+      ],
+      "ans": "Bridges conceptual rules with authentic real-world execution",
+      "sol": "CISCE stresses applied competency.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #40] Which factor weakens outcomes in Front Office Operations & Guest Cycle?",
+      "options": [
+        "Lack of standardisation and poor documentation",
+        "Quality control",
+        "Clear checklists",
+        "Trained supervision"
+      ],
+      "ans": "Lack of standardisation and poor documentation",
+      "sol": "Documentation & consistency preserve quality.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #40] Identify the primary objective of Housekeeping, Hygiene and Guest Safety Standards in the 2027 syllabus:",
+      "options": [
+        "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+        "Ignoring ethical standards",
+        "Reducing precision",
+        "Skipping review"
+      ],
+      "ans": "Mastery of Housekeeping, Hygiene and Guest Safety Standards skills and critical analysis",
+      "sol": "Direct alignment with Housekeeping, Hygiene and Guest Safety Standards.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #40] During Housekeeping, Hygiene and Guest Safety Standards tasks, continuous monitoring helps to:",
+      "options": [
+        "Detect deviations early and apply corrective action",
+        "Increase defects",
+        "Delay reporting",
+        "Ignore feedback"
+      ],
+      "ans": "Detect deviations early and apply corrective action",
+      "sol": "Continuous monitoring prevents compounding errors.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #40] Which resource is indispensable for Housekeeping, Hygiene and Guest Safety Standards?",
+      "options": [
+        "Verified reference standards and trained technique",
+        "Guesswork",
+        "Outdated tools",
+        "Zero planning"
+      ],
+      "ans": "Verified reference standards and trained technique",
+      "sol": "Standards ensure reproducibility.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #40] Which ethical, safety, or professional norm governs Food & Beverage Service and Etiquette?",
+      "options": [
+        "Safety compliance, honesty, and respect for standards",
+        "Concealing faults",
+        "Unsafe shortcuts",
+        "Ignoring guidelines"
+      ],
+      "ans": "Safety compliance, honesty, and respect for standards",
+      "sol": "Professional & ethical standards in Food & Beverage Service and Etiquette.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #40] How does modern practice enhance Food & Beverage Service and Etiquette?",
+      "options": [
+        "Improved precision, record tracking, and sustainability",
+        "More manual errors",
+        "Removing safety rules",
+        "Higher waste"
+      ],
+      "ans": "Improved precision, record tracking, and sustainability",
+      "sol": "Modern workflows raise quality & safety.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #40] What is the final step after completing a task in Food & Beverage Service and Etiquette?",
+      "options": [
+        "Verification against rubric, clean-up, and documentation",
+        "Leaving tools unattended",
+        "Skipping inspection",
+        "Discarding logs"
+      ],
+      "ans": "Verification against rubric, clean-up, and documentation",
+      "sol": "Verification closes the quality loop.",
+      "rubric": "1 mark for the correct option."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #40] For ICSE Class X Hospitality Management, how are External & Internal marks structured?",
+      "options": [
+        "100 External + 100 Internal (scaled 50:50)",
+        "50 External only",
+        "70 External + 30 Practical",
+        "100% Internal only"
+      ],
+      "ans": "100 External + 100 Internal (scaled 50:50)",
+      "sol": "Group I/II follow 80:20; Group III follows 50:50.",
+      "rubric": "1 mark for the correct option."
+    }
+  ],
+  "ars": [],
+  "vsa": [
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #1] State two key principles of Introduction to Hospitality & Tourism Industry with one practical example.",
+      "ans": "1. Adherence to CISCE Introduction to Hospitality & Tourism Industry standards. 2. Accurate execution & verification in Hospitality Management.",
+      "sol": "2 marks for concise, accurate response.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #1] Mention two common mistakes to avoid in Front Office Operations & Guest Cycle.",
+      "ans": "1. Skipping baseline setup/verification. 2. Ignoring standard conventions or safety rules.",
+      "sol": "2 marks for practical awareness.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #1] Explain two ways Housekeeping, Hygiene and Guest Safety Standards improves overall outcomes in Hospitality Management.",
+      "ans": "1. Ensures consistent quality and precision. 2. Reduces waste, risk, and rework.",
+      "sol": "2 marks for analytical reasoning.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #2] State two key principles of Introduction to Hospitality & Tourism Industry with one practical example.",
+      "ans": "1. Adherence to CISCE Introduction to Hospitality & Tourism Industry standards. 2. Accurate execution & verification in Hospitality Management.",
+      "sol": "2 marks for concise, accurate response.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #2] Mention two common mistakes to avoid in Front Office Operations & Guest Cycle.",
+      "ans": "1. Skipping baseline setup/verification. 2. Ignoring standard conventions or safety rules.",
+      "sol": "2 marks for practical awareness.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #2] Explain two ways Housekeeping, Hygiene and Guest Safety Standards improves overall outcomes in Hospitality Management.",
+      "ans": "1. Ensures consistent quality and precision. 2. Reduces waste, risk, and rework.",
+      "sol": "2 marks for analytical reasoning.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #3] State two key principles of Introduction to Hospitality & Tourism Industry with one practical example.",
+      "ans": "1. Adherence to CISCE Introduction to Hospitality & Tourism Industry standards. 2. Accurate execution & verification in Hospitality Management.",
+      "sol": "2 marks for concise, accurate response.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #3] Mention two common mistakes to avoid in Front Office Operations & Guest Cycle.",
+      "ans": "1. Skipping baseline setup/verification. 2. Ignoring standard conventions or safety rules.",
+      "sol": "2 marks for practical awareness.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #3] Explain two ways Housekeeping, Hygiene and Guest Safety Standards improves overall outcomes in Hospitality Management.",
+      "ans": "1. Ensures consistent quality and precision. 2. Reduces waste, risk, and rework.",
+      "sol": "2 marks for analytical reasoning.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #4] State two key principles of Introduction to Hospitality & Tourism Industry with one practical example.",
+      "ans": "1. Adherence to CISCE Introduction to Hospitality & Tourism Industry standards. 2. Accurate execution & verification in Hospitality Management.",
+      "sol": "2 marks for concise, accurate response.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #4] Mention two common mistakes to avoid in Front Office Operations & Guest Cycle.",
+      "ans": "1. Skipping baseline setup/verification. 2. Ignoring standard conventions or safety rules.",
+      "sol": "2 marks for practical awareness.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #4] Explain two ways Housekeeping, Hygiene and Guest Safety Standards improves overall outcomes in Hospitality Management.",
+      "ans": "1. Ensures consistent quality and precision. 2. Reduces waste, risk, and rework.",
+      "sol": "2 marks for analytical reasoning.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #5] State two key principles of Introduction to Hospitality & Tourism Industry with one practical example.",
+      "ans": "1. Adherence to CISCE Introduction to Hospitality & Tourism Industry standards. 2. Accurate execution & verification in Hospitality Management.",
+      "sol": "2 marks for concise, accurate response.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #5] Mention two common mistakes to avoid in Front Office Operations & Guest Cycle.",
+      "ans": "1. Skipping baseline setup/verification. 2. Ignoring standard conventions or safety rules.",
+      "sol": "2 marks for practical awareness.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #5] Explain two ways Housekeeping, Hygiene and Guest Safety Standards improves overall outcomes in Hospitality Management.",
+      "ans": "1. Ensures consistent quality and precision. 2. Reduces waste, risk, and rework.",
+      "sol": "2 marks for analytical reasoning.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #6] State two key principles of Introduction to Hospitality & Tourism Industry with one practical example.",
+      "ans": "1. Adherence to CISCE Introduction to Hospitality & Tourism Industry standards. 2. Accurate execution & verification in Hospitality Management.",
+      "sol": "2 marks for concise, accurate response.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #6] Mention two common mistakes to avoid in Front Office Operations & Guest Cycle.",
+      "ans": "1. Skipping baseline setup/verification. 2. Ignoring standard conventions or safety rules.",
+      "sol": "2 marks for practical awareness.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #6] Explain two ways Housekeeping, Hygiene and Guest Safety Standards improves overall outcomes in Hospitality Management.",
+      "ans": "1. Ensures consistent quality and precision. 2. Reduces waste, risk, and rework.",
+      "sol": "2 marks for analytical reasoning.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #7] State two key principles of Introduction to Hospitality & Tourism Industry with one practical example.",
+      "ans": "1. Adherence to CISCE Introduction to Hospitality & Tourism Industry standards. 2. Accurate execution & verification in Hospitality Management.",
+      "sol": "2 marks for concise, accurate response.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #7] Mention two common mistakes to avoid in Front Office Operations & Guest Cycle.",
+      "ans": "1. Skipping baseline setup/verification. 2. Ignoring standard conventions or safety rules.",
+      "sol": "2 marks for practical awareness.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #7] Explain two ways Housekeeping, Hygiene and Guest Safety Standards improves overall outcomes in Hospitality Management.",
+      "ans": "1. Ensures consistent quality and precision. 2. Reduces waste, risk, and rework.",
+      "sol": "2 marks for analytical reasoning.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #8] State two key principles of Introduction to Hospitality & Tourism Industry with one practical example.",
+      "ans": "1. Adherence to CISCE Introduction to Hospitality & Tourism Industry standards. 2. Accurate execution & verification in Hospitality Management.",
+      "sol": "2 marks for concise, accurate response.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #8] Mention two common mistakes to avoid in Front Office Operations & Guest Cycle.",
+      "ans": "1. Skipping baseline setup/verification. 2. Ignoring standard conventions or safety rules.",
+      "sol": "2 marks for practical awareness.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #8] Explain two ways Housekeeping, Hygiene and Guest Safety Standards improves overall outcomes in Hospitality Management.",
+      "ans": "1. Ensures consistent quality and precision. 2. Reduces waste, risk, and rework.",
+      "sol": "2 marks for analytical reasoning.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #9] State two key principles of Introduction to Hospitality & Tourism Industry with one practical example.",
+      "ans": "1. Adherence to CISCE Introduction to Hospitality & Tourism Industry standards. 2. Accurate execution & verification in Hospitality Management.",
+      "sol": "2 marks for concise, accurate response.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #9] Mention two common mistakes to avoid in Front Office Operations & Guest Cycle.",
+      "ans": "1. Skipping baseline setup/verification. 2. Ignoring standard conventions or safety rules.",
+      "sol": "2 marks for practical awareness.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #9] Explain two ways Housekeeping, Hygiene and Guest Safety Standards improves overall outcomes in Hospitality Management.",
+      "ans": "1. Ensures consistent quality and precision. 2. Reduces waste, risk, and rework.",
+      "sol": "2 marks for analytical reasoning.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #10] State two key principles of Introduction to Hospitality & Tourism Industry with one practical example.",
+      "ans": "1. Adherence to CISCE Introduction to Hospitality & Tourism Industry standards. 2. Accurate execution & verification in Hospitality Management.",
+      "sol": "2 marks for concise, accurate response.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #10] Mention two common mistakes to avoid in Front Office Operations & Guest Cycle.",
+      "ans": "1. Skipping baseline setup/verification. 2. Ignoring standard conventions or safety rules.",
+      "sol": "2 marks for practical awareness.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #10] Explain two ways Housekeeping, Hygiene and Guest Safety Standards improves overall outcomes in Hospitality Management.",
+      "ans": "1. Ensures consistent quality and precision. 2. Reduces waste, risk, and rework.",
+      "sol": "2 marks for analytical reasoning.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #11] State two key principles of Introduction to Hospitality & Tourism Industry with one practical example.",
+      "ans": "1. Adherence to CISCE Introduction to Hospitality & Tourism Industry standards. 2. Accurate execution & verification in Hospitality Management.",
+      "sol": "2 marks for concise, accurate response.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #11] Mention two common mistakes to avoid in Front Office Operations & Guest Cycle.",
+      "ans": "1. Skipping baseline setup/verification. 2. Ignoring standard conventions or safety rules.",
+      "sol": "2 marks for practical awareness.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #11] Explain two ways Housekeeping, Hygiene and Guest Safety Standards improves overall outcomes in Hospitality Management.",
+      "ans": "1. Ensures consistent quality and precision. 2. Reduces waste, risk, and rework.",
+      "sol": "2 marks for analytical reasoning.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #12] State two key principles of Introduction to Hospitality & Tourism Industry with one practical example.",
+      "ans": "1. Adherence to CISCE Introduction to Hospitality & Tourism Industry standards. 2. Accurate execution & verification in Hospitality Management.",
+      "sol": "2 marks for concise, accurate response.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #12] Mention two common mistakes to avoid in Front Office Operations & Guest Cycle.",
+      "ans": "1. Skipping baseline setup/verification. 2. Ignoring standard conventions or safety rules.",
+      "sol": "2 marks for practical awareness.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #12] Explain two ways Housekeeping, Hygiene and Guest Safety Standards improves overall outcomes in Hospitality Management.",
+      "ans": "1. Ensures consistent quality and precision. 2. Reduces waste, risk, and rework.",
+      "sol": "2 marks for analytical reasoning.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #13] State two key principles of Introduction to Hospitality & Tourism Industry with one practical example.",
+      "ans": "1. Adherence to CISCE Introduction to Hospitality & Tourism Industry standards. 2. Accurate execution & verification in Hospitality Management.",
+      "sol": "2 marks for concise, accurate response.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #13] Mention two common mistakes to avoid in Front Office Operations & Guest Cycle.",
+      "ans": "1. Skipping baseline setup/verification. 2. Ignoring standard conventions or safety rules.",
+      "sol": "2 marks for practical awareness.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #13] Explain two ways Housekeeping, Hygiene and Guest Safety Standards improves overall outcomes in Hospitality Management.",
+      "ans": "1. Ensures consistent quality and precision. 2. Reduces waste, risk, and rework.",
+      "sol": "2 marks for analytical reasoning.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #14] State two key principles of Introduction to Hospitality & Tourism Industry with one practical example.",
+      "ans": "1. Adherence to CISCE Introduction to Hospitality & Tourism Industry standards. 2. Accurate execution & verification in Hospitality Management.",
+      "sol": "2 marks for concise, accurate response.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #14] Mention two common mistakes to avoid in Front Office Operations & Guest Cycle.",
+      "ans": "1. Skipping baseline setup/verification. 2. Ignoring standard conventions or safety rules.",
+      "sol": "2 marks for practical awareness.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #14] Explain two ways Housekeeping, Hygiene and Guest Safety Standards improves overall outcomes in Hospitality Management.",
+      "ans": "1. Ensures consistent quality and precision. 2. Reduces waste, risk, and rework.",
+      "sol": "2 marks for analytical reasoning.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #15] State two key principles of Introduction to Hospitality & Tourism Industry with one practical example.",
+      "ans": "1. Adherence to CISCE Introduction to Hospitality & Tourism Industry standards. 2. Accurate execution & verification in Hospitality Management.",
+      "sol": "2 marks for concise, accurate response.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #15] Mention two common mistakes to avoid in Front Office Operations & Guest Cycle.",
+      "ans": "1. Skipping baseline setup/verification. 2. Ignoring standard conventions or safety rules.",
+      "sol": "2 marks for practical awareness.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #15] Explain two ways Housekeeping, Hygiene and Guest Safety Standards improves overall outcomes in Hospitality Management.",
+      "ans": "1. Ensures consistent quality and precision. 2. Reduces waste, risk, and rework.",
+      "sol": "2 marks for analytical reasoning.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #16] State two key principles of Introduction to Hospitality & Tourism Industry with one practical example.",
+      "ans": "1. Adherence to CISCE Introduction to Hospitality & Tourism Industry standards. 2. Accurate execution & verification in Hospitality Management.",
+      "sol": "2 marks for concise, accurate response.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #16] Mention two common mistakes to avoid in Front Office Operations & Guest Cycle.",
+      "ans": "1. Skipping baseline setup/verification. 2. Ignoring standard conventions or safety rules.",
+      "sol": "2 marks for practical awareness.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #16] Explain two ways Housekeeping, Hygiene and Guest Safety Standards improves overall outcomes in Hospitality Management.",
+      "ans": "1. Ensures consistent quality and precision. 2. Reduces waste, risk, and rework.",
+      "sol": "2 marks for analytical reasoning.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #17] State two key principles of Introduction to Hospitality & Tourism Industry with one practical example.",
+      "ans": "1. Adherence to CISCE Introduction to Hospitality & Tourism Industry standards. 2. Accurate execution & verification in Hospitality Management.",
+      "sol": "2 marks for concise, accurate response.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #17] Mention two common mistakes to avoid in Front Office Operations & Guest Cycle.",
+      "ans": "1. Skipping baseline setup/verification. 2. Ignoring standard conventions or safety rules.",
+      "sol": "2 marks for practical awareness.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #17] Explain two ways Housekeeping, Hygiene and Guest Safety Standards improves overall outcomes in Hospitality Management.",
+      "ans": "1. Ensures consistent quality and precision. 2. Reduces waste, risk, and rework.",
+      "sol": "2 marks for analytical reasoning.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #18] State two key principles of Introduction to Hospitality & Tourism Industry with one practical example.",
+      "ans": "1. Adherence to CISCE Introduction to Hospitality & Tourism Industry standards. 2. Accurate execution & verification in Hospitality Management.",
+      "sol": "2 marks for concise, accurate response.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #18] Mention two common mistakes to avoid in Front Office Operations & Guest Cycle.",
+      "ans": "1. Skipping baseline setup/verification. 2. Ignoring standard conventions or safety rules.",
+      "sol": "2 marks for practical awareness.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #18] Explain two ways Housekeeping, Hygiene and Guest Safety Standards improves overall outcomes in Hospitality Management.",
+      "ans": "1. Ensures consistent quality and precision. 2. Reduces waste, risk, and rework.",
+      "sol": "2 marks for analytical reasoning.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #19] State two key principles of Introduction to Hospitality & Tourism Industry with one practical example.",
+      "ans": "1. Adherence to CISCE Introduction to Hospitality & Tourism Industry standards. 2. Accurate execution & verification in Hospitality Management.",
+      "sol": "2 marks for concise, accurate response.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #19] Mention two common mistakes to avoid in Front Office Operations & Guest Cycle.",
+      "ans": "1. Skipping baseline setup/verification. 2. Ignoring standard conventions or safety rules.",
+      "sol": "2 marks for practical awareness.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #19] Explain two ways Housekeeping, Hygiene and Guest Safety Standards improves overall outcomes in Hospitality Management.",
+      "ans": "1. Ensures consistent quality and precision. 2. Reduces waste, risk, and rework.",
+      "sol": "2 marks for analytical reasoning.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #20] State two key principles of Introduction to Hospitality & Tourism Industry with one practical example.",
+      "ans": "1. Adherence to CISCE Introduction to Hospitality & Tourism Industry standards. 2. Accurate execution & verification in Hospitality Management.",
+      "sol": "2 marks for concise, accurate response.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #20] Mention two common mistakes to avoid in Front Office Operations & Guest Cycle.",
+      "ans": "1. Skipping baseline setup/verification. 2. Ignoring standard conventions or safety rules.",
+      "sol": "2 marks for practical awareness.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #20] Explain two ways Housekeeping, Hygiene and Guest Safety Standards improves overall outcomes in Hospitality Management.",
+      "ans": "1. Ensures consistent quality and precision. 2. Reduces waste, risk, and rework.",
+      "sol": "2 marks for analytical reasoning.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #21] State two key principles of Introduction to Hospitality & Tourism Industry with one practical example.",
+      "ans": "1. Adherence to CISCE Introduction to Hospitality & Tourism Industry standards. 2. Accurate execution & verification in Hospitality Management.",
+      "sol": "2 marks for concise, accurate response.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #21] Mention two common mistakes to avoid in Front Office Operations & Guest Cycle.",
+      "ans": "1. Skipping baseline setup/verification. 2. Ignoring standard conventions or safety rules.",
+      "sol": "2 marks for practical awareness.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #21] Explain two ways Housekeeping, Hygiene and Guest Safety Standards improves overall outcomes in Hospitality Management.",
+      "ans": "1. Ensures consistent quality and precision. 2. Reduces waste, risk, and rework.",
+      "sol": "2 marks for analytical reasoning.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #22] State two key principles of Introduction to Hospitality & Tourism Industry with one practical example.",
+      "ans": "1. Adherence to CISCE Introduction to Hospitality & Tourism Industry standards. 2. Accurate execution & verification in Hospitality Management.",
+      "sol": "2 marks for concise, accurate response.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #22] Mention two common mistakes to avoid in Front Office Operations & Guest Cycle.",
+      "ans": "1. Skipping baseline setup/verification. 2. Ignoring standard conventions or safety rules.",
+      "sol": "2 marks for practical awareness.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #22] Explain two ways Housekeeping, Hygiene and Guest Safety Standards improves overall outcomes in Hospitality Management.",
+      "ans": "1. Ensures consistent quality and precision. 2. Reduces waste, risk, and rework.",
+      "sol": "2 marks for analytical reasoning.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #23] State two key principles of Introduction to Hospitality & Tourism Industry with one practical example.",
+      "ans": "1. Adherence to CISCE Introduction to Hospitality & Tourism Industry standards. 2. Accurate execution & verification in Hospitality Management.",
+      "sol": "2 marks for concise, accurate response.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #23] Mention two common mistakes to avoid in Front Office Operations & Guest Cycle.",
+      "ans": "1. Skipping baseline setup/verification. 2. Ignoring standard conventions or safety rules.",
+      "sol": "2 marks for practical awareness.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #23] Explain two ways Housekeeping, Hygiene and Guest Safety Standards improves overall outcomes in Hospitality Management.",
+      "ans": "1. Ensures consistent quality and precision. 2. Reduces waste, risk, and rework.",
+      "sol": "2 marks for analytical reasoning.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #24] State two key principles of Introduction to Hospitality & Tourism Industry with one practical example.",
+      "ans": "1. Adherence to CISCE Introduction to Hospitality & Tourism Industry standards. 2. Accurate execution & verification in Hospitality Management.",
+      "sol": "2 marks for concise, accurate response.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #24] Mention two common mistakes to avoid in Front Office Operations & Guest Cycle.",
+      "ans": "1. Skipping baseline setup/verification. 2. Ignoring standard conventions or safety rules.",
+      "sol": "2 marks for practical awareness.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #24] Explain two ways Housekeeping, Hygiene and Guest Safety Standards improves overall outcomes in Hospitality Management.",
+      "ans": "1. Ensures consistent quality and precision. 2. Reduces waste, risk, and rework.",
+      "sol": "2 marks for analytical reasoning.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #25] State two key principles of Introduction to Hospitality & Tourism Industry with one practical example.",
+      "ans": "1. Adherence to CISCE Introduction to Hospitality & Tourism Industry standards. 2. Accurate execution & verification in Hospitality Management.",
+      "sol": "2 marks for concise, accurate response.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #25] Mention two common mistakes to avoid in Front Office Operations & Guest Cycle.",
+      "ans": "1. Skipping baseline setup/verification. 2. Ignoring standard conventions or safety rules.",
+      "sol": "2 marks for practical awareness.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #25] Explain two ways Housekeeping, Hygiene and Guest Safety Standards improves overall outcomes in Hospitality Management.",
+      "ans": "1. Ensures consistent quality and precision. 2. Reduces waste, risk, and rework.",
+      "sol": "2 marks for analytical reasoning.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #26] State two key principles of Introduction to Hospitality & Tourism Industry with one practical example.",
+      "ans": "1. Adherence to CISCE Introduction to Hospitality & Tourism Industry standards. 2. Accurate execution & verification in Hospitality Management.",
+      "sol": "2 marks for concise, accurate response.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #26] Mention two common mistakes to avoid in Front Office Operations & Guest Cycle.",
+      "ans": "1. Skipping baseline setup/verification. 2. Ignoring standard conventions or safety rules.",
+      "sol": "2 marks for practical awareness.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #26] Explain two ways Housekeeping, Hygiene and Guest Safety Standards improves overall outcomes in Hospitality Management.",
+      "ans": "1. Ensures consistent quality and precision. 2. Reduces waste, risk, and rework.",
+      "sol": "2 marks for analytical reasoning.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #27] State two key principles of Introduction to Hospitality & Tourism Industry with one practical example.",
+      "ans": "1. Adherence to CISCE Introduction to Hospitality & Tourism Industry standards. 2. Accurate execution & verification in Hospitality Management.",
+      "sol": "2 marks for concise, accurate response.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #27] Mention two common mistakes to avoid in Front Office Operations & Guest Cycle.",
+      "ans": "1. Skipping baseline setup/verification. 2. Ignoring standard conventions or safety rules.",
+      "sol": "2 marks for practical awareness.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #27] Explain two ways Housekeeping, Hygiene and Guest Safety Standards improves overall outcomes in Hospitality Management.",
+      "ans": "1. Ensures consistent quality and precision. 2. Reduces waste, risk, and rework.",
+      "sol": "2 marks for analytical reasoning.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #28] State two key principles of Introduction to Hospitality & Tourism Industry with one practical example.",
+      "ans": "1. Adherence to CISCE Introduction to Hospitality & Tourism Industry standards. 2. Accurate execution & verification in Hospitality Management.",
+      "sol": "2 marks for concise, accurate response.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #28] Mention two common mistakes to avoid in Front Office Operations & Guest Cycle.",
+      "ans": "1. Skipping baseline setup/verification. 2. Ignoring standard conventions or safety rules.",
+      "sol": "2 marks for practical awareness.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #28] Explain two ways Housekeeping, Hygiene and Guest Safety Standards improves overall outcomes in Hospitality Management.",
+      "ans": "1. Ensures consistent quality and precision. 2. Reduces waste, risk, and rework.",
+      "sol": "2 marks for analytical reasoning.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #29] State two key principles of Introduction to Hospitality & Tourism Industry with one practical example.",
+      "ans": "1. Adherence to CISCE Introduction to Hospitality & Tourism Industry standards. 2. Accurate execution & verification in Hospitality Management.",
+      "sol": "2 marks for concise, accurate response.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #29] Mention two common mistakes to avoid in Front Office Operations & Guest Cycle.",
+      "ans": "1. Skipping baseline setup/verification. 2. Ignoring standard conventions or safety rules.",
+      "sol": "2 marks for practical awareness.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #29] Explain two ways Housekeeping, Hygiene and Guest Safety Standards improves overall outcomes in Hospitality Management.",
+      "ans": "1. Ensures consistent quality and precision. 2. Reduces waste, risk, and rework.",
+      "sol": "2 marks for analytical reasoning.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #30] State two key principles of Introduction to Hospitality & Tourism Industry with one practical example.",
+      "ans": "1. Adherence to CISCE Introduction to Hospitality & Tourism Industry standards. 2. Accurate execution & verification in Hospitality Management.",
+      "sol": "2 marks for concise, accurate response.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #30] Mention two common mistakes to avoid in Front Office Operations & Guest Cycle.",
+      "ans": "1. Skipping baseline setup/verification. 2. Ignoring standard conventions or safety rules.",
+      "sol": "2 marks for practical awareness.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #30] Explain two ways Housekeeping, Hygiene and Guest Safety Standards improves overall outcomes in Hospitality Management.",
+      "ans": "1. Ensures consistent quality and precision. 2. Reduces waste, risk, and rework.",
+      "sol": "2 marks for analytical reasoning.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #31] State two key principles of Introduction to Hospitality & Tourism Industry with one practical example.",
+      "ans": "1. Adherence to CISCE Introduction to Hospitality & Tourism Industry standards. 2. Accurate execution & verification in Hospitality Management.",
+      "sol": "2 marks for concise, accurate response.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #31] Mention two common mistakes to avoid in Front Office Operations & Guest Cycle.",
+      "ans": "1. Skipping baseline setup/verification. 2. Ignoring standard conventions or safety rules.",
+      "sol": "2 marks for practical awareness.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #31] Explain two ways Housekeeping, Hygiene and Guest Safety Standards improves overall outcomes in Hospitality Management.",
+      "ans": "1. Ensures consistent quality and precision. 2. Reduces waste, risk, and rework.",
+      "sol": "2 marks for analytical reasoning.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #32] State two key principles of Introduction to Hospitality & Tourism Industry with one practical example.",
+      "ans": "1. Adherence to CISCE Introduction to Hospitality & Tourism Industry standards. 2. Accurate execution & verification in Hospitality Management.",
+      "sol": "2 marks for concise, accurate response.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #32] Mention two common mistakes to avoid in Front Office Operations & Guest Cycle.",
+      "ans": "1. Skipping baseline setup/verification. 2. Ignoring standard conventions or safety rules.",
+      "sol": "2 marks for practical awareness.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #32] Explain two ways Housekeeping, Hygiene and Guest Safety Standards improves overall outcomes in Hospitality Management.",
+      "ans": "1. Ensures consistent quality and precision. 2. Reduces waste, risk, and rework.",
+      "sol": "2 marks for analytical reasoning.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #33] State two key principles of Introduction to Hospitality & Tourism Industry with one practical example.",
+      "ans": "1. Adherence to CISCE Introduction to Hospitality & Tourism Industry standards. 2. Accurate execution & verification in Hospitality Management.",
+      "sol": "2 marks for concise, accurate response.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #33] Mention two common mistakes to avoid in Front Office Operations & Guest Cycle.",
+      "ans": "1. Skipping baseline setup/verification. 2. Ignoring standard conventions or safety rules.",
+      "sol": "2 marks for practical awareness.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #33] Explain two ways Housekeeping, Hygiene and Guest Safety Standards improves overall outcomes in Hospitality Management.",
+      "ans": "1. Ensures consistent quality and precision. 2. Reduces waste, risk, and rework.",
+      "sol": "2 marks for analytical reasoning.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #34] State two key principles of Introduction to Hospitality & Tourism Industry with one practical example.",
+      "ans": "1. Adherence to CISCE Introduction to Hospitality & Tourism Industry standards. 2. Accurate execution & verification in Hospitality Management.",
+      "sol": "2 marks for concise, accurate response.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #34] Mention two common mistakes to avoid in Front Office Operations & Guest Cycle.",
+      "ans": "1. Skipping baseline setup/verification. 2. Ignoring standard conventions or safety rules.",
+      "sol": "2 marks for practical awareness.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #34] Explain two ways Housekeeping, Hygiene and Guest Safety Standards improves overall outcomes in Hospitality Management.",
+      "ans": "1. Ensures consistent quality and precision. 2. Reduces waste, risk, and rework.",
+      "sol": "2 marks for analytical reasoning.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #35] State two key principles of Introduction to Hospitality & Tourism Industry with one practical example.",
+      "ans": "1. Adherence to CISCE Introduction to Hospitality & Tourism Industry standards. 2. Accurate execution & verification in Hospitality Management.",
+      "sol": "2 marks for concise, accurate response.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #35] Mention two common mistakes to avoid in Front Office Operations & Guest Cycle.",
+      "ans": "1. Skipping baseline setup/verification. 2. Ignoring standard conventions or safety rules.",
+      "sol": "2 marks for practical awareness.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #35] Explain two ways Housekeeping, Hygiene and Guest Safety Standards improves overall outcomes in Hospitality Management.",
+      "ans": "1. Ensures consistent quality and precision. 2. Reduces waste, risk, and rework.",
+      "sol": "2 marks for analytical reasoning.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #36] State two key principles of Introduction to Hospitality & Tourism Industry with one practical example.",
+      "ans": "1. Adherence to CISCE Introduction to Hospitality & Tourism Industry standards. 2. Accurate execution & verification in Hospitality Management.",
+      "sol": "2 marks for concise, accurate response.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #36] Mention two common mistakes to avoid in Front Office Operations & Guest Cycle.",
+      "ans": "1. Skipping baseline setup/verification. 2. Ignoring standard conventions or safety rules.",
+      "sol": "2 marks for practical awareness.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #36] Explain two ways Housekeeping, Hygiene and Guest Safety Standards improves overall outcomes in Hospitality Management.",
+      "ans": "1. Ensures consistent quality and precision. 2. Reduces waste, risk, and rework.",
+      "sol": "2 marks for analytical reasoning.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #37] State two key principles of Introduction to Hospitality & Tourism Industry with one practical example.",
+      "ans": "1. Adherence to CISCE Introduction to Hospitality & Tourism Industry standards. 2. Accurate execution & verification in Hospitality Management.",
+      "sol": "2 marks for concise, accurate response.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #37] Mention two common mistakes to avoid in Front Office Operations & Guest Cycle.",
+      "ans": "1. Skipping baseline setup/verification. 2. Ignoring standard conventions or safety rules.",
+      "sol": "2 marks for practical awareness.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #37] Explain two ways Housekeeping, Hygiene and Guest Safety Standards improves overall outcomes in Hospitality Management.",
+      "ans": "1. Ensures consistent quality and precision. 2. Reduces waste, risk, and rework.",
+      "sol": "2 marks for analytical reasoning.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #38] State two key principles of Introduction to Hospitality & Tourism Industry with one practical example.",
+      "ans": "1. Adherence to CISCE Introduction to Hospitality & Tourism Industry standards. 2. Accurate execution & verification in Hospitality Management.",
+      "sol": "2 marks for concise, accurate response.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #38] Mention two common mistakes to avoid in Front Office Operations & Guest Cycle.",
+      "ans": "1. Skipping baseline setup/verification. 2. Ignoring standard conventions or safety rules.",
+      "sol": "2 marks for practical awareness.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #38] Explain two ways Housekeeping, Hygiene and Guest Safety Standards improves overall outcomes in Hospitality Management.",
+      "ans": "1. Ensures consistent quality and precision. 2. Reduces waste, risk, and rework.",
+      "sol": "2 marks for analytical reasoning.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #39] State two key principles of Introduction to Hospitality & Tourism Industry with one practical example.",
+      "ans": "1. Adherence to CISCE Introduction to Hospitality & Tourism Industry standards. 2. Accurate execution & verification in Hospitality Management.",
+      "sol": "2 marks for concise, accurate response.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #39] Mention two common mistakes to avoid in Front Office Operations & Guest Cycle.",
+      "ans": "1. Skipping baseline setup/verification. 2. Ignoring standard conventions or safety rules.",
+      "sol": "2 marks for practical awareness.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #39] Explain two ways Housekeeping, Hygiene and Guest Safety Standards improves overall outcomes in Hospitality Management.",
+      "ans": "1. Ensures consistent quality and precision. 2. Reduces waste, risk, and rework.",
+      "sol": "2 marks for analytical reasoning.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #40] State two key principles of Introduction to Hospitality & Tourism Industry with one practical example.",
+      "ans": "1. Adherence to CISCE Introduction to Hospitality & Tourism Industry standards. 2. Accurate execution & verification in Hospitality Management.",
+      "sol": "2 marks for concise, accurate response.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #40] Mention two common mistakes to avoid in Front Office Operations & Guest Cycle.",
+      "ans": "1. Skipping baseline setup/verification. 2. Ignoring standard conventions or safety rules.",
+      "sol": "2 marks for practical awareness.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #40] Explain two ways Housekeeping, Hygiene and Guest Safety Standards improves overall outcomes in Hospitality Management.",
+      "ans": "1. Ensures consistent quality and precision. 2. Reduces waste, risk, and rework.",
+      "sol": "2 marks for analytical reasoning.",
+      "rubric": "2 marks for accurate explanation / working."
+    }
+  ],
+  "sa": [
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #1] State two key principles of Introduction to Hospitality & Tourism Industry with one practical example.",
+      "ans": "1. Adherence to CISCE Introduction to Hospitality & Tourism Industry standards. 2. Accurate execution & verification in Hospitality Management.",
+      "sol": "2 marks for concise, accurate response.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #1] Mention two common mistakes to avoid in Front Office Operations & Guest Cycle.",
+      "ans": "1. Skipping baseline setup/verification. 2. Ignoring standard conventions or safety rules.",
+      "sol": "2 marks for practical awareness.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #1] Explain two ways Housekeeping, Hygiene and Guest Safety Standards improves overall outcomes in Hospitality Management.",
+      "ans": "1. Ensures consistent quality and precision. 2. Reduces waste, risk, and rework.",
+      "sol": "2 marks for analytical reasoning.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #2] State two key principles of Introduction to Hospitality & Tourism Industry with one practical example.",
+      "ans": "1. Adherence to CISCE Introduction to Hospitality & Tourism Industry standards. 2. Accurate execution & verification in Hospitality Management.",
+      "sol": "2 marks for concise, accurate response.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #2] Mention two common mistakes to avoid in Front Office Operations & Guest Cycle.",
+      "ans": "1. Skipping baseline setup/verification. 2. Ignoring standard conventions or safety rules.",
+      "sol": "2 marks for practical awareness.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #2] Explain two ways Housekeeping, Hygiene and Guest Safety Standards improves overall outcomes in Hospitality Management.",
+      "ans": "1. Ensures consistent quality and precision. 2. Reduces waste, risk, and rework.",
+      "sol": "2 marks for analytical reasoning.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #3] State two key principles of Introduction to Hospitality & Tourism Industry with one practical example.",
+      "ans": "1. Adherence to CISCE Introduction to Hospitality & Tourism Industry standards. 2. Accurate execution & verification in Hospitality Management.",
+      "sol": "2 marks for concise, accurate response.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #3] Mention two common mistakes to avoid in Front Office Operations & Guest Cycle.",
+      "ans": "1. Skipping baseline setup/verification. 2. Ignoring standard conventions or safety rules.",
+      "sol": "2 marks for practical awareness.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #3] Explain two ways Housekeeping, Hygiene and Guest Safety Standards improves overall outcomes in Hospitality Management.",
+      "ans": "1. Ensures consistent quality and precision. 2. Reduces waste, risk, and rework.",
+      "sol": "2 marks for analytical reasoning.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #4] State two key principles of Introduction to Hospitality & Tourism Industry with one practical example.",
+      "ans": "1. Adherence to CISCE Introduction to Hospitality & Tourism Industry standards. 2. Accurate execution & verification in Hospitality Management.",
+      "sol": "2 marks for concise, accurate response.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #4] Mention two common mistakes to avoid in Front Office Operations & Guest Cycle.",
+      "ans": "1. Skipping baseline setup/verification. 2. Ignoring standard conventions or safety rules.",
+      "sol": "2 marks for practical awareness.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #4] Explain two ways Housekeeping, Hygiene and Guest Safety Standards improves overall outcomes in Hospitality Management.",
+      "ans": "1. Ensures consistent quality and precision. 2. Reduces waste, risk, and rework.",
+      "sol": "2 marks for analytical reasoning.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #5] State two key principles of Introduction to Hospitality & Tourism Industry with one practical example.",
+      "ans": "1. Adherence to CISCE Introduction to Hospitality & Tourism Industry standards. 2. Accurate execution & verification in Hospitality Management.",
+      "sol": "2 marks for concise, accurate response.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #5] Mention two common mistakes to avoid in Front Office Operations & Guest Cycle.",
+      "ans": "1. Skipping baseline setup/verification. 2. Ignoring standard conventions or safety rules.",
+      "sol": "2 marks for practical awareness.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #5] Explain two ways Housekeeping, Hygiene and Guest Safety Standards improves overall outcomes in Hospitality Management.",
+      "ans": "1. Ensures consistent quality and precision. 2. Reduces waste, risk, and rework.",
+      "sol": "2 marks for analytical reasoning.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #6] State two key principles of Introduction to Hospitality & Tourism Industry with one practical example.",
+      "ans": "1. Adherence to CISCE Introduction to Hospitality & Tourism Industry standards. 2. Accurate execution & verification in Hospitality Management.",
+      "sol": "2 marks for concise, accurate response.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #6] Mention two common mistakes to avoid in Front Office Operations & Guest Cycle.",
+      "ans": "1. Skipping baseline setup/verification. 2. Ignoring standard conventions or safety rules.",
+      "sol": "2 marks for practical awareness.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #6] Explain two ways Housekeeping, Hygiene and Guest Safety Standards improves overall outcomes in Hospitality Management.",
+      "ans": "1. Ensures consistent quality and precision. 2. Reduces waste, risk, and rework.",
+      "sol": "2 marks for analytical reasoning.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #7] State two key principles of Introduction to Hospitality & Tourism Industry with one practical example.",
+      "ans": "1. Adherence to CISCE Introduction to Hospitality & Tourism Industry standards. 2. Accurate execution & verification in Hospitality Management.",
+      "sol": "2 marks for concise, accurate response.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #7] Mention two common mistakes to avoid in Front Office Operations & Guest Cycle.",
+      "ans": "1. Skipping baseline setup/verification. 2. Ignoring standard conventions or safety rules.",
+      "sol": "2 marks for practical awareness.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #7] Explain two ways Housekeeping, Hygiene and Guest Safety Standards improves overall outcomes in Hospitality Management.",
+      "ans": "1. Ensures consistent quality and precision. 2. Reduces waste, risk, and rework.",
+      "sol": "2 marks for analytical reasoning.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #8] State two key principles of Introduction to Hospitality & Tourism Industry with one practical example.",
+      "ans": "1. Adherence to CISCE Introduction to Hospitality & Tourism Industry standards. 2. Accurate execution & verification in Hospitality Management.",
+      "sol": "2 marks for concise, accurate response.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #8] Mention two common mistakes to avoid in Front Office Operations & Guest Cycle.",
+      "ans": "1. Skipping baseline setup/verification. 2. Ignoring standard conventions or safety rules.",
+      "sol": "2 marks for practical awareness.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #8] Explain two ways Housekeeping, Hygiene and Guest Safety Standards improves overall outcomes in Hospitality Management.",
+      "ans": "1. Ensures consistent quality and precision. 2. Reduces waste, risk, and rework.",
+      "sol": "2 marks for analytical reasoning.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #9] State two key principles of Introduction to Hospitality & Tourism Industry with one practical example.",
+      "ans": "1. Adherence to CISCE Introduction to Hospitality & Tourism Industry standards. 2. Accurate execution & verification in Hospitality Management.",
+      "sol": "2 marks for concise, accurate response.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #9] Mention two common mistakes to avoid in Front Office Operations & Guest Cycle.",
+      "ans": "1. Skipping baseline setup/verification. 2. Ignoring standard conventions or safety rules.",
+      "sol": "2 marks for practical awareness.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #9] Explain two ways Housekeeping, Hygiene and Guest Safety Standards improves overall outcomes in Hospitality Management.",
+      "ans": "1. Ensures consistent quality and precision. 2. Reduces waste, risk, and rework.",
+      "sol": "2 marks for analytical reasoning.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #10] State two key principles of Introduction to Hospitality & Tourism Industry with one practical example.",
+      "ans": "1. Adherence to CISCE Introduction to Hospitality & Tourism Industry standards. 2. Accurate execution & verification in Hospitality Management.",
+      "sol": "2 marks for concise, accurate response.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #10] Mention two common mistakes to avoid in Front Office Operations & Guest Cycle.",
+      "ans": "1. Skipping baseline setup/verification. 2. Ignoring standard conventions or safety rules.",
+      "sol": "2 marks for practical awareness.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #10] Explain two ways Housekeeping, Hygiene and Guest Safety Standards improves overall outcomes in Hospitality Management.",
+      "ans": "1. Ensures consistent quality and precision. 2. Reduces waste, risk, and rework.",
+      "sol": "2 marks for analytical reasoning.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #11] State two key principles of Introduction to Hospitality & Tourism Industry with one practical example.",
+      "ans": "1. Adherence to CISCE Introduction to Hospitality & Tourism Industry standards. 2. Accurate execution & verification in Hospitality Management.",
+      "sol": "2 marks for concise, accurate response.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #11] Mention two common mistakes to avoid in Front Office Operations & Guest Cycle.",
+      "ans": "1. Skipping baseline setup/verification. 2. Ignoring standard conventions or safety rules.",
+      "sol": "2 marks for practical awareness.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #11] Explain two ways Housekeeping, Hygiene and Guest Safety Standards improves overall outcomes in Hospitality Management.",
+      "ans": "1. Ensures consistent quality and precision. 2. Reduces waste, risk, and rework.",
+      "sol": "2 marks for analytical reasoning.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #12] State two key principles of Introduction to Hospitality & Tourism Industry with one practical example.",
+      "ans": "1. Adherence to CISCE Introduction to Hospitality & Tourism Industry standards. 2. Accurate execution & verification in Hospitality Management.",
+      "sol": "2 marks for concise, accurate response.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #12] Mention two common mistakes to avoid in Front Office Operations & Guest Cycle.",
+      "ans": "1. Skipping baseline setup/verification. 2. Ignoring standard conventions or safety rules.",
+      "sol": "2 marks for practical awareness.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #12] Explain two ways Housekeeping, Hygiene and Guest Safety Standards improves overall outcomes in Hospitality Management.",
+      "ans": "1. Ensures consistent quality and precision. 2. Reduces waste, risk, and rework.",
+      "sol": "2 marks for analytical reasoning.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #13] State two key principles of Introduction to Hospitality & Tourism Industry with one practical example.",
+      "ans": "1. Adherence to CISCE Introduction to Hospitality & Tourism Industry standards. 2. Accurate execution & verification in Hospitality Management.",
+      "sol": "2 marks for concise, accurate response.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #13] Mention two common mistakes to avoid in Front Office Operations & Guest Cycle.",
+      "ans": "1. Skipping baseline setup/verification. 2. Ignoring standard conventions or safety rules.",
+      "sol": "2 marks for practical awareness.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #13] Explain two ways Housekeeping, Hygiene and Guest Safety Standards improves overall outcomes in Hospitality Management.",
+      "ans": "1. Ensures consistent quality and precision. 2. Reduces waste, risk, and rework.",
+      "sol": "2 marks for analytical reasoning.",
+      "rubric": "2 marks for accurate explanation / working."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 #14] State two key principles of Introduction to Hospitality & Tourism Industry with one practical example.",
+      "ans": "1. Adherence to CISCE Introduction to Hospitality & Tourism Industry standards. 2. Accurate execution & verification in Hospitality Management.",
+      "sol": "2 marks for concise, accurate response.",
+      "rubric": "2 marks for accurate explanation / working."
+    }
+  ],
+  "la": [
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 1] Analyse a foundational scenario in 'Introduction to Hospitality & Tourism Industry' requiring planning and accuracy.",
+      "ans": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry. | Detail systematic steps, required tools/formats, and safety/verification checkpoints. | Assess against benchmark criteria and specify corrective adjustments.",
+      "sol": "(i) State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry.\n(ii) Detail systematic steps, required tools/formats, and safety/verification checkpoints.\n(iii) Assess against benchmark criteria and specify corrective adjustments.",
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 1] Evaluate a practical procedure in 'Front Office Operations & Guest Cycle' highlighting tools, steps, and quality checks.",
+      "ans": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle. | Detail systematic steps, required tools/formats, and safety/verification checkpoints. | Assess against benchmark criteria and specify corrective adjustments.",
+      "sol": "(i) State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle.\n(ii) Detail systematic steps, required tools/formats, and safety/verification checkpoints.\n(iii) Assess against benchmark criteria and specify corrective adjustments.",
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 1] Solve a client/field case in 'Housekeeping, Hygiene and Guest Safety Standards' applying CISCE 2027 guidelines.",
+      "ans": "State objective, key parameters, and CISCE standards for Housekeeping, Hygiene and Guest Safety Standards. | Detail systematic steps, required tools/formats, and safety/verification checkpoints. | Assess against benchmark criteria and specify corrective adjustments.",
+      "sol": "(i) State objective, key parameters, and CISCE standards for Housekeeping, Hygiene and Guest Safety Standards.\n(ii) Detail systematic steps, required tools/formats, and safety/verification checkpoints.\n(iii) Assess against benchmark criteria and specify corrective adjustments.",
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 1] Diagnose common faults and propose corrective SOPs for 'Food & Beverage Service and Etiquette'.",
+      "ans": "State objective, key parameters, and CISCE standards for Food & Beverage Service and Etiquette. | Detail systematic steps, required tools/formats, and safety/verification checkpoints. | Assess against benchmark criteria and specify corrective adjustments.",
+      "sol": "(i) State objective, key parameters, and CISCE standards for Food & Beverage Service and Etiquette.\n(ii) Detail systematic steps, required tools/formats, and safety/verification checkpoints.\n(iii) Assess against benchmark criteria and specify corrective adjustments.",
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 1] Design a structured portfolio/project workflow for 'Introduction to Hospitality & Tourism Industry'.",
+      "ans": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry. | Detail systematic steps, required tools/formats, and safety/verification checkpoints. | Assess against benchmark criteria and specify corrective adjustments.",
+      "sol": "(i) State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry.\n(ii) Detail systematic steps, required tools/formats, and safety/verification checkpoints.\n(iii) Assess against benchmark criteria and specify corrective adjustments.",
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 1] Conduct a comparative safety, ethics, and quality review across 'Front Office Operations & Guest Cycle' and 'Introduction to Hospitality & Tourism Industry'.",
+      "ans": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle. | Detail systematic steps, required tools/formats, and safety/verification checkpoints. | Assess against benchmark criteria and specify corrective adjustments.",
+      "sol": "(i) State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle.\n(ii) Detail systematic steps, required tools/formats, and safety/verification checkpoints.\n(iii) Assess against benchmark criteria and specify corrective adjustments.",
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 2] Analyse a foundational scenario in 'Introduction to Hospitality & Tourism Industry' requiring planning and accuracy.",
+      "ans": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry. | Detail systematic steps, required tools/formats, and safety/verification checkpoints. | Assess against benchmark criteria and specify corrective adjustments.",
+      "sol": "(i) State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry.\n(ii) Detail systematic steps, required tools/formats, and safety/verification checkpoints.\n(iii) Assess against benchmark criteria and specify corrective adjustments.",
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 2] Evaluate a practical procedure in 'Front Office Operations & Guest Cycle' highlighting tools, steps, and quality checks.",
+      "ans": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle. | Detail systematic steps, required tools/formats, and safety/verification checkpoints. | Assess against benchmark criteria and specify corrective adjustments.",
+      "sol": "(i) State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle.\n(ii) Detail systematic steps, required tools/formats, and safety/verification checkpoints.\n(iii) Assess against benchmark criteria and specify corrective adjustments.",
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 2] Solve a client/field case in 'Housekeeping, Hygiene and Guest Safety Standards' applying CISCE 2027 guidelines.",
+      "ans": "State objective, key parameters, and CISCE standards for Housekeeping, Hygiene and Guest Safety Standards. | Detail systematic steps, required tools/formats, and safety/verification checkpoints. | Assess against benchmark criteria and specify corrective adjustments.",
+      "sol": "(i) State objective, key parameters, and CISCE standards for Housekeeping, Hygiene and Guest Safety Standards.\n(ii) Detail systematic steps, required tools/formats, and safety/verification checkpoints.\n(iii) Assess against benchmark criteria and specify corrective adjustments.",
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 2] Diagnose common faults and propose corrective SOPs for 'Food & Beverage Service and Etiquette'.",
+      "ans": "State objective, key parameters, and CISCE standards for Food & Beverage Service and Etiquette. | Detail systematic steps, required tools/formats, and safety/verification checkpoints. | Assess against benchmark criteria and specify corrective adjustments.",
+      "sol": "(i) State objective, key parameters, and CISCE standards for Food & Beverage Service and Etiquette.\n(ii) Detail systematic steps, required tools/formats, and safety/verification checkpoints.\n(iii) Assess against benchmark criteria and specify corrective adjustments.",
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 2] Design a structured portfolio/project workflow for 'Introduction to Hospitality & Tourism Industry'.",
+      "ans": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry. | Detail systematic steps, required tools/formats, and safety/verification checkpoints. | Assess against benchmark criteria and specify corrective adjustments.",
+      "sol": "(i) State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry.\n(ii) Detail systematic steps, required tools/formats, and safety/verification checkpoints.\n(iii) Assess against benchmark criteria and specify corrective adjustments.",
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 2] Conduct a comparative safety, ethics, and quality review across 'Front Office Operations & Guest Cycle' and 'Introduction to Hospitality & Tourism Industry'.",
+      "ans": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle. | Detail systematic steps, required tools/formats, and safety/verification checkpoints. | Assess against benchmark criteria and specify corrective adjustments.",
+      "sol": "(i) State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle.\n(ii) Detail systematic steps, required tools/formats, and safety/verification checkpoints.\n(iii) Assess against benchmark criteria and specify corrective adjustments.",
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 3] Analyse a foundational scenario in 'Introduction to Hospitality & Tourism Industry' requiring planning and accuracy.",
+      "ans": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry. | Detail systematic steps, required tools/formats, and safety/verification checkpoints. | Assess against benchmark criteria and specify corrective adjustments.",
+      "sol": "(i) State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry.\n(ii) Detail systematic steps, required tools/formats, and safety/verification checkpoints.\n(iii) Assess against benchmark criteria and specify corrective adjustments.",
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 3] Evaluate a practical procedure in 'Front Office Operations & Guest Cycle' highlighting tools, steps, and quality checks.",
+      "ans": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle. | Detail systematic steps, required tools/formats, and safety/verification checkpoints. | Assess against benchmark criteria and specify corrective adjustments.",
+      "sol": "(i) State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle.\n(ii) Detail systematic steps, required tools/formats, and safety/verification checkpoints.\n(iii) Assess against benchmark criteria and specify corrective adjustments.",
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 3] Solve a client/field case in 'Housekeeping, Hygiene and Guest Safety Standards' applying CISCE 2027 guidelines.",
+      "ans": "State objective, key parameters, and CISCE standards for Housekeeping, Hygiene and Guest Safety Standards. | Detail systematic steps, required tools/formats, and safety/verification checkpoints. | Assess against benchmark criteria and specify corrective adjustments.",
+      "sol": "(i) State objective, key parameters, and CISCE standards for Housekeeping, Hygiene and Guest Safety Standards.\n(ii) Detail systematic steps, required tools/formats, and safety/verification checkpoints.\n(iii) Assess against benchmark criteria and specify corrective adjustments.",
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 3] Diagnose common faults and propose corrective SOPs for 'Food & Beverage Service and Etiquette'.",
+      "ans": "State objective, key parameters, and CISCE standards for Food & Beverage Service and Etiquette. | Detail systematic steps, required tools/formats, and safety/verification checkpoints. | Assess against benchmark criteria and specify corrective adjustments.",
+      "sol": "(i) State objective, key parameters, and CISCE standards for Food & Beverage Service and Etiquette.\n(ii) Detail systematic steps, required tools/formats, and safety/verification checkpoints.\n(iii) Assess against benchmark criteria and specify corrective adjustments.",
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 3] Design a structured portfolio/project workflow for 'Introduction to Hospitality & Tourism Industry'.",
+      "ans": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry. | Detail systematic steps, required tools/formats, and safety/verification checkpoints. | Assess against benchmark criteria and specify corrective adjustments.",
+      "sol": "(i) State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry.\n(ii) Detail systematic steps, required tools/formats, and safety/verification checkpoints.\n(iii) Assess against benchmark criteria and specify corrective adjustments.",
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 3] Conduct a comparative safety, ethics, and quality review across 'Front Office Operations & Guest Cycle' and 'Introduction to Hospitality & Tourism Industry'.",
+      "ans": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle. | Detail systematic steps, required tools/formats, and safety/verification checkpoints. | Assess against benchmark criteria and specify corrective adjustments.",
+      "sol": "(i) State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle.\n(ii) Detail systematic steps, required tools/formats, and safety/verification checkpoints.\n(iii) Assess against benchmark criteria and specify corrective adjustments.",
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 4] Analyse a foundational scenario in 'Introduction to Hospitality & Tourism Industry' requiring planning and accuracy.",
+      "ans": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry. | Detail systematic steps, required tools/formats, and safety/verification checkpoints. | Assess against benchmark criteria and specify corrective adjustments.",
+      "sol": "(i) State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry.\n(ii) Detail systematic steps, required tools/formats, and safety/verification checkpoints.\n(iii) Assess against benchmark criteria and specify corrective adjustments.",
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 4] Evaluate a practical procedure in 'Front Office Operations & Guest Cycle' highlighting tools, steps, and quality checks.",
+      "ans": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle. | Detail systematic steps, required tools/formats, and safety/verification checkpoints. | Assess against benchmark criteria and specify corrective adjustments.",
+      "sol": "(i) State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle.\n(ii) Detail systematic steps, required tools/formats, and safety/verification checkpoints.\n(iii) Assess against benchmark criteria and specify corrective adjustments.",
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 4] Solve a client/field case in 'Housekeeping, Hygiene and Guest Safety Standards' applying CISCE 2027 guidelines.",
+      "ans": "State objective, key parameters, and CISCE standards for Housekeeping, Hygiene and Guest Safety Standards. | Detail systematic steps, required tools/formats, and safety/verification checkpoints. | Assess against benchmark criteria and specify corrective adjustments.",
+      "sol": "(i) State objective, key parameters, and CISCE standards for Housekeeping, Hygiene and Guest Safety Standards.\n(ii) Detail systematic steps, required tools/formats, and safety/verification checkpoints.\n(iii) Assess against benchmark criteria and specify corrective adjustments.",
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 4] Diagnose common faults and propose corrective SOPs for 'Food & Beverage Service and Etiquette'.",
+      "ans": "State objective, key parameters, and CISCE standards for Food & Beverage Service and Etiquette. | Detail systematic steps, required tools/formats, and safety/verification checkpoints. | Assess against benchmark criteria and specify corrective adjustments.",
+      "sol": "(i) State objective, key parameters, and CISCE standards for Food & Beverage Service and Etiquette.\n(ii) Detail systematic steps, required tools/formats, and safety/verification checkpoints.\n(iii) Assess against benchmark criteria and specify corrective adjustments.",
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 4] Design a structured portfolio/project workflow for 'Introduction to Hospitality & Tourism Industry'.",
+      "ans": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry. | Detail systematic steps, required tools/formats, and safety/verification checkpoints. | Assess against benchmark criteria and specify corrective adjustments.",
+      "sol": "(i) State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry.\n(ii) Detail systematic steps, required tools/formats, and safety/verification checkpoints.\n(iii) Assess against benchmark criteria and specify corrective adjustments.",
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 4] Conduct a comparative safety, ethics, and quality review across 'Front Office Operations & Guest Cycle' and 'Introduction to Hospitality & Tourism Industry'.",
+      "ans": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle. | Detail systematic steps, required tools/formats, and safety/verification checkpoints. | Assess against benchmark criteria and specify corrective adjustments.",
+      "sol": "(i) State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle.\n(ii) Detail systematic steps, required tools/formats, and safety/verification checkpoints.\n(iii) Assess against benchmark criteria and specify corrective adjustments.",
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 5] Analyse a foundational scenario in 'Introduction to Hospitality & Tourism Industry' requiring planning and accuracy.",
+      "ans": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry. | Detail systematic steps, required tools/formats, and safety/verification checkpoints. | Assess against benchmark criteria and specify corrective adjustments.",
+      "sol": "(i) State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry.\n(ii) Detail systematic steps, required tools/formats, and safety/verification checkpoints.\n(iii) Assess against benchmark criteria and specify corrective adjustments.",
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 5] Evaluate a practical procedure in 'Front Office Operations & Guest Cycle' highlighting tools, steps, and quality checks.",
+      "ans": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle. | Detail systematic steps, required tools/formats, and safety/verification checkpoints. | Assess against benchmark criteria and specify corrective adjustments.",
+      "sol": "(i) State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle.\n(ii) Detail systematic steps, required tools/formats, and safety/verification checkpoints.\n(iii) Assess against benchmark criteria and specify corrective adjustments.",
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 5] Solve a client/field case in 'Housekeeping, Hygiene and Guest Safety Standards' applying CISCE 2027 guidelines.",
+      "ans": "State objective, key parameters, and CISCE standards for Housekeeping, Hygiene and Guest Safety Standards. | Detail systematic steps, required tools/formats, and safety/verification checkpoints. | Assess against benchmark criteria and specify corrective adjustments.",
+      "sol": "(i) State objective, key parameters, and CISCE standards for Housekeeping, Hygiene and Guest Safety Standards.\n(ii) Detail systematic steps, required tools/formats, and safety/verification checkpoints.\n(iii) Assess against benchmark criteria and specify corrective adjustments.",
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 5] Diagnose common faults and propose corrective SOPs for 'Food & Beverage Service and Etiquette'.",
+      "ans": "State objective, key parameters, and CISCE standards for Food & Beverage Service and Etiquette. | Detail systematic steps, required tools/formats, and safety/verification checkpoints. | Assess against benchmark criteria and specify corrective adjustments.",
+      "sol": "(i) State objective, key parameters, and CISCE standards for Food & Beverage Service and Etiquette.\n(ii) Detail systematic steps, required tools/formats, and safety/verification checkpoints.\n(iii) Assess against benchmark criteria and specify corrective adjustments.",
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 5] Design a structured portfolio/project workflow for 'Introduction to Hospitality & Tourism Industry'.",
+      "ans": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry. | Detail systematic steps, required tools/formats, and safety/verification checkpoints. | Assess against benchmark criteria and specify corrective adjustments.",
+      "sol": "(i) State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry.\n(ii) Detail systematic steps, required tools/formats, and safety/verification checkpoints.\n(iii) Assess against benchmark criteria and specify corrective adjustments.",
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 5] Conduct a comparative safety, ethics, and quality review across 'Front Office Operations & Guest Cycle' and 'Introduction to Hospitality & Tourism Industry'.",
+      "ans": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle. | Detail systematic steps, required tools/formats, and safety/verification checkpoints. | Assess against benchmark criteria and specify corrective adjustments.",
+      "sol": "(i) State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle.\n(ii) Detail systematic steps, required tools/formats, and safety/verification checkpoints.\n(iii) Assess against benchmark criteria and specify corrective adjustments.",
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 6] Analyse a foundational scenario in 'Introduction to Hospitality & Tourism Industry' requiring planning and accuracy.",
+      "ans": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry. | Detail systematic steps, required tools/formats, and safety/verification checkpoints. | Assess against benchmark criteria and specify corrective adjustments.",
+      "sol": "(i) State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry.\n(ii) Detail systematic steps, required tools/formats, and safety/verification checkpoints.\n(iii) Assess against benchmark criteria and specify corrective adjustments.",
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 6] Evaluate a practical procedure in 'Front Office Operations & Guest Cycle' highlighting tools, steps, and quality checks.",
+      "ans": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle. | Detail systematic steps, required tools/formats, and safety/verification checkpoints. | Assess against benchmark criteria and specify corrective adjustments.",
+      "sol": "(i) State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle.\n(ii) Detail systematic steps, required tools/formats, and safety/verification checkpoints.\n(iii) Assess against benchmark criteria and specify corrective adjustments.",
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 6] Solve a client/field case in 'Housekeeping, Hygiene and Guest Safety Standards' applying CISCE 2027 guidelines.",
+      "ans": "State objective, key parameters, and CISCE standards for Housekeeping, Hygiene and Guest Safety Standards. | Detail systematic steps, required tools/formats, and safety/verification checkpoints. | Assess against benchmark criteria and specify corrective adjustments.",
+      "sol": "(i) State objective, key parameters, and CISCE standards for Housekeeping, Hygiene and Guest Safety Standards.\n(ii) Detail systematic steps, required tools/formats, and safety/verification checkpoints.\n(iii) Assess against benchmark criteria and specify corrective adjustments.",
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 6] Diagnose common faults and propose corrective SOPs for 'Food & Beverage Service and Etiquette'.",
+      "ans": "State objective, key parameters, and CISCE standards for Food & Beverage Service and Etiquette. | Detail systematic steps, required tools/formats, and safety/verification checkpoints. | Assess against benchmark criteria and specify corrective adjustments.",
+      "sol": "(i) State objective, key parameters, and CISCE standards for Food & Beverage Service and Etiquette.\n(ii) Detail systematic steps, required tools/formats, and safety/verification checkpoints.\n(iii) Assess against benchmark criteria and specify corrective adjustments.",
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 6] Design a structured portfolio/project workflow for 'Introduction to Hospitality & Tourism Industry'.",
+      "ans": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry. | Detail systematic steps, required tools/formats, and safety/verification checkpoints. | Assess against benchmark criteria and specify corrective adjustments.",
+      "sol": "(i) State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry.\n(ii) Detail systematic steps, required tools/formats, and safety/verification checkpoints.\n(iii) Assess against benchmark criteria and specify corrective adjustments.",
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 6] Conduct a comparative safety, ethics, and quality review across 'Front Office Operations & Guest Cycle' and 'Introduction to Hospitality & Tourism Industry'.",
+      "ans": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle. | Detail systematic steps, required tools/formats, and safety/verification checkpoints. | Assess against benchmark criteria and specify corrective adjustments.",
+      "sol": "(i) State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle.\n(ii) Detail systematic steps, required tools/formats, and safety/verification checkpoints.\n(iii) Assess against benchmark criteria and specify corrective adjustments.",
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 7] Analyse a foundational scenario in 'Introduction to Hospitality & Tourism Industry' requiring planning and accuracy.",
+      "ans": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry. | Detail systematic steps, required tools/formats, and safety/verification checkpoints. | Assess against benchmark criteria and specify corrective adjustments.",
+      "sol": "(i) State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry.\n(ii) Detail systematic steps, required tools/formats, and safety/verification checkpoints.\n(iii) Assess against benchmark criteria and specify corrective adjustments.",
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 7] Evaluate a practical procedure in 'Front Office Operations & Guest Cycle' highlighting tools, steps, and quality checks.",
+      "ans": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle. | Detail systematic steps, required tools/formats, and safety/verification checkpoints. | Assess against benchmark criteria and specify corrective adjustments.",
+      "sol": "(i) State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle.\n(ii) Detail systematic steps, required tools/formats, and safety/verification checkpoints.\n(iii) Assess against benchmark criteria and specify corrective adjustments.",
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 7] Solve a client/field case in 'Housekeeping, Hygiene and Guest Safety Standards' applying CISCE 2027 guidelines.",
+      "ans": "State objective, key parameters, and CISCE standards for Housekeeping, Hygiene and Guest Safety Standards. | Detail systematic steps, required tools/formats, and safety/verification checkpoints. | Assess against benchmark criteria and specify corrective adjustments.",
+      "sol": "(i) State objective, key parameters, and CISCE standards for Housekeeping, Hygiene and Guest Safety Standards.\n(ii) Detail systematic steps, required tools/formats, and safety/verification checkpoints.\n(iii) Assess against benchmark criteria and specify corrective adjustments.",
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 7] Diagnose common faults and propose corrective SOPs for 'Food & Beverage Service and Etiquette'.",
+      "ans": "State objective, key parameters, and CISCE standards for Food & Beverage Service and Etiquette. | Detail systematic steps, required tools/formats, and safety/verification checkpoints. | Assess against benchmark criteria and specify corrective adjustments.",
+      "sol": "(i) State objective, key parameters, and CISCE standards for Food & Beverage Service and Etiquette.\n(ii) Detail systematic steps, required tools/formats, and safety/verification checkpoints.\n(iii) Assess against benchmark criteria and specify corrective adjustments.",
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    }
+  ],
+  "caseStudies": [
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 1 (Paper 1)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 1] Analyse a foundational scenario in 'Introduction to Hospitality & Tourism Industry' requiring planning and accuracy.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 2 (Paper 1)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 1] Evaluate a practical procedure in 'Front Office Operations & Guest Cycle' highlighting tools, steps, and quality checks.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "title": "Hospitality Management Structured Task 3 (Paper 1)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 1] Solve a client/field case in 'Housekeeping, Hygiene and Guest Safety Standards' applying CISCE 2027 guidelines.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Housekeeping, Hygiene and Guest Safety Standards'.",
+          "answer": "State objective, key parameters, and CISCE standards for Housekeeping, Hygiene and Guest Safety Standards."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "title": "Hospitality Management Structured Task 4 (Paper 1)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 1] Diagnose common faults and propose corrective SOPs for 'Food & Beverage Service and Etiquette'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Food & Beverage Service and Etiquette'.",
+          "answer": "State objective, key parameters, and CISCE standards for Food & Beverage Service and Etiquette."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 5 (Paper 1)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 1] Design a structured portfolio/project workflow for 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 6 (Paper 1)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 1] Conduct a comparative safety, ethics, and quality review across 'Front Office Operations & Guest Cycle' and 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 1 (Paper 2)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 2] Analyse a foundational scenario in 'Introduction to Hospitality & Tourism Industry' requiring planning and accuracy.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 2 (Paper 2)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 2] Evaluate a practical procedure in 'Front Office Operations & Guest Cycle' highlighting tools, steps, and quality checks.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "title": "Hospitality Management Structured Task 3 (Paper 2)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 2] Solve a client/field case in 'Housekeeping, Hygiene and Guest Safety Standards' applying CISCE 2027 guidelines.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Housekeeping, Hygiene and Guest Safety Standards'.",
+          "answer": "State objective, key parameters, and CISCE standards for Housekeeping, Hygiene and Guest Safety Standards."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "title": "Hospitality Management Structured Task 4 (Paper 2)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 2] Diagnose common faults and propose corrective SOPs for 'Food & Beverage Service and Etiquette'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Food & Beverage Service and Etiquette'.",
+          "answer": "State objective, key parameters, and CISCE standards for Food & Beverage Service and Etiquette."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 5 (Paper 2)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 2] Design a structured portfolio/project workflow for 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 6 (Paper 2)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 2] Conduct a comparative safety, ethics, and quality review across 'Front Office Operations & Guest Cycle' and 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 1 (Paper 3)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 3] Analyse a foundational scenario in 'Introduction to Hospitality & Tourism Industry' requiring planning and accuracy.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 2 (Paper 3)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 3] Evaluate a practical procedure in 'Front Office Operations & Guest Cycle' highlighting tools, steps, and quality checks.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "title": "Hospitality Management Structured Task 3 (Paper 3)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 3] Solve a client/field case in 'Housekeeping, Hygiene and Guest Safety Standards' applying CISCE 2027 guidelines.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Housekeeping, Hygiene and Guest Safety Standards'.",
+          "answer": "State objective, key parameters, and CISCE standards for Housekeeping, Hygiene and Guest Safety Standards."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "title": "Hospitality Management Structured Task 4 (Paper 3)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 3] Diagnose common faults and propose corrective SOPs for 'Food & Beverage Service and Etiquette'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Food & Beverage Service and Etiquette'.",
+          "answer": "State objective, key parameters, and CISCE standards for Food & Beverage Service and Etiquette."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 5 (Paper 3)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 3] Design a structured portfolio/project workflow for 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 6 (Paper 3)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 3] Conduct a comparative safety, ethics, and quality review across 'Front Office Operations & Guest Cycle' and 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 1 (Paper 4)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 4] Analyse a foundational scenario in 'Introduction to Hospitality & Tourism Industry' requiring planning and accuracy.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 2 (Paper 4)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 4] Evaluate a practical procedure in 'Front Office Operations & Guest Cycle' highlighting tools, steps, and quality checks.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "title": "Hospitality Management Structured Task 3 (Paper 4)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 4] Solve a client/field case in 'Housekeeping, Hygiene and Guest Safety Standards' applying CISCE 2027 guidelines.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Housekeeping, Hygiene and Guest Safety Standards'.",
+          "answer": "State objective, key parameters, and CISCE standards for Housekeeping, Hygiene and Guest Safety Standards."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "title": "Hospitality Management Structured Task 4 (Paper 4)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 4] Diagnose common faults and propose corrective SOPs for 'Food & Beverage Service and Etiquette'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Food & Beverage Service and Etiquette'.",
+          "answer": "State objective, key parameters, and CISCE standards for Food & Beverage Service and Etiquette."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 5 (Paper 4)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 4] Design a structured portfolio/project workflow for 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 6 (Paper 4)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 4] Conduct a comparative safety, ethics, and quality review across 'Front Office Operations & Guest Cycle' and 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 1 (Paper 5)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 5] Analyse a foundational scenario in 'Introduction to Hospitality & Tourism Industry' requiring planning and accuracy.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 2 (Paper 5)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 5] Evaluate a practical procedure in 'Front Office Operations & Guest Cycle' highlighting tools, steps, and quality checks.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "title": "Hospitality Management Structured Task 3 (Paper 5)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 5] Solve a client/field case in 'Housekeeping, Hygiene and Guest Safety Standards' applying CISCE 2027 guidelines.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Housekeeping, Hygiene and Guest Safety Standards'.",
+          "answer": "State objective, key parameters, and CISCE standards for Housekeeping, Hygiene and Guest Safety Standards."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "title": "Hospitality Management Structured Task 4 (Paper 5)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 5] Diagnose common faults and propose corrective SOPs for 'Food & Beverage Service and Etiquette'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Food & Beverage Service and Etiquette'.",
+          "answer": "State objective, key parameters, and CISCE standards for Food & Beverage Service and Etiquette."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 5 (Paper 5)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 5] Design a structured portfolio/project workflow for 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 6 (Paper 5)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 5] Conduct a comparative safety, ethics, and quality review across 'Front Office Operations & Guest Cycle' and 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 1 (Paper 6)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 6] Analyse a foundational scenario in 'Introduction to Hospitality & Tourism Industry' requiring planning and accuracy.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 2 (Paper 6)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 6] Evaluate a practical procedure in 'Front Office Operations & Guest Cycle' highlighting tools, steps, and quality checks.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "title": "Hospitality Management Structured Task 3 (Paper 6)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 6] Solve a client/field case in 'Housekeeping, Hygiene and Guest Safety Standards' applying CISCE 2027 guidelines.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Housekeeping, Hygiene and Guest Safety Standards'.",
+          "answer": "State objective, key parameters, and CISCE standards for Housekeeping, Hygiene and Guest Safety Standards."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "title": "Hospitality Management Structured Task 4 (Paper 6)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 6] Diagnose common faults and propose corrective SOPs for 'Food & Beverage Service and Etiquette'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Food & Beverage Service and Etiquette'.",
+          "answer": "State objective, key parameters, and CISCE standards for Food & Beverage Service and Etiquette."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 5 (Paper 6)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 6] Design a structured portfolio/project workflow for 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 6 (Paper 6)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 6] Conduct a comparative safety, ethics, and quality review across 'Front Office Operations & Guest Cycle' and 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 1 (Paper 7)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 7] Analyse a foundational scenario in 'Introduction to Hospitality & Tourism Industry' requiring planning and accuracy.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 2 (Paper 7)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 7] Evaluate a practical procedure in 'Front Office Operations & Guest Cycle' highlighting tools, steps, and quality checks.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "title": "Hospitality Management Structured Task 3 (Paper 7)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 7] Solve a client/field case in 'Housekeeping, Hygiene and Guest Safety Standards' applying CISCE 2027 guidelines.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Housekeeping, Hygiene and Guest Safety Standards'.",
+          "answer": "State objective, key parameters, and CISCE standards for Housekeeping, Hygiene and Guest Safety Standards."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "title": "Hospitality Management Structured Task 4 (Paper 7)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 7] Diagnose common faults and propose corrective SOPs for 'Food & Beverage Service and Etiquette'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Food & Beverage Service and Etiquette'.",
+          "answer": "State objective, key parameters, and CISCE standards for Food & Beverage Service and Etiquette."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 5 (Paper 7)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 7] Design a structured portfolio/project workflow for 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 6 (Paper 7)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 7] Conduct a comparative safety, ethics, and quality review across 'Front Office Operations & Guest Cycle' and 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 1 (Paper 8)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 8] Analyse a foundational scenario in 'Introduction to Hospitality & Tourism Industry' requiring planning and accuracy.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 2 (Paper 8)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 8] Evaluate a practical procedure in 'Front Office Operations & Guest Cycle' highlighting tools, steps, and quality checks.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "title": "Hospitality Management Structured Task 3 (Paper 8)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 8] Solve a client/field case in 'Housekeeping, Hygiene and Guest Safety Standards' applying CISCE 2027 guidelines.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Housekeeping, Hygiene and Guest Safety Standards'.",
+          "answer": "State objective, key parameters, and CISCE standards for Housekeeping, Hygiene and Guest Safety Standards."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "title": "Hospitality Management Structured Task 4 (Paper 8)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 8] Diagnose common faults and propose corrective SOPs for 'Food & Beverage Service and Etiquette'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Food & Beverage Service and Etiquette'.",
+          "answer": "State objective, key parameters, and CISCE standards for Food & Beverage Service and Etiquette."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 5 (Paper 8)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 8] Design a structured portfolio/project workflow for 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 6 (Paper 8)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 8] Conduct a comparative safety, ethics, and quality review across 'Front Office Operations & Guest Cycle' and 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 1 (Paper 9)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 9] Analyse a foundational scenario in 'Introduction to Hospitality & Tourism Industry' requiring planning and accuracy.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 2 (Paper 9)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 9] Evaluate a practical procedure in 'Front Office Operations & Guest Cycle' highlighting tools, steps, and quality checks.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "title": "Hospitality Management Structured Task 3 (Paper 9)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 9] Solve a client/field case in 'Housekeeping, Hygiene and Guest Safety Standards' applying CISCE 2027 guidelines.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Housekeeping, Hygiene and Guest Safety Standards'.",
+          "answer": "State objective, key parameters, and CISCE standards for Housekeeping, Hygiene and Guest Safety Standards."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "title": "Hospitality Management Structured Task 4 (Paper 9)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 9] Diagnose common faults and propose corrective SOPs for 'Food & Beverage Service and Etiquette'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Food & Beverage Service and Etiquette'.",
+          "answer": "State objective, key parameters, and CISCE standards for Food & Beverage Service and Etiquette."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 5 (Paper 9)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 9] Design a structured portfolio/project workflow for 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 6 (Paper 9)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 9] Conduct a comparative safety, ethics, and quality review across 'Front Office Operations & Guest Cycle' and 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 1 (Paper 10)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 10] Analyse a foundational scenario in 'Introduction to Hospitality & Tourism Industry' requiring planning and accuracy.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 2 (Paper 10)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 10] Evaluate a practical procedure in 'Front Office Operations & Guest Cycle' highlighting tools, steps, and quality checks.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "title": "Hospitality Management Structured Task 3 (Paper 10)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 10] Solve a client/field case in 'Housekeeping, Hygiene and Guest Safety Standards' applying CISCE 2027 guidelines.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Housekeeping, Hygiene and Guest Safety Standards'.",
+          "answer": "State objective, key parameters, and CISCE standards for Housekeeping, Hygiene and Guest Safety Standards."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "title": "Hospitality Management Structured Task 4 (Paper 10)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 10] Diagnose common faults and propose corrective SOPs for 'Food & Beverage Service and Etiquette'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Food & Beverage Service and Etiquette'.",
+          "answer": "State objective, key parameters, and CISCE standards for Food & Beverage Service and Etiquette."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 5 (Paper 10)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 10] Design a structured portfolio/project workflow for 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 6 (Paper 10)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 10] Conduct a comparative safety, ethics, and quality review across 'Front Office Operations & Guest Cycle' and 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 1 (Paper 11)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 11] Analyse a foundational scenario in 'Introduction to Hospitality & Tourism Industry' requiring planning and accuracy.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 2 (Paper 11)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 11] Evaluate a practical procedure in 'Front Office Operations & Guest Cycle' highlighting tools, steps, and quality checks.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "title": "Hospitality Management Structured Task 3 (Paper 11)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 11] Solve a client/field case in 'Housekeeping, Hygiene and Guest Safety Standards' applying CISCE 2027 guidelines.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Housekeeping, Hygiene and Guest Safety Standards'.",
+          "answer": "State objective, key parameters, and CISCE standards for Housekeeping, Hygiene and Guest Safety Standards."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "title": "Hospitality Management Structured Task 4 (Paper 11)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 11] Diagnose common faults and propose corrective SOPs for 'Food & Beverage Service and Etiquette'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Food & Beverage Service and Etiquette'.",
+          "answer": "State objective, key parameters, and CISCE standards for Food & Beverage Service and Etiquette."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 5 (Paper 11)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 11] Design a structured portfolio/project workflow for 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 6 (Paper 11)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 11] Conduct a comparative safety, ethics, and quality review across 'Front Office Operations & Guest Cycle' and 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 1 (Paper 12)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 12] Analyse a foundational scenario in 'Introduction to Hospitality & Tourism Industry' requiring planning and accuracy.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 2 (Paper 12)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 12] Evaluate a practical procedure in 'Front Office Operations & Guest Cycle' highlighting tools, steps, and quality checks.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "title": "Hospitality Management Structured Task 3 (Paper 12)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 12] Solve a client/field case in 'Housekeeping, Hygiene and Guest Safety Standards' applying CISCE 2027 guidelines.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Housekeeping, Hygiene and Guest Safety Standards'.",
+          "answer": "State objective, key parameters, and CISCE standards for Housekeeping, Hygiene and Guest Safety Standards."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "title": "Hospitality Management Structured Task 4 (Paper 12)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 12] Diagnose common faults and propose corrective SOPs for 'Food & Beverage Service and Etiquette'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Food & Beverage Service and Etiquette'.",
+          "answer": "State objective, key parameters, and CISCE standards for Food & Beverage Service and Etiquette."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 5 (Paper 12)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 12] Design a structured portfolio/project workflow for 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 6 (Paper 12)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 12] Conduct a comparative safety, ethics, and quality review across 'Front Office Operations & Guest Cycle' and 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 1 (Paper 13)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 13] Analyse a foundational scenario in 'Introduction to Hospitality & Tourism Industry' requiring planning and accuracy.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 2 (Paper 13)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 13] Evaluate a practical procedure in 'Front Office Operations & Guest Cycle' highlighting tools, steps, and quality checks.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "title": "Hospitality Management Structured Task 3 (Paper 13)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 13] Solve a client/field case in 'Housekeeping, Hygiene and Guest Safety Standards' applying CISCE 2027 guidelines.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Housekeeping, Hygiene and Guest Safety Standards'.",
+          "answer": "State objective, key parameters, and CISCE standards for Housekeeping, Hygiene and Guest Safety Standards."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "title": "Hospitality Management Structured Task 4 (Paper 13)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 13] Diagnose common faults and propose corrective SOPs for 'Food & Beverage Service and Etiquette'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Food & Beverage Service and Etiquette'.",
+          "answer": "State objective, key parameters, and CISCE standards for Food & Beverage Service and Etiquette."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 5 (Paper 13)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 13] Design a structured portfolio/project workflow for 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 6 (Paper 13)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 13] Conduct a comparative safety, ethics, and quality review across 'Front Office Operations & Guest Cycle' and 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 1 (Paper 14)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 14] Analyse a foundational scenario in 'Introduction to Hospitality & Tourism Industry' requiring planning and accuracy.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 2 (Paper 14)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 14] Evaluate a practical procedure in 'Front Office Operations & Guest Cycle' highlighting tools, steps, and quality checks.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "title": "Hospitality Management Structured Task 3 (Paper 14)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 14] Solve a client/field case in 'Housekeeping, Hygiene and Guest Safety Standards' applying CISCE 2027 guidelines.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Housekeeping, Hygiene and Guest Safety Standards'.",
+          "answer": "State objective, key parameters, and CISCE standards for Housekeeping, Hygiene and Guest Safety Standards."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "title": "Hospitality Management Structured Task 4 (Paper 14)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 14] Diagnose common faults and propose corrective SOPs for 'Food & Beverage Service and Etiquette'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Food & Beverage Service and Etiquette'.",
+          "answer": "State objective, key parameters, and CISCE standards for Food & Beverage Service and Etiquette."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 5 (Paper 14)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 14] Design a structured portfolio/project workflow for 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 6 (Paper 14)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 14] Conduct a comparative safety, ethics, and quality review across 'Front Office Operations & Guest Cycle' and 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 1 (Paper 15)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 15] Analyse a foundational scenario in 'Introduction to Hospitality & Tourism Industry' requiring planning and accuracy.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 2 (Paper 15)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 15] Evaluate a practical procedure in 'Front Office Operations & Guest Cycle' highlighting tools, steps, and quality checks.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "title": "Hospitality Management Structured Task 3 (Paper 15)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 15] Solve a client/field case in 'Housekeeping, Hygiene and Guest Safety Standards' applying CISCE 2027 guidelines.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Housekeeping, Hygiene and Guest Safety Standards'.",
+          "answer": "State objective, key parameters, and CISCE standards for Housekeeping, Hygiene and Guest Safety Standards."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "title": "Hospitality Management Structured Task 4 (Paper 15)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 15] Diagnose common faults and propose corrective SOPs for 'Food & Beverage Service and Etiquette'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Food & Beverage Service and Etiquette'.",
+          "answer": "State objective, key parameters, and CISCE standards for Food & Beverage Service and Etiquette."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 5 (Paper 15)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 15] Design a structured portfolio/project workflow for 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 6 (Paper 15)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 15] Conduct a comparative safety, ethics, and quality review across 'Front Office Operations & Guest Cycle' and 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 1 (Paper 16)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 16] Analyse a foundational scenario in 'Introduction to Hospitality & Tourism Industry' requiring planning and accuracy.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 2 (Paper 16)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 16] Evaluate a practical procedure in 'Front Office Operations & Guest Cycle' highlighting tools, steps, and quality checks.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "title": "Hospitality Management Structured Task 3 (Paper 16)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 16] Solve a client/field case in 'Housekeeping, Hygiene and Guest Safety Standards' applying CISCE 2027 guidelines.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Housekeeping, Hygiene and Guest Safety Standards'.",
+          "answer": "State objective, key parameters, and CISCE standards for Housekeeping, Hygiene and Guest Safety Standards."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "title": "Hospitality Management Structured Task 4 (Paper 16)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 16] Diagnose common faults and propose corrective SOPs for 'Food & Beverage Service and Etiquette'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Food & Beverage Service and Etiquette'.",
+          "answer": "State objective, key parameters, and CISCE standards for Food & Beverage Service and Etiquette."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 5 (Paper 16)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 16] Design a structured portfolio/project workflow for 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 6 (Paper 16)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 16] Conduct a comparative safety, ethics, and quality review across 'Front Office Operations & Guest Cycle' and 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 1 (Paper 17)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 17] Analyse a foundational scenario in 'Introduction to Hospitality & Tourism Industry' requiring planning and accuracy.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 2 (Paper 17)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 17] Evaluate a practical procedure in 'Front Office Operations & Guest Cycle' highlighting tools, steps, and quality checks.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "title": "Hospitality Management Structured Task 3 (Paper 17)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 17] Solve a client/field case in 'Housekeeping, Hygiene and Guest Safety Standards' applying CISCE 2027 guidelines.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Housekeeping, Hygiene and Guest Safety Standards'.",
+          "answer": "State objective, key parameters, and CISCE standards for Housekeeping, Hygiene and Guest Safety Standards."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "title": "Hospitality Management Structured Task 4 (Paper 17)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 17] Diagnose common faults and propose corrective SOPs for 'Food & Beverage Service and Etiquette'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Food & Beverage Service and Etiquette'.",
+          "answer": "State objective, key parameters, and CISCE standards for Food & Beverage Service and Etiquette."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 5 (Paper 17)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 17] Design a structured portfolio/project workflow for 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 6 (Paper 17)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 17] Conduct a comparative safety, ethics, and quality review across 'Front Office Operations & Guest Cycle' and 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 1 (Paper 18)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 18] Analyse a foundational scenario in 'Introduction to Hospitality & Tourism Industry' requiring planning and accuracy.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 2 (Paper 18)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 18] Evaluate a practical procedure in 'Front Office Operations & Guest Cycle' highlighting tools, steps, and quality checks.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "title": "Hospitality Management Structured Task 3 (Paper 18)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 18] Solve a client/field case in 'Housekeeping, Hygiene and Guest Safety Standards' applying CISCE 2027 guidelines.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Housekeeping, Hygiene and Guest Safety Standards'.",
+          "answer": "State objective, key parameters, and CISCE standards for Housekeeping, Hygiene and Guest Safety Standards."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "title": "Hospitality Management Structured Task 4 (Paper 18)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 18] Diagnose common faults and propose corrective SOPs for 'Food & Beverage Service and Etiquette'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Food & Beverage Service and Etiquette'.",
+          "answer": "State objective, key parameters, and CISCE standards for Food & Beverage Service and Etiquette."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 5 (Paper 18)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 18] Design a structured portfolio/project workflow for 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 6 (Paper 18)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 18] Conduct a comparative safety, ethics, and quality review across 'Front Office Operations & Guest Cycle' and 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 1 (Paper 19)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 19] Analyse a foundational scenario in 'Introduction to Hospitality & Tourism Industry' requiring planning and accuracy.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 2 (Paper 19)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 19] Evaluate a practical procedure in 'Front Office Operations & Guest Cycle' highlighting tools, steps, and quality checks.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "title": "Hospitality Management Structured Task 3 (Paper 19)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 19] Solve a client/field case in 'Housekeeping, Hygiene and Guest Safety Standards' applying CISCE 2027 guidelines.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Housekeeping, Hygiene and Guest Safety Standards'.",
+          "answer": "State objective, key parameters, and CISCE standards for Housekeeping, Hygiene and Guest Safety Standards."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "title": "Hospitality Management Structured Task 4 (Paper 19)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 19] Diagnose common faults and propose corrective SOPs for 'Food & Beverage Service and Etiquette'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Food & Beverage Service and Etiquette'.",
+          "answer": "State objective, key parameters, and CISCE standards for Food & Beverage Service and Etiquette."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 5 (Paper 19)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 19] Design a structured portfolio/project workflow for 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 6 (Paper 19)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 19] Conduct a comparative safety, ethics, and quality review across 'Front Office Operations & Guest Cycle' and 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 1 (Paper 20)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 20] Analyse a foundational scenario in 'Introduction to Hospitality & Tourism Industry' requiring planning and accuracy.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 2 (Paper 20)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 20] Evaluate a practical procedure in 'Front Office Operations & Guest Cycle' highlighting tools, steps, and quality checks.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "title": "Hospitality Management Structured Task 3 (Paper 20)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 20] Solve a client/field case in 'Housekeeping, Hygiene and Guest Safety Standards' applying CISCE 2027 guidelines.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Housekeeping, Hygiene and Guest Safety Standards'.",
+          "answer": "State objective, key parameters, and CISCE standards for Housekeeping, Hygiene and Guest Safety Standards."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "title": "Hospitality Management Structured Task 4 (Paper 20)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 20] Diagnose common faults and propose corrective SOPs for 'Food & Beverage Service and Etiquette'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Food & Beverage Service and Etiquette'.",
+          "answer": "State objective, key parameters, and CISCE standards for Food & Beverage Service and Etiquette."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 5 (Paper 20)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 20] Design a structured portfolio/project workflow for 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 6 (Paper 20)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 20] Conduct a comparative safety, ethics, and quality review across 'Front Office Operations & Guest Cycle' and 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 1 (Paper 21)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 21] Analyse a foundational scenario in 'Introduction to Hospitality & Tourism Industry' requiring planning and accuracy.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 2 (Paper 21)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 21] Evaluate a practical procedure in 'Front Office Operations & Guest Cycle' highlighting tools, steps, and quality checks.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "title": "Hospitality Management Structured Task 3 (Paper 21)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 21] Solve a client/field case in 'Housekeeping, Hygiene and Guest Safety Standards' applying CISCE 2027 guidelines.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Housekeeping, Hygiene and Guest Safety Standards'.",
+          "answer": "State objective, key parameters, and CISCE standards for Housekeeping, Hygiene and Guest Safety Standards."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "title": "Hospitality Management Structured Task 4 (Paper 21)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 21] Diagnose common faults and propose corrective SOPs for 'Food & Beverage Service and Etiquette'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Food & Beverage Service and Etiquette'.",
+          "answer": "State objective, key parameters, and CISCE standards for Food & Beverage Service and Etiquette."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 5 (Paper 21)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 21] Design a structured portfolio/project workflow for 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 6 (Paper 21)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 21] Conduct a comparative safety, ethics, and quality review across 'Front Office Operations & Guest Cycle' and 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 1 (Paper 22)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 22] Analyse a foundational scenario in 'Introduction to Hospitality & Tourism Industry' requiring planning and accuracy.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 2 (Paper 22)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 22] Evaluate a practical procedure in 'Front Office Operations & Guest Cycle' highlighting tools, steps, and quality checks.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "title": "Hospitality Management Structured Task 3 (Paper 22)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 22] Solve a client/field case in 'Housekeeping, Hygiene and Guest Safety Standards' applying CISCE 2027 guidelines.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Housekeeping, Hygiene and Guest Safety Standards'.",
+          "answer": "State objective, key parameters, and CISCE standards for Housekeeping, Hygiene and Guest Safety Standards."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "title": "Hospitality Management Structured Task 4 (Paper 22)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 22] Diagnose common faults and propose corrective SOPs for 'Food & Beverage Service and Etiquette'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Food & Beverage Service and Etiquette'.",
+          "answer": "State objective, key parameters, and CISCE standards for Food & Beverage Service and Etiquette."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 5 (Paper 22)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 22] Design a structured portfolio/project workflow for 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 6 (Paper 22)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 22] Conduct a comparative safety, ethics, and quality review across 'Front Office Operations & Guest Cycle' and 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 1 (Paper 23)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 23] Analyse a foundational scenario in 'Introduction to Hospitality & Tourism Industry' requiring planning and accuracy.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 2 (Paper 23)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 23] Evaluate a practical procedure in 'Front Office Operations & Guest Cycle' highlighting tools, steps, and quality checks.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "title": "Hospitality Management Structured Task 3 (Paper 23)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 23] Solve a client/field case in 'Housekeeping, Hygiene and Guest Safety Standards' applying CISCE 2027 guidelines.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Housekeeping, Hygiene and Guest Safety Standards'.",
+          "answer": "State objective, key parameters, and CISCE standards for Housekeeping, Hygiene and Guest Safety Standards."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "title": "Hospitality Management Structured Task 4 (Paper 23)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 23] Diagnose common faults and propose corrective SOPs for 'Food & Beverage Service and Etiquette'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Food & Beverage Service and Etiquette'.",
+          "answer": "State objective, key parameters, and CISCE standards for Food & Beverage Service and Etiquette."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 5 (Paper 23)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 23] Design a structured portfolio/project workflow for 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 6 (Paper 23)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 23] Conduct a comparative safety, ethics, and quality review across 'Front Office Operations & Guest Cycle' and 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 1 (Paper 24)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 24] Analyse a foundational scenario in 'Introduction to Hospitality & Tourism Industry' requiring planning and accuracy.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 2 (Paper 24)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 24] Evaluate a practical procedure in 'Front Office Operations & Guest Cycle' highlighting tools, steps, and quality checks.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "title": "Hospitality Management Structured Task 3 (Paper 24)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 24] Solve a client/field case in 'Housekeeping, Hygiene and Guest Safety Standards' applying CISCE 2027 guidelines.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Housekeeping, Hygiene and Guest Safety Standards'.",
+          "answer": "State objective, key parameters, and CISCE standards for Housekeeping, Hygiene and Guest Safety Standards."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "title": "Hospitality Management Structured Task 4 (Paper 24)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 24] Diagnose common faults and propose corrective SOPs for 'Food & Beverage Service and Etiquette'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Food & Beverage Service and Etiquette'.",
+          "answer": "State objective, key parameters, and CISCE standards for Food & Beverage Service and Etiquette."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 5 (Paper 24)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 24] Design a structured portfolio/project workflow for 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 6 (Paper 24)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 24] Conduct a comparative safety, ethics, and quality review across 'Front Office Operations & Guest Cycle' and 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 1 (Paper 25)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 25] Analyse a foundational scenario in 'Introduction to Hospitality & Tourism Industry' requiring planning and accuracy.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 2 (Paper 25)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 25] Evaluate a practical procedure in 'Front Office Operations & Guest Cycle' highlighting tools, steps, and quality checks.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "title": "Hospitality Management Structured Task 3 (Paper 25)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 25] Solve a client/field case in 'Housekeeping, Hygiene and Guest Safety Standards' applying CISCE 2027 guidelines.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Housekeeping, Hygiene and Guest Safety Standards'.",
+          "answer": "State objective, key parameters, and CISCE standards for Housekeeping, Hygiene and Guest Safety Standards."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "title": "Hospitality Management Structured Task 4 (Paper 25)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 25] Diagnose common faults and propose corrective SOPs for 'Food & Beverage Service and Etiquette'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Food & Beverage Service and Etiquette'.",
+          "answer": "State objective, key parameters, and CISCE standards for Food & Beverage Service and Etiquette."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 5 (Paper 25)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 25] Design a structured portfolio/project workflow for 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 6 (Paper 25)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 25] Conduct a comparative safety, ethics, and quality review across 'Front Office Operations & Guest Cycle' and 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 1 (Paper 26)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 26] Analyse a foundational scenario in 'Introduction to Hospitality & Tourism Industry' requiring planning and accuracy.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 2 (Paper 26)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 26] Evaluate a practical procedure in 'Front Office Operations & Guest Cycle' highlighting tools, steps, and quality checks.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "title": "Hospitality Management Structured Task 3 (Paper 26)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 26] Solve a client/field case in 'Housekeeping, Hygiene and Guest Safety Standards' applying CISCE 2027 guidelines.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Housekeeping, Hygiene and Guest Safety Standards'.",
+          "answer": "State objective, key parameters, and CISCE standards for Housekeeping, Hygiene and Guest Safety Standards."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "title": "Hospitality Management Structured Task 4 (Paper 26)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 26] Diagnose common faults and propose corrective SOPs for 'Food & Beverage Service and Etiquette'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Food & Beverage Service and Etiquette'.",
+          "answer": "State objective, key parameters, and CISCE standards for Food & Beverage Service and Etiquette."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 5 (Paper 26)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 26] Design a structured portfolio/project workflow for 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 6 (Paper 26)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 26] Conduct a comparative safety, ethics, and quality review across 'Front Office Operations & Guest Cycle' and 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 1 (Paper 27)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 27] Analyse a foundational scenario in 'Introduction to Hospitality & Tourism Industry' requiring planning and accuracy.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 2 (Paper 27)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 27] Evaluate a practical procedure in 'Front Office Operations & Guest Cycle' highlighting tools, steps, and quality checks.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "title": "Hospitality Management Structured Task 3 (Paper 27)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 27] Solve a client/field case in 'Housekeeping, Hygiene and Guest Safety Standards' applying CISCE 2027 guidelines.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Housekeeping, Hygiene and Guest Safety Standards'.",
+          "answer": "State objective, key parameters, and CISCE standards for Housekeeping, Hygiene and Guest Safety Standards."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "title": "Hospitality Management Structured Task 4 (Paper 27)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 27] Diagnose common faults and propose corrective SOPs for 'Food & Beverage Service and Etiquette'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Food & Beverage Service and Etiquette'.",
+          "answer": "State objective, key parameters, and CISCE standards for Food & Beverage Service and Etiquette."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 5 (Paper 27)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 27] Design a structured portfolio/project workflow for 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 6 (Paper 27)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 27] Conduct a comparative safety, ethics, and quality review across 'Front Office Operations & Guest Cycle' and 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 1 (Paper 28)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 28] Analyse a foundational scenario in 'Introduction to Hospitality & Tourism Industry' requiring planning and accuracy.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 2 (Paper 28)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 28] Evaluate a practical procedure in 'Front Office Operations & Guest Cycle' highlighting tools, steps, and quality checks.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "title": "Hospitality Management Structured Task 3 (Paper 28)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 28] Solve a client/field case in 'Housekeeping, Hygiene and Guest Safety Standards' applying CISCE 2027 guidelines.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Housekeeping, Hygiene and Guest Safety Standards'.",
+          "answer": "State objective, key parameters, and CISCE standards for Housekeeping, Hygiene and Guest Safety Standards."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "title": "Hospitality Management Structured Task 4 (Paper 28)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 28] Diagnose common faults and propose corrective SOPs for 'Food & Beverage Service and Etiquette'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Food & Beverage Service and Etiquette'.",
+          "answer": "State objective, key parameters, and CISCE standards for Food & Beverage Service and Etiquette."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 5 (Paper 28)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 28] Design a structured portfolio/project workflow for 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 6 (Paper 28)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 28] Conduct a comparative safety, ethics, and quality review across 'Front Office Operations & Guest Cycle' and 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 1 (Paper 29)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 29] Analyse a foundational scenario in 'Introduction to Hospitality & Tourism Industry' requiring planning and accuracy.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 2 (Paper 29)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 29] Evaluate a practical procedure in 'Front Office Operations & Guest Cycle' highlighting tools, steps, and quality checks.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "title": "Hospitality Management Structured Task 3 (Paper 29)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 29] Solve a client/field case in 'Housekeeping, Hygiene and Guest Safety Standards' applying CISCE 2027 guidelines.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Housekeeping, Hygiene and Guest Safety Standards'.",
+          "answer": "State objective, key parameters, and CISCE standards for Housekeeping, Hygiene and Guest Safety Standards."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "title": "Hospitality Management Structured Task 4 (Paper 29)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 29] Diagnose common faults and propose corrective SOPs for 'Food & Beverage Service and Etiquette'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Food & Beverage Service and Etiquette'.",
+          "answer": "State objective, key parameters, and CISCE standards for Food & Beverage Service and Etiquette."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 5 (Paper 29)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 29] Design a structured portfolio/project workflow for 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 6 (Paper 29)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 29] Conduct a comparative safety, ethics, and quality review across 'Front Office Operations & Guest Cycle' and 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 1 (Paper 30)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 30] Analyse a foundational scenario in 'Introduction to Hospitality & Tourism Industry' requiring planning and accuracy.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 2 (Paper 30)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 30] Evaluate a practical procedure in 'Front Office Operations & Guest Cycle' highlighting tools, steps, and quality checks.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "title": "Hospitality Management Structured Task 3 (Paper 30)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 30] Solve a client/field case in 'Housekeeping, Hygiene and Guest Safety Standards' applying CISCE 2027 guidelines.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Housekeeping, Hygiene and Guest Safety Standards'.",
+          "answer": "State objective, key parameters, and CISCE standards for Housekeeping, Hygiene and Guest Safety Standards."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "title": "Hospitality Management Structured Task 4 (Paper 30)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 30] Diagnose common faults and propose corrective SOPs for 'Food & Beverage Service and Etiquette'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Food & Beverage Service and Etiquette'.",
+          "answer": "State objective, key parameters, and CISCE standards for Food & Beverage Service and Etiquette."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 5 (Paper 30)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 30] Design a structured portfolio/project workflow for 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 6 (Paper 30)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 30] Conduct a comparative safety, ethics, and quality review across 'Front Office Operations & Guest Cycle' and 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 1 (Paper 31)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 31] Analyse a foundational scenario in 'Introduction to Hospitality & Tourism Industry' requiring planning and accuracy.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 2 (Paper 31)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 31] Evaluate a practical procedure in 'Front Office Operations & Guest Cycle' highlighting tools, steps, and quality checks.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "title": "Hospitality Management Structured Task 3 (Paper 31)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 31] Solve a client/field case in 'Housekeeping, Hygiene and Guest Safety Standards' applying CISCE 2027 guidelines.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Housekeeping, Hygiene and Guest Safety Standards'.",
+          "answer": "State objective, key parameters, and CISCE standards for Housekeeping, Hygiene and Guest Safety Standards."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "title": "Hospitality Management Structured Task 4 (Paper 31)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 31] Diagnose common faults and propose corrective SOPs for 'Food & Beverage Service and Etiquette'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Food & Beverage Service and Etiquette'.",
+          "answer": "State objective, key parameters, and CISCE standards for Food & Beverage Service and Etiquette."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 5 (Paper 31)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 31] Design a structured portfolio/project workflow for 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 6 (Paper 31)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 31] Conduct a comparative safety, ethics, and quality review across 'Front Office Operations & Guest Cycle' and 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 1 (Paper 32)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 32] Analyse a foundational scenario in 'Introduction to Hospitality & Tourism Industry' requiring planning and accuracy.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 2 (Paper 32)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 32] Evaluate a practical procedure in 'Front Office Operations & Guest Cycle' highlighting tools, steps, and quality checks.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "title": "Hospitality Management Structured Task 3 (Paper 32)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 32] Solve a client/field case in 'Housekeeping, Hygiene and Guest Safety Standards' applying CISCE 2027 guidelines.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Housekeeping, Hygiene and Guest Safety Standards'.",
+          "answer": "State objective, key parameters, and CISCE standards for Housekeeping, Hygiene and Guest Safety Standards."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "title": "Hospitality Management Structured Task 4 (Paper 32)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 32] Diagnose common faults and propose corrective SOPs for 'Food & Beverage Service and Etiquette'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Food & Beverage Service and Etiquette'.",
+          "answer": "State objective, key parameters, and CISCE standards for Food & Beverage Service and Etiquette."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 5 (Paper 32)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 32] Design a structured portfolio/project workflow for 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 6 (Paper 32)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 32] Conduct a comparative safety, ethics, and quality review across 'Front Office Operations & Guest Cycle' and 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 1 (Paper 33)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 33] Analyse a foundational scenario in 'Introduction to Hospitality & Tourism Industry' requiring planning and accuracy.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 2 (Paper 33)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 33] Evaluate a practical procedure in 'Front Office Operations & Guest Cycle' highlighting tools, steps, and quality checks.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "title": "Hospitality Management Structured Task 3 (Paper 33)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 33] Solve a client/field case in 'Housekeeping, Hygiene and Guest Safety Standards' applying CISCE 2027 guidelines.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Housekeeping, Hygiene and Guest Safety Standards'.",
+          "answer": "State objective, key parameters, and CISCE standards for Housekeeping, Hygiene and Guest Safety Standards."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "title": "Hospitality Management Structured Task 4 (Paper 33)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 33] Diagnose common faults and propose corrective SOPs for 'Food & Beverage Service and Etiquette'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Food & Beverage Service and Etiquette'.",
+          "answer": "State objective, key parameters, and CISCE standards for Food & Beverage Service and Etiquette."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 5 (Paper 33)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 33] Design a structured portfolio/project workflow for 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 6 (Paper 33)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 33] Conduct a comparative safety, ethics, and quality review across 'Front Office Operations & Guest Cycle' and 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 1 (Paper 34)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 34] Analyse a foundational scenario in 'Introduction to Hospitality & Tourism Industry' requiring planning and accuracy.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 2 (Paper 34)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 34] Evaluate a practical procedure in 'Front Office Operations & Guest Cycle' highlighting tools, steps, and quality checks.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "title": "Hospitality Management Structured Task 3 (Paper 34)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 34] Solve a client/field case in 'Housekeeping, Hygiene and Guest Safety Standards' applying CISCE 2027 guidelines.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Housekeeping, Hygiene and Guest Safety Standards'.",
+          "answer": "State objective, key parameters, and CISCE standards for Housekeeping, Hygiene and Guest Safety Standards."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "title": "Hospitality Management Structured Task 4 (Paper 34)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 34] Diagnose common faults and propose corrective SOPs for 'Food & Beverage Service and Etiquette'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Food & Beverage Service and Etiquette'.",
+          "answer": "State objective, key parameters, and CISCE standards for Food & Beverage Service and Etiquette."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 5 (Paper 34)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 34] Design a structured portfolio/project workflow for 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 6 (Paper 34)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 34] Conduct a comparative safety, ethics, and quality review across 'Front Office Operations & Guest Cycle' and 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 1 (Paper 35)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 35] Analyse a foundational scenario in 'Introduction to Hospitality & Tourism Industry' requiring planning and accuracy.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 2 (Paper 35)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 35] Evaluate a practical procedure in 'Front Office Operations & Guest Cycle' highlighting tools, steps, and quality checks.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "title": "Hospitality Management Structured Task 3 (Paper 35)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 35] Solve a client/field case in 'Housekeeping, Hygiene and Guest Safety Standards' applying CISCE 2027 guidelines.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Housekeeping, Hygiene and Guest Safety Standards'.",
+          "answer": "State objective, key parameters, and CISCE standards for Housekeeping, Hygiene and Guest Safety Standards."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "title": "Hospitality Management Structured Task 4 (Paper 35)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 35] Diagnose common faults and propose corrective SOPs for 'Food & Beverage Service and Etiquette'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Food & Beverage Service and Etiquette'.",
+          "answer": "State objective, key parameters, and CISCE standards for Food & Beverage Service and Etiquette."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 5 (Paper 35)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 35] Design a structured portfolio/project workflow for 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 6 (Paper 35)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 35] Conduct a comparative safety, ethics, and quality review across 'Front Office Operations & Guest Cycle' and 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 1 (Paper 36)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 36] Analyse a foundational scenario in 'Introduction to Hospitality & Tourism Industry' requiring planning and accuracy.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 2 (Paper 36)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 36] Evaluate a practical procedure in 'Front Office Operations & Guest Cycle' highlighting tools, steps, and quality checks.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "title": "Hospitality Management Structured Task 3 (Paper 36)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 36] Solve a client/field case in 'Housekeeping, Hygiene and Guest Safety Standards' applying CISCE 2027 guidelines.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Housekeeping, Hygiene and Guest Safety Standards'.",
+          "answer": "State objective, key parameters, and CISCE standards for Housekeeping, Hygiene and Guest Safety Standards."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "title": "Hospitality Management Structured Task 4 (Paper 36)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 36] Diagnose common faults and propose corrective SOPs for 'Food & Beverage Service and Etiquette'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Food & Beverage Service and Etiquette'.",
+          "answer": "State objective, key parameters, and CISCE standards for Food & Beverage Service and Etiquette."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 5 (Paper 36)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 36] Design a structured portfolio/project workflow for 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 6 (Paper 36)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 36] Conduct a comparative safety, ethics, and quality review across 'Front Office Operations & Guest Cycle' and 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 1 (Paper 37)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 37] Analyse a foundational scenario in 'Introduction to Hospitality & Tourism Industry' requiring planning and accuracy.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 2 (Paper 37)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 37] Evaluate a practical procedure in 'Front Office Operations & Guest Cycle' highlighting tools, steps, and quality checks.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "title": "Hospitality Management Structured Task 3 (Paper 37)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 37] Solve a client/field case in 'Housekeeping, Hygiene and Guest Safety Standards' applying CISCE 2027 guidelines.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Housekeeping, Hygiene and Guest Safety Standards'.",
+          "answer": "State objective, key parameters, and CISCE standards for Housekeeping, Hygiene and Guest Safety Standards."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "title": "Hospitality Management Structured Task 4 (Paper 37)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 37] Diagnose common faults and propose corrective SOPs for 'Food & Beverage Service and Etiquette'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Food & Beverage Service and Etiquette'.",
+          "answer": "State objective, key parameters, and CISCE standards for Food & Beverage Service and Etiquette."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 5 (Paper 37)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 37] Design a structured portfolio/project workflow for 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 6 (Paper 37)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 37] Conduct a comparative safety, ethics, and quality review across 'Front Office Operations & Guest Cycle' and 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 1 (Paper 38)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 38] Analyse a foundational scenario in 'Introduction to Hospitality & Tourism Industry' requiring planning and accuracy.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 2 (Paper 38)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 38] Evaluate a practical procedure in 'Front Office Operations & Guest Cycle' highlighting tools, steps, and quality checks.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "title": "Hospitality Management Structured Task 3 (Paper 38)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 38] Solve a client/field case in 'Housekeeping, Hygiene and Guest Safety Standards' applying CISCE 2027 guidelines.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Housekeeping, Hygiene and Guest Safety Standards'.",
+          "answer": "State objective, key parameters, and CISCE standards for Housekeeping, Hygiene and Guest Safety Standards."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "title": "Hospitality Management Structured Task 4 (Paper 38)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 38] Diagnose common faults and propose corrective SOPs for 'Food & Beverage Service and Etiquette'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Food & Beverage Service and Etiquette'.",
+          "answer": "State objective, key parameters, and CISCE standards for Food & Beverage Service and Etiquette."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 5 (Paper 38)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 38] Design a structured portfolio/project workflow for 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 6 (Paper 38)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 38] Conduct a comparative safety, ethics, and quality review across 'Front Office Operations & Guest Cycle' and 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 1 (Paper 39)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 39] Analyse a foundational scenario in 'Introduction to Hospitality & Tourism Industry' requiring planning and accuracy.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 2 (Paper 39)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 39] Evaluate a practical procedure in 'Front Office Operations & Guest Cycle' highlighting tools, steps, and quality checks.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "title": "Hospitality Management Structured Task 3 (Paper 39)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 39] Solve a client/field case in 'Housekeeping, Hygiene and Guest Safety Standards' applying CISCE 2027 guidelines.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Housekeeping, Hygiene and Guest Safety Standards'.",
+          "answer": "State objective, key parameters, and CISCE standards for Housekeeping, Hygiene and Guest Safety Standards."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "title": "Hospitality Management Structured Task 4 (Paper 39)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 39] Diagnose common faults and propose corrective SOPs for 'Food & Beverage Service and Etiquette'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Food & Beverage Service and Etiquette'.",
+          "answer": "State objective, key parameters, and CISCE standards for Food & Beverage Service and Etiquette."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 5 (Paper 39)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 39] Design a structured portfolio/project workflow for 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 6 (Paper 39)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 39] Conduct a comparative safety, ethics, and quality review across 'Front Office Operations & Guest Cycle' and 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 1 (Paper 40)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 40] Analyse a foundational scenario in 'Introduction to Hospitality & Tourism Industry' requiring planning and accuracy.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 2 (Paper 40)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 40] Evaluate a practical procedure in 'Front Office Operations & Guest Cycle' highlighting tools, steps, and quality checks.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Housekeeping, Hygiene and Guest Safety Standards",
+      "topic": "Housekeeping, Hygiene and Guest Safety Standards",
+      "title": "Hospitality Management Structured Task 3 (Paper 40)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 40] Solve a client/field case in 'Housekeeping, Hygiene and Guest Safety Standards' applying CISCE 2027 guidelines.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Housekeeping, Hygiene and Guest Safety Standards'.",
+          "answer": "State objective, key parameters, and CISCE standards for Housekeeping, Hygiene and Guest Safety Standards."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Food & Beverage Service and Etiquette",
+      "topic": "Food & Beverage Service and Etiquette",
+      "title": "Hospitality Management Structured Task 4 (Paper 40)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 40] Diagnose common faults and propose corrective SOPs for 'Food & Beverage Service and Etiquette'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Food & Beverage Service and Etiquette'.",
+          "answer": "State objective, key parameters, and CISCE standards for Food & Beverage Service and Etiquette."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Introduction to Hospitality & Tourism Industry",
+      "topic": "Introduction to Hospitality & Tourism Industry",
+      "title": "Hospitality Management Structured Task 5 (Paper 40)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 40] Design a structured portfolio/project workflow for 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Introduction to Hospitality & Tourism Industry'.",
+          "answer": "State objective, key parameters, and CISCE standards for Introduction to Hospitality & Tourism Industry."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    },
+    {
+      "chapter": "Front Office Operations & Guest Cycle",
+      "topic": "Front Office Operations & Guest Cycle",
+      "title": "Hospitality Management Structured Task 6 (Paper 40)",
+      "marks": 15,
+      "difficulty": "Moderate",
+      "text": "[Hosp91 Paper 40] Conduct a comparative safety, ethics, and quality review across 'Front Office Operations & Guest Cycle' and 'Introduction to Hospitality & Tourism Industry'.",
+      "subQuestions": [
+        {
+          "subId": "(i)",
+          "marks": 5,
+          "questionText": "Identify the core requirements and governing principles of 'Front Office Operations & Guest Cycle'.",
+          "answer": "State objective, key parameters, and CISCE standards for Front Office Operations & Guest Cycle."
+        },
+        {
+          "subId": "(ii)",
+          "marks": 5,
+          "questionText": "Outline the step-by-step execution and quality/safety precautions.",
+          "answer": "Detail systematic steps, required tools/formats, and safety/verification checkpoints."
+        },
+        {
+          "subId": "(iii)",
+          "marks": 5,
+          "questionText": "Evaluate expected outcomes and corrective steps for deviations.",
+          "answer": "Assess against benchmark criteria and specify corrective adjustments."
+        }
+      ],
+      "rubric": "Structured marking per CISCE 2027 sub-parts."
+    }
+  ]
+};

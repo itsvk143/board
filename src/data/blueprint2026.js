@@ -1178,14 +1178,30 @@ export function getBlueprint(board, classLevel, subjectId) {
       if (subjectId === 'icse-geography') return BLUEPRINT_2026.ICSE['10-hcg-2'];
       if (subjectId === 'icse-mathematics') return BLUEPRINT_2026.ICSE['10-math'];
       if (['icse-physics', 'icse-chemistry', 'icse-biology'].includes(subjectId)) return BLUEPRINT_2026.ICSE['10-science'];
-      if (['icse-economics', 'icse-commercial-studies'].includes(subjectId)) return BLUEPRINT_2026.ICSE['10-group2-comm'];
+      if (['icse-economics', 'icse-commercial-studies', 'icse-environmental-science', 'icse-bengali', 'icse-sanskrit', 'icse-french', 'icse-german', 'icse-spanish'].includes(subjectId)) return BLUEPRINT_2026.ICSE['10-group2-comm'];
       if ([
         'icse-computer-applications',
         'icse-robotics-ai',
         'icse-economic-applications',
         'icse-commercial-applications',
         'icse-physical-education',
-        'icse-home-science'
+        'icse-home-science',
+        'icse-art',
+        'icse-performing-arts',
+        'icse-cookery',
+        'icse-fashion-designing',
+        'icse-yoga',
+        'icse-technical-drawing',
+        'icse-environmental-applications',
+        'icse-mass-media',
+        'icse-hospitality-management',
+        'icse-assistant-beauty-therapist',
+        'icse-assistant-hair-stylist',
+        'icse-basic-data-entry',
+        'icse-dietetic-aide',
+        'icse-cashier',
+        'icse-early-years-facilitator',
+        'icse-auto-service-technician'
       ].includes(subjectId)) {
         return BLUEPRINT_2026.ICSE['10-group3-100'];
       }
