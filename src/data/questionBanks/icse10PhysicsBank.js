@@ -5,7 +5,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 1] A body of mass 2 kg is lifted vertically by 5 m (g = 10 m/s²). Potential energy gained is:",
+      "text": "A body of mass 2 kg is lifted vertically by 5 m (g = 10 m/s²). Potential energy gained is:",
       "options": [
         "100 J",
         "50 J",
@@ -20,7 +20,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 1] What is the SI unit of Moment of Force (Torque)?",
+      "text": "What is the SI unit of Moment of Force (Torque)?",
       "options": [
         "N m",
         "J/s",
@@ -35,7 +35,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 1] For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
+      "text": "For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
       "options": [
         "2",
         "1",
@@ -50,7 +50,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 1] A convex lens has focal length +10 cm. What is its power in dioptres?",
+      "text": "A convex lens has focal length +10 cm. What is its power in dioptres?",
       "options": [
         "+10.0 D",
         "-10.0 D",
@@ -65,7 +65,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 1] Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
+      "text": "Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
       "options": [
         "Refraction of light",
         "Total internal reflection",
@@ -80,7 +80,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Spectrum and Electromagnetic Spectrum",
       "topic": "Spectrum and Electromagnetic Spectrum",
       "difficulty": "Moderate",
-      "text": "[Set 1] Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
+      "text": "Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
       "options": [
         "Infrared",
         "Ultraviolet",
@@ -95,7 +95,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 1] A person hears an echo 2 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
+      "text": "A person hears an echo 2 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
       "options": [
         "340 m",
         "680 m",
@@ -110,7 +110,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 1] What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
+      "text": "What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
       "options": [
         "17 m",
         "34 m",
@@ -125,7 +125,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 1] Two resistors of 4 Ω and 6 Ω are connected in series. Their equivalent resistance is:",
+      "text": "Two resistors of 4 Ω and 6 Ω are connected in series. Their equivalent resistance is:",
       "options": [
         "10 Ω",
         "2.4 Ω",
@@ -140,7 +140,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 1] To which wire in a household circuit is the switch always connected?",
+      "text": "To which wire in a household circuit is the switch always connected?",
       "options": [
         "Live wire (brown/red)",
         "Neutral wire (blue/black)",
@@ -155,7 +155,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
+      "text": "Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
       "options": [
         "Fleming's Right-Hand Rule",
         "Fleming's Left-Hand Rule",
@@ -170,7 +170,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Why is the core of a transformer laminated using thin soft-iron sheets?",
+      "text": "Why is the core of a transformer laminated using thin soft-iron sheets?",
       "options": [
         "To minimise eddy current heat loss",
         "To increase resistance of coils",
@@ -185,7 +185,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 1] What is the SI unit of Specific Heat Capacity?",
+      "text": "What is the SI unit of Specific Heat Capacity?",
       "options": [
         "J kg⁻¹ K⁻¹",
         "J K⁻¹",
@@ -200,7 +200,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 1] When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
+      "text": "When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
       "options": [
         "A decreases by 4, Z decreases by 2",
         "A unchanged, Z increases by 1",
@@ -215,7 +215,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 1] Which nuclear radiation has the highest penetrating power?",
+      "text": "Which nuclear radiation has the highest penetrating power?",
       "options": [
         "Gamma (γ) rays",
         "Alpha (α) particles",
@@ -230,7 +230,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 2] A body of mass 3 kg is lifted vertically by 6 m (g = 10 m/s²). Potential energy gained is:",
+      "text": "A body of mass 3 kg is lifted vertically by 6 m (g = 10 m/s²). Potential energy gained is:",
       "options": [
         "180 J",
         "90 J",
@@ -245,7 +245,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 2] What is the SI unit of Moment of Force (Torque)?",
+      "text": "What is the SI unit of Moment of Force (Torque)?",
       "options": [
         "N m",
         "J/s",
@@ -260,7 +260,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 2] For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
+      "text": "For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
       "options": [
         "2",
         "1",
@@ -275,7 +275,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 2] A convex lens has focal length +11 cm. What is its power in dioptres?",
+      "text": "A convex lens has focal length +11 cm. What is its power in dioptres?",
       "options": [
         "+9.09 D",
         "-9.09 D",
@@ -290,7 +290,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 2] Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
+      "text": "Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
       "options": [
         "Refraction of light",
         "Total internal reflection",
@@ -305,7 +305,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Spectrum and Electromagnetic Spectrum",
       "topic": "Spectrum and Electromagnetic Spectrum",
       "difficulty": "Moderate",
-      "text": "[Set 2] Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
+      "text": "Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
       "options": [
         "Infrared",
         "Ultraviolet",
@@ -320,7 +320,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 2] A person hears an echo 3 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
+      "text": "A person hears an echo 3 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
       "options": [
         "510 m",
         "1020 m",
@@ -335,7 +335,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 2] What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
+      "text": "What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
       "options": [
         "17 m",
         "34 m",
@@ -350,7 +350,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 2] Two resistors of 5 Ω and 7 Ω are connected in series. Their equivalent resistance is:",
+      "text": "Two resistors of 5 Ω and 7 Ω are connected in series. Their equivalent resistance is:",
       "options": [
         "12 Ω",
         "2.92 Ω",
@@ -365,7 +365,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 2] To which wire in a household circuit is the switch always connected?",
+      "text": "To which wire in a household circuit is the switch always connected?",
       "options": [
         "Live wire (brown/red)",
         "Neutral wire (blue/black)",
@@ -380,7 +380,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
+      "text": "Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
       "options": [
         "Fleming's Right-Hand Rule",
         "Fleming's Left-Hand Rule",
@@ -395,7 +395,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Why is the core of a transformer laminated using thin soft-iron sheets?",
+      "text": "Why is the core of a transformer laminated using thin soft-iron sheets?",
       "options": [
         "To minimise eddy current heat loss",
         "To increase resistance of coils",
@@ -410,7 +410,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 2] What is the SI unit of Specific Heat Capacity?",
+      "text": "What is the SI unit of Specific Heat Capacity?",
       "options": [
         "J kg⁻¹ K⁻¹",
         "J K⁻¹",
@@ -425,7 +425,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 2] When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
+      "text": "When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
       "options": [
         "A decreases by 4, Z decreases by 2",
         "A unchanged, Z increases by 1",
@@ -440,7 +440,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 2] Which nuclear radiation has the highest penetrating power?",
+      "text": "Which nuclear radiation has the highest penetrating power?",
       "options": [
         "Gamma (γ) rays",
         "Alpha (α) particles",
@@ -455,7 +455,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 3] A body of mass 4 kg is lifted vertically by 7 m (g = 10 m/s²). Potential energy gained is:",
+      "text": "A body of mass 4 kg is lifted vertically by 7 m (g = 10 m/s²). Potential energy gained is:",
       "options": [
         "280 J",
         "140 J",
@@ -470,7 +470,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 3] What is the SI unit of Moment of Force (Torque)?",
+      "text": "What is the SI unit of Moment of Force (Torque)?",
       "options": [
         "N m",
         "J/s",
@@ -485,7 +485,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 3] For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
+      "text": "For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
       "options": [
         "2",
         "1",
@@ -500,7 +500,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 3] A convex lens has focal length +12 cm. What is its power in dioptres?",
+      "text": "A convex lens has focal length +12 cm. What is its power in dioptres?",
       "options": [
         "+8.33 D",
         "-8.33 D",
@@ -515,7 +515,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 3] Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
+      "text": "Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
       "options": [
         "Refraction of light",
         "Total internal reflection",
@@ -530,7 +530,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Spectrum and Electromagnetic Spectrum",
       "topic": "Spectrum and Electromagnetic Spectrum",
       "difficulty": "Moderate",
-      "text": "[Set 3] Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
+      "text": "Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
       "options": [
         "Infrared",
         "Ultraviolet",
@@ -545,7 +545,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 3] A person hears an echo 4 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
+      "text": "A person hears an echo 4 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
       "options": [
         "680 m",
         "1360 m",
@@ -560,7 +560,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 3] What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
+      "text": "What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
       "options": [
         "17 m",
         "34 m",
@@ -575,7 +575,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 3] Two resistors of 6 Ω and 8 Ω are connected in series. Their equivalent resistance is:",
+      "text": "Two resistors of 6 Ω and 8 Ω are connected in series. Their equivalent resistance is:",
       "options": [
         "14 Ω",
         "3.43 Ω",
@@ -590,7 +590,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 3] To which wire in a household circuit is the switch always connected?",
+      "text": "To which wire in a household circuit is the switch always connected?",
       "options": [
         "Live wire (brown/red)",
         "Neutral wire (blue/black)",
@@ -605,7 +605,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
+      "text": "Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
       "options": [
         "Fleming's Right-Hand Rule",
         "Fleming's Left-Hand Rule",
@@ -620,7 +620,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Why is the core of a transformer laminated using thin soft-iron sheets?",
+      "text": "Why is the core of a transformer laminated using thin soft-iron sheets?",
       "options": [
         "To minimise eddy current heat loss",
         "To increase resistance of coils",
@@ -635,7 +635,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 3] What is the SI unit of Specific Heat Capacity?",
+      "text": "What is the SI unit of Specific Heat Capacity?",
       "options": [
         "J kg⁻¹ K⁻¹",
         "J K⁻¹",
@@ -650,7 +650,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 3] When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
+      "text": "When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
       "options": [
         "A decreases by 4, Z decreases by 2",
         "A unchanged, Z increases by 1",
@@ -665,7 +665,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 3] Which nuclear radiation has the highest penetrating power?",
+      "text": "Which nuclear radiation has the highest penetrating power?",
       "options": [
         "Gamma (γ) rays",
         "Alpha (α) particles",
@@ -680,7 +680,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 4] A body of mass 5 kg is lifted vertically by 8 m (g = 10 m/s²). Potential energy gained is:",
+      "text": "A body of mass 5 kg is lifted vertically by 8 m (g = 10 m/s²). Potential energy gained is:",
       "options": [
         "400 J",
         "200 J",
@@ -695,7 +695,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 4] What is the SI unit of Moment of Force (Torque)?",
+      "text": "What is the SI unit of Moment of Force (Torque)?",
       "options": [
         "N m",
         "J/s",
@@ -710,7 +710,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 4] For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
+      "text": "For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
       "options": [
         "2",
         "1",
@@ -725,7 +725,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 4] A convex lens has focal length +13 cm. What is its power in dioptres?",
+      "text": "A convex lens has focal length +13 cm. What is its power in dioptres?",
       "options": [
         "+7.69 D",
         "-7.69 D",
@@ -740,7 +740,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 4] Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
+      "text": "Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
       "options": [
         "Refraction of light",
         "Total internal reflection",
@@ -755,7 +755,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Spectrum and Electromagnetic Spectrum",
       "topic": "Spectrum and Electromagnetic Spectrum",
       "difficulty": "Moderate",
-      "text": "[Set 4] Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
+      "text": "Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
       "options": [
         "Infrared",
         "Ultraviolet",
@@ -770,7 +770,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 4] A person hears an echo 2 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
+      "text": "A person hears an echo 2 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
       "options": [
         "340 m",
         "680 m",
@@ -785,7 +785,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 4] What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
+      "text": "What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
       "options": [
         "17 m",
         "34 m",
@@ -800,7 +800,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 4] Two resistors of 7 Ω and 9 Ω are connected in series. Their equivalent resistance is:",
+      "text": "Two resistors of 7 Ω and 9 Ω are connected in series. Their equivalent resistance is:",
       "options": [
         "16 Ω",
         "3.94 Ω",
@@ -815,7 +815,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 4] To which wire in a household circuit is the switch always connected?",
+      "text": "To which wire in a household circuit is the switch always connected?",
       "options": [
         "Live wire (brown/red)",
         "Neutral wire (blue/black)",
@@ -830,7 +830,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
+      "text": "Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
       "options": [
         "Fleming's Right-Hand Rule",
         "Fleming's Left-Hand Rule",
@@ -845,7 +845,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Why is the core of a transformer laminated using thin soft-iron sheets?",
+      "text": "Why is the core of a transformer laminated using thin soft-iron sheets?",
       "options": [
         "To minimise eddy current heat loss",
         "To increase resistance of coils",
@@ -860,7 +860,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 4] What is the SI unit of Specific Heat Capacity?",
+      "text": "What is the SI unit of Specific Heat Capacity?",
       "options": [
         "J kg⁻¹ K⁻¹",
         "J K⁻¹",
@@ -875,7 +875,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 4] When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
+      "text": "When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
       "options": [
         "A decreases by 4, Z decreases by 2",
         "A unchanged, Z increases by 1",
@@ -890,7 +890,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 4] Which nuclear radiation has the highest penetrating power?",
+      "text": "Which nuclear radiation has the highest penetrating power?",
       "options": [
         "Gamma (γ) rays",
         "Alpha (α) particles",
@@ -905,7 +905,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 5] A body of mass 6 kg is lifted vertically by 9 m (g = 10 m/s²). Potential energy gained is:",
+      "text": "A body of mass 6 kg is lifted vertically by 9 m (g = 10 m/s²). Potential energy gained is:",
       "options": [
         "540 J",
         "270 J",
@@ -920,7 +920,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 5] What is the SI unit of Moment of Force (Torque)?",
+      "text": "What is the SI unit of Moment of Force (Torque)?",
       "options": [
         "N m",
         "J/s",
@@ -935,7 +935,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 5] For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
+      "text": "For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
       "options": [
         "2",
         "1",
@@ -950,7 +950,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 5] A convex lens has focal length +14 cm. What is its power in dioptres?",
+      "text": "A convex lens has focal length +14 cm. What is its power in dioptres?",
       "options": [
         "+7.14 D",
         "-7.14 D",
@@ -965,7 +965,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 5] Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
+      "text": "Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
       "options": [
         "Refraction of light",
         "Total internal reflection",
@@ -980,7 +980,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Spectrum and Electromagnetic Spectrum",
       "topic": "Spectrum and Electromagnetic Spectrum",
       "difficulty": "Moderate",
-      "text": "[Set 5] Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
+      "text": "Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
       "options": [
         "Infrared",
         "Ultraviolet",
@@ -995,7 +995,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 5] A person hears an echo 3 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
+      "text": "A person hears an echo 3 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
       "options": [
         "510 m",
         "1020 m",
@@ -1010,7 +1010,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 5] What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
+      "text": "What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
       "options": [
         "17 m",
         "34 m",
@@ -1025,7 +1025,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 5] Two resistors of 4 Ω and 10 Ω are connected in series. Their equivalent resistance is:",
+      "text": "Two resistors of 4 Ω and 10 Ω are connected in series. Their equivalent resistance is:",
       "options": [
         "14 Ω",
         "2.86 Ω",
@@ -1040,7 +1040,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 5] To which wire in a household circuit is the switch always connected?",
+      "text": "To which wire in a household circuit is the switch always connected?",
       "options": [
         "Live wire (brown/red)",
         "Neutral wire (blue/black)",
@@ -1055,7 +1055,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
+      "text": "Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
       "options": [
         "Fleming's Right-Hand Rule",
         "Fleming's Left-Hand Rule",
@@ -1070,7 +1070,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Why is the core of a transformer laminated using thin soft-iron sheets?",
+      "text": "Why is the core of a transformer laminated using thin soft-iron sheets?",
       "options": [
         "To minimise eddy current heat loss",
         "To increase resistance of coils",
@@ -1085,7 +1085,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 5] What is the SI unit of Specific Heat Capacity?",
+      "text": "What is the SI unit of Specific Heat Capacity?",
       "options": [
         "J kg⁻¹ K⁻¹",
         "J K⁻¹",
@@ -1100,7 +1100,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 5] When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
+      "text": "When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
       "options": [
         "A decreases by 4, Z decreases by 2",
         "A unchanged, Z increases by 1",
@@ -1115,7 +1115,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 5] Which nuclear radiation has the highest penetrating power?",
+      "text": "Which nuclear radiation has the highest penetrating power?",
       "options": [
         "Gamma (γ) rays",
         "Alpha (α) particles",
@@ -1130,7 +1130,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 6] A body of mass 2 kg is lifted vertically by 10 m (g = 10 m/s²). Potential energy gained is:",
+      "text": "A body of mass 2 kg is lifted vertically by 10 m (g = 10 m/s²). Potential energy gained is:",
       "options": [
         "200 J",
         "100 J",
@@ -1145,7 +1145,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 6] What is the SI unit of Moment of Force (Torque)?",
+      "text": "What is the SI unit of Moment of Force (Torque)?",
       "options": [
         "N m",
         "J/s",
@@ -1160,7 +1160,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 6] For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
+      "text": "For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
       "options": [
         "2",
         "1",
@@ -1175,7 +1175,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 6] A convex lens has focal length +15 cm. What is its power in dioptres?",
+      "text": "A convex lens has focal length +15 cm. What is its power in dioptres?",
       "options": [
         "+6.67 D",
         "-6.67 D",
@@ -1190,7 +1190,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 6] Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
+      "text": "Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
       "options": [
         "Refraction of light",
         "Total internal reflection",
@@ -1205,7 +1205,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Spectrum and Electromagnetic Spectrum",
       "topic": "Spectrum and Electromagnetic Spectrum",
       "difficulty": "Moderate",
-      "text": "[Set 6] Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
+      "text": "Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
       "options": [
         "Infrared",
         "Ultraviolet",
@@ -1220,7 +1220,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 6] A person hears an echo 4 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
+      "text": "A person hears an echo 4 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
       "options": [
         "680 m",
         "1360 m",
@@ -1235,7 +1235,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 6] What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
+      "text": "What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
       "options": [
         "17 m",
         "34 m",
@@ -1250,7 +1250,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 6] Two resistors of 5 Ω and 6 Ω are connected in series. Their equivalent resistance is:",
+      "text": "Two resistors of 5 Ω and 6 Ω are connected in series. Their equivalent resistance is:",
       "options": [
         "11 Ω",
         "2.73 Ω",
@@ -1265,7 +1265,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 6] To which wire in a household circuit is the switch always connected?",
+      "text": "To which wire in a household circuit is the switch always connected?",
       "options": [
         "Live wire (brown/red)",
         "Neutral wire (blue/black)",
@@ -1280,7 +1280,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
+      "text": "Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
       "options": [
         "Fleming's Right-Hand Rule",
         "Fleming's Left-Hand Rule",
@@ -1295,7 +1295,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Why is the core of a transformer laminated using thin soft-iron sheets?",
+      "text": "Why is the core of a transformer laminated using thin soft-iron sheets?",
       "options": [
         "To minimise eddy current heat loss",
         "To increase resistance of coils",
@@ -1310,7 +1310,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 6] What is the SI unit of Specific Heat Capacity?",
+      "text": "What is the SI unit of Specific Heat Capacity?",
       "options": [
         "J kg⁻¹ K⁻¹",
         "J K⁻¹",
@@ -1325,7 +1325,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 6] When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
+      "text": "When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
       "options": [
         "A decreases by 4, Z decreases by 2",
         "A unchanged, Z increases by 1",
@@ -1340,7 +1340,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 6] Which nuclear radiation has the highest penetrating power?",
+      "text": "Which nuclear radiation has the highest penetrating power?",
       "options": [
         "Gamma (γ) rays",
         "Alpha (α) particles",
@@ -1355,7 +1355,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 7] A body of mass 3 kg is lifted vertically by 5 m (g = 10 m/s²). Potential energy gained is:",
+      "text": "A body of mass 3 kg is lifted vertically by 5 m (g = 10 m/s²). Potential energy gained is:",
       "options": [
         "150 J",
         "75 J",
@@ -1370,7 +1370,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 7] What is the SI unit of Moment of Force (Torque)?",
+      "text": "What is the SI unit of Moment of Force (Torque)?",
       "options": [
         "N m",
         "J/s",
@@ -1385,7 +1385,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 7] For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
+      "text": "For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
       "options": [
         "2",
         "1",
@@ -1400,7 +1400,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 7] A convex lens has focal length +16 cm. What is its power in dioptres?",
+      "text": "A convex lens has focal length +16 cm. What is its power in dioptres?",
       "options": [
         "+6.25 D",
         "-6.25 D",
@@ -1415,7 +1415,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 7] Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
+      "text": "Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
       "options": [
         "Refraction of light",
         "Total internal reflection",
@@ -1430,7 +1430,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Spectrum and Electromagnetic Spectrum",
       "topic": "Spectrum and Electromagnetic Spectrum",
       "difficulty": "Moderate",
-      "text": "[Set 7] Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
+      "text": "Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
       "options": [
         "Infrared",
         "Ultraviolet",
@@ -1445,7 +1445,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 7] A person hears an echo 2 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
+      "text": "A person hears an echo 2 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
       "options": [
         "340 m",
         "680 m",
@@ -1460,7 +1460,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 7] What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
+      "text": "What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
       "options": [
         "17 m",
         "34 m",
@@ -1475,7 +1475,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 7] Two resistors of 6 Ω and 7 Ω are connected in series. Their equivalent resistance is:",
+      "text": "Two resistors of 6 Ω and 7 Ω are connected in series. Their equivalent resistance is:",
       "options": [
         "13 Ω",
         "3.23 Ω",
@@ -1490,7 +1490,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 7] To which wire in a household circuit is the switch always connected?",
+      "text": "To which wire in a household circuit is the switch always connected?",
       "options": [
         "Live wire (brown/red)",
         "Neutral wire (blue/black)",
@@ -1505,7 +1505,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
+      "text": "Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
       "options": [
         "Fleming's Right-Hand Rule",
         "Fleming's Left-Hand Rule",
@@ -1520,7 +1520,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Why is the core of a transformer laminated using thin soft-iron sheets?",
+      "text": "Why is the core of a transformer laminated using thin soft-iron sheets?",
       "options": [
         "To minimise eddy current heat loss",
         "To increase resistance of coils",
@@ -1535,7 +1535,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 7] What is the SI unit of Specific Heat Capacity?",
+      "text": "What is the SI unit of Specific Heat Capacity?",
       "options": [
         "J kg⁻¹ K⁻¹",
         "J K⁻¹",
@@ -1550,7 +1550,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 7] When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
+      "text": "When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
       "options": [
         "A decreases by 4, Z decreases by 2",
         "A unchanged, Z increases by 1",
@@ -1565,7 +1565,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 7] Which nuclear radiation has the highest penetrating power?",
+      "text": "Which nuclear radiation has the highest penetrating power?",
       "options": [
         "Gamma (γ) rays",
         "Alpha (α) particles",
@@ -1580,7 +1580,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 8] A body of mass 4 kg is lifted vertically by 6 m (g = 10 m/s²). Potential energy gained is:",
+      "text": "A body of mass 4 kg is lifted vertically by 6 m (g = 10 m/s²). Potential energy gained is:",
       "options": [
         "240 J",
         "120 J",
@@ -1595,7 +1595,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 8] What is the SI unit of Moment of Force (Torque)?",
+      "text": "What is the SI unit of Moment of Force (Torque)?",
       "options": [
         "N m",
         "J/s",
@@ -1610,7 +1610,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 8] For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
+      "text": "For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
       "options": [
         "2",
         "1",
@@ -1625,7 +1625,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 8] A convex lens has focal length +17 cm. What is its power in dioptres?",
+      "text": "A convex lens has focal length +17 cm. What is its power in dioptres?",
       "options": [
         "+5.88 D",
         "-5.88 D",
@@ -1640,7 +1640,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 8] Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
+      "text": "Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
       "options": [
         "Refraction of light",
         "Total internal reflection",
@@ -1655,7 +1655,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Spectrum and Electromagnetic Spectrum",
       "topic": "Spectrum and Electromagnetic Spectrum",
       "difficulty": "Moderate",
-      "text": "[Set 8] Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
+      "text": "Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
       "options": [
         "Infrared",
         "Ultraviolet",
@@ -1670,7 +1670,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 8] A person hears an echo 3 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
+      "text": "A person hears an echo 3 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
       "options": [
         "510 m",
         "1020 m",
@@ -1685,7 +1685,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 8] What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
+      "text": "What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
       "options": [
         "17 m",
         "34 m",
@@ -1700,7 +1700,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 8] Two resistors of 7 Ω and 8 Ω are connected in series. Their equivalent resistance is:",
+      "text": "Two resistors of 7 Ω and 8 Ω are connected in series. Their equivalent resistance is:",
       "options": [
         "15 Ω",
         "3.73 Ω",
@@ -1715,7 +1715,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 8] To which wire in a household circuit is the switch always connected?",
+      "text": "To which wire in a household circuit is the switch always connected?",
       "options": [
         "Live wire (brown/red)",
         "Neutral wire (blue/black)",
@@ -1730,7 +1730,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
+      "text": "Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
       "options": [
         "Fleming's Right-Hand Rule",
         "Fleming's Left-Hand Rule",
@@ -1745,7 +1745,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Why is the core of a transformer laminated using thin soft-iron sheets?",
+      "text": "Why is the core of a transformer laminated using thin soft-iron sheets?",
       "options": [
         "To minimise eddy current heat loss",
         "To increase resistance of coils",
@@ -1760,7 +1760,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 8] What is the SI unit of Specific Heat Capacity?",
+      "text": "What is the SI unit of Specific Heat Capacity?",
       "options": [
         "J kg⁻¹ K⁻¹",
         "J K⁻¹",
@@ -1775,7 +1775,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 8] When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
+      "text": "When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
       "options": [
         "A decreases by 4, Z decreases by 2",
         "A unchanged, Z increases by 1",
@@ -1790,7 +1790,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 8] Which nuclear radiation has the highest penetrating power?",
+      "text": "Which nuclear radiation has the highest penetrating power?",
       "options": [
         "Gamma (γ) rays",
         "Alpha (α) particles",
@@ -1805,7 +1805,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 9] A body of mass 5 kg is lifted vertically by 7 m (g = 10 m/s²). Potential energy gained is:",
+      "text": "A body of mass 5 kg is lifted vertically by 7 m (g = 10 m/s²). Potential energy gained is:",
       "options": [
         "350 J",
         "175 J",
@@ -1820,7 +1820,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 9] What is the SI unit of Moment of Force (Torque)?",
+      "text": "What is the SI unit of Moment of Force (Torque)?",
       "options": [
         "N m",
         "J/s",
@@ -1835,7 +1835,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 9] For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
+      "text": "For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
       "options": [
         "2",
         "1",
@@ -1850,7 +1850,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 9] A convex lens has focal length +18 cm. What is its power in dioptres?",
+      "text": "A convex lens has focal length +18 cm. What is its power in dioptres?",
       "options": [
         "+5.56 D",
         "-5.56 D",
@@ -1865,7 +1865,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 9] Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
+      "text": "Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
       "options": [
         "Refraction of light",
         "Total internal reflection",
@@ -1880,7 +1880,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Spectrum and Electromagnetic Spectrum",
       "topic": "Spectrum and Electromagnetic Spectrum",
       "difficulty": "Moderate",
-      "text": "[Set 9] Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
+      "text": "Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
       "options": [
         "Infrared",
         "Ultraviolet",
@@ -1895,7 +1895,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 9] A person hears an echo 4 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
+      "text": "A person hears an echo 4 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
       "options": [
         "680 m",
         "1360 m",
@@ -1910,7 +1910,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 9] What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
+      "text": "What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
       "options": [
         "17 m",
         "34 m",
@@ -1925,7 +1925,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 9] Two resistors of 4 Ω and 9 Ω are connected in series. Their equivalent resistance is:",
+      "text": "Two resistors of 4 Ω and 9 Ω are connected in series. Their equivalent resistance is:",
       "options": [
         "13 Ω",
         "2.77 Ω",
@@ -1940,7 +1940,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 9] To which wire in a household circuit is the switch always connected?",
+      "text": "To which wire in a household circuit is the switch always connected?",
       "options": [
         "Live wire (brown/red)",
         "Neutral wire (blue/black)",
@@ -1955,7 +1955,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
+      "text": "Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
       "options": [
         "Fleming's Right-Hand Rule",
         "Fleming's Left-Hand Rule",
@@ -1970,7 +1970,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Why is the core of a transformer laminated using thin soft-iron sheets?",
+      "text": "Why is the core of a transformer laminated using thin soft-iron sheets?",
       "options": [
         "To minimise eddy current heat loss",
         "To increase resistance of coils",
@@ -1985,7 +1985,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 9] What is the SI unit of Specific Heat Capacity?",
+      "text": "What is the SI unit of Specific Heat Capacity?",
       "options": [
         "J kg⁻¹ K⁻¹",
         "J K⁻¹",
@@ -2000,7 +2000,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 9] When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
+      "text": "When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
       "options": [
         "A decreases by 4, Z decreases by 2",
         "A unchanged, Z increases by 1",
@@ -2015,7 +2015,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 9] Which nuclear radiation has the highest penetrating power?",
+      "text": "Which nuclear radiation has the highest penetrating power?",
       "options": [
         "Gamma (γ) rays",
         "Alpha (α) particles",
@@ -2030,7 +2030,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 10] A body of mass 6 kg is lifted vertically by 8 m (g = 10 m/s²). Potential energy gained is:",
+      "text": "A body of mass 6 kg is lifted vertically by 8 m (g = 10 m/s²). Potential energy gained is:",
       "options": [
         "480 J",
         "240 J",
@@ -2045,7 +2045,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 10] What is the SI unit of Moment of Force (Torque)?",
+      "text": "What is the SI unit of Moment of Force (Torque)?",
       "options": [
         "N m",
         "J/s",
@@ -2060,7 +2060,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 10] For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
+      "text": "For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
       "options": [
         "2",
         "1",
@@ -2075,7 +2075,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 10] A convex lens has focal length +19 cm. What is its power in dioptres?",
+      "text": "A convex lens has focal length +19 cm. What is its power in dioptres?",
       "options": [
         "+5.26 D",
         "-5.26 D",
@@ -2090,7 +2090,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 10] Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
+      "text": "Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
       "options": [
         "Refraction of light",
         "Total internal reflection",
@@ -2105,7 +2105,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Spectrum and Electromagnetic Spectrum",
       "topic": "Spectrum and Electromagnetic Spectrum",
       "difficulty": "Moderate",
-      "text": "[Set 10] Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
+      "text": "Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
       "options": [
         "Infrared",
         "Ultraviolet",
@@ -2120,7 +2120,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 10] A person hears an echo 2 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
+      "text": "A person hears an echo 2 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
       "options": [
         "340 m",
         "680 m",
@@ -2135,7 +2135,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 10] What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
+      "text": "What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
       "options": [
         "17 m",
         "34 m",
@@ -2150,7 +2150,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 10] Two resistors of 5 Ω and 10 Ω are connected in series. Their equivalent resistance is:",
+      "text": "Two resistors of 5 Ω and 10 Ω are connected in series. Their equivalent resistance is:",
       "options": [
         "15 Ω",
         "3.33 Ω",
@@ -2165,7 +2165,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 10] To which wire in a household circuit is the switch always connected?",
+      "text": "To which wire in a household circuit is the switch always connected?",
       "options": [
         "Live wire (brown/red)",
         "Neutral wire (blue/black)",
@@ -2180,7 +2180,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
+      "text": "Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
       "options": [
         "Fleming's Right-Hand Rule",
         "Fleming's Left-Hand Rule",
@@ -2195,7 +2195,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Why is the core of a transformer laminated using thin soft-iron sheets?",
+      "text": "Why is the core of a transformer laminated using thin soft-iron sheets?",
       "options": [
         "To minimise eddy current heat loss",
         "To increase resistance of coils",
@@ -2210,7 +2210,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 10] What is the SI unit of Specific Heat Capacity?",
+      "text": "What is the SI unit of Specific Heat Capacity?",
       "options": [
         "J kg⁻¹ K⁻¹",
         "J K⁻¹",
@@ -2225,7 +2225,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 10] When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
+      "text": "When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
       "options": [
         "A decreases by 4, Z decreases by 2",
         "A unchanged, Z increases by 1",
@@ -2240,7 +2240,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 10] Which nuclear radiation has the highest penetrating power?",
+      "text": "Which nuclear radiation has the highest penetrating power?",
       "options": [
         "Gamma (γ) rays",
         "Alpha (α) particles",
@@ -2255,7 +2255,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 11] A body of mass 2 kg is lifted vertically by 9 m (g = 10 m/s²). Potential energy gained is:",
+      "text": "A body of mass 2 kg is lifted vertically by 9 m (g = 10 m/s²). Potential energy gained is:",
       "options": [
         "180 J",
         "90 J",
@@ -2270,7 +2270,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 11] What is the SI unit of Moment of Force (Torque)?",
+      "text": "What is the SI unit of Moment of Force (Torque)?",
       "options": [
         "N m",
         "J/s",
@@ -2285,7 +2285,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 11] For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
+      "text": "For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
       "options": [
         "2",
         "1",
@@ -2300,7 +2300,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 11] A convex lens has focal length +10 cm. What is its power in dioptres?",
+      "text": "A convex lens has focal length +10 cm. What is its power in dioptres?",
       "options": [
         "+10.0 D",
         "-10.0 D",
@@ -2315,7 +2315,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 11] Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
+      "text": "Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
       "options": [
         "Refraction of light",
         "Total internal reflection",
@@ -2330,7 +2330,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Spectrum and Electromagnetic Spectrum",
       "topic": "Spectrum and Electromagnetic Spectrum",
       "difficulty": "Moderate",
-      "text": "[Set 11] Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
+      "text": "Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
       "options": [
         "Infrared",
         "Ultraviolet",
@@ -2345,7 +2345,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 11] A person hears an echo 3 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
+      "text": "A person hears an echo 3 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
       "options": [
         "510 m",
         "1020 m",
@@ -2360,7 +2360,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 11] What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
+      "text": "What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
       "options": [
         "17 m",
         "34 m",
@@ -2375,7 +2375,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 11] Two resistors of 6 Ω and 6 Ω are connected in series. Their equivalent resistance is:",
+      "text": "Two resistors of 6 Ω and 6 Ω are connected in series. Their equivalent resistance is:",
       "options": [
         "12 Ω",
         "3.0 Ω",
@@ -2390,7 +2390,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 11] To which wire in a household circuit is the switch always connected?",
+      "text": "To which wire in a household circuit is the switch always connected?",
       "options": [
         "Live wire (brown/red)",
         "Neutral wire (blue/black)",
@@ -2405,7 +2405,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
+      "text": "Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
       "options": [
         "Fleming's Right-Hand Rule",
         "Fleming's Left-Hand Rule",
@@ -2420,7 +2420,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Why is the core of a transformer laminated using thin soft-iron sheets?",
+      "text": "Why is the core of a transformer laminated using thin soft-iron sheets?",
       "options": [
         "To minimise eddy current heat loss",
         "To increase resistance of coils",
@@ -2435,7 +2435,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 11] What is the SI unit of Specific Heat Capacity?",
+      "text": "What is the SI unit of Specific Heat Capacity?",
       "options": [
         "J kg⁻¹ K⁻¹",
         "J K⁻¹",
@@ -2450,7 +2450,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 11] When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
+      "text": "When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
       "options": [
         "A decreases by 4, Z decreases by 2",
         "A unchanged, Z increases by 1",
@@ -2465,7 +2465,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 11] Which nuclear radiation has the highest penetrating power?",
+      "text": "Which nuclear radiation has the highest penetrating power?",
       "options": [
         "Gamma (γ) rays",
         "Alpha (α) particles",
@@ -2480,7 +2480,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 12] A body of mass 3 kg is lifted vertically by 10 m (g = 10 m/s²). Potential energy gained is:",
+      "text": "A body of mass 3 kg is lifted vertically by 10 m (g = 10 m/s²). Potential energy gained is:",
       "options": [
         "300 J",
         "150 J",
@@ -2495,7 +2495,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 12] What is the SI unit of Moment of Force (Torque)?",
+      "text": "What is the SI unit of Moment of Force (Torque)?",
       "options": [
         "N m",
         "J/s",
@@ -2510,7 +2510,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 12] For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
+      "text": "For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
       "options": [
         "2",
         "1",
@@ -2525,7 +2525,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 12] A convex lens has focal length +11 cm. What is its power in dioptres?",
+      "text": "A convex lens has focal length +11 cm. What is its power in dioptres?",
       "options": [
         "+9.09 D",
         "-9.09 D",
@@ -2540,7 +2540,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 12] Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
+      "text": "Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
       "options": [
         "Refraction of light",
         "Total internal reflection",
@@ -2555,7 +2555,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Spectrum and Electromagnetic Spectrum",
       "topic": "Spectrum and Electromagnetic Spectrum",
       "difficulty": "Moderate",
-      "text": "[Set 12] Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
+      "text": "Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
       "options": [
         "Infrared",
         "Ultraviolet",
@@ -2570,7 +2570,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 12] A person hears an echo 4 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
+      "text": "A person hears an echo 4 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
       "options": [
         "680 m",
         "1360 m",
@@ -2585,7 +2585,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 12] What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
+      "text": "What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
       "options": [
         "17 m",
         "34 m",
@@ -2600,7 +2600,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 12] Two resistors of 7 Ω and 7 Ω are connected in series. Their equivalent resistance is:",
+      "text": "Two resistors of 7 Ω and 7 Ω are connected in series. Their equivalent resistance is:",
       "options": [
         "14 Ω",
         "3.5 Ω",
@@ -2615,7 +2615,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 12] To which wire in a household circuit is the switch always connected?",
+      "text": "To which wire in a household circuit is the switch always connected?",
       "options": [
         "Live wire (brown/red)",
         "Neutral wire (blue/black)",
@@ -2630,7 +2630,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
+      "text": "Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
       "options": [
         "Fleming's Right-Hand Rule",
         "Fleming's Left-Hand Rule",
@@ -2645,7 +2645,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Why is the core of a transformer laminated using thin soft-iron sheets?",
+      "text": "Why is the core of a transformer laminated using thin soft-iron sheets?",
       "options": [
         "To minimise eddy current heat loss",
         "To increase resistance of coils",
@@ -2660,7 +2660,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 12] What is the SI unit of Specific Heat Capacity?",
+      "text": "What is the SI unit of Specific Heat Capacity?",
       "options": [
         "J kg⁻¹ K⁻¹",
         "J K⁻¹",
@@ -2675,7 +2675,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 12] When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
+      "text": "When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
       "options": [
         "A decreases by 4, Z decreases by 2",
         "A unchanged, Z increases by 1",
@@ -2690,7 +2690,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 12] Which nuclear radiation has the highest penetrating power?",
+      "text": "Which nuclear radiation has the highest penetrating power?",
       "options": [
         "Gamma (γ) rays",
         "Alpha (α) particles",
@@ -2705,7 +2705,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 13] A body of mass 4 kg is lifted vertically by 5 m (g = 10 m/s²). Potential energy gained is:",
+      "text": "A body of mass 4 kg is lifted vertically by 5 m (g = 10 m/s²). Potential energy gained is:",
       "options": [
         "200 J",
         "100 J",
@@ -2720,7 +2720,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 13] What is the SI unit of Moment of Force (Torque)?",
+      "text": "What is the SI unit of Moment of Force (Torque)?",
       "options": [
         "N m",
         "J/s",
@@ -2735,7 +2735,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 13] For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
+      "text": "For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
       "options": [
         "2",
         "1",
@@ -2750,7 +2750,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 13] A convex lens has focal length +12 cm. What is its power in dioptres?",
+      "text": "A convex lens has focal length +12 cm. What is its power in dioptres?",
       "options": [
         "+8.33 D",
         "-8.33 D",
@@ -2765,7 +2765,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 13] Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
+      "text": "Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
       "options": [
         "Refraction of light",
         "Total internal reflection",
@@ -2780,7 +2780,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Spectrum and Electromagnetic Spectrum",
       "topic": "Spectrum and Electromagnetic Spectrum",
       "difficulty": "Moderate",
-      "text": "[Set 13] Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
+      "text": "Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
       "options": [
         "Infrared",
         "Ultraviolet",
@@ -2795,7 +2795,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 13] A person hears an echo 2 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
+      "text": "A person hears an echo 2 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
       "options": [
         "340 m",
         "680 m",
@@ -2810,7 +2810,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 13] What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
+      "text": "What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
       "options": [
         "17 m",
         "34 m",
@@ -2825,7 +2825,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 13] Two resistors of 4 Ω and 8 Ω are connected in series. Their equivalent resistance is:",
+      "text": "Two resistors of 4 Ω and 8 Ω are connected in series. Their equivalent resistance is:",
       "options": [
         "12 Ω",
         "2.67 Ω",
@@ -2840,7 +2840,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 13] To which wire in a household circuit is the switch always connected?",
+      "text": "To which wire in a household circuit is the switch always connected?",
       "options": [
         "Live wire (brown/red)",
         "Neutral wire (blue/black)",
@@ -2855,7 +2855,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
+      "text": "Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
       "options": [
         "Fleming's Right-Hand Rule",
         "Fleming's Left-Hand Rule",
@@ -2870,7 +2870,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Why is the core of a transformer laminated using thin soft-iron sheets?",
+      "text": "Why is the core of a transformer laminated using thin soft-iron sheets?",
       "options": [
         "To minimise eddy current heat loss",
         "To increase resistance of coils",
@@ -2885,7 +2885,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 13] What is the SI unit of Specific Heat Capacity?",
+      "text": "What is the SI unit of Specific Heat Capacity?",
       "options": [
         "J kg⁻¹ K⁻¹",
         "J K⁻¹",
@@ -2900,7 +2900,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 13] When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
+      "text": "When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
       "options": [
         "A decreases by 4, Z decreases by 2",
         "A unchanged, Z increases by 1",
@@ -2915,7 +2915,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 13] Which nuclear radiation has the highest penetrating power?",
+      "text": "Which nuclear radiation has the highest penetrating power?",
       "options": [
         "Gamma (γ) rays",
         "Alpha (α) particles",
@@ -2930,7 +2930,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 14] A body of mass 5 kg is lifted vertically by 6 m (g = 10 m/s²). Potential energy gained is:",
+      "text": "A body of mass 5 kg is lifted vertically by 6 m (g = 10 m/s²). Potential energy gained is:",
       "options": [
         "300 J",
         "150 J",
@@ -2945,7 +2945,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 14] What is the SI unit of Moment of Force (Torque)?",
+      "text": "What is the SI unit of Moment of Force (Torque)?",
       "options": [
         "N m",
         "J/s",
@@ -2960,7 +2960,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 14] For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
+      "text": "For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
       "options": [
         "2",
         "1",
@@ -2975,7 +2975,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 14] A convex lens has focal length +13 cm. What is its power in dioptres?",
+      "text": "A convex lens has focal length +13 cm. What is its power in dioptres?",
       "options": [
         "+7.69 D",
         "-7.69 D",
@@ -2990,7 +2990,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 14] Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
+      "text": "Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
       "options": [
         "Refraction of light",
         "Total internal reflection",
@@ -3005,7 +3005,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Spectrum and Electromagnetic Spectrum",
       "topic": "Spectrum and Electromagnetic Spectrum",
       "difficulty": "Moderate",
-      "text": "[Set 14] Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
+      "text": "Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
       "options": [
         "Infrared",
         "Ultraviolet",
@@ -3020,7 +3020,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 14] A person hears an echo 3 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
+      "text": "A person hears an echo 3 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
       "options": [
         "510 m",
         "1020 m",
@@ -3035,7 +3035,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 14] What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
+      "text": "What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
       "options": [
         "17 m",
         "34 m",
@@ -3050,7 +3050,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 14] Two resistors of 5 Ω and 9 Ω are connected in series. Their equivalent resistance is:",
+      "text": "Two resistors of 5 Ω and 9 Ω are connected in series. Their equivalent resistance is:",
       "options": [
         "14 Ω",
         "3.21 Ω",
@@ -3065,7 +3065,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 14] To which wire in a household circuit is the switch always connected?",
+      "text": "To which wire in a household circuit is the switch always connected?",
       "options": [
         "Live wire (brown/red)",
         "Neutral wire (blue/black)",
@@ -3080,7 +3080,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
+      "text": "Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
       "options": [
         "Fleming's Right-Hand Rule",
         "Fleming's Left-Hand Rule",
@@ -3095,7 +3095,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Why is the core of a transformer laminated using thin soft-iron sheets?",
+      "text": "Why is the core of a transformer laminated using thin soft-iron sheets?",
       "options": [
         "To minimise eddy current heat loss",
         "To increase resistance of coils",
@@ -3110,7 +3110,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 14] What is the SI unit of Specific Heat Capacity?",
+      "text": "What is the SI unit of Specific Heat Capacity?",
       "options": [
         "J kg⁻¹ K⁻¹",
         "J K⁻¹",
@@ -3125,7 +3125,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 14] When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
+      "text": "When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
       "options": [
         "A decreases by 4, Z decreases by 2",
         "A unchanged, Z increases by 1",
@@ -3140,7 +3140,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 14] Which nuclear radiation has the highest penetrating power?",
+      "text": "Which nuclear radiation has the highest penetrating power?",
       "options": [
         "Gamma (γ) rays",
         "Alpha (α) particles",
@@ -3155,7 +3155,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 15] A body of mass 6 kg is lifted vertically by 7 m (g = 10 m/s²). Potential energy gained is:",
+      "text": "A body of mass 6 kg is lifted vertically by 7 m (g = 10 m/s²). Potential energy gained is:",
       "options": [
         "420 J",
         "210 J",
@@ -3170,7 +3170,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 15] What is the SI unit of Moment of Force (Torque)?",
+      "text": "What is the SI unit of Moment of Force (Torque)?",
       "options": [
         "N m",
         "J/s",
@@ -3185,7 +3185,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 15] For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
+      "text": "For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
       "options": [
         "2",
         "1",
@@ -3200,7 +3200,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 15] A convex lens has focal length +14 cm. What is its power in dioptres?",
+      "text": "A convex lens has focal length +14 cm. What is its power in dioptres?",
       "options": [
         "+7.14 D",
         "-7.14 D",
@@ -3215,7 +3215,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 15] Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
+      "text": "Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
       "options": [
         "Refraction of light",
         "Total internal reflection",
@@ -3230,7 +3230,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Spectrum and Electromagnetic Spectrum",
       "topic": "Spectrum and Electromagnetic Spectrum",
       "difficulty": "Moderate",
-      "text": "[Set 15] Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
+      "text": "Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
       "options": [
         "Infrared",
         "Ultraviolet",
@@ -3245,7 +3245,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 15] A person hears an echo 4 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
+      "text": "A person hears an echo 4 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
       "options": [
         "680 m",
         "1360 m",
@@ -3260,7 +3260,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 15] What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
+      "text": "What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
       "options": [
         "17 m",
         "34 m",
@@ -3275,7 +3275,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 15] Two resistors of 6 Ω and 10 Ω are connected in series. Their equivalent resistance is:",
+      "text": "Two resistors of 6 Ω and 10 Ω are connected in series. Their equivalent resistance is:",
       "options": [
         "16 Ω",
         "3.75 Ω",
@@ -3290,7 +3290,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 15] To which wire in a household circuit is the switch always connected?",
+      "text": "To which wire in a household circuit is the switch always connected?",
       "options": [
         "Live wire (brown/red)",
         "Neutral wire (blue/black)",
@@ -3305,7 +3305,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 15] Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
+      "text": "Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
       "options": [
         "Fleming's Right-Hand Rule",
         "Fleming's Left-Hand Rule",
@@ -3320,7 +3320,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 15] Why is the core of a transformer laminated using thin soft-iron sheets?",
+      "text": "Why is the core of a transformer laminated using thin soft-iron sheets?",
       "options": [
         "To minimise eddy current heat loss",
         "To increase resistance of coils",
@@ -3335,7 +3335,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 15] What is the SI unit of Specific Heat Capacity?",
+      "text": "What is the SI unit of Specific Heat Capacity?",
       "options": [
         "J kg⁻¹ K⁻¹",
         "J K⁻¹",
@@ -3350,7 +3350,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 15] When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
+      "text": "When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
       "options": [
         "A decreases by 4, Z decreases by 2",
         "A unchanged, Z increases by 1",
@@ -3365,7 +3365,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 15] Which nuclear radiation has the highest penetrating power?",
+      "text": "Which nuclear radiation has the highest penetrating power?",
       "options": [
         "Gamma (γ) rays",
         "Alpha (α) particles",
@@ -3380,7 +3380,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 16] A body of mass 2 kg is lifted vertically by 8 m (g = 10 m/s²). Potential energy gained is:",
+      "text": "A body of mass 2 kg is lifted vertically by 8 m (g = 10 m/s²). Potential energy gained is:",
       "options": [
         "160 J",
         "80 J",
@@ -3395,7 +3395,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 16] What is the SI unit of Moment of Force (Torque)?",
+      "text": "What is the SI unit of Moment of Force (Torque)?",
       "options": [
         "N m",
         "J/s",
@@ -3410,7 +3410,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 16] For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
+      "text": "For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
       "options": [
         "2",
         "1",
@@ -3425,7 +3425,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 16] A convex lens has focal length +15 cm. What is its power in dioptres?",
+      "text": "A convex lens has focal length +15 cm. What is its power in dioptres?",
       "options": [
         "+6.67 D",
         "-6.67 D",
@@ -3440,7 +3440,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 16] Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
+      "text": "Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
       "options": [
         "Refraction of light",
         "Total internal reflection",
@@ -3455,7 +3455,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Spectrum and Electromagnetic Spectrum",
       "topic": "Spectrum and Electromagnetic Spectrum",
       "difficulty": "Moderate",
-      "text": "[Set 16] Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
+      "text": "Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
       "options": [
         "Infrared",
         "Ultraviolet",
@@ -3470,7 +3470,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 16] A person hears an echo 2 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
+      "text": "A person hears an echo 2 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
       "options": [
         "340 m",
         "680 m",
@@ -3485,7 +3485,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 16] What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
+      "text": "What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
       "options": [
         "17 m",
         "34 m",
@@ -3500,7 +3500,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 16] Two resistors of 7 Ω and 6 Ω are connected in series. Their equivalent resistance is:",
+      "text": "Two resistors of 7 Ω and 6 Ω are connected in series. Their equivalent resistance is:",
       "options": [
         "13 Ω",
         "3.23 Ω",
@@ -3515,7 +3515,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 16] To which wire in a household circuit is the switch always connected?",
+      "text": "To which wire in a household circuit is the switch always connected?",
       "options": [
         "Live wire (brown/red)",
         "Neutral wire (blue/black)",
@@ -3530,7 +3530,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 16] Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
+      "text": "Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
       "options": [
         "Fleming's Right-Hand Rule",
         "Fleming's Left-Hand Rule",
@@ -3545,7 +3545,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 16] Why is the core of a transformer laminated using thin soft-iron sheets?",
+      "text": "Why is the core of a transformer laminated using thin soft-iron sheets?",
       "options": [
         "To minimise eddy current heat loss",
         "To increase resistance of coils",
@@ -3560,7 +3560,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 16] What is the SI unit of Specific Heat Capacity?",
+      "text": "What is the SI unit of Specific Heat Capacity?",
       "options": [
         "J kg⁻¹ K⁻¹",
         "J K⁻¹",
@@ -3575,7 +3575,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 16] When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
+      "text": "When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
       "options": [
         "A decreases by 4, Z decreases by 2",
         "A unchanged, Z increases by 1",
@@ -3590,7 +3590,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 16] Which nuclear radiation has the highest penetrating power?",
+      "text": "Which nuclear radiation has the highest penetrating power?",
       "options": [
         "Gamma (γ) rays",
         "Alpha (α) particles",
@@ -3605,7 +3605,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 17] A body of mass 3 kg is lifted vertically by 9 m (g = 10 m/s²). Potential energy gained is:",
+      "text": "A body of mass 3 kg is lifted vertically by 9 m (g = 10 m/s²). Potential energy gained is:",
       "options": [
         "270 J",
         "135 J",
@@ -3620,7 +3620,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 17] What is the SI unit of Moment of Force (Torque)?",
+      "text": "What is the SI unit of Moment of Force (Torque)?",
       "options": [
         "N m",
         "J/s",
@@ -3635,7 +3635,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 17] For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
+      "text": "For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
       "options": [
         "2",
         "1",
@@ -3650,7 +3650,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 17] A convex lens has focal length +16 cm. What is its power in dioptres?",
+      "text": "A convex lens has focal length +16 cm. What is its power in dioptres?",
       "options": [
         "+6.25 D",
         "-6.25 D",
@@ -3665,7 +3665,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 17] Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
+      "text": "Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
       "options": [
         "Refraction of light",
         "Total internal reflection",
@@ -3680,7 +3680,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Spectrum and Electromagnetic Spectrum",
       "topic": "Spectrum and Electromagnetic Spectrum",
       "difficulty": "Moderate",
-      "text": "[Set 17] Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
+      "text": "Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
       "options": [
         "Infrared",
         "Ultraviolet",
@@ -3695,7 +3695,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 17] A person hears an echo 3 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
+      "text": "A person hears an echo 3 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
       "options": [
         "510 m",
         "1020 m",
@@ -3710,7 +3710,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 17] What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
+      "text": "What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
       "options": [
         "17 m",
         "34 m",
@@ -3725,7 +3725,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 17] Two resistors of 4 Ω and 7 Ω are connected in series. Their equivalent resistance is:",
+      "text": "Two resistors of 4 Ω and 7 Ω are connected in series. Their equivalent resistance is:",
       "options": [
         "11 Ω",
         "2.55 Ω",
@@ -3740,7 +3740,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 17] To which wire in a household circuit is the switch always connected?",
+      "text": "To which wire in a household circuit is the switch always connected?",
       "options": [
         "Live wire (brown/red)",
         "Neutral wire (blue/black)",
@@ -3755,7 +3755,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 17] Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
+      "text": "Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
       "options": [
         "Fleming's Right-Hand Rule",
         "Fleming's Left-Hand Rule",
@@ -3770,7 +3770,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 17] Why is the core of a transformer laminated using thin soft-iron sheets?",
+      "text": "Why is the core of a transformer laminated using thin soft-iron sheets?",
       "options": [
         "To minimise eddy current heat loss",
         "To increase resistance of coils",
@@ -3785,7 +3785,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 17] What is the SI unit of Specific Heat Capacity?",
+      "text": "What is the SI unit of Specific Heat Capacity?",
       "options": [
         "J kg⁻¹ K⁻¹",
         "J K⁻¹",
@@ -3800,7 +3800,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 17] When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
+      "text": "When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
       "options": [
         "A decreases by 4, Z decreases by 2",
         "A unchanged, Z increases by 1",
@@ -3815,7 +3815,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 17] Which nuclear radiation has the highest penetrating power?",
+      "text": "Which nuclear radiation has the highest penetrating power?",
       "options": [
         "Gamma (γ) rays",
         "Alpha (α) particles",
@@ -3830,7 +3830,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 18] A body of mass 4 kg is lifted vertically by 10 m (g = 10 m/s²). Potential energy gained is:",
+      "text": "A body of mass 4 kg is lifted vertically by 10 m (g = 10 m/s²). Potential energy gained is:",
       "options": [
         "400 J",
         "200 J",
@@ -3845,7 +3845,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 18] What is the SI unit of Moment of Force (Torque)?",
+      "text": "What is the SI unit of Moment of Force (Torque)?",
       "options": [
         "N m",
         "J/s",
@@ -3860,7 +3860,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 18] For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
+      "text": "For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
       "options": [
         "2",
         "1",
@@ -3875,7 +3875,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 18] A convex lens has focal length +17 cm. What is its power in dioptres?",
+      "text": "A convex lens has focal length +17 cm. What is its power in dioptres?",
       "options": [
         "+5.88 D",
         "-5.88 D",
@@ -3890,7 +3890,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 18] Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
+      "text": "Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
       "options": [
         "Refraction of light",
         "Total internal reflection",
@@ -3905,7 +3905,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Spectrum and Electromagnetic Spectrum",
       "topic": "Spectrum and Electromagnetic Spectrum",
       "difficulty": "Moderate",
-      "text": "[Set 18] Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
+      "text": "Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
       "options": [
         "Infrared",
         "Ultraviolet",
@@ -3920,7 +3920,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 18] A person hears an echo 4 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
+      "text": "A person hears an echo 4 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
       "options": [
         "680 m",
         "1360 m",
@@ -3935,7 +3935,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 18] What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
+      "text": "What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
       "options": [
         "17 m",
         "34 m",
@@ -3950,7 +3950,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 18] Two resistors of 5 Ω and 8 Ω are connected in series. Their equivalent resistance is:",
+      "text": "Two resistors of 5 Ω and 8 Ω are connected in series. Their equivalent resistance is:",
       "options": [
         "13 Ω",
         "3.08 Ω",
@@ -3965,7 +3965,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 18] To which wire in a household circuit is the switch always connected?",
+      "text": "To which wire in a household circuit is the switch always connected?",
       "options": [
         "Live wire (brown/red)",
         "Neutral wire (blue/black)",
@@ -3980,7 +3980,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 18] Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
+      "text": "Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
       "options": [
         "Fleming's Right-Hand Rule",
         "Fleming's Left-Hand Rule",
@@ -3995,7 +3995,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 18] Why is the core of a transformer laminated using thin soft-iron sheets?",
+      "text": "Why is the core of a transformer laminated using thin soft-iron sheets?",
       "options": [
         "To minimise eddy current heat loss",
         "To increase resistance of coils",
@@ -4010,7 +4010,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 18] What is the SI unit of Specific Heat Capacity?",
+      "text": "What is the SI unit of Specific Heat Capacity?",
       "options": [
         "J kg⁻¹ K⁻¹",
         "J K⁻¹",
@@ -4025,7 +4025,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 18] When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
+      "text": "When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
       "options": [
         "A decreases by 4, Z decreases by 2",
         "A unchanged, Z increases by 1",
@@ -4040,7 +4040,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 18] Which nuclear radiation has the highest penetrating power?",
+      "text": "Which nuclear radiation has the highest penetrating power?",
       "options": [
         "Gamma (γ) rays",
         "Alpha (α) particles",
@@ -4055,7 +4055,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 19] A body of mass 5 kg is lifted vertically by 5 m (g = 10 m/s²). Potential energy gained is:",
+      "text": "A body of mass 5 kg is lifted vertically by 5 m (g = 10 m/s²). Potential energy gained is:",
       "options": [
         "250 J",
         "125 J",
@@ -4070,7 +4070,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 19] What is the SI unit of Moment of Force (Torque)?",
+      "text": "What is the SI unit of Moment of Force (Torque)?",
       "options": [
         "N m",
         "J/s",
@@ -4085,7 +4085,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 19] For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
+      "text": "For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
       "options": [
         "2",
         "1",
@@ -4100,7 +4100,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 19] A convex lens has focal length +18 cm. What is its power in dioptres?",
+      "text": "A convex lens has focal length +18 cm. What is its power in dioptres?",
       "options": [
         "+5.56 D",
         "-5.56 D",
@@ -4115,7 +4115,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 19] Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
+      "text": "Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
       "options": [
         "Refraction of light",
         "Total internal reflection",
@@ -4130,7 +4130,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Spectrum and Electromagnetic Spectrum",
       "topic": "Spectrum and Electromagnetic Spectrum",
       "difficulty": "Moderate",
-      "text": "[Set 19] Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
+      "text": "Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
       "options": [
         "Infrared",
         "Ultraviolet",
@@ -4145,7 +4145,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 19] A person hears an echo 2 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
+      "text": "A person hears an echo 2 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
       "options": [
         "340 m",
         "680 m",
@@ -4160,7 +4160,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 19] What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
+      "text": "What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
       "options": [
         "17 m",
         "34 m",
@@ -4175,7 +4175,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 19] Two resistors of 6 Ω and 9 Ω are connected in series. Their equivalent resistance is:",
+      "text": "Two resistors of 6 Ω and 9 Ω are connected in series. Their equivalent resistance is:",
       "options": [
         "15 Ω",
         "3.6 Ω",
@@ -4190,7 +4190,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 19] To which wire in a household circuit is the switch always connected?",
+      "text": "To which wire in a household circuit is the switch always connected?",
       "options": [
         "Live wire (brown/red)",
         "Neutral wire (blue/black)",
@@ -4205,7 +4205,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 19] Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
+      "text": "Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
       "options": [
         "Fleming's Right-Hand Rule",
         "Fleming's Left-Hand Rule",
@@ -4220,7 +4220,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 19] Why is the core of a transformer laminated using thin soft-iron sheets?",
+      "text": "Why is the core of a transformer laminated using thin soft-iron sheets?",
       "options": [
         "To minimise eddy current heat loss",
         "To increase resistance of coils",
@@ -4235,7 +4235,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 19] What is the SI unit of Specific Heat Capacity?",
+      "text": "What is the SI unit of Specific Heat Capacity?",
       "options": [
         "J kg⁻¹ K⁻¹",
         "J K⁻¹",
@@ -4250,7 +4250,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 19] When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
+      "text": "When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
       "options": [
         "A decreases by 4, Z decreases by 2",
         "A unchanged, Z increases by 1",
@@ -4265,7 +4265,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 19] Which nuclear radiation has the highest penetrating power?",
+      "text": "Which nuclear radiation has the highest penetrating power?",
       "options": [
         "Gamma (γ) rays",
         "Alpha (α) particles",
@@ -4280,7 +4280,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 20] A body of mass 6 kg is lifted vertically by 6 m (g = 10 m/s²). Potential energy gained is:",
+      "text": "A body of mass 6 kg is lifted vertically by 6 m (g = 10 m/s²). Potential energy gained is:",
       "options": [
         "360 J",
         "180 J",
@@ -4295,7 +4295,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 20] What is the SI unit of Moment of Force (Torque)?",
+      "text": "What is the SI unit of Moment of Force (Torque)?",
       "options": [
         "N m",
         "J/s",
@@ -4310,7 +4310,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 20] For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
+      "text": "For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
       "options": [
         "2",
         "1",
@@ -4325,7 +4325,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 20] A convex lens has focal length +19 cm. What is its power in dioptres?",
+      "text": "A convex lens has focal length +19 cm. What is its power in dioptres?",
       "options": [
         "+5.26 D",
         "-5.26 D",
@@ -4340,7 +4340,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 20] Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
+      "text": "Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
       "options": [
         "Refraction of light",
         "Total internal reflection",
@@ -4355,7 +4355,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Spectrum and Electromagnetic Spectrum",
       "topic": "Spectrum and Electromagnetic Spectrum",
       "difficulty": "Moderate",
-      "text": "[Set 20] Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
+      "text": "Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
       "options": [
         "Infrared",
         "Ultraviolet",
@@ -4370,7 +4370,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 20] A person hears an echo 3 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
+      "text": "A person hears an echo 3 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
       "options": [
         "510 m",
         "1020 m",
@@ -4385,7 +4385,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 20] What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
+      "text": "What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
       "options": [
         "17 m",
         "34 m",
@@ -4400,7 +4400,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 20] Two resistors of 7 Ω and 10 Ω are connected in series. Their equivalent resistance is:",
+      "text": "Two resistors of 7 Ω and 10 Ω are connected in series. Their equivalent resistance is:",
       "options": [
         "17 Ω",
         "4.12 Ω",
@@ -4415,7 +4415,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 20] To which wire in a household circuit is the switch always connected?",
+      "text": "To which wire in a household circuit is the switch always connected?",
       "options": [
         "Live wire (brown/red)",
         "Neutral wire (blue/black)",
@@ -4430,7 +4430,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 20] Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
+      "text": "Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
       "options": [
         "Fleming's Right-Hand Rule",
         "Fleming's Left-Hand Rule",
@@ -4445,7 +4445,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 20] Why is the core of a transformer laminated using thin soft-iron sheets?",
+      "text": "Why is the core of a transformer laminated using thin soft-iron sheets?",
       "options": [
         "To minimise eddy current heat loss",
         "To increase resistance of coils",
@@ -4460,7 +4460,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 20] What is the SI unit of Specific Heat Capacity?",
+      "text": "What is the SI unit of Specific Heat Capacity?",
       "options": [
         "J kg⁻¹ K⁻¹",
         "J K⁻¹",
@@ -4475,7 +4475,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 20] When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
+      "text": "When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
       "options": [
         "A decreases by 4, Z decreases by 2",
         "A unchanged, Z increases by 1",
@@ -4490,7 +4490,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 20] Which nuclear radiation has the highest penetrating power?",
+      "text": "Which nuclear radiation has the highest penetrating power?",
       "options": [
         "Gamma (γ) rays",
         "Alpha (α) particles",
@@ -4505,7 +4505,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 21] A body of mass 2 kg is lifted vertically by 7 m (g = 10 m/s²). Potential energy gained is:",
+      "text": "A body of mass 2 kg is lifted vertically by 7 m (g = 10 m/s²). Potential energy gained is:",
       "options": [
         "140 J",
         "70 J",
@@ -4520,7 +4520,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 21] What is the SI unit of Moment of Force (Torque)?",
+      "text": "What is the SI unit of Moment of Force (Torque)?",
       "options": [
         "N m",
         "J/s",
@@ -4535,7 +4535,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 21] For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
+      "text": "For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
       "options": [
         "2",
         "1",
@@ -4550,7 +4550,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 21] A convex lens has focal length +10 cm. What is its power in dioptres?",
+      "text": "A convex lens has focal length +10 cm. What is its power in dioptres?",
       "options": [
         "+10.0 D",
         "-10.0 D",
@@ -4565,7 +4565,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 21] Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
+      "text": "Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
       "options": [
         "Refraction of light",
         "Total internal reflection",
@@ -4580,7 +4580,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Spectrum and Electromagnetic Spectrum",
       "topic": "Spectrum and Electromagnetic Spectrum",
       "difficulty": "Moderate",
-      "text": "[Set 21] Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
+      "text": "Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
       "options": [
         "Infrared",
         "Ultraviolet",
@@ -4595,7 +4595,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 21] A person hears an echo 4 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
+      "text": "A person hears an echo 4 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
       "options": [
         "680 m",
         "1360 m",
@@ -4610,7 +4610,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 21] What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
+      "text": "What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
       "options": [
         "17 m",
         "34 m",
@@ -4625,7 +4625,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 21] Two resistors of 4 Ω and 6 Ω are connected in series. Their equivalent resistance is:",
+      "text": "Two resistors of 4 Ω and 6 Ω are connected in series. Their equivalent resistance is:",
       "options": [
         "10 Ω",
         "2.4 Ω",
@@ -4640,7 +4640,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 21] To which wire in a household circuit is the switch always connected?",
+      "text": "To which wire in a household circuit is the switch always connected?",
       "options": [
         "Live wire (brown/red)",
         "Neutral wire (blue/black)",
@@ -4655,7 +4655,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 21] Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
+      "text": "Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
       "options": [
         "Fleming's Right-Hand Rule",
         "Fleming's Left-Hand Rule",
@@ -4670,7 +4670,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 21] Why is the core of a transformer laminated using thin soft-iron sheets?",
+      "text": "Why is the core of a transformer laminated using thin soft-iron sheets?",
       "options": [
         "To minimise eddy current heat loss",
         "To increase resistance of coils",
@@ -4685,7 +4685,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 21] What is the SI unit of Specific Heat Capacity?",
+      "text": "What is the SI unit of Specific Heat Capacity?",
       "options": [
         "J kg⁻¹ K⁻¹",
         "J K⁻¹",
@@ -4700,7 +4700,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 21] When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
+      "text": "When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
       "options": [
         "A decreases by 4, Z decreases by 2",
         "A unchanged, Z increases by 1",
@@ -4715,7 +4715,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 21] Which nuclear radiation has the highest penetrating power?",
+      "text": "Which nuclear radiation has the highest penetrating power?",
       "options": [
         "Gamma (γ) rays",
         "Alpha (α) particles",
@@ -4730,7 +4730,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 22] A body of mass 3 kg is lifted vertically by 8 m (g = 10 m/s²). Potential energy gained is:",
+      "text": "A body of mass 3 kg is lifted vertically by 8 m (g = 10 m/s²). Potential energy gained is:",
       "options": [
         "240 J",
         "120 J",
@@ -4745,7 +4745,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 22] What is the SI unit of Moment of Force (Torque)?",
+      "text": "What is the SI unit of Moment of Force (Torque)?",
       "options": [
         "N m",
         "J/s",
@@ -4760,7 +4760,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 22] For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
+      "text": "For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
       "options": [
         "2",
         "1",
@@ -4775,7 +4775,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 22] A convex lens has focal length +11 cm. What is its power in dioptres?",
+      "text": "A convex lens has focal length +11 cm. What is its power in dioptres?",
       "options": [
         "+9.09 D",
         "-9.09 D",
@@ -4790,7 +4790,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 22] Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
+      "text": "Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
       "options": [
         "Refraction of light",
         "Total internal reflection",
@@ -4805,7 +4805,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Spectrum and Electromagnetic Spectrum",
       "topic": "Spectrum and Electromagnetic Spectrum",
       "difficulty": "Moderate",
-      "text": "[Set 22] Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
+      "text": "Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
       "options": [
         "Infrared",
         "Ultraviolet",
@@ -4820,7 +4820,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 22] A person hears an echo 2 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
+      "text": "A person hears an echo 2 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
       "options": [
         "340 m",
         "680 m",
@@ -4835,7 +4835,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 22] What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
+      "text": "What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
       "options": [
         "17 m",
         "34 m",
@@ -4850,7 +4850,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 22] Two resistors of 5 Ω and 7 Ω are connected in series. Their equivalent resistance is:",
+      "text": "Two resistors of 5 Ω and 7 Ω are connected in series. Their equivalent resistance is:",
       "options": [
         "12 Ω",
         "2.92 Ω",
@@ -4865,7 +4865,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 22] To which wire in a household circuit is the switch always connected?",
+      "text": "To which wire in a household circuit is the switch always connected?",
       "options": [
         "Live wire (brown/red)",
         "Neutral wire (blue/black)",
@@ -4880,7 +4880,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 22] Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
+      "text": "Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
       "options": [
         "Fleming's Right-Hand Rule",
         "Fleming's Left-Hand Rule",
@@ -4895,7 +4895,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 22] Why is the core of a transformer laminated using thin soft-iron sheets?",
+      "text": "Why is the core of a transformer laminated using thin soft-iron sheets?",
       "options": [
         "To minimise eddy current heat loss",
         "To increase resistance of coils",
@@ -4910,7 +4910,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 22] What is the SI unit of Specific Heat Capacity?",
+      "text": "What is the SI unit of Specific Heat Capacity?",
       "options": [
         "J kg⁻¹ K⁻¹",
         "J K⁻¹",
@@ -4925,7 +4925,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 22] When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
+      "text": "When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
       "options": [
         "A decreases by 4, Z decreases by 2",
         "A unchanged, Z increases by 1",
@@ -4940,7 +4940,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 22] Which nuclear radiation has the highest penetrating power?",
+      "text": "Which nuclear radiation has the highest penetrating power?",
       "options": [
         "Gamma (γ) rays",
         "Alpha (α) particles",
@@ -4955,7 +4955,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 23] A body of mass 4 kg is lifted vertically by 9 m (g = 10 m/s²). Potential energy gained is:",
+      "text": "A body of mass 4 kg is lifted vertically by 9 m (g = 10 m/s²). Potential energy gained is:",
       "options": [
         "360 J",
         "180 J",
@@ -4970,7 +4970,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 23] What is the SI unit of Moment of Force (Torque)?",
+      "text": "What is the SI unit of Moment of Force (Torque)?",
       "options": [
         "N m",
         "J/s",
@@ -4985,7 +4985,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 23] For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
+      "text": "For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
       "options": [
         "2",
         "1",
@@ -5000,7 +5000,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 23] A convex lens has focal length +12 cm. What is its power in dioptres?",
+      "text": "A convex lens has focal length +12 cm. What is its power in dioptres?",
       "options": [
         "+8.33 D",
         "-8.33 D",
@@ -5015,7 +5015,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 23] Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
+      "text": "Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
       "options": [
         "Refraction of light",
         "Total internal reflection",
@@ -5030,7 +5030,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Spectrum and Electromagnetic Spectrum",
       "topic": "Spectrum and Electromagnetic Spectrum",
       "difficulty": "Moderate",
-      "text": "[Set 23] Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
+      "text": "Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
       "options": [
         "Infrared",
         "Ultraviolet",
@@ -5045,7 +5045,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 23] A person hears an echo 3 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
+      "text": "A person hears an echo 3 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
       "options": [
         "510 m",
         "1020 m",
@@ -5060,7 +5060,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 23] What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
+      "text": "What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
       "options": [
         "17 m",
         "34 m",
@@ -5075,7 +5075,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 23] Two resistors of 6 Ω and 8 Ω are connected in series. Their equivalent resistance is:",
+      "text": "Two resistors of 6 Ω and 8 Ω are connected in series. Their equivalent resistance is:",
       "options": [
         "14 Ω",
         "3.43 Ω",
@@ -5090,7 +5090,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 23] To which wire in a household circuit is the switch always connected?",
+      "text": "To which wire in a household circuit is the switch always connected?",
       "options": [
         "Live wire (brown/red)",
         "Neutral wire (blue/black)",
@@ -5105,7 +5105,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 23] Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
+      "text": "Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
       "options": [
         "Fleming's Right-Hand Rule",
         "Fleming's Left-Hand Rule",
@@ -5120,7 +5120,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 23] Why is the core of a transformer laminated using thin soft-iron sheets?",
+      "text": "Why is the core of a transformer laminated using thin soft-iron sheets?",
       "options": [
         "To minimise eddy current heat loss",
         "To increase resistance of coils",
@@ -5135,7 +5135,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 23] What is the SI unit of Specific Heat Capacity?",
+      "text": "What is the SI unit of Specific Heat Capacity?",
       "options": [
         "J kg⁻¹ K⁻¹",
         "J K⁻¹",
@@ -5150,7 +5150,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 23] When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
+      "text": "When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
       "options": [
         "A decreases by 4, Z decreases by 2",
         "A unchanged, Z increases by 1",
@@ -5165,7 +5165,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 23] Which nuclear radiation has the highest penetrating power?",
+      "text": "Which nuclear radiation has the highest penetrating power?",
       "options": [
         "Gamma (γ) rays",
         "Alpha (α) particles",
@@ -5180,7 +5180,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 24] A body of mass 5 kg is lifted vertically by 10 m (g = 10 m/s²). Potential energy gained is:",
+      "text": "A body of mass 5 kg is lifted vertically by 10 m (g = 10 m/s²). Potential energy gained is:",
       "options": [
         "500 J",
         "250 J",
@@ -5195,7 +5195,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 24] What is the SI unit of Moment of Force (Torque)?",
+      "text": "What is the SI unit of Moment of Force (Torque)?",
       "options": [
         "N m",
         "J/s",
@@ -5210,7 +5210,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 24] For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
+      "text": "For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
       "options": [
         "2",
         "1",
@@ -5225,7 +5225,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 24] A convex lens has focal length +13 cm. What is its power in dioptres?",
+      "text": "A convex lens has focal length +13 cm. What is its power in dioptres?",
       "options": [
         "+7.69 D",
         "-7.69 D",
@@ -5240,7 +5240,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 24] Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
+      "text": "Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
       "options": [
         "Refraction of light",
         "Total internal reflection",
@@ -5255,7 +5255,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Spectrum and Electromagnetic Spectrum",
       "topic": "Spectrum and Electromagnetic Spectrum",
       "difficulty": "Moderate",
-      "text": "[Set 24] Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
+      "text": "Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
       "options": [
         "Infrared",
         "Ultraviolet",
@@ -5270,7 +5270,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 24] A person hears an echo 4 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
+      "text": "A person hears an echo 4 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
       "options": [
         "680 m",
         "1360 m",
@@ -5285,7 +5285,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 24] What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
+      "text": "What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
       "options": [
         "17 m",
         "34 m",
@@ -5300,7 +5300,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 24] Two resistors of 7 Ω and 9 Ω are connected in series. Their equivalent resistance is:",
+      "text": "Two resistors of 7 Ω and 9 Ω are connected in series. Their equivalent resistance is:",
       "options": [
         "16 Ω",
         "3.94 Ω",
@@ -5315,7 +5315,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 24] To which wire in a household circuit is the switch always connected?",
+      "text": "To which wire in a household circuit is the switch always connected?",
       "options": [
         "Live wire (brown/red)",
         "Neutral wire (blue/black)",
@@ -5330,7 +5330,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 24] Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
+      "text": "Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
       "options": [
         "Fleming's Right-Hand Rule",
         "Fleming's Left-Hand Rule",
@@ -5345,7 +5345,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 24] Why is the core of a transformer laminated using thin soft-iron sheets?",
+      "text": "Why is the core of a transformer laminated using thin soft-iron sheets?",
       "options": [
         "To minimise eddy current heat loss",
         "To increase resistance of coils",
@@ -5360,7 +5360,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 24] What is the SI unit of Specific Heat Capacity?",
+      "text": "What is the SI unit of Specific Heat Capacity?",
       "options": [
         "J kg⁻¹ K⁻¹",
         "J K⁻¹",
@@ -5375,7 +5375,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 24] When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
+      "text": "When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
       "options": [
         "A decreases by 4, Z decreases by 2",
         "A unchanged, Z increases by 1",
@@ -5390,7 +5390,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 24] Which nuclear radiation has the highest penetrating power?",
+      "text": "Which nuclear radiation has the highest penetrating power?",
       "options": [
         "Gamma (γ) rays",
         "Alpha (α) particles",
@@ -5405,7 +5405,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 25] A body of mass 6 kg is lifted vertically by 5 m (g = 10 m/s²). Potential energy gained is:",
+      "text": "A body of mass 6 kg is lifted vertically by 5 m (g = 10 m/s²). Potential energy gained is:",
       "options": [
         "300 J",
         "150 J",
@@ -5420,7 +5420,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 25] What is the SI unit of Moment of Force (Torque)?",
+      "text": "What is the SI unit of Moment of Force (Torque)?",
       "options": [
         "N m",
         "J/s",
@@ -5435,7 +5435,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 25] For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
+      "text": "For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
       "options": [
         "2",
         "1",
@@ -5450,7 +5450,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 25] A convex lens has focal length +14 cm. What is its power in dioptres?",
+      "text": "A convex lens has focal length +14 cm. What is its power in dioptres?",
       "options": [
         "+7.14 D",
         "-7.14 D",
@@ -5465,7 +5465,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 25] Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
+      "text": "Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
       "options": [
         "Refraction of light",
         "Total internal reflection",
@@ -5480,7 +5480,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Spectrum and Electromagnetic Spectrum",
       "topic": "Spectrum and Electromagnetic Spectrum",
       "difficulty": "Moderate",
-      "text": "[Set 25] Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
+      "text": "Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
       "options": [
         "Infrared",
         "Ultraviolet",
@@ -5495,7 +5495,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 25] A person hears an echo 2 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
+      "text": "A person hears an echo 2 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
       "options": [
         "340 m",
         "680 m",
@@ -5510,7 +5510,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 25] What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
+      "text": "What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
       "options": [
         "17 m",
         "34 m",
@@ -5525,7 +5525,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 25] Two resistors of 4 Ω and 10 Ω are connected in series. Their equivalent resistance is:",
+      "text": "Two resistors of 4 Ω and 10 Ω are connected in series. Their equivalent resistance is:",
       "options": [
         "14 Ω",
         "2.86 Ω",
@@ -5540,7 +5540,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 25] To which wire in a household circuit is the switch always connected?",
+      "text": "To which wire in a household circuit is the switch always connected?",
       "options": [
         "Live wire (brown/red)",
         "Neutral wire (blue/black)",
@@ -5555,7 +5555,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 25] Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
+      "text": "Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
       "options": [
         "Fleming's Right-Hand Rule",
         "Fleming's Left-Hand Rule",
@@ -5570,7 +5570,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 25] Why is the core of a transformer laminated using thin soft-iron sheets?",
+      "text": "Why is the core of a transformer laminated using thin soft-iron sheets?",
       "options": [
         "To minimise eddy current heat loss",
         "To increase resistance of coils",
@@ -5585,7 +5585,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 25] What is the SI unit of Specific Heat Capacity?",
+      "text": "What is the SI unit of Specific Heat Capacity?",
       "options": [
         "J kg⁻¹ K⁻¹",
         "J K⁻¹",
@@ -5600,7 +5600,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 25] When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
+      "text": "When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
       "options": [
         "A decreases by 4, Z decreases by 2",
         "A unchanged, Z increases by 1",
@@ -5615,7 +5615,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 25] Which nuclear radiation has the highest penetrating power?",
+      "text": "Which nuclear radiation has the highest penetrating power?",
       "options": [
         "Gamma (γ) rays",
         "Alpha (α) particles",
@@ -5630,7 +5630,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 26] A body of mass 2 kg is lifted vertically by 6 m (g = 10 m/s²). Potential energy gained is:",
+      "text": "A body of mass 2 kg is lifted vertically by 6 m (g = 10 m/s²). Potential energy gained is:",
       "options": [
         "120 J",
         "60 J",
@@ -5645,7 +5645,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 26] What is the SI unit of Moment of Force (Torque)?",
+      "text": "What is the SI unit of Moment of Force (Torque)?",
       "options": [
         "N m",
         "J/s",
@@ -5660,7 +5660,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 26] For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
+      "text": "For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
       "options": [
         "2",
         "1",
@@ -5675,7 +5675,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 26] A convex lens has focal length +15 cm. What is its power in dioptres?",
+      "text": "A convex lens has focal length +15 cm. What is its power in dioptres?",
       "options": [
         "+6.67 D",
         "-6.67 D",
@@ -5690,7 +5690,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 26] Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
+      "text": "Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
       "options": [
         "Refraction of light",
         "Total internal reflection",
@@ -5705,7 +5705,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Spectrum and Electromagnetic Spectrum",
       "topic": "Spectrum and Electromagnetic Spectrum",
       "difficulty": "Moderate",
-      "text": "[Set 26] Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
+      "text": "Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
       "options": [
         "Infrared",
         "Ultraviolet",
@@ -5720,7 +5720,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 26] A person hears an echo 3 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
+      "text": "A person hears an echo 3 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
       "options": [
         "510 m",
         "1020 m",
@@ -5735,7 +5735,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 26] What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
+      "text": "What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
       "options": [
         "17 m",
         "34 m",
@@ -5750,7 +5750,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 26] Two resistors of 5 Ω and 6 Ω are connected in series. Their equivalent resistance is:",
+      "text": "Two resistors of 5 Ω and 6 Ω are connected in series. Their equivalent resistance is:",
       "options": [
         "11 Ω",
         "2.73 Ω",
@@ -5765,7 +5765,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 26] To which wire in a household circuit is the switch always connected?",
+      "text": "To which wire in a household circuit is the switch always connected?",
       "options": [
         "Live wire (brown/red)",
         "Neutral wire (blue/black)",
@@ -5780,7 +5780,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 26] Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
+      "text": "Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
       "options": [
         "Fleming's Right-Hand Rule",
         "Fleming's Left-Hand Rule",
@@ -5795,7 +5795,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 26] Why is the core of a transformer laminated using thin soft-iron sheets?",
+      "text": "Why is the core of a transformer laminated using thin soft-iron sheets?",
       "options": [
         "To minimise eddy current heat loss",
         "To increase resistance of coils",
@@ -5810,7 +5810,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 26] What is the SI unit of Specific Heat Capacity?",
+      "text": "What is the SI unit of Specific Heat Capacity?",
       "options": [
         "J kg⁻¹ K⁻¹",
         "J K⁻¹",
@@ -5825,7 +5825,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 26] When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
+      "text": "When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
       "options": [
         "A decreases by 4, Z decreases by 2",
         "A unchanged, Z increases by 1",
@@ -5840,7 +5840,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 26] Which nuclear radiation has the highest penetrating power?",
+      "text": "Which nuclear radiation has the highest penetrating power?",
       "options": [
         "Gamma (γ) rays",
         "Alpha (α) particles",
@@ -5855,7 +5855,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 27] A body of mass 3 kg is lifted vertically by 7 m (g = 10 m/s²). Potential energy gained is:",
+      "text": "A body of mass 3 kg is lifted vertically by 7 m (g = 10 m/s²). Potential energy gained is:",
       "options": [
         "210 J",
         "105 J",
@@ -5870,7 +5870,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 27] What is the SI unit of Moment of Force (Torque)?",
+      "text": "What is the SI unit of Moment of Force (Torque)?",
       "options": [
         "N m",
         "J/s",
@@ -5885,7 +5885,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 27] For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
+      "text": "For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
       "options": [
         "2",
         "1",
@@ -5900,7 +5900,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 27] A convex lens has focal length +16 cm. What is its power in dioptres?",
+      "text": "A convex lens has focal length +16 cm. What is its power in dioptres?",
       "options": [
         "+6.25 D",
         "-6.25 D",
@@ -5915,7 +5915,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 27] Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
+      "text": "Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
       "options": [
         "Refraction of light",
         "Total internal reflection",
@@ -5930,7 +5930,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Spectrum and Electromagnetic Spectrum",
       "topic": "Spectrum and Electromagnetic Spectrum",
       "difficulty": "Moderate",
-      "text": "[Set 27] Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
+      "text": "Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
       "options": [
         "Infrared",
         "Ultraviolet",
@@ -5945,7 +5945,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 27] A person hears an echo 4 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
+      "text": "A person hears an echo 4 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
       "options": [
         "680 m",
         "1360 m",
@@ -5960,7 +5960,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 27] What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
+      "text": "What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
       "options": [
         "17 m",
         "34 m",
@@ -5975,7 +5975,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 27] Two resistors of 6 Ω and 7 Ω are connected in series. Their equivalent resistance is:",
+      "text": "Two resistors of 6 Ω and 7 Ω are connected in series. Their equivalent resistance is:",
       "options": [
         "13 Ω",
         "3.23 Ω",
@@ -5990,7 +5990,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 27] To which wire in a household circuit is the switch always connected?",
+      "text": "To which wire in a household circuit is the switch always connected?",
       "options": [
         "Live wire (brown/red)",
         "Neutral wire (blue/black)",
@@ -6005,7 +6005,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 27] Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
+      "text": "Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
       "options": [
         "Fleming's Right-Hand Rule",
         "Fleming's Left-Hand Rule",
@@ -6020,7 +6020,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 27] Why is the core of a transformer laminated using thin soft-iron sheets?",
+      "text": "Why is the core of a transformer laminated using thin soft-iron sheets?",
       "options": [
         "To minimise eddy current heat loss",
         "To increase resistance of coils",
@@ -6035,7 +6035,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 27] What is the SI unit of Specific Heat Capacity?",
+      "text": "What is the SI unit of Specific Heat Capacity?",
       "options": [
         "J kg⁻¹ K⁻¹",
         "J K⁻¹",
@@ -6050,7 +6050,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 27] When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
+      "text": "When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
       "options": [
         "A decreases by 4, Z decreases by 2",
         "A unchanged, Z increases by 1",
@@ -6065,7 +6065,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 27] Which nuclear radiation has the highest penetrating power?",
+      "text": "Which nuclear radiation has the highest penetrating power?",
       "options": [
         "Gamma (γ) rays",
         "Alpha (α) particles",
@@ -6080,7 +6080,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 28] A body of mass 4 kg is lifted vertically by 8 m (g = 10 m/s²). Potential energy gained is:",
+      "text": "A body of mass 4 kg is lifted vertically by 8 m (g = 10 m/s²). Potential energy gained is:",
       "options": [
         "320 J",
         "160 J",
@@ -6095,7 +6095,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 28] What is the SI unit of Moment of Force (Torque)?",
+      "text": "What is the SI unit of Moment of Force (Torque)?",
       "options": [
         "N m",
         "J/s",
@@ -6110,7 +6110,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 28] For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
+      "text": "For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
       "options": [
         "2",
         "1",
@@ -6125,7 +6125,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 28] A convex lens has focal length +17 cm. What is its power in dioptres?",
+      "text": "A convex lens has focal length +17 cm. What is its power in dioptres?",
       "options": [
         "+5.88 D",
         "-5.88 D",
@@ -6140,7 +6140,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 28] Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
+      "text": "Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
       "options": [
         "Refraction of light",
         "Total internal reflection",
@@ -6155,7 +6155,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Spectrum and Electromagnetic Spectrum",
       "topic": "Spectrum and Electromagnetic Spectrum",
       "difficulty": "Moderate",
-      "text": "[Set 28] Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
+      "text": "Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
       "options": [
         "Infrared",
         "Ultraviolet",
@@ -6170,7 +6170,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 28] A person hears an echo 2 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
+      "text": "A person hears an echo 2 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
       "options": [
         "340 m",
         "680 m",
@@ -6185,7 +6185,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 28] What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
+      "text": "What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
       "options": [
         "17 m",
         "34 m",
@@ -6200,7 +6200,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 28] Two resistors of 7 Ω and 8 Ω are connected in series. Their equivalent resistance is:",
+      "text": "Two resistors of 7 Ω and 8 Ω are connected in series. Their equivalent resistance is:",
       "options": [
         "15 Ω",
         "3.73 Ω",
@@ -6215,7 +6215,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 28] To which wire in a household circuit is the switch always connected?",
+      "text": "To which wire in a household circuit is the switch always connected?",
       "options": [
         "Live wire (brown/red)",
         "Neutral wire (blue/black)",
@@ -6230,7 +6230,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 28] Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
+      "text": "Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
       "options": [
         "Fleming's Right-Hand Rule",
         "Fleming's Left-Hand Rule",
@@ -6245,7 +6245,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 28] Why is the core of a transformer laminated using thin soft-iron sheets?",
+      "text": "Why is the core of a transformer laminated using thin soft-iron sheets?",
       "options": [
         "To minimise eddy current heat loss",
         "To increase resistance of coils",
@@ -6260,7 +6260,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 28] What is the SI unit of Specific Heat Capacity?",
+      "text": "What is the SI unit of Specific Heat Capacity?",
       "options": [
         "J kg⁻¹ K⁻¹",
         "J K⁻¹",
@@ -6275,7 +6275,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 28] When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
+      "text": "When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
       "options": [
         "A decreases by 4, Z decreases by 2",
         "A unchanged, Z increases by 1",
@@ -6290,7 +6290,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 28] Which nuclear radiation has the highest penetrating power?",
+      "text": "Which nuclear radiation has the highest penetrating power?",
       "options": [
         "Gamma (γ) rays",
         "Alpha (α) particles",
@@ -6305,7 +6305,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 29] A body of mass 5 kg is lifted vertically by 9 m (g = 10 m/s²). Potential energy gained is:",
+      "text": "A body of mass 5 kg is lifted vertically by 9 m (g = 10 m/s²). Potential energy gained is:",
       "options": [
         "450 J",
         "225 J",
@@ -6320,7 +6320,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 29] What is the SI unit of Moment of Force (Torque)?",
+      "text": "What is the SI unit of Moment of Force (Torque)?",
       "options": [
         "N m",
         "J/s",
@@ -6335,7 +6335,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 29] For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
+      "text": "For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
       "options": [
         "2",
         "1",
@@ -6350,7 +6350,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 29] A convex lens has focal length +18 cm. What is its power in dioptres?",
+      "text": "A convex lens has focal length +18 cm. What is its power in dioptres?",
       "options": [
         "+5.56 D",
         "-5.56 D",
@@ -6365,7 +6365,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 29] Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
+      "text": "Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
       "options": [
         "Refraction of light",
         "Total internal reflection",
@@ -6380,7 +6380,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Spectrum and Electromagnetic Spectrum",
       "topic": "Spectrum and Electromagnetic Spectrum",
       "difficulty": "Moderate",
-      "text": "[Set 29] Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
+      "text": "Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
       "options": [
         "Infrared",
         "Ultraviolet",
@@ -6395,7 +6395,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 29] A person hears an echo 3 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
+      "text": "A person hears an echo 3 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
       "options": [
         "510 m",
         "1020 m",
@@ -6410,7 +6410,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 29] What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
+      "text": "What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
       "options": [
         "17 m",
         "34 m",
@@ -6425,7 +6425,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 29] Two resistors of 4 Ω and 9 Ω are connected in series. Their equivalent resistance is:",
+      "text": "Two resistors of 4 Ω and 9 Ω are connected in series. Their equivalent resistance is:",
       "options": [
         "13 Ω",
         "2.77 Ω",
@@ -6440,7 +6440,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 29] To which wire in a household circuit is the switch always connected?",
+      "text": "To which wire in a household circuit is the switch always connected?",
       "options": [
         "Live wire (brown/red)",
         "Neutral wire (blue/black)",
@@ -6455,7 +6455,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 29] Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
+      "text": "Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
       "options": [
         "Fleming's Right-Hand Rule",
         "Fleming's Left-Hand Rule",
@@ -6470,7 +6470,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 29] Why is the core of a transformer laminated using thin soft-iron sheets?",
+      "text": "Why is the core of a transformer laminated using thin soft-iron sheets?",
       "options": [
         "To minimise eddy current heat loss",
         "To increase resistance of coils",
@@ -6485,7 +6485,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 29] What is the SI unit of Specific Heat Capacity?",
+      "text": "What is the SI unit of Specific Heat Capacity?",
       "options": [
         "J kg⁻¹ K⁻¹",
         "J K⁻¹",
@@ -6500,7 +6500,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 29] When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
+      "text": "When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
       "options": [
         "A decreases by 4, Z decreases by 2",
         "A unchanged, Z increases by 1",
@@ -6515,7 +6515,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 29] Which nuclear radiation has the highest penetrating power?",
+      "text": "Which nuclear radiation has the highest penetrating power?",
       "options": [
         "Gamma (γ) rays",
         "Alpha (α) particles",
@@ -6530,7 +6530,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 30] A body of mass 6 kg is lifted vertically by 10 m (g = 10 m/s²). Potential energy gained is:",
+      "text": "A body of mass 6 kg is lifted vertically by 10 m (g = 10 m/s²). Potential energy gained is:",
       "options": [
         "600 J",
         "300 J",
@@ -6545,7 +6545,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 30] What is the SI unit of Moment of Force (Torque)?",
+      "text": "What is the SI unit of Moment of Force (Torque)?",
       "options": [
         "N m",
         "J/s",
@@ -6560,7 +6560,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 30] For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
+      "text": "For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
       "options": [
         "2",
         "1",
@@ -6575,7 +6575,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 30] A convex lens has focal length +19 cm. What is its power in dioptres?",
+      "text": "A convex lens has focal length +19 cm. What is its power in dioptres?",
       "options": [
         "+5.26 D",
         "-5.26 D",
@@ -6590,7 +6590,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 30] Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
+      "text": "Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
       "options": [
         "Refraction of light",
         "Total internal reflection",
@@ -6605,7 +6605,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Spectrum and Electromagnetic Spectrum",
       "topic": "Spectrum and Electromagnetic Spectrum",
       "difficulty": "Moderate",
-      "text": "[Set 30] Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
+      "text": "Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
       "options": [
         "Infrared",
         "Ultraviolet",
@@ -6620,7 +6620,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 30] A person hears an echo 4 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
+      "text": "A person hears an echo 4 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
       "options": [
         "680 m",
         "1360 m",
@@ -6635,7 +6635,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 30] What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
+      "text": "What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
       "options": [
         "17 m",
         "34 m",
@@ -6650,7 +6650,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 30] Two resistors of 5 Ω and 10 Ω are connected in series. Their equivalent resistance is:",
+      "text": "Two resistors of 5 Ω and 10 Ω are connected in series. Their equivalent resistance is:",
       "options": [
         "15 Ω",
         "3.33 Ω",
@@ -6665,7 +6665,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 30] To which wire in a household circuit is the switch always connected?",
+      "text": "To which wire in a household circuit is the switch always connected?",
       "options": [
         "Live wire (brown/red)",
         "Neutral wire (blue/black)",
@@ -6680,7 +6680,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 30] Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
+      "text": "Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
       "options": [
         "Fleming's Right-Hand Rule",
         "Fleming's Left-Hand Rule",
@@ -6695,7 +6695,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 30] Why is the core of a transformer laminated using thin soft-iron sheets?",
+      "text": "Why is the core of a transformer laminated using thin soft-iron sheets?",
       "options": [
         "To minimise eddy current heat loss",
         "To increase resistance of coils",
@@ -6710,7 +6710,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 30] What is the SI unit of Specific Heat Capacity?",
+      "text": "What is the SI unit of Specific Heat Capacity?",
       "options": [
         "J kg⁻¹ K⁻¹",
         "J K⁻¹",
@@ -6725,7 +6725,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 30] When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
+      "text": "When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
       "options": [
         "A decreases by 4, Z decreases by 2",
         "A unchanged, Z increases by 1",
@@ -6740,7 +6740,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 30] Which nuclear radiation has the highest penetrating power?",
+      "text": "Which nuclear radiation has the highest penetrating power?",
       "options": [
         "Gamma (γ) rays",
         "Alpha (α) particles",
@@ -6755,7 +6755,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 31] A body of mass 2 kg is lifted vertically by 5 m (g = 10 m/s²). Potential energy gained is:",
+      "text": "A body of mass 2 kg is lifted vertically by 5 m (g = 10 m/s²). Potential energy gained is:",
       "options": [
         "100 J",
         "50 J",
@@ -6770,7 +6770,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 31] What is the SI unit of Moment of Force (Torque)?",
+      "text": "What is the SI unit of Moment of Force (Torque)?",
       "options": [
         "N m",
         "J/s",
@@ -6785,7 +6785,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 31] For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
+      "text": "For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
       "options": [
         "2",
         "1",
@@ -6800,7 +6800,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 31] A convex lens has focal length +10 cm. What is its power in dioptres?",
+      "text": "A convex lens has focal length +10 cm. What is its power in dioptres?",
       "options": [
         "+10.0 D",
         "-10.0 D",
@@ -6815,7 +6815,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 31] Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
+      "text": "Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
       "options": [
         "Refraction of light",
         "Total internal reflection",
@@ -6830,7 +6830,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Spectrum and Electromagnetic Spectrum",
       "topic": "Spectrum and Electromagnetic Spectrum",
       "difficulty": "Moderate",
-      "text": "[Set 31] Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
+      "text": "Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
       "options": [
         "Infrared",
         "Ultraviolet",
@@ -6845,7 +6845,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 31] A person hears an echo 2 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
+      "text": "A person hears an echo 2 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
       "options": [
         "340 m",
         "680 m",
@@ -6860,7 +6860,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 31] What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
+      "text": "What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
       "options": [
         "17 m",
         "34 m",
@@ -6875,7 +6875,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 31] Two resistors of 6 Ω and 6 Ω are connected in series. Their equivalent resistance is:",
+      "text": "Two resistors of 6 Ω and 6 Ω are connected in series. Their equivalent resistance is:",
       "options": [
         "12 Ω",
         "3.0 Ω",
@@ -6890,7 +6890,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 31] To which wire in a household circuit is the switch always connected?",
+      "text": "To which wire in a household circuit is the switch always connected?",
       "options": [
         "Live wire (brown/red)",
         "Neutral wire (blue/black)",
@@ -6905,7 +6905,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 31] Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
+      "text": "Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
       "options": [
         "Fleming's Right-Hand Rule",
         "Fleming's Left-Hand Rule",
@@ -6920,7 +6920,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 31] Why is the core of a transformer laminated using thin soft-iron sheets?",
+      "text": "Why is the core of a transformer laminated using thin soft-iron sheets?",
       "options": [
         "To minimise eddy current heat loss",
         "To increase resistance of coils",
@@ -6935,7 +6935,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 31] What is the SI unit of Specific Heat Capacity?",
+      "text": "What is the SI unit of Specific Heat Capacity?",
       "options": [
         "J kg⁻¹ K⁻¹",
         "J K⁻¹",
@@ -6950,7 +6950,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 31] When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
+      "text": "When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
       "options": [
         "A decreases by 4, Z decreases by 2",
         "A unchanged, Z increases by 1",
@@ -6965,7 +6965,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 31] Which nuclear radiation has the highest penetrating power?",
+      "text": "Which nuclear radiation has the highest penetrating power?",
       "options": [
         "Gamma (γ) rays",
         "Alpha (α) particles",
@@ -6980,7 +6980,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 32] A body of mass 3 kg is lifted vertically by 6 m (g = 10 m/s²). Potential energy gained is:",
+      "text": "A body of mass 3 kg is lifted vertically by 6 m (g = 10 m/s²). Potential energy gained is:",
       "options": [
         "180 J",
         "90 J",
@@ -6995,7 +6995,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 32] What is the SI unit of Moment of Force (Torque)?",
+      "text": "What is the SI unit of Moment of Force (Torque)?",
       "options": [
         "N m",
         "J/s",
@@ -7010,7 +7010,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 32] For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
+      "text": "For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
       "options": [
         "2",
         "1",
@@ -7025,7 +7025,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 32] A convex lens has focal length +11 cm. What is its power in dioptres?",
+      "text": "A convex lens has focal length +11 cm. What is its power in dioptres?",
       "options": [
         "+9.09 D",
         "-9.09 D",
@@ -7040,7 +7040,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 32] Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
+      "text": "Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
       "options": [
         "Refraction of light",
         "Total internal reflection",
@@ -7055,7 +7055,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Spectrum and Electromagnetic Spectrum",
       "topic": "Spectrum and Electromagnetic Spectrum",
       "difficulty": "Moderate",
-      "text": "[Set 32] Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
+      "text": "Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
       "options": [
         "Infrared",
         "Ultraviolet",
@@ -7070,7 +7070,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 32] A person hears an echo 3 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
+      "text": "A person hears an echo 3 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
       "options": [
         "510 m",
         "1020 m",
@@ -7085,7 +7085,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 32] What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
+      "text": "What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
       "options": [
         "17 m",
         "34 m",
@@ -7100,7 +7100,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 32] Two resistors of 7 Ω and 7 Ω are connected in series. Their equivalent resistance is:",
+      "text": "Two resistors of 7 Ω and 7 Ω are connected in series. Their equivalent resistance is:",
       "options": [
         "14 Ω",
         "3.5 Ω",
@@ -7115,7 +7115,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 32] To which wire in a household circuit is the switch always connected?",
+      "text": "To which wire in a household circuit is the switch always connected?",
       "options": [
         "Live wire (brown/red)",
         "Neutral wire (blue/black)",
@@ -7130,7 +7130,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 32] Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
+      "text": "Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
       "options": [
         "Fleming's Right-Hand Rule",
         "Fleming's Left-Hand Rule",
@@ -7145,7 +7145,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 32] Why is the core of a transformer laminated using thin soft-iron sheets?",
+      "text": "Why is the core of a transformer laminated using thin soft-iron sheets?",
       "options": [
         "To minimise eddy current heat loss",
         "To increase resistance of coils",
@@ -7160,7 +7160,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 32] What is the SI unit of Specific Heat Capacity?",
+      "text": "What is the SI unit of Specific Heat Capacity?",
       "options": [
         "J kg⁻¹ K⁻¹",
         "J K⁻¹",
@@ -7175,7 +7175,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 32] When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
+      "text": "When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
       "options": [
         "A decreases by 4, Z decreases by 2",
         "A unchanged, Z increases by 1",
@@ -7190,7 +7190,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 32] Which nuclear radiation has the highest penetrating power?",
+      "text": "Which nuclear radiation has the highest penetrating power?",
       "options": [
         "Gamma (γ) rays",
         "Alpha (α) particles",
@@ -7205,7 +7205,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 33] A body of mass 4 kg is lifted vertically by 7 m (g = 10 m/s²). Potential energy gained is:",
+      "text": "A body of mass 4 kg is lifted vertically by 7 m (g = 10 m/s²). Potential energy gained is:",
       "options": [
         "280 J",
         "140 J",
@@ -7220,7 +7220,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 33] What is the SI unit of Moment of Force (Torque)?",
+      "text": "What is the SI unit of Moment of Force (Torque)?",
       "options": [
         "N m",
         "J/s",
@@ -7235,7 +7235,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 33] For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
+      "text": "For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
       "options": [
         "2",
         "1",
@@ -7250,7 +7250,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 33] A convex lens has focal length +12 cm. What is its power in dioptres?",
+      "text": "A convex lens has focal length +12 cm. What is its power in dioptres?",
       "options": [
         "+8.33 D",
         "-8.33 D",
@@ -7265,7 +7265,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 33] Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
+      "text": "Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
       "options": [
         "Refraction of light",
         "Total internal reflection",
@@ -7280,7 +7280,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Spectrum and Electromagnetic Spectrum",
       "topic": "Spectrum and Electromagnetic Spectrum",
       "difficulty": "Moderate",
-      "text": "[Set 33] Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
+      "text": "Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
       "options": [
         "Infrared",
         "Ultraviolet",
@@ -7295,7 +7295,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 33] A person hears an echo 4 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
+      "text": "A person hears an echo 4 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
       "options": [
         "680 m",
         "1360 m",
@@ -7310,7 +7310,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 33] What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
+      "text": "What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
       "options": [
         "17 m",
         "34 m",
@@ -7325,7 +7325,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 33] Two resistors of 4 Ω and 8 Ω are connected in series. Their equivalent resistance is:",
+      "text": "Two resistors of 4 Ω and 8 Ω are connected in series. Their equivalent resistance is:",
       "options": [
         "12 Ω",
         "2.67 Ω",
@@ -7340,7 +7340,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 33] To which wire in a household circuit is the switch always connected?",
+      "text": "To which wire in a household circuit is the switch always connected?",
       "options": [
         "Live wire (brown/red)",
         "Neutral wire (blue/black)",
@@ -7355,7 +7355,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 33] Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
+      "text": "Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
       "options": [
         "Fleming's Right-Hand Rule",
         "Fleming's Left-Hand Rule",
@@ -7370,7 +7370,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 33] Why is the core of a transformer laminated using thin soft-iron sheets?",
+      "text": "Why is the core of a transformer laminated using thin soft-iron sheets?",
       "options": [
         "To minimise eddy current heat loss",
         "To increase resistance of coils",
@@ -7385,7 +7385,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 33] What is the SI unit of Specific Heat Capacity?",
+      "text": "What is the SI unit of Specific Heat Capacity?",
       "options": [
         "J kg⁻¹ K⁻¹",
         "J K⁻¹",
@@ -7400,7 +7400,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 33] When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
+      "text": "When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
       "options": [
         "A decreases by 4, Z decreases by 2",
         "A unchanged, Z increases by 1",
@@ -7415,7 +7415,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 33] Which nuclear radiation has the highest penetrating power?",
+      "text": "Which nuclear radiation has the highest penetrating power?",
       "options": [
         "Gamma (γ) rays",
         "Alpha (α) particles",
@@ -7430,7 +7430,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 34] A body of mass 5 kg is lifted vertically by 8 m (g = 10 m/s²). Potential energy gained is:",
+      "text": "A body of mass 5 kg is lifted vertically by 8 m (g = 10 m/s²). Potential energy gained is:",
       "options": [
         "400 J",
         "200 J",
@@ -7445,7 +7445,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 34] What is the SI unit of Moment of Force (Torque)?",
+      "text": "What is the SI unit of Moment of Force (Torque)?",
       "options": [
         "N m",
         "J/s",
@@ -7460,7 +7460,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 34] For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
+      "text": "For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
       "options": [
         "2",
         "1",
@@ -7475,7 +7475,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 34] A convex lens has focal length +13 cm. What is its power in dioptres?",
+      "text": "A convex lens has focal length +13 cm. What is its power in dioptres?",
       "options": [
         "+7.69 D",
         "-7.69 D",
@@ -7490,7 +7490,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 34] Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
+      "text": "Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
       "options": [
         "Refraction of light",
         "Total internal reflection",
@@ -7505,7 +7505,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Spectrum and Electromagnetic Spectrum",
       "topic": "Spectrum and Electromagnetic Spectrum",
       "difficulty": "Moderate",
-      "text": "[Set 34] Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
+      "text": "Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
       "options": [
         "Infrared",
         "Ultraviolet",
@@ -7520,7 +7520,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 34] A person hears an echo 2 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
+      "text": "A person hears an echo 2 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
       "options": [
         "340 m",
         "680 m",
@@ -7535,7 +7535,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 34] What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
+      "text": "What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
       "options": [
         "17 m",
         "34 m",
@@ -7550,7 +7550,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 34] Two resistors of 5 Ω and 9 Ω are connected in series. Their equivalent resistance is:",
+      "text": "Two resistors of 5 Ω and 9 Ω are connected in series. Their equivalent resistance is:",
       "options": [
         "14 Ω",
         "3.21 Ω",
@@ -7565,7 +7565,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 34] To which wire in a household circuit is the switch always connected?",
+      "text": "To which wire in a household circuit is the switch always connected?",
       "options": [
         "Live wire (brown/red)",
         "Neutral wire (blue/black)",
@@ -7580,7 +7580,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 34] Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
+      "text": "Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
       "options": [
         "Fleming's Right-Hand Rule",
         "Fleming's Left-Hand Rule",
@@ -7595,7 +7595,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 34] Why is the core of a transformer laminated using thin soft-iron sheets?",
+      "text": "Why is the core of a transformer laminated using thin soft-iron sheets?",
       "options": [
         "To minimise eddy current heat loss",
         "To increase resistance of coils",
@@ -7610,7 +7610,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 34] What is the SI unit of Specific Heat Capacity?",
+      "text": "What is the SI unit of Specific Heat Capacity?",
       "options": [
         "J kg⁻¹ K⁻¹",
         "J K⁻¹",
@@ -7625,7 +7625,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 34] When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
+      "text": "When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
       "options": [
         "A decreases by 4, Z decreases by 2",
         "A unchanged, Z increases by 1",
@@ -7640,7 +7640,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 34] Which nuclear radiation has the highest penetrating power?",
+      "text": "Which nuclear radiation has the highest penetrating power?",
       "options": [
         "Gamma (γ) rays",
         "Alpha (α) particles",
@@ -7655,7 +7655,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 35] A body of mass 6 kg is lifted vertically by 9 m (g = 10 m/s²). Potential energy gained is:",
+      "text": "A body of mass 6 kg is lifted vertically by 9 m (g = 10 m/s²). Potential energy gained is:",
       "options": [
         "540 J",
         "270 J",
@@ -7670,7 +7670,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 35] What is the SI unit of Moment of Force (Torque)?",
+      "text": "What is the SI unit of Moment of Force (Torque)?",
       "options": [
         "N m",
         "J/s",
@@ -7685,7 +7685,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 35] For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
+      "text": "For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
       "options": [
         "2",
         "1",
@@ -7700,7 +7700,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 35] A convex lens has focal length +14 cm. What is its power in dioptres?",
+      "text": "A convex lens has focal length +14 cm. What is its power in dioptres?",
       "options": [
         "+7.14 D",
         "-7.14 D",
@@ -7715,7 +7715,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 35] Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
+      "text": "Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
       "options": [
         "Refraction of light",
         "Total internal reflection",
@@ -7730,7 +7730,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Spectrum and Electromagnetic Spectrum",
       "topic": "Spectrum and Electromagnetic Spectrum",
       "difficulty": "Moderate",
-      "text": "[Set 35] Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
+      "text": "Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
       "options": [
         "Infrared",
         "Ultraviolet",
@@ -7745,7 +7745,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 35] A person hears an echo 3 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
+      "text": "A person hears an echo 3 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
       "options": [
         "510 m",
         "1020 m",
@@ -7760,7 +7760,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 35] What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
+      "text": "What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
       "options": [
         "17 m",
         "34 m",
@@ -7775,7 +7775,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 35] Two resistors of 6 Ω and 10 Ω are connected in series. Their equivalent resistance is:",
+      "text": "Two resistors of 6 Ω and 10 Ω are connected in series. Their equivalent resistance is:",
       "options": [
         "16 Ω",
         "3.75 Ω",
@@ -7790,7 +7790,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 35] To which wire in a household circuit is the switch always connected?",
+      "text": "To which wire in a household circuit is the switch always connected?",
       "options": [
         "Live wire (brown/red)",
         "Neutral wire (blue/black)",
@@ -7805,7 +7805,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 35] Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
+      "text": "Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
       "options": [
         "Fleming's Right-Hand Rule",
         "Fleming's Left-Hand Rule",
@@ -7820,7 +7820,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 35] Why is the core of a transformer laminated using thin soft-iron sheets?",
+      "text": "Why is the core of a transformer laminated using thin soft-iron sheets?",
       "options": [
         "To minimise eddy current heat loss",
         "To increase resistance of coils",
@@ -7835,7 +7835,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 35] What is the SI unit of Specific Heat Capacity?",
+      "text": "What is the SI unit of Specific Heat Capacity?",
       "options": [
         "J kg⁻¹ K⁻¹",
         "J K⁻¹",
@@ -7850,7 +7850,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 35] When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
+      "text": "When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
       "options": [
         "A decreases by 4, Z decreases by 2",
         "A unchanged, Z increases by 1",
@@ -7865,7 +7865,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 35] Which nuclear radiation has the highest penetrating power?",
+      "text": "Which nuclear radiation has the highest penetrating power?",
       "options": [
         "Gamma (γ) rays",
         "Alpha (α) particles",
@@ -7880,7 +7880,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 36] A body of mass 2 kg is lifted vertically by 10 m (g = 10 m/s²). Potential energy gained is:",
+      "text": "A body of mass 2 kg is lifted vertically by 10 m (g = 10 m/s²). Potential energy gained is:",
       "options": [
         "200 J",
         "100 J",
@@ -7895,7 +7895,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 36] What is the SI unit of Moment of Force (Torque)?",
+      "text": "What is the SI unit of Moment of Force (Torque)?",
       "options": [
         "N m",
         "J/s",
@@ -7910,7 +7910,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 36] For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
+      "text": "For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
       "options": [
         "2",
         "1",
@@ -7925,7 +7925,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 36] A convex lens has focal length +15 cm. What is its power in dioptres?",
+      "text": "A convex lens has focal length +15 cm. What is its power in dioptres?",
       "options": [
         "+6.67 D",
         "-6.67 D",
@@ -7940,7 +7940,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 36] Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
+      "text": "Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
       "options": [
         "Refraction of light",
         "Total internal reflection",
@@ -7955,7 +7955,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Spectrum and Electromagnetic Spectrum",
       "topic": "Spectrum and Electromagnetic Spectrum",
       "difficulty": "Moderate",
-      "text": "[Set 36] Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
+      "text": "Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
       "options": [
         "Infrared",
         "Ultraviolet",
@@ -7970,7 +7970,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 36] A person hears an echo 4 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
+      "text": "A person hears an echo 4 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
       "options": [
         "680 m",
         "1360 m",
@@ -7985,7 +7985,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 36] What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
+      "text": "What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
       "options": [
         "17 m",
         "34 m",
@@ -8000,7 +8000,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 36] Two resistors of 7 Ω and 6 Ω are connected in series. Their equivalent resistance is:",
+      "text": "Two resistors of 7 Ω and 6 Ω are connected in series. Their equivalent resistance is:",
       "options": [
         "13 Ω",
         "3.23 Ω",
@@ -8015,7 +8015,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 36] To which wire in a household circuit is the switch always connected?",
+      "text": "To which wire in a household circuit is the switch always connected?",
       "options": [
         "Live wire (brown/red)",
         "Neutral wire (blue/black)",
@@ -8030,7 +8030,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 36] Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
+      "text": "Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
       "options": [
         "Fleming's Right-Hand Rule",
         "Fleming's Left-Hand Rule",
@@ -8045,7 +8045,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 36] Why is the core of a transformer laminated using thin soft-iron sheets?",
+      "text": "Why is the core of a transformer laminated using thin soft-iron sheets?",
       "options": [
         "To minimise eddy current heat loss",
         "To increase resistance of coils",
@@ -8060,7 +8060,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 36] What is the SI unit of Specific Heat Capacity?",
+      "text": "What is the SI unit of Specific Heat Capacity?",
       "options": [
         "J kg⁻¹ K⁻¹",
         "J K⁻¹",
@@ -8075,7 +8075,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 36] When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
+      "text": "When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
       "options": [
         "A decreases by 4, Z decreases by 2",
         "A unchanged, Z increases by 1",
@@ -8090,7 +8090,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 36] Which nuclear radiation has the highest penetrating power?",
+      "text": "Which nuclear radiation has the highest penetrating power?",
       "options": [
         "Gamma (γ) rays",
         "Alpha (α) particles",
@@ -8105,7 +8105,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 37] A body of mass 3 kg is lifted vertically by 5 m (g = 10 m/s²). Potential energy gained is:",
+      "text": "A body of mass 3 kg is lifted vertically by 5 m (g = 10 m/s²). Potential energy gained is:",
       "options": [
         "150 J",
         "75 J",
@@ -8120,7 +8120,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 37] What is the SI unit of Moment of Force (Torque)?",
+      "text": "What is the SI unit of Moment of Force (Torque)?",
       "options": [
         "N m",
         "J/s",
@@ -8135,7 +8135,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 37] For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
+      "text": "For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
       "options": [
         "2",
         "1",
@@ -8150,7 +8150,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 37] A convex lens has focal length +16 cm. What is its power in dioptres?",
+      "text": "A convex lens has focal length +16 cm. What is its power in dioptres?",
       "options": [
         "+6.25 D",
         "-6.25 D",
@@ -8165,7 +8165,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 37] Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
+      "text": "Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
       "options": [
         "Refraction of light",
         "Total internal reflection",
@@ -8180,7 +8180,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Spectrum and Electromagnetic Spectrum",
       "topic": "Spectrum and Electromagnetic Spectrum",
       "difficulty": "Moderate",
-      "text": "[Set 37] Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
+      "text": "Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
       "options": [
         "Infrared",
         "Ultraviolet",
@@ -8195,7 +8195,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 37] A person hears an echo 2 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
+      "text": "A person hears an echo 2 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
       "options": [
         "340 m",
         "680 m",
@@ -8210,7 +8210,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 37] What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
+      "text": "What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
       "options": [
         "17 m",
         "34 m",
@@ -8225,7 +8225,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 37] Two resistors of 4 Ω and 7 Ω are connected in series. Their equivalent resistance is:",
+      "text": "Two resistors of 4 Ω and 7 Ω are connected in series. Their equivalent resistance is:",
       "options": [
         "11 Ω",
         "2.55 Ω",
@@ -8240,7 +8240,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 37] To which wire in a household circuit is the switch always connected?",
+      "text": "To which wire in a household circuit is the switch always connected?",
       "options": [
         "Live wire (brown/red)",
         "Neutral wire (blue/black)",
@@ -8255,7 +8255,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 37] Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
+      "text": "Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
       "options": [
         "Fleming's Right-Hand Rule",
         "Fleming's Left-Hand Rule",
@@ -8270,7 +8270,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 37] Why is the core of a transformer laminated using thin soft-iron sheets?",
+      "text": "Why is the core of a transformer laminated using thin soft-iron sheets?",
       "options": [
         "To minimise eddy current heat loss",
         "To increase resistance of coils",
@@ -8285,7 +8285,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 37] What is the SI unit of Specific Heat Capacity?",
+      "text": "What is the SI unit of Specific Heat Capacity?",
       "options": [
         "J kg⁻¹ K⁻¹",
         "J K⁻¹",
@@ -8300,7 +8300,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 37] When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
+      "text": "When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
       "options": [
         "A decreases by 4, Z decreases by 2",
         "A unchanged, Z increases by 1",
@@ -8315,7 +8315,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 37] Which nuclear radiation has the highest penetrating power?",
+      "text": "Which nuclear radiation has the highest penetrating power?",
       "options": [
         "Gamma (γ) rays",
         "Alpha (α) particles",
@@ -8330,7 +8330,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 38] A body of mass 4 kg is lifted vertically by 6 m (g = 10 m/s²). Potential energy gained is:",
+      "text": "A body of mass 4 kg is lifted vertically by 6 m (g = 10 m/s²). Potential energy gained is:",
       "options": [
         "240 J",
         "120 J",
@@ -8345,7 +8345,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 38] What is the SI unit of Moment of Force (Torque)?",
+      "text": "What is the SI unit of Moment of Force (Torque)?",
       "options": [
         "N m",
         "J/s",
@@ -8360,7 +8360,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 38] For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
+      "text": "For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
       "options": [
         "2",
         "1",
@@ -8375,7 +8375,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 38] A convex lens has focal length +17 cm. What is its power in dioptres?",
+      "text": "A convex lens has focal length +17 cm. What is its power in dioptres?",
       "options": [
         "+5.88 D",
         "-5.88 D",
@@ -8390,7 +8390,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 38] Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
+      "text": "Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
       "options": [
         "Refraction of light",
         "Total internal reflection",
@@ -8405,7 +8405,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Spectrum and Electromagnetic Spectrum",
       "topic": "Spectrum and Electromagnetic Spectrum",
       "difficulty": "Moderate",
-      "text": "[Set 38] Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
+      "text": "Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
       "options": [
         "Infrared",
         "Ultraviolet",
@@ -8420,7 +8420,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 38] A person hears an echo 3 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
+      "text": "A person hears an echo 3 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
       "options": [
         "510 m",
         "1020 m",
@@ -8435,7 +8435,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 38] What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
+      "text": "What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
       "options": [
         "17 m",
         "34 m",
@@ -8450,7 +8450,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 38] Two resistors of 5 Ω and 8 Ω are connected in series. Their equivalent resistance is:",
+      "text": "Two resistors of 5 Ω and 8 Ω are connected in series. Their equivalent resistance is:",
       "options": [
         "13 Ω",
         "3.08 Ω",
@@ -8465,7 +8465,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 38] To which wire in a household circuit is the switch always connected?",
+      "text": "To which wire in a household circuit is the switch always connected?",
       "options": [
         "Live wire (brown/red)",
         "Neutral wire (blue/black)",
@@ -8480,7 +8480,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 38] Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
+      "text": "Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
       "options": [
         "Fleming's Right-Hand Rule",
         "Fleming's Left-Hand Rule",
@@ -8495,7 +8495,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 38] Why is the core of a transformer laminated using thin soft-iron sheets?",
+      "text": "Why is the core of a transformer laminated using thin soft-iron sheets?",
       "options": [
         "To minimise eddy current heat loss",
         "To increase resistance of coils",
@@ -8510,7 +8510,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 38] What is the SI unit of Specific Heat Capacity?",
+      "text": "What is the SI unit of Specific Heat Capacity?",
       "options": [
         "J kg⁻¹ K⁻¹",
         "J K⁻¹",
@@ -8525,7 +8525,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 38] When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
+      "text": "When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
       "options": [
         "A decreases by 4, Z decreases by 2",
         "A unchanged, Z increases by 1",
@@ -8540,7 +8540,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 38] Which nuclear radiation has the highest penetrating power?",
+      "text": "Which nuclear radiation has the highest penetrating power?",
       "options": [
         "Gamma (γ) rays",
         "Alpha (α) particles",
@@ -8555,7 +8555,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 39] A body of mass 5 kg is lifted vertically by 7 m (g = 10 m/s²). Potential energy gained is:",
+      "text": "A body of mass 5 kg is lifted vertically by 7 m (g = 10 m/s²). Potential energy gained is:",
       "options": [
         "350 J",
         "175 J",
@@ -8570,7 +8570,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 39] What is the SI unit of Moment of Force (Torque)?",
+      "text": "What is the SI unit of Moment of Force (Torque)?",
       "options": [
         "N m",
         "J/s",
@@ -8585,7 +8585,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 39] For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
+      "text": "For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
       "options": [
         "2",
         "1",
@@ -8600,7 +8600,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 39] A convex lens has focal length +18 cm. What is its power in dioptres?",
+      "text": "A convex lens has focal length +18 cm. What is its power in dioptres?",
       "options": [
         "+5.56 D",
         "-5.56 D",
@@ -8615,7 +8615,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 39] Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
+      "text": "Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
       "options": [
         "Refraction of light",
         "Total internal reflection",
@@ -8630,7 +8630,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Spectrum and Electromagnetic Spectrum",
       "topic": "Spectrum and Electromagnetic Spectrum",
       "difficulty": "Moderate",
-      "text": "[Set 39] Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
+      "text": "Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
       "options": [
         "Infrared",
         "Ultraviolet",
@@ -8645,7 +8645,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 39] A person hears an echo 4 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
+      "text": "A person hears an echo 4 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
       "options": [
         "680 m",
         "1360 m",
@@ -8660,7 +8660,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 39] What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
+      "text": "What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
       "options": [
         "17 m",
         "34 m",
@@ -8675,7 +8675,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 39] Two resistors of 6 Ω and 9 Ω are connected in series. Their equivalent resistance is:",
+      "text": "Two resistors of 6 Ω and 9 Ω are connected in series. Their equivalent resistance is:",
       "options": [
         "15 Ω",
         "3.6 Ω",
@@ -8690,7 +8690,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 39] To which wire in a household circuit is the switch always connected?",
+      "text": "To which wire in a household circuit is the switch always connected?",
       "options": [
         "Live wire (brown/red)",
         "Neutral wire (blue/black)",
@@ -8705,7 +8705,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 39] Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
+      "text": "Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
       "options": [
         "Fleming's Right-Hand Rule",
         "Fleming's Left-Hand Rule",
@@ -8720,7 +8720,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 39] Why is the core of a transformer laminated using thin soft-iron sheets?",
+      "text": "Why is the core of a transformer laminated using thin soft-iron sheets?",
       "options": [
         "To minimise eddy current heat loss",
         "To increase resistance of coils",
@@ -8735,7 +8735,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 39] What is the SI unit of Specific Heat Capacity?",
+      "text": "What is the SI unit of Specific Heat Capacity?",
       "options": [
         "J kg⁻¹ K⁻¹",
         "J K⁻¹",
@@ -8750,7 +8750,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 39] When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
+      "text": "When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
       "options": [
         "A decreases by 4, Z decreases by 2",
         "A unchanged, Z increases by 1",
@@ -8765,7 +8765,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 39] Which nuclear radiation has the highest penetrating power?",
+      "text": "Which nuclear radiation has the highest penetrating power?",
       "options": [
         "Gamma (γ) rays",
         "Alpha (α) particles",
@@ -8780,7 +8780,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 40] A body of mass 6 kg is lifted vertically by 8 m (g = 10 m/s²). Potential energy gained is:",
+      "text": "A body of mass 6 kg is lifted vertically by 8 m (g = 10 m/s²). Potential energy gained is:",
       "options": [
         "480 J",
         "240 J",
@@ -8795,7 +8795,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 40] What is the SI unit of Moment of Force (Torque)?",
+      "text": "What is the SI unit of Moment of Force (Torque)?",
       "options": [
         "N m",
         "J/s",
@@ -8810,7 +8810,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 40] For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
+      "text": "For a single movable pulley in ideal conditions, what is its Mechanical Advantage?",
       "options": [
         "2",
         "1",
@@ -8825,7 +8825,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 40] A convex lens has focal length +19 cm. What is its power in dioptres?",
+      "text": "A convex lens has focal length +19 cm. What is its power in dioptres?",
       "options": [
         "+5.26 D",
         "-5.26 D",
@@ -8840,7 +8840,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 40] Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
+      "text": "Which phenomenon causes a swimming pool to appear shallower than its actual depth?",
       "options": [
         "Refraction of light",
         "Total internal reflection",
@@ -8855,7 +8855,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Spectrum and Electromagnetic Spectrum",
       "topic": "Spectrum and Electromagnetic Spectrum",
       "difficulty": "Moderate",
-      "text": "[Set 40] Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
+      "text": "Which radiation in the electromagnetic spectrum is used for night-vision photography and remote controls?",
       "options": [
         "Infrared",
         "Ultraviolet",
@@ -8870,7 +8870,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 40] A person hears an echo 2 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
+      "text": "A person hears an echo 2 s after clapping (speed of sound = 340 m/s). Distance to the cliff is:",
       "options": [
         "340 m",
         "680 m",
@@ -8885,7 +8885,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "topic": "Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance",
       "difficulty": "Moderate",
-      "text": "[Set 40] What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
+      "text": "What is the minimum distance required to hear a distinct echo in air (v = 340 m/s, persistence 0.1 s)?",
       "options": [
         "17 m",
         "34 m",
@@ -8900,7 +8900,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 40] Two resistors of 7 Ω and 10 Ω are connected in series. Their equivalent resistance is:",
+      "text": "Two resistors of 7 Ω and 10 Ω are connected in series. Their equivalent resistance is:",
       "options": [
         "17 Ω",
         "4.12 Ω",
@@ -8915,7 +8915,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Current Electricity and Household Circuits",
       "topic": "Current Electricity and Household Circuits",
       "difficulty": "Moderate",
-      "text": "[Set 40] To which wire in a household circuit is the switch always connected?",
+      "text": "To which wire in a household circuit is the switch always connected?",
       "options": [
         "Live wire (brown/red)",
         "Neutral wire (blue/black)",
@@ -8930,7 +8930,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 40] Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
+      "text": "Which rule gives the direction of induced current in a straight conductor moving in a magnetic field?",
       "options": [
         "Fleming's Right-Hand Rule",
         "Fleming's Left-Hand Rule",
@@ -8945,7 +8945,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "topic": "Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)",
       "difficulty": "Moderate",
-      "text": "[Set 40] Why is the core of a transformer laminated using thin soft-iron sheets?",
+      "text": "Why is the core of a transformer laminated using thin soft-iron sheets?",
       "options": [
         "To minimise eddy current heat loss",
         "To increase resistance of coils",
@@ -8960,7 +8960,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 40] What is the SI unit of Specific Heat Capacity?",
+      "text": "What is the SI unit of Specific Heat Capacity?",
       "options": [
         "J kg⁻¹ K⁻¹",
         "J K⁻¹",
@@ -8975,7 +8975,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 40] When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
+      "text": "When a radioactive nucleus emits an alpha (α) particle, how do its mass number A and atomic number Z change?",
       "options": [
         "A decreases by 4, Z decreases by 2",
         "A unchanged, Z increases by 1",
@@ -8990,7 +8990,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Modern Physics: Radioactivity & Nuclear Energy",
       "topic": "Modern Physics: Radioactivity & Nuclear Energy",
       "difficulty": "Moderate",
-      "text": "[Set 40] Which nuclear radiation has the highest penetrating power?",
+      "text": "Which nuclear radiation has the highest penetrating power?",
       "options": [
         "Gamma (γ) rays",
         "Alpha (α) particles",
@@ -9008,7 +9008,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 1] State the Principle of Moments and give one condition for a body to be in static equilibrium.",
+      "text": "State the Principle of Moments and give one condition for a body to be in static equilibrium.",
       "ans": "Sum of clockwise moments = Sum of anticlockwise moments about pivot; resultant force = 0.",
       "sol": "Both translational and rotational equilibrium must hold.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9017,7 +9017,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 1] State two conditions necessary for Total Internal Reflection (TIR) to occur.",
+      "text": "State two conditions necessary for Total Internal Reflection (TIR) to occur.",
       "ans": "1. Light must travel from optically denser to rarer medium. 2. Angle of incidence > Critical angle.",
       "sol": "Used in optical fibres and right-angled prisms.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9026,7 +9026,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Why does ice at 0°C cool a drink more effectively than water at 0°C?",
+      "text": "Why does ice at 0°C cool a drink more effectively than water at 0°C?",
       "ans": "1 g of ice absorbs 336 J of specific latent heat of fusion from the drink before becoming 0°C water.",
       "sol": "Latent heat of ice is 336 J/g.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9035,7 +9035,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 2] State the Principle of Moments and give one condition for a body to be in static equilibrium.",
+      "text": "State the Principle of Moments and give one condition for a body to be in static equilibrium.",
       "ans": "Sum of clockwise moments = Sum of anticlockwise moments about pivot; resultant force = 0.",
       "sol": "Both translational and rotational equilibrium must hold.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9044,7 +9044,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 2] State two conditions necessary for Total Internal Reflection (TIR) to occur.",
+      "text": "State two conditions necessary for Total Internal Reflection (TIR) to occur.",
       "ans": "1. Light must travel from optically denser to rarer medium. 2. Angle of incidence > Critical angle.",
       "sol": "Used in optical fibres and right-angled prisms.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9053,7 +9053,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Why does ice at 0°C cool a drink more effectively than water at 0°C?",
+      "text": "Why does ice at 0°C cool a drink more effectively than water at 0°C?",
       "ans": "1 g of ice absorbs 336 J of specific latent heat of fusion from the drink before becoming 0°C water.",
       "sol": "Latent heat of ice is 336 J/g.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9062,7 +9062,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 3] State the Principle of Moments and give one condition for a body to be in static equilibrium.",
+      "text": "State the Principle of Moments and give one condition for a body to be in static equilibrium.",
       "ans": "Sum of clockwise moments = Sum of anticlockwise moments about pivot; resultant force = 0.",
       "sol": "Both translational and rotational equilibrium must hold.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9071,7 +9071,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 3] State two conditions necessary for Total Internal Reflection (TIR) to occur.",
+      "text": "State two conditions necessary for Total Internal Reflection (TIR) to occur.",
       "ans": "1. Light must travel from optically denser to rarer medium. 2. Angle of incidence > Critical angle.",
       "sol": "Used in optical fibres and right-angled prisms.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9080,7 +9080,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Why does ice at 0°C cool a drink more effectively than water at 0°C?",
+      "text": "Why does ice at 0°C cool a drink more effectively than water at 0°C?",
       "ans": "1 g of ice absorbs 336 J of specific latent heat of fusion from the drink before becoming 0°C water.",
       "sol": "Latent heat of ice is 336 J/g.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9089,7 +9089,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 4] State the Principle of Moments and give one condition for a body to be in static equilibrium.",
+      "text": "State the Principle of Moments and give one condition for a body to be in static equilibrium.",
       "ans": "Sum of clockwise moments = Sum of anticlockwise moments about pivot; resultant force = 0.",
       "sol": "Both translational and rotational equilibrium must hold.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9098,7 +9098,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 4] State two conditions necessary for Total Internal Reflection (TIR) to occur.",
+      "text": "State two conditions necessary for Total Internal Reflection (TIR) to occur.",
       "ans": "1. Light must travel from optically denser to rarer medium. 2. Angle of incidence > Critical angle.",
       "sol": "Used in optical fibres and right-angled prisms.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9107,7 +9107,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Why does ice at 0°C cool a drink more effectively than water at 0°C?",
+      "text": "Why does ice at 0°C cool a drink more effectively than water at 0°C?",
       "ans": "1 g of ice absorbs 336 J of specific latent heat of fusion from the drink before becoming 0°C water.",
       "sol": "Latent heat of ice is 336 J/g.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9116,7 +9116,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 5] State the Principle of Moments and give one condition for a body to be in static equilibrium.",
+      "text": "State the Principle of Moments and give one condition for a body to be in static equilibrium.",
       "ans": "Sum of clockwise moments = Sum of anticlockwise moments about pivot; resultant force = 0.",
       "sol": "Both translational and rotational equilibrium must hold.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9125,7 +9125,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 5] State two conditions necessary for Total Internal Reflection (TIR) to occur.",
+      "text": "State two conditions necessary for Total Internal Reflection (TIR) to occur.",
       "ans": "1. Light must travel from optically denser to rarer medium. 2. Angle of incidence > Critical angle.",
       "sol": "Used in optical fibres and right-angled prisms.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9134,7 +9134,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Why does ice at 0°C cool a drink more effectively than water at 0°C?",
+      "text": "Why does ice at 0°C cool a drink more effectively than water at 0°C?",
       "ans": "1 g of ice absorbs 336 J of specific latent heat of fusion from the drink before becoming 0°C water.",
       "sol": "Latent heat of ice is 336 J/g.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9143,7 +9143,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 6] State the Principle of Moments and give one condition for a body to be in static equilibrium.",
+      "text": "State the Principle of Moments and give one condition for a body to be in static equilibrium.",
       "ans": "Sum of clockwise moments = Sum of anticlockwise moments about pivot; resultant force = 0.",
       "sol": "Both translational and rotational equilibrium must hold.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9152,7 +9152,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 6] State two conditions necessary for Total Internal Reflection (TIR) to occur.",
+      "text": "State two conditions necessary for Total Internal Reflection (TIR) to occur.",
       "ans": "1. Light must travel from optically denser to rarer medium. 2. Angle of incidence > Critical angle.",
       "sol": "Used in optical fibres and right-angled prisms.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9161,7 +9161,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Why does ice at 0°C cool a drink more effectively than water at 0°C?",
+      "text": "Why does ice at 0°C cool a drink more effectively than water at 0°C?",
       "ans": "1 g of ice absorbs 336 J of specific latent heat of fusion from the drink before becoming 0°C water.",
       "sol": "Latent heat of ice is 336 J/g.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9170,7 +9170,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 7] State the Principle of Moments and give one condition for a body to be in static equilibrium.",
+      "text": "State the Principle of Moments and give one condition for a body to be in static equilibrium.",
       "ans": "Sum of clockwise moments = Sum of anticlockwise moments about pivot; resultant force = 0.",
       "sol": "Both translational and rotational equilibrium must hold.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9179,7 +9179,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 7] State two conditions necessary for Total Internal Reflection (TIR) to occur.",
+      "text": "State two conditions necessary for Total Internal Reflection (TIR) to occur.",
       "ans": "1. Light must travel from optically denser to rarer medium. 2. Angle of incidence > Critical angle.",
       "sol": "Used in optical fibres and right-angled prisms.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9188,7 +9188,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Why does ice at 0°C cool a drink more effectively than water at 0°C?",
+      "text": "Why does ice at 0°C cool a drink more effectively than water at 0°C?",
       "ans": "1 g of ice absorbs 336 J of specific latent heat of fusion from the drink before becoming 0°C water.",
       "sol": "Latent heat of ice is 336 J/g.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9197,7 +9197,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 8] State the Principle of Moments and give one condition for a body to be in static equilibrium.",
+      "text": "State the Principle of Moments and give one condition for a body to be in static equilibrium.",
       "ans": "Sum of clockwise moments = Sum of anticlockwise moments about pivot; resultant force = 0.",
       "sol": "Both translational and rotational equilibrium must hold.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9206,7 +9206,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 8] State two conditions necessary for Total Internal Reflection (TIR) to occur.",
+      "text": "State two conditions necessary for Total Internal Reflection (TIR) to occur.",
       "ans": "1. Light must travel from optically denser to rarer medium. 2. Angle of incidence > Critical angle.",
       "sol": "Used in optical fibres and right-angled prisms.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9215,7 +9215,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Why does ice at 0°C cool a drink more effectively than water at 0°C?",
+      "text": "Why does ice at 0°C cool a drink more effectively than water at 0°C?",
       "ans": "1 g of ice absorbs 336 J of specific latent heat of fusion from the drink before becoming 0°C water.",
       "sol": "Latent heat of ice is 336 J/g.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9224,7 +9224,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 9] State the Principle of Moments and give one condition for a body to be in static equilibrium.",
+      "text": "State the Principle of Moments and give one condition for a body to be in static equilibrium.",
       "ans": "Sum of clockwise moments = Sum of anticlockwise moments about pivot; resultant force = 0.",
       "sol": "Both translational and rotational equilibrium must hold.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9233,7 +9233,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 9] State two conditions necessary for Total Internal Reflection (TIR) to occur.",
+      "text": "State two conditions necessary for Total Internal Reflection (TIR) to occur.",
       "ans": "1. Light must travel from optically denser to rarer medium. 2. Angle of incidence > Critical angle.",
       "sol": "Used in optical fibres and right-angled prisms.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9242,7 +9242,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Why does ice at 0°C cool a drink more effectively than water at 0°C?",
+      "text": "Why does ice at 0°C cool a drink more effectively than water at 0°C?",
       "ans": "1 g of ice absorbs 336 J of specific latent heat of fusion from the drink before becoming 0°C water.",
       "sol": "Latent heat of ice is 336 J/g.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9251,7 +9251,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 10] State the Principle of Moments and give one condition for a body to be in static equilibrium.",
+      "text": "State the Principle of Moments and give one condition for a body to be in static equilibrium.",
       "ans": "Sum of clockwise moments = Sum of anticlockwise moments about pivot; resultant force = 0.",
       "sol": "Both translational and rotational equilibrium must hold.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9260,7 +9260,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 10] State two conditions necessary for Total Internal Reflection (TIR) to occur.",
+      "text": "State two conditions necessary for Total Internal Reflection (TIR) to occur.",
       "ans": "1. Light must travel from optically denser to rarer medium. 2. Angle of incidence > Critical angle.",
       "sol": "Used in optical fibres and right-angled prisms.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9269,7 +9269,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Why does ice at 0°C cool a drink more effectively than water at 0°C?",
+      "text": "Why does ice at 0°C cool a drink more effectively than water at 0°C?",
       "ans": "1 g of ice absorbs 336 J of specific latent heat of fusion from the drink before becoming 0°C water.",
       "sol": "Latent heat of ice is 336 J/g.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9278,7 +9278,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 11] State the Principle of Moments and give one condition for a body to be in static equilibrium.",
+      "text": "State the Principle of Moments and give one condition for a body to be in static equilibrium.",
       "ans": "Sum of clockwise moments = Sum of anticlockwise moments about pivot; resultant force = 0.",
       "sol": "Both translational and rotational equilibrium must hold.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9287,7 +9287,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 11] State two conditions necessary for Total Internal Reflection (TIR) to occur.",
+      "text": "State two conditions necessary for Total Internal Reflection (TIR) to occur.",
       "ans": "1. Light must travel from optically denser to rarer medium. 2. Angle of incidence > Critical angle.",
       "sol": "Used in optical fibres and right-angled prisms.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9296,7 +9296,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Why does ice at 0°C cool a drink more effectively than water at 0°C?",
+      "text": "Why does ice at 0°C cool a drink more effectively than water at 0°C?",
       "ans": "1 g of ice absorbs 336 J of specific latent heat of fusion from the drink before becoming 0°C water.",
       "sol": "Latent heat of ice is 336 J/g.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9305,7 +9305,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 12] State the Principle of Moments and give one condition for a body to be in static equilibrium.",
+      "text": "State the Principle of Moments and give one condition for a body to be in static equilibrium.",
       "ans": "Sum of clockwise moments = Sum of anticlockwise moments about pivot; resultant force = 0.",
       "sol": "Both translational and rotational equilibrium must hold.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9314,7 +9314,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 12] State two conditions necessary for Total Internal Reflection (TIR) to occur.",
+      "text": "State two conditions necessary for Total Internal Reflection (TIR) to occur.",
       "ans": "1. Light must travel from optically denser to rarer medium. 2. Angle of incidence > Critical angle.",
       "sol": "Used in optical fibres and right-angled prisms.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9323,7 +9323,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Why does ice at 0°C cool a drink more effectively than water at 0°C?",
+      "text": "Why does ice at 0°C cool a drink more effectively than water at 0°C?",
       "ans": "1 g of ice absorbs 336 J of specific latent heat of fusion from the drink before becoming 0°C water.",
       "sol": "Latent heat of ice is 336 J/g.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9332,7 +9332,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 13] State the Principle of Moments and give one condition for a body to be in static equilibrium.",
+      "text": "State the Principle of Moments and give one condition for a body to be in static equilibrium.",
       "ans": "Sum of clockwise moments = Sum of anticlockwise moments about pivot; resultant force = 0.",
       "sol": "Both translational and rotational equilibrium must hold.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9341,7 +9341,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 13] State two conditions necessary for Total Internal Reflection (TIR) to occur.",
+      "text": "State two conditions necessary for Total Internal Reflection (TIR) to occur.",
       "ans": "1. Light must travel from optically denser to rarer medium. 2. Angle of incidence > Critical angle.",
       "sol": "Used in optical fibres and right-angled prisms.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9350,7 +9350,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Why does ice at 0°C cool a drink more effectively than water at 0°C?",
+      "text": "Why does ice at 0°C cool a drink more effectively than water at 0°C?",
       "ans": "1 g of ice absorbs 336 J of specific latent heat of fusion from the drink before becoming 0°C water.",
       "sol": "Latent heat of ice is 336 J/g.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9359,7 +9359,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 14] State the Principle of Moments and give one condition for a body to be in static equilibrium.",
+      "text": "State the Principle of Moments and give one condition for a body to be in static equilibrium.",
       "ans": "Sum of clockwise moments = Sum of anticlockwise moments about pivot; resultant force = 0.",
       "sol": "Both translational and rotational equilibrium must hold.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9368,7 +9368,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 14] State two conditions necessary for Total Internal Reflection (TIR) to occur.",
+      "text": "State two conditions necessary for Total Internal Reflection (TIR) to occur.",
       "ans": "1. Light must travel from optically denser to rarer medium. 2. Angle of incidence > Critical angle.",
       "sol": "Used in optical fibres and right-angled prisms.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9377,7 +9377,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Why does ice at 0°C cool a drink more effectively than water at 0°C?",
+      "text": "Why does ice at 0°C cool a drink more effectively than water at 0°C?",
       "ans": "1 g of ice absorbs 336 J of specific latent heat of fusion from the drink before becoming 0°C water.",
       "sol": "Latent heat of ice is 336 J/g.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9386,7 +9386,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 15] State the Principle of Moments and give one condition for a body to be in static equilibrium.",
+      "text": "State the Principle of Moments and give one condition for a body to be in static equilibrium.",
       "ans": "Sum of clockwise moments = Sum of anticlockwise moments about pivot; resultant force = 0.",
       "sol": "Both translational and rotational equilibrium must hold.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9395,7 +9395,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 15] State two conditions necessary for Total Internal Reflection (TIR) to occur.",
+      "text": "State two conditions necessary for Total Internal Reflection (TIR) to occur.",
       "ans": "1. Light must travel from optically denser to rarer medium. 2. Angle of incidence > Critical angle.",
       "sol": "Used in optical fibres and right-angled prisms.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9404,7 +9404,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 15] Why does ice at 0°C cool a drink more effectively than water at 0°C?",
+      "text": "Why does ice at 0°C cool a drink more effectively than water at 0°C?",
       "ans": "1 g of ice absorbs 336 J of specific latent heat of fusion from the drink before becoming 0°C water.",
       "sol": "Latent heat of ice is 336 J/g.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9413,7 +9413,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 16] State the Principle of Moments and give one condition for a body to be in static equilibrium.",
+      "text": "State the Principle of Moments and give one condition for a body to be in static equilibrium.",
       "ans": "Sum of clockwise moments = Sum of anticlockwise moments about pivot; resultant force = 0.",
       "sol": "Both translational and rotational equilibrium must hold.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9422,7 +9422,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 16] State two conditions necessary for Total Internal Reflection (TIR) to occur.",
+      "text": "State two conditions necessary for Total Internal Reflection (TIR) to occur.",
       "ans": "1. Light must travel from optically denser to rarer medium. 2. Angle of incidence > Critical angle.",
       "sol": "Used in optical fibres and right-angled prisms.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9431,7 +9431,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 16] Why does ice at 0°C cool a drink more effectively than water at 0°C?",
+      "text": "Why does ice at 0°C cool a drink more effectively than water at 0°C?",
       "ans": "1 g of ice absorbs 336 J of specific latent heat of fusion from the drink before becoming 0°C water.",
       "sol": "Latent heat of ice is 336 J/g.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9440,7 +9440,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 17] State the Principle of Moments and give one condition for a body to be in static equilibrium.",
+      "text": "State the Principle of Moments and give one condition for a body to be in static equilibrium.",
       "ans": "Sum of clockwise moments = Sum of anticlockwise moments about pivot; resultant force = 0.",
       "sol": "Both translational and rotational equilibrium must hold.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9449,7 +9449,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 17] State two conditions necessary for Total Internal Reflection (TIR) to occur.",
+      "text": "State two conditions necessary for Total Internal Reflection (TIR) to occur.",
       "ans": "1. Light must travel from optically denser to rarer medium. 2. Angle of incidence > Critical angle.",
       "sol": "Used in optical fibres and right-angled prisms.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9458,7 +9458,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 17] Why does ice at 0°C cool a drink more effectively than water at 0°C?",
+      "text": "Why does ice at 0°C cool a drink more effectively than water at 0°C?",
       "ans": "1 g of ice absorbs 336 J of specific latent heat of fusion from the drink before becoming 0°C water.",
       "sol": "Latent heat of ice is 336 J/g.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9467,7 +9467,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 18] State the Principle of Moments and give one condition for a body to be in static equilibrium.",
+      "text": "State the Principle of Moments and give one condition for a body to be in static equilibrium.",
       "ans": "Sum of clockwise moments = Sum of anticlockwise moments about pivot; resultant force = 0.",
       "sol": "Both translational and rotational equilibrium must hold.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9476,7 +9476,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 18] State two conditions necessary for Total Internal Reflection (TIR) to occur.",
+      "text": "State two conditions necessary for Total Internal Reflection (TIR) to occur.",
       "ans": "1. Light must travel from optically denser to rarer medium. 2. Angle of incidence > Critical angle.",
       "sol": "Used in optical fibres and right-angled prisms.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9485,7 +9485,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 18] Why does ice at 0°C cool a drink more effectively than water at 0°C?",
+      "text": "Why does ice at 0°C cool a drink more effectively than water at 0°C?",
       "ans": "1 g of ice absorbs 336 J of specific latent heat of fusion from the drink before becoming 0°C water.",
       "sol": "Latent heat of ice is 336 J/g.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9494,7 +9494,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 19] State the Principle of Moments and give one condition for a body to be in static equilibrium.",
+      "text": "State the Principle of Moments and give one condition for a body to be in static equilibrium.",
       "ans": "Sum of clockwise moments = Sum of anticlockwise moments about pivot; resultant force = 0.",
       "sol": "Both translational and rotational equilibrium must hold.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9503,7 +9503,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 19] State two conditions necessary for Total Internal Reflection (TIR) to occur.",
+      "text": "State two conditions necessary for Total Internal Reflection (TIR) to occur.",
       "ans": "1. Light must travel from optically denser to rarer medium. 2. Angle of incidence > Critical angle.",
       "sol": "Used in optical fibres and right-angled prisms.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9512,7 +9512,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 19] Why does ice at 0°C cool a drink more effectively than water at 0°C?",
+      "text": "Why does ice at 0°C cool a drink more effectively than water at 0°C?",
       "ans": "1 g of ice absorbs 336 J of specific latent heat of fusion from the drink before becoming 0°C water.",
       "sol": "Latent heat of ice is 336 J/g.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9521,7 +9521,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 20] State the Principle of Moments and give one condition for a body to be in static equilibrium.",
+      "text": "State the Principle of Moments and give one condition for a body to be in static equilibrium.",
       "ans": "Sum of clockwise moments = Sum of anticlockwise moments about pivot; resultant force = 0.",
       "sol": "Both translational and rotational equilibrium must hold.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9530,7 +9530,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 20] State two conditions necessary for Total Internal Reflection (TIR) to occur.",
+      "text": "State two conditions necessary for Total Internal Reflection (TIR) to occur.",
       "ans": "1. Light must travel from optically denser to rarer medium. 2. Angle of incidence > Critical angle.",
       "sol": "Used in optical fibres and right-angled prisms.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9539,7 +9539,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 20] Why does ice at 0°C cool a drink more effectively than water at 0°C?",
+      "text": "Why does ice at 0°C cool a drink more effectively than water at 0°C?",
       "ans": "1 g of ice absorbs 336 J of specific latent heat of fusion from the drink before becoming 0°C water.",
       "sol": "Latent heat of ice is 336 J/g.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9548,7 +9548,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 21] State the Principle of Moments and give one condition for a body to be in static equilibrium.",
+      "text": "State the Principle of Moments and give one condition for a body to be in static equilibrium.",
       "ans": "Sum of clockwise moments = Sum of anticlockwise moments about pivot; resultant force = 0.",
       "sol": "Both translational and rotational equilibrium must hold.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9557,7 +9557,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 21] State two conditions necessary for Total Internal Reflection (TIR) to occur.",
+      "text": "State two conditions necessary for Total Internal Reflection (TIR) to occur.",
       "ans": "1. Light must travel from optically denser to rarer medium. 2. Angle of incidence > Critical angle.",
       "sol": "Used in optical fibres and right-angled prisms.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9566,7 +9566,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 21] Why does ice at 0°C cool a drink more effectively than water at 0°C?",
+      "text": "Why does ice at 0°C cool a drink more effectively than water at 0°C?",
       "ans": "1 g of ice absorbs 336 J of specific latent heat of fusion from the drink before becoming 0°C water.",
       "sol": "Latent heat of ice is 336 J/g.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9575,7 +9575,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 22] State the Principle of Moments and give one condition for a body to be in static equilibrium.",
+      "text": "State the Principle of Moments and give one condition for a body to be in static equilibrium.",
       "ans": "Sum of clockwise moments = Sum of anticlockwise moments about pivot; resultant force = 0.",
       "sol": "Both translational and rotational equilibrium must hold.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9584,7 +9584,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 22] State two conditions necessary for Total Internal Reflection (TIR) to occur.",
+      "text": "State two conditions necessary for Total Internal Reflection (TIR) to occur.",
       "ans": "1. Light must travel from optically denser to rarer medium. 2. Angle of incidence > Critical angle.",
       "sol": "Used in optical fibres and right-angled prisms.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9593,7 +9593,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 22] Why does ice at 0°C cool a drink more effectively than water at 0°C?",
+      "text": "Why does ice at 0°C cool a drink more effectively than water at 0°C?",
       "ans": "1 g of ice absorbs 336 J of specific latent heat of fusion from the drink before becoming 0°C water.",
       "sol": "Latent heat of ice is 336 J/g.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9602,7 +9602,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 23] State the Principle of Moments and give one condition for a body to be in static equilibrium.",
+      "text": "State the Principle of Moments and give one condition for a body to be in static equilibrium.",
       "ans": "Sum of clockwise moments = Sum of anticlockwise moments about pivot; resultant force = 0.",
       "sol": "Both translational and rotational equilibrium must hold.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9611,7 +9611,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 23] State two conditions necessary for Total Internal Reflection (TIR) to occur.",
+      "text": "State two conditions necessary for Total Internal Reflection (TIR) to occur.",
       "ans": "1. Light must travel from optically denser to rarer medium. 2. Angle of incidence > Critical angle.",
       "sol": "Used in optical fibres and right-angled prisms.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9620,7 +9620,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 23] Why does ice at 0°C cool a drink more effectively than water at 0°C?",
+      "text": "Why does ice at 0°C cool a drink more effectively than water at 0°C?",
       "ans": "1 g of ice absorbs 336 J of specific latent heat of fusion from the drink before becoming 0°C water.",
       "sol": "Latent heat of ice is 336 J/g.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9629,7 +9629,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 24] State the Principle of Moments and give one condition for a body to be in static equilibrium.",
+      "text": "State the Principle of Moments and give one condition for a body to be in static equilibrium.",
       "ans": "Sum of clockwise moments = Sum of anticlockwise moments about pivot; resultant force = 0.",
       "sol": "Both translational and rotational equilibrium must hold.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9638,7 +9638,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 24] State two conditions necessary for Total Internal Reflection (TIR) to occur.",
+      "text": "State two conditions necessary for Total Internal Reflection (TIR) to occur.",
       "ans": "1. Light must travel from optically denser to rarer medium. 2. Angle of incidence > Critical angle.",
       "sol": "Used in optical fibres and right-angled prisms.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9647,7 +9647,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 24] Why does ice at 0°C cool a drink more effectively than water at 0°C?",
+      "text": "Why does ice at 0°C cool a drink more effectively than water at 0°C?",
       "ans": "1 g of ice absorbs 336 J of specific latent heat of fusion from the drink before becoming 0°C water.",
       "sol": "Latent heat of ice is 336 J/g.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9656,7 +9656,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 25] State the Principle of Moments and give one condition for a body to be in static equilibrium.",
+      "text": "State the Principle of Moments and give one condition for a body to be in static equilibrium.",
       "ans": "Sum of clockwise moments = Sum of anticlockwise moments about pivot; resultant force = 0.",
       "sol": "Both translational and rotational equilibrium must hold.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9665,7 +9665,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 25] State two conditions necessary for Total Internal Reflection (TIR) to occur.",
+      "text": "State two conditions necessary for Total Internal Reflection (TIR) to occur.",
       "ans": "1. Light must travel from optically denser to rarer medium. 2. Angle of incidence > Critical angle.",
       "sol": "Used in optical fibres and right-angled prisms.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9674,7 +9674,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 25] Why does ice at 0°C cool a drink more effectively than water at 0°C?",
+      "text": "Why does ice at 0°C cool a drink more effectively than water at 0°C?",
       "ans": "1 g of ice absorbs 336 J of specific latent heat of fusion from the drink before becoming 0°C water.",
       "sol": "Latent heat of ice is 336 J/g.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9683,7 +9683,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 26] State the Principle of Moments and give one condition for a body to be in static equilibrium.",
+      "text": "State the Principle of Moments and give one condition for a body to be in static equilibrium.",
       "ans": "Sum of clockwise moments = Sum of anticlockwise moments about pivot; resultant force = 0.",
       "sol": "Both translational and rotational equilibrium must hold.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9692,7 +9692,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 26] State two conditions necessary for Total Internal Reflection (TIR) to occur.",
+      "text": "State two conditions necessary for Total Internal Reflection (TIR) to occur.",
       "ans": "1. Light must travel from optically denser to rarer medium. 2. Angle of incidence > Critical angle.",
       "sol": "Used in optical fibres and right-angled prisms.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9701,7 +9701,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 26] Why does ice at 0°C cool a drink more effectively than water at 0°C?",
+      "text": "Why does ice at 0°C cool a drink more effectively than water at 0°C?",
       "ans": "1 g of ice absorbs 336 J of specific latent heat of fusion from the drink before becoming 0°C water.",
       "sol": "Latent heat of ice is 336 J/g.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9710,7 +9710,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 27] State the Principle of Moments and give one condition for a body to be in static equilibrium.",
+      "text": "State the Principle of Moments and give one condition for a body to be in static equilibrium.",
       "ans": "Sum of clockwise moments = Sum of anticlockwise moments about pivot; resultant force = 0.",
       "sol": "Both translational and rotational equilibrium must hold.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9719,7 +9719,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 27] State two conditions necessary for Total Internal Reflection (TIR) to occur.",
+      "text": "State two conditions necessary for Total Internal Reflection (TIR) to occur.",
       "ans": "1. Light must travel from optically denser to rarer medium. 2. Angle of incidence > Critical angle.",
       "sol": "Used in optical fibres and right-angled prisms.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9728,7 +9728,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 27] Why does ice at 0°C cool a drink more effectively than water at 0°C?",
+      "text": "Why does ice at 0°C cool a drink more effectively than water at 0°C?",
       "ans": "1 g of ice absorbs 336 J of specific latent heat of fusion from the drink before becoming 0°C water.",
       "sol": "Latent heat of ice is 336 J/g.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9737,7 +9737,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 28] State the Principle of Moments and give one condition for a body to be in static equilibrium.",
+      "text": "State the Principle of Moments and give one condition for a body to be in static equilibrium.",
       "ans": "Sum of clockwise moments = Sum of anticlockwise moments about pivot; resultant force = 0.",
       "sol": "Both translational and rotational equilibrium must hold.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9746,7 +9746,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 28] State two conditions necessary for Total Internal Reflection (TIR) to occur.",
+      "text": "State two conditions necessary for Total Internal Reflection (TIR) to occur.",
       "ans": "1. Light must travel from optically denser to rarer medium. 2. Angle of incidence > Critical angle.",
       "sol": "Used in optical fibres and right-angled prisms.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9755,7 +9755,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 28] Why does ice at 0°C cool a drink more effectively than water at 0°C?",
+      "text": "Why does ice at 0°C cool a drink more effectively than water at 0°C?",
       "ans": "1 g of ice absorbs 336 J of specific latent heat of fusion from the drink before becoming 0°C water.",
       "sol": "Latent heat of ice is 336 J/g.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9764,7 +9764,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 29] State the Principle of Moments and give one condition for a body to be in static equilibrium.",
+      "text": "State the Principle of Moments and give one condition for a body to be in static equilibrium.",
       "ans": "Sum of clockwise moments = Sum of anticlockwise moments about pivot; resultant force = 0.",
       "sol": "Both translational and rotational equilibrium must hold.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9773,7 +9773,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 29] State two conditions necessary for Total Internal Reflection (TIR) to occur.",
+      "text": "State two conditions necessary for Total Internal Reflection (TIR) to occur.",
       "ans": "1. Light must travel from optically denser to rarer medium. 2. Angle of incidence > Critical angle.",
       "sol": "Used in optical fibres and right-angled prisms.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9782,7 +9782,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 29] Why does ice at 0°C cool a drink more effectively than water at 0°C?",
+      "text": "Why does ice at 0°C cool a drink more effectively than water at 0°C?",
       "ans": "1 g of ice absorbs 336 J of specific latent heat of fusion from the drink before becoming 0°C water.",
       "sol": "Latent heat of ice is 336 J/g.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9791,7 +9791,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 30] State the Principle of Moments and give one condition for a body to be in static equilibrium.",
+      "text": "State the Principle of Moments and give one condition for a body to be in static equilibrium.",
       "ans": "Sum of clockwise moments = Sum of anticlockwise moments about pivot; resultant force = 0.",
       "sol": "Both translational and rotational equilibrium must hold.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9800,7 +9800,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 30] State two conditions necessary for Total Internal Reflection (TIR) to occur.",
+      "text": "State two conditions necessary for Total Internal Reflection (TIR) to occur.",
       "ans": "1. Light must travel from optically denser to rarer medium. 2. Angle of incidence > Critical angle.",
       "sol": "Used in optical fibres and right-angled prisms.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9809,7 +9809,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 30] Why does ice at 0°C cool a drink more effectively than water at 0°C?",
+      "text": "Why does ice at 0°C cool a drink more effectively than water at 0°C?",
       "ans": "1 g of ice absorbs 336 J of specific latent heat of fusion from the drink before becoming 0°C water.",
       "sol": "Latent heat of ice is 336 J/g.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9818,7 +9818,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 31] State the Principle of Moments and give one condition for a body to be in static equilibrium.",
+      "text": "State the Principle of Moments and give one condition for a body to be in static equilibrium.",
       "ans": "Sum of clockwise moments = Sum of anticlockwise moments about pivot; resultant force = 0.",
       "sol": "Both translational and rotational equilibrium must hold.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9827,7 +9827,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 31] State two conditions necessary for Total Internal Reflection (TIR) to occur.",
+      "text": "State two conditions necessary for Total Internal Reflection (TIR) to occur.",
       "ans": "1. Light must travel from optically denser to rarer medium. 2. Angle of incidence > Critical angle.",
       "sol": "Used in optical fibres and right-angled prisms.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9836,7 +9836,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 31] Why does ice at 0°C cool a drink more effectively than water at 0°C?",
+      "text": "Why does ice at 0°C cool a drink more effectively than water at 0°C?",
       "ans": "1 g of ice absorbs 336 J of specific latent heat of fusion from the drink before becoming 0°C water.",
       "sol": "Latent heat of ice is 336 J/g.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9845,7 +9845,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 32] State the Principle of Moments and give one condition for a body to be in static equilibrium.",
+      "text": "State the Principle of Moments and give one condition for a body to be in static equilibrium.",
       "ans": "Sum of clockwise moments = Sum of anticlockwise moments about pivot; resultant force = 0.",
       "sol": "Both translational and rotational equilibrium must hold.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9854,7 +9854,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 32] State two conditions necessary for Total Internal Reflection (TIR) to occur.",
+      "text": "State two conditions necessary for Total Internal Reflection (TIR) to occur.",
       "ans": "1. Light must travel from optically denser to rarer medium. 2. Angle of incidence > Critical angle.",
       "sol": "Used in optical fibres and right-angled prisms.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9863,7 +9863,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 32] Why does ice at 0°C cool a drink more effectively than water at 0°C?",
+      "text": "Why does ice at 0°C cool a drink more effectively than water at 0°C?",
       "ans": "1 g of ice absorbs 336 J of specific latent heat of fusion from the drink before becoming 0°C water.",
       "sol": "Latent heat of ice is 336 J/g.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9872,7 +9872,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 33] State the Principle of Moments and give one condition for a body to be in static equilibrium.",
+      "text": "State the Principle of Moments and give one condition for a body to be in static equilibrium.",
       "ans": "Sum of clockwise moments = Sum of anticlockwise moments about pivot; resultant force = 0.",
       "sol": "Both translational and rotational equilibrium must hold.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9881,7 +9881,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 33] State two conditions necessary for Total Internal Reflection (TIR) to occur.",
+      "text": "State two conditions necessary for Total Internal Reflection (TIR) to occur.",
       "ans": "1. Light must travel from optically denser to rarer medium. 2. Angle of incidence > Critical angle.",
       "sol": "Used in optical fibres and right-angled prisms.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9890,7 +9890,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 33] Why does ice at 0°C cool a drink more effectively than water at 0°C?",
+      "text": "Why does ice at 0°C cool a drink more effectively than water at 0°C?",
       "ans": "1 g of ice absorbs 336 J of specific latent heat of fusion from the drink before becoming 0°C water.",
       "sol": "Latent heat of ice is 336 J/g.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9899,7 +9899,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 34] State the Principle of Moments and give one condition for a body to be in static equilibrium.",
+      "text": "State the Principle of Moments and give one condition for a body to be in static equilibrium.",
       "ans": "Sum of clockwise moments = Sum of anticlockwise moments about pivot; resultant force = 0.",
       "sol": "Both translational and rotational equilibrium must hold.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9908,7 +9908,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 34] State two conditions necessary for Total Internal Reflection (TIR) to occur.",
+      "text": "State two conditions necessary for Total Internal Reflection (TIR) to occur.",
       "ans": "1. Light must travel from optically denser to rarer medium. 2. Angle of incidence > Critical angle.",
       "sol": "Used in optical fibres and right-angled prisms.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9917,7 +9917,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 34] Why does ice at 0°C cool a drink more effectively than water at 0°C?",
+      "text": "Why does ice at 0°C cool a drink more effectively than water at 0°C?",
       "ans": "1 g of ice absorbs 336 J of specific latent heat of fusion from the drink before becoming 0°C water.",
       "sol": "Latent heat of ice is 336 J/g.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9926,7 +9926,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 35] State the Principle of Moments and give one condition for a body to be in static equilibrium.",
+      "text": "State the Principle of Moments and give one condition for a body to be in static equilibrium.",
       "ans": "Sum of clockwise moments = Sum of anticlockwise moments about pivot; resultant force = 0.",
       "sol": "Both translational and rotational equilibrium must hold.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9935,7 +9935,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 35] State two conditions necessary for Total Internal Reflection (TIR) to occur.",
+      "text": "State two conditions necessary for Total Internal Reflection (TIR) to occur.",
       "ans": "1. Light must travel from optically denser to rarer medium. 2. Angle of incidence > Critical angle.",
       "sol": "Used in optical fibres and right-angled prisms.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9944,7 +9944,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 35] Why does ice at 0°C cool a drink more effectively than water at 0°C?",
+      "text": "Why does ice at 0°C cool a drink more effectively than water at 0°C?",
       "ans": "1 g of ice absorbs 336 J of specific latent heat of fusion from the drink before becoming 0°C water.",
       "sol": "Latent heat of ice is 336 J/g.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9953,7 +9953,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 36] State the Principle of Moments and give one condition for a body to be in static equilibrium.",
+      "text": "State the Principle of Moments and give one condition for a body to be in static equilibrium.",
       "ans": "Sum of clockwise moments = Sum of anticlockwise moments about pivot; resultant force = 0.",
       "sol": "Both translational and rotational equilibrium must hold.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9962,7 +9962,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 36] State two conditions necessary for Total Internal Reflection (TIR) to occur.",
+      "text": "State two conditions necessary for Total Internal Reflection (TIR) to occur.",
       "ans": "1. Light must travel from optically denser to rarer medium. 2. Angle of incidence > Critical angle.",
       "sol": "Used in optical fibres and right-angled prisms.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9971,7 +9971,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 36] Why does ice at 0°C cool a drink more effectively than water at 0°C?",
+      "text": "Why does ice at 0°C cool a drink more effectively than water at 0°C?",
       "ans": "1 g of ice absorbs 336 J of specific latent heat of fusion from the drink before becoming 0°C water.",
       "sol": "Latent heat of ice is 336 J/g.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9980,7 +9980,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 37] State the Principle of Moments and give one condition for a body to be in static equilibrium.",
+      "text": "State the Principle of Moments and give one condition for a body to be in static equilibrium.",
       "ans": "Sum of clockwise moments = Sum of anticlockwise moments about pivot; resultant force = 0.",
       "sol": "Both translational and rotational equilibrium must hold.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9989,7 +9989,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 37] State two conditions necessary for Total Internal Reflection (TIR) to occur.",
+      "text": "State two conditions necessary for Total Internal Reflection (TIR) to occur.",
       "ans": "1. Light must travel from optically denser to rarer medium. 2. Angle of incidence > Critical angle.",
       "sol": "Used in optical fibres and right-angled prisms.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9998,7 +9998,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 37] Why does ice at 0°C cool a drink more effectively than water at 0°C?",
+      "text": "Why does ice at 0°C cool a drink more effectively than water at 0°C?",
       "ans": "1 g of ice absorbs 336 J of specific latent heat of fusion from the drink before becoming 0°C water.",
       "sol": "Latent heat of ice is 336 J/g.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10007,7 +10007,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 38] State the Principle of Moments and give one condition for a body to be in static equilibrium.",
+      "text": "State the Principle of Moments and give one condition for a body to be in static equilibrium.",
       "ans": "Sum of clockwise moments = Sum of anticlockwise moments about pivot; resultant force = 0.",
       "sol": "Both translational and rotational equilibrium must hold.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10016,7 +10016,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 38] State two conditions necessary for Total Internal Reflection (TIR) to occur.",
+      "text": "State two conditions necessary for Total Internal Reflection (TIR) to occur.",
       "ans": "1. Light must travel from optically denser to rarer medium. 2. Angle of incidence > Critical angle.",
       "sol": "Used in optical fibres and right-angled prisms.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10025,7 +10025,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 38] Why does ice at 0°C cool a drink more effectively than water at 0°C?",
+      "text": "Why does ice at 0°C cool a drink more effectively than water at 0°C?",
       "ans": "1 g of ice absorbs 336 J of specific latent heat of fusion from the drink before becoming 0°C water.",
       "sol": "Latent heat of ice is 336 J/g.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10034,7 +10034,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 39] State the Principle of Moments and give one condition for a body to be in static equilibrium.",
+      "text": "State the Principle of Moments and give one condition for a body to be in static equilibrium.",
       "ans": "Sum of clockwise moments = Sum of anticlockwise moments about pivot; resultant force = 0.",
       "sol": "Both translational and rotational equilibrium must hold.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10043,7 +10043,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 39] State two conditions necessary for Total Internal Reflection (TIR) to occur.",
+      "text": "State two conditions necessary for Total Internal Reflection (TIR) to occur.",
       "ans": "1. Light must travel from optically denser to rarer medium. 2. Angle of incidence > Critical angle.",
       "sol": "Used in optical fibres and right-angled prisms.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10052,7 +10052,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 39] Why does ice at 0°C cool a drink more effectively than water at 0°C?",
+      "text": "Why does ice at 0°C cool a drink more effectively than water at 0°C?",
       "ans": "1 g of ice absorbs 336 J of specific latent heat of fusion from the drink before becoming 0°C water.",
       "sol": "Latent heat of ice is 336 J/g.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10061,7 +10061,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 40] State the Principle of Moments and give one condition for a body to be in static equilibrium.",
+      "text": "State the Principle of Moments and give one condition for a body to be in static equilibrium.",
       "ans": "Sum of clockwise moments = Sum of anticlockwise moments about pivot; resultant force = 0.",
       "sol": "Both translational and rotational equilibrium must hold.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10070,7 +10070,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 40] State two conditions necessary for Total Internal Reflection (TIR) to occur.",
+      "text": "State two conditions necessary for Total Internal Reflection (TIR) to occur.",
       "ans": "1. Light must travel from optically denser to rarer medium. 2. Angle of incidence > Critical angle.",
       "sol": "Used in optical fibres and right-angled prisms.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10079,7 +10079,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 40] Why does ice at 0°C cool a drink more effectively than water at 0°C?",
+      "text": "Why does ice at 0°C cool a drink more effectively than water at 0°C?",
       "ans": "1 g of ice absorbs 336 J of specific latent heat of fusion from the drink before becoming 0°C water.",
       "sol": "Latent heat of ice is 336 J/g.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10090,7 +10090,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 1] State the Principle of Moments and give one condition for a body to be in static equilibrium.",
+      "text": "State the Principle of Moments and give one condition for a body to be in static equilibrium.",
       "ans": "Sum of clockwise moments = Sum of anticlockwise moments about pivot; resultant force = 0.",
       "sol": "Both translational and rotational equilibrium must hold.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10099,7 +10099,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 1] State two conditions necessary for Total Internal Reflection (TIR) to occur.",
+      "text": "State two conditions necessary for Total Internal Reflection (TIR) to occur.",
       "ans": "1. Light must travel from optically denser to rarer medium. 2. Angle of incidence > Critical angle.",
       "sol": "Used in optical fibres and right-angled prisms.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10108,7 +10108,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Why does ice at 0°C cool a drink more effectively than water at 0°C?",
+      "text": "Why does ice at 0°C cool a drink more effectively than water at 0°C?",
       "ans": "1 g of ice absorbs 336 J of specific latent heat of fusion from the drink before becoming 0°C water.",
       "sol": "Latent heat of ice is 336 J/g.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10117,7 +10117,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 2] State the Principle of Moments and give one condition for a body to be in static equilibrium.",
+      "text": "State the Principle of Moments and give one condition for a body to be in static equilibrium.",
       "ans": "Sum of clockwise moments = Sum of anticlockwise moments about pivot; resultant force = 0.",
       "sol": "Both translational and rotational equilibrium must hold.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10126,7 +10126,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 2] State two conditions necessary for Total Internal Reflection (TIR) to occur.",
+      "text": "State two conditions necessary for Total Internal Reflection (TIR) to occur.",
       "ans": "1. Light must travel from optically denser to rarer medium. 2. Angle of incidence > Critical angle.",
       "sol": "Used in optical fibres and right-angled prisms.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10135,7 +10135,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Why does ice at 0°C cool a drink more effectively than water at 0°C?",
+      "text": "Why does ice at 0°C cool a drink more effectively than water at 0°C?",
       "ans": "1 g of ice absorbs 336 J of specific latent heat of fusion from the drink before becoming 0°C water.",
       "sol": "Latent heat of ice is 336 J/g.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10144,7 +10144,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 3] State the Principle of Moments and give one condition for a body to be in static equilibrium.",
+      "text": "State the Principle of Moments and give one condition for a body to be in static equilibrium.",
       "ans": "Sum of clockwise moments = Sum of anticlockwise moments about pivot; resultant force = 0.",
       "sol": "Both translational and rotational equilibrium must hold.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10153,7 +10153,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 3] State two conditions necessary for Total Internal Reflection (TIR) to occur.",
+      "text": "State two conditions necessary for Total Internal Reflection (TIR) to occur.",
       "ans": "1. Light must travel from optically denser to rarer medium. 2. Angle of incidence > Critical angle.",
       "sol": "Used in optical fibres and right-angled prisms.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10162,7 +10162,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Why does ice at 0°C cool a drink more effectively than water at 0°C?",
+      "text": "Why does ice at 0°C cool a drink more effectively than water at 0°C?",
       "ans": "1 g of ice absorbs 336 J of specific latent heat of fusion from the drink before becoming 0°C water.",
       "sol": "Latent heat of ice is 336 J/g.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10171,7 +10171,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 4] State the Principle of Moments and give one condition for a body to be in static equilibrium.",
+      "text": "State the Principle of Moments and give one condition for a body to be in static equilibrium.",
       "ans": "Sum of clockwise moments = Sum of anticlockwise moments about pivot; resultant force = 0.",
       "sol": "Both translational and rotational equilibrium must hold.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10180,7 +10180,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 4] State two conditions necessary for Total Internal Reflection (TIR) to occur.",
+      "text": "State two conditions necessary for Total Internal Reflection (TIR) to occur.",
       "ans": "1. Light must travel from optically denser to rarer medium. 2. Angle of incidence > Critical angle.",
       "sol": "Used in optical fibres and right-angled prisms.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10189,7 +10189,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Why does ice at 0°C cool a drink more effectively than water at 0°C?",
+      "text": "Why does ice at 0°C cool a drink more effectively than water at 0°C?",
       "ans": "1 g of ice absorbs 336 J of specific latent heat of fusion from the drink before becoming 0°C water.",
       "sol": "Latent heat of ice is 336 J/g.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10198,7 +10198,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 5] State the Principle of Moments and give one condition for a body to be in static equilibrium.",
+      "text": "State the Principle of Moments and give one condition for a body to be in static equilibrium.",
       "ans": "Sum of clockwise moments = Sum of anticlockwise moments about pivot; resultant force = 0.",
       "sol": "Both translational and rotational equilibrium must hold.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10207,7 +10207,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 5] State two conditions necessary for Total Internal Reflection (TIR) to occur.",
+      "text": "State two conditions necessary for Total Internal Reflection (TIR) to occur.",
       "ans": "1. Light must travel from optically denser to rarer medium. 2. Angle of incidence > Critical angle.",
       "sol": "Used in optical fibres and right-angled prisms.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10216,7 +10216,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Why does ice at 0°C cool a drink more effectively than water at 0°C?",
+      "text": "Why does ice at 0°C cool a drink more effectively than water at 0°C?",
       "ans": "1 g of ice absorbs 336 J of specific latent heat of fusion from the drink before becoming 0°C water.",
       "sol": "Latent heat of ice is 336 J/g.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10225,7 +10225,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 6] State the Principle of Moments and give one condition for a body to be in static equilibrium.",
+      "text": "State the Principle of Moments and give one condition for a body to be in static equilibrium.",
       "ans": "Sum of clockwise moments = Sum of anticlockwise moments about pivot; resultant force = 0.",
       "sol": "Both translational and rotational equilibrium must hold.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10234,7 +10234,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 6] State two conditions necessary for Total Internal Reflection (TIR) to occur.",
+      "text": "State two conditions necessary for Total Internal Reflection (TIR) to occur.",
       "ans": "1. Light must travel from optically denser to rarer medium. 2. Angle of incidence > Critical angle.",
       "sol": "Used in optical fibres and right-angled prisms.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10243,7 +10243,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Why does ice at 0°C cool a drink more effectively than water at 0°C?",
+      "text": "Why does ice at 0°C cool a drink more effectively than water at 0°C?",
       "ans": "1 g of ice absorbs 336 J of specific latent heat of fusion from the drink before becoming 0°C water.",
       "sol": "Latent heat of ice is 336 J/g.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10252,7 +10252,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 7] State the Principle of Moments and give one condition for a body to be in static equilibrium.",
+      "text": "State the Principle of Moments and give one condition for a body to be in static equilibrium.",
       "ans": "Sum of clockwise moments = Sum of anticlockwise moments about pivot; resultant force = 0.",
       "sol": "Both translational and rotational equilibrium must hold.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10261,7 +10261,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 7] State two conditions necessary for Total Internal Reflection (TIR) to occur.",
+      "text": "State two conditions necessary for Total Internal Reflection (TIR) to occur.",
       "ans": "1. Light must travel from optically denser to rarer medium. 2. Angle of incidence > Critical angle.",
       "sol": "Used in optical fibres and right-angled prisms.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10270,7 +10270,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Why does ice at 0°C cool a drink more effectively than water at 0°C?",
+      "text": "Why does ice at 0°C cool a drink more effectively than water at 0°C?",
       "ans": "1 g of ice absorbs 336 J of specific latent heat of fusion from the drink before becoming 0°C water.",
       "sol": "Latent heat of ice is 336 J/g.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10279,7 +10279,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 8] State the Principle of Moments and give one condition for a body to be in static equilibrium.",
+      "text": "State the Principle of Moments and give one condition for a body to be in static equilibrium.",
       "ans": "Sum of clockwise moments = Sum of anticlockwise moments about pivot; resultant force = 0.",
       "sol": "Both translational and rotational equilibrium must hold.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10288,7 +10288,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 8] State two conditions necessary for Total Internal Reflection (TIR) to occur.",
+      "text": "State two conditions necessary for Total Internal Reflection (TIR) to occur.",
       "ans": "1. Light must travel from optically denser to rarer medium. 2. Angle of incidence > Critical angle.",
       "sol": "Used in optical fibres and right-angled prisms.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10297,7 +10297,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Why does ice at 0°C cool a drink more effectively than water at 0°C?",
+      "text": "Why does ice at 0°C cool a drink more effectively than water at 0°C?",
       "ans": "1 g of ice absorbs 336 J of specific latent heat of fusion from the drink before becoming 0°C water.",
       "sol": "Latent heat of ice is 336 J/g.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10306,7 +10306,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 9] State the Principle of Moments and give one condition for a body to be in static equilibrium.",
+      "text": "State the Principle of Moments and give one condition for a body to be in static equilibrium.",
       "ans": "Sum of clockwise moments = Sum of anticlockwise moments about pivot; resultant force = 0.",
       "sol": "Both translational and rotational equilibrium must hold.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10315,7 +10315,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 9] State two conditions necessary for Total Internal Reflection (TIR) to occur.",
+      "text": "State two conditions necessary for Total Internal Reflection (TIR) to occur.",
       "ans": "1. Light must travel from optically denser to rarer medium. 2. Angle of incidence > Critical angle.",
       "sol": "Used in optical fibres and right-angled prisms.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10324,7 +10324,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Why does ice at 0°C cool a drink more effectively than water at 0°C?",
+      "text": "Why does ice at 0°C cool a drink more effectively than water at 0°C?",
       "ans": "1 g of ice absorbs 336 J of specific latent heat of fusion from the drink before becoming 0°C water.",
       "sol": "Latent heat of ice is 336 J/g.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10333,7 +10333,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 10] State the Principle of Moments and give one condition for a body to be in static equilibrium.",
+      "text": "State the Principle of Moments and give one condition for a body to be in static equilibrium.",
       "ans": "Sum of clockwise moments = Sum of anticlockwise moments about pivot; resultant force = 0.",
       "sol": "Both translational and rotational equilibrium must hold.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10342,7 +10342,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 10] State two conditions necessary for Total Internal Reflection (TIR) to occur.",
+      "text": "State two conditions necessary for Total Internal Reflection (TIR) to occur.",
       "ans": "1. Light must travel from optically denser to rarer medium. 2. Angle of incidence > Critical angle.",
       "sol": "Used in optical fibres and right-angled prisms.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10351,7 +10351,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Why does ice at 0°C cool a drink more effectively than water at 0°C?",
+      "text": "Why does ice at 0°C cool a drink more effectively than water at 0°C?",
       "ans": "1 g of ice absorbs 336 J of specific latent heat of fusion from the drink before becoming 0°C water.",
       "sol": "Latent heat of ice is 336 J/g.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10360,7 +10360,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 11] State the Principle of Moments and give one condition for a body to be in static equilibrium.",
+      "text": "State the Principle of Moments and give one condition for a body to be in static equilibrium.",
       "ans": "Sum of clockwise moments = Sum of anticlockwise moments about pivot; resultant force = 0.",
       "sol": "Both translational and rotational equilibrium must hold.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10369,7 +10369,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 11] State two conditions necessary for Total Internal Reflection (TIR) to occur.",
+      "text": "State two conditions necessary for Total Internal Reflection (TIR) to occur.",
       "ans": "1. Light must travel from optically denser to rarer medium. 2. Angle of incidence > Critical angle.",
       "sol": "Used in optical fibres and right-angled prisms.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10378,7 +10378,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Why does ice at 0°C cool a drink more effectively than water at 0°C?",
+      "text": "Why does ice at 0°C cool a drink more effectively than water at 0°C?",
       "ans": "1 g of ice absorbs 336 J of specific latent heat of fusion from the drink before becoming 0°C water.",
       "sol": "Latent heat of ice is 336 J/g.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10387,7 +10387,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 12] State the Principle of Moments and give one condition for a body to be in static equilibrium.",
+      "text": "State the Principle of Moments and give one condition for a body to be in static equilibrium.",
       "ans": "Sum of clockwise moments = Sum of anticlockwise moments about pivot; resultant force = 0.",
       "sol": "Both translational and rotational equilibrium must hold.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10396,7 +10396,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 12] State two conditions necessary for Total Internal Reflection (TIR) to occur.",
+      "text": "State two conditions necessary for Total Internal Reflection (TIR) to occur.",
       "ans": "1. Light must travel from optically denser to rarer medium. 2. Angle of incidence > Critical angle.",
       "sol": "Used in optical fibres and right-angled prisms.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10405,7 +10405,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Why does ice at 0°C cool a drink more effectively than water at 0°C?",
+      "text": "Why does ice at 0°C cool a drink more effectively than water at 0°C?",
       "ans": "1 g of ice absorbs 336 J of specific latent heat of fusion from the drink before becoming 0°C water.",
       "sol": "Latent heat of ice is 336 J/g.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10414,7 +10414,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 13] State the Principle of Moments and give one condition for a body to be in static equilibrium.",
+      "text": "State the Principle of Moments and give one condition for a body to be in static equilibrium.",
       "ans": "Sum of clockwise moments = Sum of anticlockwise moments about pivot; resultant force = 0.",
       "sol": "Both translational and rotational equilibrium must hold.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10423,7 +10423,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "topic": "Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses",
       "difficulty": "Moderate",
-      "text": "[Set 13] State two conditions necessary for Total Internal Reflection (TIR) to occur.",
+      "text": "State two conditions necessary for Total Internal Reflection (TIR) to occur.",
       "ans": "1. Light must travel from optically denser to rarer medium. 2. Angle of incidence > Critical angle.",
       "sol": "Used in optical fibres and right-angled prisms.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10432,7 +10432,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "topic": "Calorimetry (Specific Heat Capacity & Latent Heat)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Why does ice at 0°C cool a drink more effectively than water at 0°C?",
+      "text": "Why does ice at 0°C cool a drink more effectively than water at 0°C?",
       "ans": "1 g of ice absorbs 336 J of specific latent heat of fusion from the drink before becoming 0°C water.",
       "sol": "Latent heat of ice is 336 J/g.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10441,7 +10441,7 @@ export const ICSE_10_PHYSICS_BANK = {
       "chapter": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "topic": "Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)",
       "difficulty": "Moderate",
-      "text": "[Set 14] State the Principle of Moments and give one condition for a body to be in static equilibrium.",
+      "text": "State the Principle of Moments and give one condition for a body to be in static equilibrium.",
       "ans": "Sum of clockwise moments = Sum of anticlockwise moments about pivot; resultant force = 0.",
       "sol": "Both translational and rotational equilibrium must hold.",
       "rubric": "2 marks for accurate explanation / working."

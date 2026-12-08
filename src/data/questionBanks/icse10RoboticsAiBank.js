@@ -5,7 +5,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 1] Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
+      "text": "Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
       "options": [
         "First Law",
         "Second Law",
@@ -20,7 +20,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 1] Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
+      "text": "Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
       "options": [
         "Industrial Articulated Robot",
         "Autonomous Underwater Vehicle",
@@ -35,7 +35,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 1] An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 1000 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
+      "text": "An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 1000 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
       "options": [
         "17.0 cm",
         "34.0 cm",
@@ -50,7 +50,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 1] Which sensor detects line-following black vs white contrast on a robot floor track?",
+      "text": "Which sensor detects line-following black vs white contrast on a robot floor track?",
       "options": [
         "IR (Infrared) Proximity/Reflectance Sensor",
         "DHT11 Temperature Sensor",
@@ -65,7 +65,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 1] Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
+      "text": "Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
       "options": [
         "Servo Motor",
         "DC Geared Motor without encoder",
@@ -80,7 +80,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 1] In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
+      "text": "In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
       "options": [
         "loop()",
         "main()",
@@ -95,7 +95,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 1] What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
+      "text": "What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
       "options": [
         "To limit current and prevent the LED from burning out",
         "To amplify voltage to 12 V",
@@ -110,7 +110,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 1] Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
+      "text": "Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
       "options": [
         "Supervised Learning",
         "Unsupervised Learning",
@@ -125,7 +125,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 1] Which AI domain enables a robot camera to detect stop signs and pedestrians?",
+      "text": "Which AI domain enables a robot camera to detect stop signs and pedestrians?",
       "options": [
         "Computer Vision",
         "Natural Language Processing",
@@ -140,7 +140,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 1] What is the output of Python code: `nums = [2, 4, 6]; print(sum(nums))`?",
+      "text": "What is the output of Python code: `nums = [2, 4, 6]; print(sum(nums))`?",
       "options": [
         "12",
         "6",
@@ -155,7 +155,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Which Python library is primarily used for numerical arrays and matrix operations in AI?",
+      "text": "Which Python library is primarily used for numerical arrays and matrix operations in AI?",
       "options": [
         "NumPy",
         "Turtle",
@@ -170,7 +170,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 1] In Python, which data structure is immutable and enclosed in parentheses `()`?",
+      "text": "In Python, which data structure is immutable and enclosed in parentheses `()`?",
       "options": [
         "Tuple",
         "List",
@@ -185,7 +185,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 1] What are the 4Ws in Problem Scoping of the AI Project Cycle?",
+      "text": "What are the 4Ws in Problem Scoping of the AI Project Cycle?",
       "options": [
         "Who, What, Where, Why",
         "When, Which, Whose, How",
@@ -200,7 +200,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 1] Which evaluation metric measures the proportion of predicted positives that are truly positive?",
+      "text": "Which evaluation metric measures the proportion of predicted positives that are truly positive?",
       "options": [
         "Precision",
         "Recall",
@@ -215,7 +215,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 1] Why must training datasets for medical/hiring AI models be audited for demographic representation?",
+      "text": "Why must training datasets for medical/hiring AI models be audited for demographic representation?",
       "options": [
         "To prevent algorithmic bias and unfair discrimination",
         "To increase file size",
@@ -230,7 +230,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 2] Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
+      "text": "Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
       "options": [
         "First Law",
         "Second Law",
@@ -245,7 +245,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 2] Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
+      "text": "Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
       "options": [
         "Industrial Articulated Robot",
         "Autonomous Underwater Vehicle",
@@ -260,7 +260,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 2] An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 1100 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
+      "text": "An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 1100 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
       "options": [
         "18.7 cm",
         "37.4 cm",
@@ -275,7 +275,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 2] Which sensor detects line-following black vs white contrast on a robot floor track?",
+      "text": "Which sensor detects line-following black vs white contrast on a robot floor track?",
       "options": [
         "IR (Infrared) Proximity/Reflectance Sensor",
         "DHT11 Temperature Sensor",
@@ -290,7 +290,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 2] Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
+      "text": "Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
       "options": [
         "Servo Motor",
         "DC Geared Motor without encoder",
@@ -305,7 +305,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 2] In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
+      "text": "In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
       "options": [
         "loop()",
         "main()",
@@ -320,7 +320,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 2] What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
+      "text": "What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
       "options": [
         "To limit current and prevent the LED from burning out",
         "To amplify voltage to 12 V",
@@ -335,7 +335,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 2] Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
+      "text": "Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
       "options": [
         "Supervised Learning",
         "Unsupervised Learning",
@@ -350,7 +350,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 2] Which AI domain enables a robot camera to detect stop signs and pedestrians?",
+      "text": "Which AI domain enables a robot camera to detect stop signs and pedestrians?",
       "options": [
         "Computer Vision",
         "Natural Language Processing",
@@ -365,7 +365,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 2] What is the output of Python code: `nums = [3, 5, 7]; print(sum(nums))`?",
+      "text": "What is the output of Python code: `nums = [3, 5, 7]; print(sum(nums))`?",
       "options": [
         "15",
         "9",
@@ -380,7 +380,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Which Python library is primarily used for numerical arrays and matrix operations in AI?",
+      "text": "Which Python library is primarily used for numerical arrays and matrix operations in AI?",
       "options": [
         "NumPy",
         "Turtle",
@@ -395,7 +395,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 2] In Python, which data structure is immutable and enclosed in parentheses `()`?",
+      "text": "In Python, which data structure is immutable and enclosed in parentheses `()`?",
       "options": [
         "Tuple",
         "List",
@@ -410,7 +410,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 2] What are the 4Ws in Problem Scoping of the AI Project Cycle?",
+      "text": "What are the 4Ws in Problem Scoping of the AI Project Cycle?",
       "options": [
         "Who, What, Where, Why",
         "When, Which, Whose, How",
@@ -425,7 +425,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 2] Which evaluation metric measures the proportion of predicted positives that are truly positive?",
+      "text": "Which evaluation metric measures the proportion of predicted positives that are truly positive?",
       "options": [
         "Precision",
         "Recall",
@@ -440,7 +440,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 2] Why must training datasets for medical/hiring AI models be audited for demographic representation?",
+      "text": "Why must training datasets for medical/hiring AI models be audited for demographic representation?",
       "options": [
         "To prevent algorithmic bias and unfair discrimination",
         "To increase file size",
@@ -455,7 +455,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 3] Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
+      "text": "Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
       "options": [
         "First Law",
         "Second Law",
@@ -470,7 +470,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 3] Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
+      "text": "Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
       "options": [
         "Industrial Articulated Robot",
         "Autonomous Underwater Vehicle",
@@ -485,7 +485,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 3] An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 1200 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
+      "text": "An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 1200 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
       "options": [
         "20.4 cm",
         "40.8 cm",
@@ -500,7 +500,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 3] Which sensor detects line-following black vs white contrast on a robot floor track?",
+      "text": "Which sensor detects line-following black vs white contrast on a robot floor track?",
       "options": [
         "IR (Infrared) Proximity/Reflectance Sensor",
         "DHT11 Temperature Sensor",
@@ -515,7 +515,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 3] Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
+      "text": "Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
       "options": [
         "Servo Motor",
         "DC Geared Motor without encoder",
@@ -530,7 +530,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 3] In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
+      "text": "In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
       "options": [
         "loop()",
         "main()",
@@ -545,7 +545,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 3] What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
+      "text": "What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
       "options": [
         "To limit current and prevent the LED from burning out",
         "To amplify voltage to 12 V",
@@ -560,7 +560,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 3] Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
+      "text": "Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
       "options": [
         "Supervised Learning",
         "Unsupervised Learning",
@@ -575,7 +575,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 3] Which AI domain enables a robot camera to detect stop signs and pedestrians?",
+      "text": "Which AI domain enables a robot camera to detect stop signs and pedestrians?",
       "options": [
         "Computer Vision",
         "Natural Language Processing",
@@ -590,7 +590,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 3] What is the output of Python code: `nums = [4, 6, 8]; print(sum(nums))`?",
+      "text": "What is the output of Python code: `nums = [4, 6, 8]; print(sum(nums))`?",
       "options": [
         "18",
         "12",
@@ -605,7 +605,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Which Python library is primarily used for numerical arrays and matrix operations in AI?",
+      "text": "Which Python library is primarily used for numerical arrays and matrix operations in AI?",
       "options": [
         "NumPy",
         "Turtle",
@@ -620,7 +620,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 3] In Python, which data structure is immutable and enclosed in parentheses `()`?",
+      "text": "In Python, which data structure is immutable and enclosed in parentheses `()`?",
       "options": [
         "Tuple",
         "List",
@@ -635,7 +635,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 3] What are the 4Ws in Problem Scoping of the AI Project Cycle?",
+      "text": "What are the 4Ws in Problem Scoping of the AI Project Cycle?",
       "options": [
         "Who, What, Where, Why",
         "When, Which, Whose, How",
@@ -650,7 +650,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 3] Which evaluation metric measures the proportion of predicted positives that are truly positive?",
+      "text": "Which evaluation metric measures the proportion of predicted positives that are truly positive?",
       "options": [
         "Precision",
         "Recall",
@@ -665,7 +665,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 3] Why must training datasets for medical/hiring AI models be audited for demographic representation?",
+      "text": "Why must training datasets for medical/hiring AI models be audited for demographic representation?",
       "options": [
         "To prevent algorithmic bias and unfair discrimination",
         "To increase file size",
@@ -680,7 +680,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 4] Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
+      "text": "Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
       "options": [
         "First Law",
         "Second Law",
@@ -695,7 +695,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 4] Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
+      "text": "Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
       "options": [
         "Industrial Articulated Robot",
         "Autonomous Underwater Vehicle",
@@ -710,7 +710,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 4] An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 1300 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
+      "text": "An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 1300 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
       "options": [
         "22.1 cm",
         "44.2 cm",
@@ -725,7 +725,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 4] Which sensor detects line-following black vs white contrast on a robot floor track?",
+      "text": "Which sensor detects line-following black vs white contrast on a robot floor track?",
       "options": [
         "IR (Infrared) Proximity/Reflectance Sensor",
         "DHT11 Temperature Sensor",
@@ -740,7 +740,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 4] Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
+      "text": "Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
       "options": [
         "Servo Motor",
         "DC Geared Motor without encoder",
@@ -755,7 +755,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 4] In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
+      "text": "In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
       "options": [
         "loop()",
         "main()",
@@ -770,7 +770,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 4] What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
+      "text": "What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
       "options": [
         "To limit current and prevent the LED from burning out",
         "To amplify voltage to 12 V",
@@ -785,7 +785,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 4] Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
+      "text": "Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
       "options": [
         "Supervised Learning",
         "Unsupervised Learning",
@@ -800,7 +800,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 4] Which AI domain enables a robot camera to detect stop signs and pedestrians?",
+      "text": "Which AI domain enables a robot camera to detect stop signs and pedestrians?",
       "options": [
         "Computer Vision",
         "Natural Language Processing",
@@ -815,7 +815,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 4] What is the output of Python code: `nums = [5, 7, 9]; print(sum(nums))`?",
+      "text": "What is the output of Python code: `nums = [5, 7, 9]; print(sum(nums))`?",
       "options": [
         "21",
         "15",
@@ -830,7 +830,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Which Python library is primarily used for numerical arrays and matrix operations in AI?",
+      "text": "Which Python library is primarily used for numerical arrays and matrix operations in AI?",
       "options": [
         "NumPy",
         "Turtle",
@@ -845,7 +845,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 4] In Python, which data structure is immutable and enclosed in parentheses `()`?",
+      "text": "In Python, which data structure is immutable and enclosed in parentheses `()`?",
       "options": [
         "Tuple",
         "List",
@@ -860,7 +860,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 4] What are the 4Ws in Problem Scoping of the AI Project Cycle?",
+      "text": "What are the 4Ws in Problem Scoping of the AI Project Cycle?",
       "options": [
         "Who, What, Where, Why",
         "When, Which, Whose, How",
@@ -875,7 +875,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 4] Which evaluation metric measures the proportion of predicted positives that are truly positive?",
+      "text": "Which evaluation metric measures the proportion of predicted positives that are truly positive?",
       "options": [
         "Precision",
         "Recall",
@@ -890,7 +890,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 4] Why must training datasets for medical/hiring AI models be audited for demographic representation?",
+      "text": "Why must training datasets for medical/hiring AI models be audited for demographic representation?",
       "options": [
         "To prevent algorithmic bias and unfair discrimination",
         "To increase file size",
@@ -905,7 +905,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 5] Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
+      "text": "Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
       "options": [
         "First Law",
         "Second Law",
@@ -920,7 +920,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 5] Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
+      "text": "Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
       "options": [
         "Industrial Articulated Robot",
         "Autonomous Underwater Vehicle",
@@ -935,7 +935,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 5] An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 1400 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
+      "text": "An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 1400 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
       "options": [
         "23.8 cm",
         "47.6 cm",
@@ -950,7 +950,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 5] Which sensor detects line-following black vs white contrast on a robot floor track?",
+      "text": "Which sensor detects line-following black vs white contrast on a robot floor track?",
       "options": [
         "IR (Infrared) Proximity/Reflectance Sensor",
         "DHT11 Temperature Sensor",
@@ -965,7 +965,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 5] Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
+      "text": "Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
       "options": [
         "Servo Motor",
         "DC Geared Motor without encoder",
@@ -980,7 +980,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 5] In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
+      "text": "In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
       "options": [
         "loop()",
         "main()",
@@ -995,7 +995,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 5] What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
+      "text": "What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
       "options": [
         "To limit current and prevent the LED from burning out",
         "To amplify voltage to 12 V",
@@ -1010,7 +1010,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 5] Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
+      "text": "Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
       "options": [
         "Supervised Learning",
         "Unsupervised Learning",
@@ -1025,7 +1025,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 5] Which AI domain enables a robot camera to detect stop signs and pedestrians?",
+      "text": "Which AI domain enables a robot camera to detect stop signs and pedestrians?",
       "options": [
         "Computer Vision",
         "Natural Language Processing",
@@ -1040,7 +1040,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 5] What is the output of Python code: `nums = [6, 8, 10]; print(sum(nums))`?",
+      "text": "What is the output of Python code: `nums = [6, 8, 10]; print(sum(nums))`?",
       "options": [
         "24",
         "18",
@@ -1055,7 +1055,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Which Python library is primarily used for numerical arrays and matrix operations in AI?",
+      "text": "Which Python library is primarily used for numerical arrays and matrix operations in AI?",
       "options": [
         "NumPy",
         "Turtle",
@@ -1070,7 +1070,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 5] In Python, which data structure is immutable and enclosed in parentheses `()`?",
+      "text": "In Python, which data structure is immutable and enclosed in parentheses `()`?",
       "options": [
         "Tuple",
         "List",
@@ -1085,7 +1085,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 5] What are the 4Ws in Problem Scoping of the AI Project Cycle?",
+      "text": "What are the 4Ws in Problem Scoping of the AI Project Cycle?",
       "options": [
         "Who, What, Where, Why",
         "When, Which, Whose, How",
@@ -1100,7 +1100,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 5] Which evaluation metric measures the proportion of predicted positives that are truly positive?",
+      "text": "Which evaluation metric measures the proportion of predicted positives that are truly positive?",
       "options": [
         "Precision",
         "Recall",
@@ -1115,7 +1115,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 5] Why must training datasets for medical/hiring AI models be audited for demographic representation?",
+      "text": "Why must training datasets for medical/hiring AI models be audited for demographic representation?",
       "options": [
         "To prevent algorithmic bias and unfair discrimination",
         "To increase file size",
@@ -1130,7 +1130,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 6] Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
+      "text": "Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
       "options": [
         "First Law",
         "Second Law",
@@ -1145,7 +1145,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 6] Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
+      "text": "Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
       "options": [
         "Industrial Articulated Robot",
         "Autonomous Underwater Vehicle",
@@ -1160,7 +1160,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 6] An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 1500 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
+      "text": "An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 1500 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
       "options": [
         "25.5 cm",
         "51.0 cm",
@@ -1175,7 +1175,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 6] Which sensor detects line-following black vs white contrast on a robot floor track?",
+      "text": "Which sensor detects line-following black vs white contrast on a robot floor track?",
       "options": [
         "IR (Infrared) Proximity/Reflectance Sensor",
         "DHT11 Temperature Sensor",
@@ -1190,7 +1190,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 6] Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
+      "text": "Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
       "options": [
         "Servo Motor",
         "DC Geared Motor without encoder",
@@ -1205,7 +1205,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 6] In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
+      "text": "In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
       "options": [
         "loop()",
         "main()",
@@ -1220,7 +1220,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 6] What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
+      "text": "What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
       "options": [
         "To limit current and prevent the LED from burning out",
         "To amplify voltage to 12 V",
@@ -1235,7 +1235,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 6] Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
+      "text": "Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
       "options": [
         "Supervised Learning",
         "Unsupervised Learning",
@@ -1250,7 +1250,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 6] Which AI domain enables a robot camera to detect stop signs and pedestrians?",
+      "text": "Which AI domain enables a robot camera to detect stop signs and pedestrians?",
       "options": [
         "Computer Vision",
         "Natural Language Processing",
@@ -1265,7 +1265,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 6] What is the output of Python code: `nums = [7, 9, 11]; print(sum(nums))`?",
+      "text": "What is the output of Python code: `nums = [7, 9, 11]; print(sum(nums))`?",
       "options": [
         "27",
         "21",
@@ -1280,7 +1280,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Which Python library is primarily used for numerical arrays and matrix operations in AI?",
+      "text": "Which Python library is primarily used for numerical arrays and matrix operations in AI?",
       "options": [
         "NumPy",
         "Turtle",
@@ -1295,7 +1295,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 6] In Python, which data structure is immutable and enclosed in parentheses `()`?",
+      "text": "In Python, which data structure is immutable and enclosed in parentheses `()`?",
       "options": [
         "Tuple",
         "List",
@@ -1310,7 +1310,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 6] What are the 4Ws in Problem Scoping of the AI Project Cycle?",
+      "text": "What are the 4Ws in Problem Scoping of the AI Project Cycle?",
       "options": [
         "Who, What, Where, Why",
         "When, Which, Whose, How",
@@ -1325,7 +1325,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 6] Which evaluation metric measures the proportion of predicted positives that are truly positive?",
+      "text": "Which evaluation metric measures the proportion of predicted positives that are truly positive?",
       "options": [
         "Precision",
         "Recall",
@@ -1340,7 +1340,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 6] Why must training datasets for medical/hiring AI models be audited for demographic representation?",
+      "text": "Why must training datasets for medical/hiring AI models be audited for demographic representation?",
       "options": [
         "To prevent algorithmic bias and unfair discrimination",
         "To increase file size",
@@ -1355,7 +1355,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 7] Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
+      "text": "Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
       "options": [
         "First Law",
         "Second Law",
@@ -1370,7 +1370,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 7] Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
+      "text": "Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
       "options": [
         "Industrial Articulated Robot",
         "Autonomous Underwater Vehicle",
@@ -1385,7 +1385,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 7] An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 1600 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
+      "text": "An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 1600 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
       "options": [
         "27.2 cm",
         "54.4 cm",
@@ -1400,7 +1400,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 7] Which sensor detects line-following black vs white contrast on a robot floor track?",
+      "text": "Which sensor detects line-following black vs white contrast on a robot floor track?",
       "options": [
         "IR (Infrared) Proximity/Reflectance Sensor",
         "DHT11 Temperature Sensor",
@@ -1415,7 +1415,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 7] Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
+      "text": "Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
       "options": [
         "Servo Motor",
         "DC Geared Motor without encoder",
@@ -1430,7 +1430,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 7] In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
+      "text": "In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
       "options": [
         "loop()",
         "main()",
@@ -1445,7 +1445,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 7] What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
+      "text": "What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
       "options": [
         "To limit current and prevent the LED from burning out",
         "To amplify voltage to 12 V",
@@ -1460,7 +1460,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 7] Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
+      "text": "Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
       "options": [
         "Supervised Learning",
         "Unsupervised Learning",
@@ -1475,7 +1475,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 7] Which AI domain enables a robot camera to detect stop signs and pedestrians?",
+      "text": "Which AI domain enables a robot camera to detect stop signs and pedestrians?",
       "options": [
         "Computer Vision",
         "Natural Language Processing",
@@ -1490,7 +1490,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 7] What is the output of Python code: `nums = [2, 4, 6]; print(sum(nums))`?",
+      "text": "What is the output of Python code: `nums = [2, 4, 6]; print(sum(nums))`?",
       "options": [
         "12",
         "6",
@@ -1505,7 +1505,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Which Python library is primarily used for numerical arrays and matrix operations in AI?",
+      "text": "Which Python library is primarily used for numerical arrays and matrix operations in AI?",
       "options": [
         "NumPy",
         "Turtle",
@@ -1520,7 +1520,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 7] In Python, which data structure is immutable and enclosed in parentheses `()`?",
+      "text": "In Python, which data structure is immutable and enclosed in parentheses `()`?",
       "options": [
         "Tuple",
         "List",
@@ -1535,7 +1535,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 7] What are the 4Ws in Problem Scoping of the AI Project Cycle?",
+      "text": "What are the 4Ws in Problem Scoping of the AI Project Cycle?",
       "options": [
         "Who, What, Where, Why",
         "When, Which, Whose, How",
@@ -1550,7 +1550,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 7] Which evaluation metric measures the proportion of predicted positives that are truly positive?",
+      "text": "Which evaluation metric measures the proportion of predicted positives that are truly positive?",
       "options": [
         "Precision",
         "Recall",
@@ -1565,7 +1565,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 7] Why must training datasets for medical/hiring AI models be audited for demographic representation?",
+      "text": "Why must training datasets for medical/hiring AI models be audited for demographic representation?",
       "options": [
         "To prevent algorithmic bias and unfair discrimination",
         "To increase file size",
@@ -1580,7 +1580,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 8] Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
+      "text": "Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
       "options": [
         "First Law",
         "Second Law",
@@ -1595,7 +1595,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 8] Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
+      "text": "Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
       "options": [
         "Industrial Articulated Robot",
         "Autonomous Underwater Vehicle",
@@ -1610,7 +1610,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 8] An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 1700 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
+      "text": "An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 1700 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
       "options": [
         "28.9 cm",
         "57.8 cm",
@@ -1625,7 +1625,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 8] Which sensor detects line-following black vs white contrast on a robot floor track?",
+      "text": "Which sensor detects line-following black vs white contrast on a robot floor track?",
       "options": [
         "IR (Infrared) Proximity/Reflectance Sensor",
         "DHT11 Temperature Sensor",
@@ -1640,7 +1640,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 8] Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
+      "text": "Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
       "options": [
         "Servo Motor",
         "DC Geared Motor without encoder",
@@ -1655,7 +1655,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 8] In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
+      "text": "In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
       "options": [
         "loop()",
         "main()",
@@ -1670,7 +1670,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 8] What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
+      "text": "What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
       "options": [
         "To limit current and prevent the LED from burning out",
         "To amplify voltage to 12 V",
@@ -1685,7 +1685,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 8] Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
+      "text": "Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
       "options": [
         "Supervised Learning",
         "Unsupervised Learning",
@@ -1700,7 +1700,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 8] Which AI domain enables a robot camera to detect stop signs and pedestrians?",
+      "text": "Which AI domain enables a robot camera to detect stop signs and pedestrians?",
       "options": [
         "Computer Vision",
         "Natural Language Processing",
@@ -1715,7 +1715,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 8] What is the output of Python code: `nums = [3, 5, 7]; print(sum(nums))`?",
+      "text": "What is the output of Python code: `nums = [3, 5, 7]; print(sum(nums))`?",
       "options": [
         "15",
         "9",
@@ -1730,7 +1730,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Which Python library is primarily used for numerical arrays and matrix operations in AI?",
+      "text": "Which Python library is primarily used for numerical arrays and matrix operations in AI?",
       "options": [
         "NumPy",
         "Turtle",
@@ -1745,7 +1745,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 8] In Python, which data structure is immutable and enclosed in parentheses `()`?",
+      "text": "In Python, which data structure is immutable and enclosed in parentheses `()`?",
       "options": [
         "Tuple",
         "List",
@@ -1760,7 +1760,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 8] What are the 4Ws in Problem Scoping of the AI Project Cycle?",
+      "text": "What are the 4Ws in Problem Scoping of the AI Project Cycle?",
       "options": [
         "Who, What, Where, Why",
         "When, Which, Whose, How",
@@ -1775,7 +1775,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 8] Which evaluation metric measures the proportion of predicted positives that are truly positive?",
+      "text": "Which evaluation metric measures the proportion of predicted positives that are truly positive?",
       "options": [
         "Precision",
         "Recall",
@@ -1790,7 +1790,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 8] Why must training datasets for medical/hiring AI models be audited for demographic representation?",
+      "text": "Why must training datasets for medical/hiring AI models be audited for demographic representation?",
       "options": [
         "To prevent algorithmic bias and unfair discrimination",
         "To increase file size",
@@ -1805,7 +1805,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 9] Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
+      "text": "Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
       "options": [
         "First Law",
         "Second Law",
@@ -1820,7 +1820,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 9] Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
+      "text": "Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
       "options": [
         "Industrial Articulated Robot",
         "Autonomous Underwater Vehicle",
@@ -1835,7 +1835,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 9] An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 1800 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
+      "text": "An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 1800 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
       "options": [
         "30.6 cm",
         "61.2 cm",
@@ -1850,7 +1850,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 9] Which sensor detects line-following black vs white contrast on a robot floor track?",
+      "text": "Which sensor detects line-following black vs white contrast on a robot floor track?",
       "options": [
         "IR (Infrared) Proximity/Reflectance Sensor",
         "DHT11 Temperature Sensor",
@@ -1865,7 +1865,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 9] Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
+      "text": "Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
       "options": [
         "Servo Motor",
         "DC Geared Motor without encoder",
@@ -1880,7 +1880,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 9] In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
+      "text": "In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
       "options": [
         "loop()",
         "main()",
@@ -1895,7 +1895,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 9] What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
+      "text": "What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
       "options": [
         "To limit current and prevent the LED from burning out",
         "To amplify voltage to 12 V",
@@ -1910,7 +1910,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 9] Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
+      "text": "Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
       "options": [
         "Supervised Learning",
         "Unsupervised Learning",
@@ -1925,7 +1925,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 9] Which AI domain enables a robot camera to detect stop signs and pedestrians?",
+      "text": "Which AI domain enables a robot camera to detect stop signs and pedestrians?",
       "options": [
         "Computer Vision",
         "Natural Language Processing",
@@ -1940,7 +1940,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 9] What is the output of Python code: `nums = [4, 6, 8]; print(sum(nums))`?",
+      "text": "What is the output of Python code: `nums = [4, 6, 8]; print(sum(nums))`?",
       "options": [
         "18",
         "12",
@@ -1955,7 +1955,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Which Python library is primarily used for numerical arrays and matrix operations in AI?",
+      "text": "Which Python library is primarily used for numerical arrays and matrix operations in AI?",
       "options": [
         "NumPy",
         "Turtle",
@@ -1970,7 +1970,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 9] In Python, which data structure is immutable and enclosed in parentheses `()`?",
+      "text": "In Python, which data structure is immutable and enclosed in parentheses `()`?",
       "options": [
         "Tuple",
         "List",
@@ -1985,7 +1985,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 9] What are the 4Ws in Problem Scoping of the AI Project Cycle?",
+      "text": "What are the 4Ws in Problem Scoping of the AI Project Cycle?",
       "options": [
         "Who, What, Where, Why",
         "When, Which, Whose, How",
@@ -2000,7 +2000,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 9] Which evaluation metric measures the proportion of predicted positives that are truly positive?",
+      "text": "Which evaluation metric measures the proportion of predicted positives that are truly positive?",
       "options": [
         "Precision",
         "Recall",
@@ -2015,7 +2015,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 9] Why must training datasets for medical/hiring AI models be audited for demographic representation?",
+      "text": "Why must training datasets for medical/hiring AI models be audited for demographic representation?",
       "options": [
         "To prevent algorithmic bias and unfair discrimination",
         "To increase file size",
@@ -2030,7 +2030,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 10] Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
+      "text": "Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
       "options": [
         "First Law",
         "Second Law",
@@ -2045,7 +2045,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 10] Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
+      "text": "Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
       "options": [
         "Industrial Articulated Robot",
         "Autonomous Underwater Vehicle",
@@ -2060,7 +2060,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 10] An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 1900 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
+      "text": "An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 1900 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
       "options": [
         "32.3 cm",
         "64.6 cm",
@@ -2075,7 +2075,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 10] Which sensor detects line-following black vs white contrast on a robot floor track?",
+      "text": "Which sensor detects line-following black vs white contrast on a robot floor track?",
       "options": [
         "IR (Infrared) Proximity/Reflectance Sensor",
         "DHT11 Temperature Sensor",
@@ -2090,7 +2090,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 10] Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
+      "text": "Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
       "options": [
         "Servo Motor",
         "DC Geared Motor without encoder",
@@ -2105,7 +2105,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 10] In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
+      "text": "In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
       "options": [
         "loop()",
         "main()",
@@ -2120,7 +2120,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 10] What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
+      "text": "What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
       "options": [
         "To limit current and prevent the LED from burning out",
         "To amplify voltage to 12 V",
@@ -2135,7 +2135,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 10] Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
+      "text": "Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
       "options": [
         "Supervised Learning",
         "Unsupervised Learning",
@@ -2150,7 +2150,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 10] Which AI domain enables a robot camera to detect stop signs and pedestrians?",
+      "text": "Which AI domain enables a robot camera to detect stop signs and pedestrians?",
       "options": [
         "Computer Vision",
         "Natural Language Processing",
@@ -2165,7 +2165,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 10] What is the output of Python code: `nums = [5, 7, 9]; print(sum(nums))`?",
+      "text": "What is the output of Python code: `nums = [5, 7, 9]; print(sum(nums))`?",
       "options": [
         "21",
         "15",
@@ -2180,7 +2180,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Which Python library is primarily used for numerical arrays and matrix operations in AI?",
+      "text": "Which Python library is primarily used for numerical arrays and matrix operations in AI?",
       "options": [
         "NumPy",
         "Turtle",
@@ -2195,7 +2195,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 10] In Python, which data structure is immutable and enclosed in parentheses `()`?",
+      "text": "In Python, which data structure is immutable and enclosed in parentheses `()`?",
       "options": [
         "Tuple",
         "List",
@@ -2210,7 +2210,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 10] What are the 4Ws in Problem Scoping of the AI Project Cycle?",
+      "text": "What are the 4Ws in Problem Scoping of the AI Project Cycle?",
       "options": [
         "Who, What, Where, Why",
         "When, Which, Whose, How",
@@ -2225,7 +2225,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 10] Which evaluation metric measures the proportion of predicted positives that are truly positive?",
+      "text": "Which evaluation metric measures the proportion of predicted positives that are truly positive?",
       "options": [
         "Precision",
         "Recall",
@@ -2240,7 +2240,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 10] Why must training datasets for medical/hiring AI models be audited for demographic representation?",
+      "text": "Why must training datasets for medical/hiring AI models be audited for demographic representation?",
       "options": [
         "To prevent algorithmic bias and unfair discrimination",
         "To increase file size",
@@ -2255,7 +2255,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 11] Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
+      "text": "Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
       "options": [
         "First Law",
         "Second Law",
@@ -2270,7 +2270,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 11] Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
+      "text": "Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
       "options": [
         "Industrial Articulated Robot",
         "Autonomous Underwater Vehicle",
@@ -2285,7 +2285,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 11] An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 2000 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
+      "text": "An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 2000 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
       "options": [
         "34.0 cm",
         "68.0 cm",
@@ -2300,7 +2300,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 11] Which sensor detects line-following black vs white contrast on a robot floor track?",
+      "text": "Which sensor detects line-following black vs white contrast on a robot floor track?",
       "options": [
         "IR (Infrared) Proximity/Reflectance Sensor",
         "DHT11 Temperature Sensor",
@@ -2315,7 +2315,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 11] Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
+      "text": "Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
       "options": [
         "Servo Motor",
         "DC Geared Motor without encoder",
@@ -2330,7 +2330,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 11] In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
+      "text": "In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
       "options": [
         "loop()",
         "main()",
@@ -2345,7 +2345,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 11] What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
+      "text": "What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
       "options": [
         "To limit current and prevent the LED from burning out",
         "To amplify voltage to 12 V",
@@ -2360,7 +2360,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 11] Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
+      "text": "Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
       "options": [
         "Supervised Learning",
         "Unsupervised Learning",
@@ -2375,7 +2375,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 11] Which AI domain enables a robot camera to detect stop signs and pedestrians?",
+      "text": "Which AI domain enables a robot camera to detect stop signs and pedestrians?",
       "options": [
         "Computer Vision",
         "Natural Language Processing",
@@ -2390,7 +2390,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 11] What is the output of Python code: `nums = [6, 8, 10]; print(sum(nums))`?",
+      "text": "What is the output of Python code: `nums = [6, 8, 10]; print(sum(nums))`?",
       "options": [
         "24",
         "18",
@@ -2405,7 +2405,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Which Python library is primarily used for numerical arrays and matrix operations in AI?",
+      "text": "Which Python library is primarily used for numerical arrays and matrix operations in AI?",
       "options": [
         "NumPy",
         "Turtle",
@@ -2420,7 +2420,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 11] In Python, which data structure is immutable and enclosed in parentheses `()`?",
+      "text": "In Python, which data structure is immutable and enclosed in parentheses `()`?",
       "options": [
         "Tuple",
         "List",
@@ -2435,7 +2435,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 11] What are the 4Ws in Problem Scoping of the AI Project Cycle?",
+      "text": "What are the 4Ws in Problem Scoping of the AI Project Cycle?",
       "options": [
         "Who, What, Where, Why",
         "When, Which, Whose, How",
@@ -2450,7 +2450,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 11] Which evaluation metric measures the proportion of predicted positives that are truly positive?",
+      "text": "Which evaluation metric measures the proportion of predicted positives that are truly positive?",
       "options": [
         "Precision",
         "Recall",
@@ -2465,7 +2465,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 11] Why must training datasets for medical/hiring AI models be audited for demographic representation?",
+      "text": "Why must training datasets for medical/hiring AI models be audited for demographic representation?",
       "options": [
         "To prevent algorithmic bias and unfair discrimination",
         "To increase file size",
@@ -2480,7 +2480,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 12] Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
+      "text": "Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
       "options": [
         "First Law",
         "Second Law",
@@ -2495,7 +2495,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 12] Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
+      "text": "Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
       "options": [
         "Industrial Articulated Robot",
         "Autonomous Underwater Vehicle",
@@ -2510,7 +2510,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 12] An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 2100 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
+      "text": "An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 2100 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
       "options": [
         "35.7 cm",
         "71.4 cm",
@@ -2525,7 +2525,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 12] Which sensor detects line-following black vs white contrast on a robot floor track?",
+      "text": "Which sensor detects line-following black vs white contrast on a robot floor track?",
       "options": [
         "IR (Infrared) Proximity/Reflectance Sensor",
         "DHT11 Temperature Sensor",
@@ -2540,7 +2540,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 12] Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
+      "text": "Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
       "options": [
         "Servo Motor",
         "DC Geared Motor without encoder",
@@ -2555,7 +2555,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 12] In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
+      "text": "In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
       "options": [
         "loop()",
         "main()",
@@ -2570,7 +2570,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 12] What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
+      "text": "What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
       "options": [
         "To limit current and prevent the LED from burning out",
         "To amplify voltage to 12 V",
@@ -2585,7 +2585,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 12] Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
+      "text": "Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
       "options": [
         "Supervised Learning",
         "Unsupervised Learning",
@@ -2600,7 +2600,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 12] Which AI domain enables a robot camera to detect stop signs and pedestrians?",
+      "text": "Which AI domain enables a robot camera to detect stop signs and pedestrians?",
       "options": [
         "Computer Vision",
         "Natural Language Processing",
@@ -2615,7 +2615,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 12] What is the output of Python code: `nums = [7, 9, 11]; print(sum(nums))`?",
+      "text": "What is the output of Python code: `nums = [7, 9, 11]; print(sum(nums))`?",
       "options": [
         "27",
         "21",
@@ -2630,7 +2630,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Which Python library is primarily used for numerical arrays and matrix operations in AI?",
+      "text": "Which Python library is primarily used for numerical arrays and matrix operations in AI?",
       "options": [
         "NumPy",
         "Turtle",
@@ -2645,7 +2645,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 12] In Python, which data structure is immutable and enclosed in parentheses `()`?",
+      "text": "In Python, which data structure is immutable and enclosed in parentheses `()`?",
       "options": [
         "Tuple",
         "List",
@@ -2660,7 +2660,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 12] What are the 4Ws in Problem Scoping of the AI Project Cycle?",
+      "text": "What are the 4Ws in Problem Scoping of the AI Project Cycle?",
       "options": [
         "Who, What, Where, Why",
         "When, Which, Whose, How",
@@ -2675,7 +2675,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 12] Which evaluation metric measures the proportion of predicted positives that are truly positive?",
+      "text": "Which evaluation metric measures the proportion of predicted positives that are truly positive?",
       "options": [
         "Precision",
         "Recall",
@@ -2690,7 +2690,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 12] Why must training datasets for medical/hiring AI models be audited for demographic representation?",
+      "text": "Why must training datasets for medical/hiring AI models be audited for demographic representation?",
       "options": [
         "To prevent algorithmic bias and unfair discrimination",
         "To increase file size",
@@ -2705,7 +2705,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 13] Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
+      "text": "Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
       "options": [
         "First Law",
         "Second Law",
@@ -2720,7 +2720,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 13] Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
+      "text": "Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
       "options": [
         "Industrial Articulated Robot",
         "Autonomous Underwater Vehicle",
@@ -2735,7 +2735,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 13] An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 2200 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
+      "text": "An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 2200 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
       "options": [
         "37.4 cm",
         "74.8 cm",
@@ -2750,7 +2750,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 13] Which sensor detects line-following black vs white contrast on a robot floor track?",
+      "text": "Which sensor detects line-following black vs white contrast on a robot floor track?",
       "options": [
         "IR (Infrared) Proximity/Reflectance Sensor",
         "DHT11 Temperature Sensor",
@@ -2765,7 +2765,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 13] Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
+      "text": "Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
       "options": [
         "Servo Motor",
         "DC Geared Motor without encoder",
@@ -2780,7 +2780,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 13] In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
+      "text": "In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
       "options": [
         "loop()",
         "main()",
@@ -2795,7 +2795,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 13] What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
+      "text": "What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
       "options": [
         "To limit current and prevent the LED from burning out",
         "To amplify voltage to 12 V",
@@ -2810,7 +2810,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 13] Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
+      "text": "Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
       "options": [
         "Supervised Learning",
         "Unsupervised Learning",
@@ -2825,7 +2825,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 13] Which AI domain enables a robot camera to detect stop signs and pedestrians?",
+      "text": "Which AI domain enables a robot camera to detect stop signs and pedestrians?",
       "options": [
         "Computer Vision",
         "Natural Language Processing",
@@ -2840,7 +2840,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 13] What is the output of Python code: `nums = [2, 4, 6]; print(sum(nums))`?",
+      "text": "What is the output of Python code: `nums = [2, 4, 6]; print(sum(nums))`?",
       "options": [
         "12",
         "6",
@@ -2855,7 +2855,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Which Python library is primarily used for numerical arrays and matrix operations in AI?",
+      "text": "Which Python library is primarily used for numerical arrays and matrix operations in AI?",
       "options": [
         "NumPy",
         "Turtle",
@@ -2870,7 +2870,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 13] In Python, which data structure is immutable and enclosed in parentheses `()`?",
+      "text": "In Python, which data structure is immutable and enclosed in parentheses `()`?",
       "options": [
         "Tuple",
         "List",
@@ -2885,7 +2885,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 13] What are the 4Ws in Problem Scoping of the AI Project Cycle?",
+      "text": "What are the 4Ws in Problem Scoping of the AI Project Cycle?",
       "options": [
         "Who, What, Where, Why",
         "When, Which, Whose, How",
@@ -2900,7 +2900,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 13] Which evaluation metric measures the proportion of predicted positives that are truly positive?",
+      "text": "Which evaluation metric measures the proportion of predicted positives that are truly positive?",
       "options": [
         "Precision",
         "Recall",
@@ -2915,7 +2915,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 13] Why must training datasets for medical/hiring AI models be audited for demographic representation?",
+      "text": "Why must training datasets for medical/hiring AI models be audited for demographic representation?",
       "options": [
         "To prevent algorithmic bias and unfair discrimination",
         "To increase file size",
@@ -2930,7 +2930,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 14] Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
+      "text": "Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
       "options": [
         "First Law",
         "Second Law",
@@ -2945,7 +2945,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 14] Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
+      "text": "Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
       "options": [
         "Industrial Articulated Robot",
         "Autonomous Underwater Vehicle",
@@ -2960,7 +2960,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 14] An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 2300 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
+      "text": "An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 2300 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
       "options": [
         "39.1 cm",
         "78.2 cm",
@@ -2975,7 +2975,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 14] Which sensor detects line-following black vs white contrast on a robot floor track?",
+      "text": "Which sensor detects line-following black vs white contrast on a robot floor track?",
       "options": [
         "IR (Infrared) Proximity/Reflectance Sensor",
         "DHT11 Temperature Sensor",
@@ -2990,7 +2990,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 14] Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
+      "text": "Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
       "options": [
         "Servo Motor",
         "DC Geared Motor without encoder",
@@ -3005,7 +3005,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 14] In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
+      "text": "In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
       "options": [
         "loop()",
         "main()",
@@ -3020,7 +3020,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 14] What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
+      "text": "What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
       "options": [
         "To limit current and prevent the LED from burning out",
         "To amplify voltage to 12 V",
@@ -3035,7 +3035,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 14] Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
+      "text": "Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
       "options": [
         "Supervised Learning",
         "Unsupervised Learning",
@@ -3050,7 +3050,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 14] Which AI domain enables a robot camera to detect stop signs and pedestrians?",
+      "text": "Which AI domain enables a robot camera to detect stop signs and pedestrians?",
       "options": [
         "Computer Vision",
         "Natural Language Processing",
@@ -3065,7 +3065,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 14] What is the output of Python code: `nums = [3, 5, 7]; print(sum(nums))`?",
+      "text": "What is the output of Python code: `nums = [3, 5, 7]; print(sum(nums))`?",
       "options": [
         "15",
         "9",
@@ -3080,7 +3080,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Which Python library is primarily used for numerical arrays and matrix operations in AI?",
+      "text": "Which Python library is primarily used for numerical arrays and matrix operations in AI?",
       "options": [
         "NumPy",
         "Turtle",
@@ -3095,7 +3095,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 14] In Python, which data structure is immutable and enclosed in parentheses `()`?",
+      "text": "In Python, which data structure is immutable and enclosed in parentheses `()`?",
       "options": [
         "Tuple",
         "List",
@@ -3110,7 +3110,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 14] What are the 4Ws in Problem Scoping of the AI Project Cycle?",
+      "text": "What are the 4Ws in Problem Scoping of the AI Project Cycle?",
       "options": [
         "Who, What, Where, Why",
         "When, Which, Whose, How",
@@ -3125,7 +3125,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 14] Which evaluation metric measures the proportion of predicted positives that are truly positive?",
+      "text": "Which evaluation metric measures the proportion of predicted positives that are truly positive?",
       "options": [
         "Precision",
         "Recall",
@@ -3140,7 +3140,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 14] Why must training datasets for medical/hiring AI models be audited for demographic representation?",
+      "text": "Why must training datasets for medical/hiring AI models be audited for demographic representation?",
       "options": [
         "To prevent algorithmic bias and unfair discrimination",
         "To increase file size",
@@ -3155,7 +3155,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 15] Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
+      "text": "Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
       "options": [
         "First Law",
         "Second Law",
@@ -3170,7 +3170,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 15] Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
+      "text": "Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
       "options": [
         "Industrial Articulated Robot",
         "Autonomous Underwater Vehicle",
@@ -3185,7 +3185,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 15] An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 2400 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
+      "text": "An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 2400 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
       "options": [
         "40.8 cm",
         "81.6 cm",
@@ -3200,7 +3200,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 15] Which sensor detects line-following black vs white contrast on a robot floor track?",
+      "text": "Which sensor detects line-following black vs white contrast on a robot floor track?",
       "options": [
         "IR (Infrared) Proximity/Reflectance Sensor",
         "DHT11 Temperature Sensor",
@@ -3215,7 +3215,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 15] Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
+      "text": "Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
       "options": [
         "Servo Motor",
         "DC Geared Motor without encoder",
@@ -3230,7 +3230,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 15] In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
+      "text": "In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
       "options": [
         "loop()",
         "main()",
@@ -3245,7 +3245,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 15] What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
+      "text": "What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
       "options": [
         "To limit current and prevent the LED from burning out",
         "To amplify voltage to 12 V",
@@ -3260,7 +3260,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 15] Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
+      "text": "Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
       "options": [
         "Supervised Learning",
         "Unsupervised Learning",
@@ -3275,7 +3275,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 15] Which AI domain enables a robot camera to detect stop signs and pedestrians?",
+      "text": "Which AI domain enables a robot camera to detect stop signs and pedestrians?",
       "options": [
         "Computer Vision",
         "Natural Language Processing",
@@ -3290,7 +3290,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 15] What is the output of Python code: `nums = [4, 6, 8]; print(sum(nums))`?",
+      "text": "What is the output of Python code: `nums = [4, 6, 8]; print(sum(nums))`?",
       "options": [
         "18",
         "12",
@@ -3305,7 +3305,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 15] Which Python library is primarily used for numerical arrays and matrix operations in AI?",
+      "text": "Which Python library is primarily used for numerical arrays and matrix operations in AI?",
       "options": [
         "NumPy",
         "Turtle",
@@ -3320,7 +3320,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 15] In Python, which data structure is immutable and enclosed in parentheses `()`?",
+      "text": "In Python, which data structure is immutable and enclosed in parentheses `()`?",
       "options": [
         "Tuple",
         "List",
@@ -3335,7 +3335,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 15] What are the 4Ws in Problem Scoping of the AI Project Cycle?",
+      "text": "What are the 4Ws in Problem Scoping of the AI Project Cycle?",
       "options": [
         "Who, What, Where, Why",
         "When, Which, Whose, How",
@@ -3350,7 +3350,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 15] Which evaluation metric measures the proportion of predicted positives that are truly positive?",
+      "text": "Which evaluation metric measures the proportion of predicted positives that are truly positive?",
       "options": [
         "Precision",
         "Recall",
@@ -3365,7 +3365,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 15] Why must training datasets for medical/hiring AI models be audited for demographic representation?",
+      "text": "Why must training datasets for medical/hiring AI models be audited for demographic representation?",
       "options": [
         "To prevent algorithmic bias and unfair discrimination",
         "To increase file size",
@@ -3380,7 +3380,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 16] Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
+      "text": "Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
       "options": [
         "First Law",
         "Second Law",
@@ -3395,7 +3395,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 16] Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
+      "text": "Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
       "options": [
         "Industrial Articulated Robot",
         "Autonomous Underwater Vehicle",
@@ -3410,7 +3410,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 16] An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 2500 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
+      "text": "An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 2500 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
       "options": [
         "42.5 cm",
         "85.0 cm",
@@ -3425,7 +3425,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 16] Which sensor detects line-following black vs white contrast on a robot floor track?",
+      "text": "Which sensor detects line-following black vs white contrast on a robot floor track?",
       "options": [
         "IR (Infrared) Proximity/Reflectance Sensor",
         "DHT11 Temperature Sensor",
@@ -3440,7 +3440,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 16] Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
+      "text": "Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
       "options": [
         "Servo Motor",
         "DC Geared Motor without encoder",
@@ -3455,7 +3455,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 16] In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
+      "text": "In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
       "options": [
         "loop()",
         "main()",
@@ -3470,7 +3470,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 16] What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
+      "text": "What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
       "options": [
         "To limit current and prevent the LED from burning out",
         "To amplify voltage to 12 V",
@@ -3485,7 +3485,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 16] Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
+      "text": "Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
       "options": [
         "Supervised Learning",
         "Unsupervised Learning",
@@ -3500,7 +3500,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 16] Which AI domain enables a robot camera to detect stop signs and pedestrians?",
+      "text": "Which AI domain enables a robot camera to detect stop signs and pedestrians?",
       "options": [
         "Computer Vision",
         "Natural Language Processing",
@@ -3515,7 +3515,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 16] What is the output of Python code: `nums = [5, 7, 9]; print(sum(nums))`?",
+      "text": "What is the output of Python code: `nums = [5, 7, 9]; print(sum(nums))`?",
       "options": [
         "21",
         "15",
@@ -3530,7 +3530,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 16] Which Python library is primarily used for numerical arrays and matrix operations in AI?",
+      "text": "Which Python library is primarily used for numerical arrays and matrix operations in AI?",
       "options": [
         "NumPy",
         "Turtle",
@@ -3545,7 +3545,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 16] In Python, which data structure is immutable and enclosed in parentheses `()`?",
+      "text": "In Python, which data structure is immutable and enclosed in parentheses `()`?",
       "options": [
         "Tuple",
         "List",
@@ -3560,7 +3560,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 16] What are the 4Ws in Problem Scoping of the AI Project Cycle?",
+      "text": "What are the 4Ws in Problem Scoping of the AI Project Cycle?",
       "options": [
         "Who, What, Where, Why",
         "When, Which, Whose, How",
@@ -3575,7 +3575,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 16] Which evaluation metric measures the proportion of predicted positives that are truly positive?",
+      "text": "Which evaluation metric measures the proportion of predicted positives that are truly positive?",
       "options": [
         "Precision",
         "Recall",
@@ -3590,7 +3590,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 16] Why must training datasets for medical/hiring AI models be audited for demographic representation?",
+      "text": "Why must training datasets for medical/hiring AI models be audited for demographic representation?",
       "options": [
         "To prevent algorithmic bias and unfair discrimination",
         "To increase file size",
@@ -3605,7 +3605,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 17] Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
+      "text": "Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
       "options": [
         "First Law",
         "Second Law",
@@ -3620,7 +3620,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 17] Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
+      "text": "Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
       "options": [
         "Industrial Articulated Robot",
         "Autonomous Underwater Vehicle",
@@ -3635,7 +3635,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 17] An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 2600 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
+      "text": "An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 2600 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
       "options": [
         "44.2 cm",
         "88.4 cm",
@@ -3650,7 +3650,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 17] Which sensor detects line-following black vs white contrast on a robot floor track?",
+      "text": "Which sensor detects line-following black vs white contrast on a robot floor track?",
       "options": [
         "IR (Infrared) Proximity/Reflectance Sensor",
         "DHT11 Temperature Sensor",
@@ -3665,7 +3665,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 17] Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
+      "text": "Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
       "options": [
         "Servo Motor",
         "DC Geared Motor without encoder",
@@ -3680,7 +3680,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 17] In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
+      "text": "In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
       "options": [
         "loop()",
         "main()",
@@ -3695,7 +3695,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 17] What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
+      "text": "What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
       "options": [
         "To limit current and prevent the LED from burning out",
         "To amplify voltage to 12 V",
@@ -3710,7 +3710,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 17] Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
+      "text": "Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
       "options": [
         "Supervised Learning",
         "Unsupervised Learning",
@@ -3725,7 +3725,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 17] Which AI domain enables a robot camera to detect stop signs and pedestrians?",
+      "text": "Which AI domain enables a robot camera to detect stop signs and pedestrians?",
       "options": [
         "Computer Vision",
         "Natural Language Processing",
@@ -3740,7 +3740,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 17] What is the output of Python code: `nums = [6, 8, 10]; print(sum(nums))`?",
+      "text": "What is the output of Python code: `nums = [6, 8, 10]; print(sum(nums))`?",
       "options": [
         "24",
         "18",
@@ -3755,7 +3755,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 17] Which Python library is primarily used for numerical arrays and matrix operations in AI?",
+      "text": "Which Python library is primarily used for numerical arrays and matrix operations in AI?",
       "options": [
         "NumPy",
         "Turtle",
@@ -3770,7 +3770,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 17] In Python, which data structure is immutable and enclosed in parentheses `()`?",
+      "text": "In Python, which data structure is immutable and enclosed in parentheses `()`?",
       "options": [
         "Tuple",
         "List",
@@ -3785,7 +3785,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 17] What are the 4Ws in Problem Scoping of the AI Project Cycle?",
+      "text": "What are the 4Ws in Problem Scoping of the AI Project Cycle?",
       "options": [
         "Who, What, Where, Why",
         "When, Which, Whose, How",
@@ -3800,7 +3800,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 17] Which evaluation metric measures the proportion of predicted positives that are truly positive?",
+      "text": "Which evaluation metric measures the proportion of predicted positives that are truly positive?",
       "options": [
         "Precision",
         "Recall",
@@ -3815,7 +3815,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 17] Why must training datasets for medical/hiring AI models be audited for demographic representation?",
+      "text": "Why must training datasets for medical/hiring AI models be audited for demographic representation?",
       "options": [
         "To prevent algorithmic bias and unfair discrimination",
         "To increase file size",
@@ -3830,7 +3830,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 18] Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
+      "text": "Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
       "options": [
         "First Law",
         "Second Law",
@@ -3845,7 +3845,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 18] Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
+      "text": "Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
       "options": [
         "Industrial Articulated Robot",
         "Autonomous Underwater Vehicle",
@@ -3860,7 +3860,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 18] An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 2700 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
+      "text": "An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 2700 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
       "options": [
         "45.9 cm",
         "91.8 cm",
@@ -3875,7 +3875,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 18] Which sensor detects line-following black vs white contrast on a robot floor track?",
+      "text": "Which sensor detects line-following black vs white contrast on a robot floor track?",
       "options": [
         "IR (Infrared) Proximity/Reflectance Sensor",
         "DHT11 Temperature Sensor",
@@ -3890,7 +3890,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 18] Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
+      "text": "Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
       "options": [
         "Servo Motor",
         "DC Geared Motor without encoder",
@@ -3905,7 +3905,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 18] In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
+      "text": "In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
       "options": [
         "loop()",
         "main()",
@@ -3920,7 +3920,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 18] What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
+      "text": "What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
       "options": [
         "To limit current and prevent the LED from burning out",
         "To amplify voltage to 12 V",
@@ -3935,7 +3935,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 18] Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
+      "text": "Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
       "options": [
         "Supervised Learning",
         "Unsupervised Learning",
@@ -3950,7 +3950,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 18] Which AI domain enables a robot camera to detect stop signs and pedestrians?",
+      "text": "Which AI domain enables a robot camera to detect stop signs and pedestrians?",
       "options": [
         "Computer Vision",
         "Natural Language Processing",
@@ -3965,7 +3965,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 18] What is the output of Python code: `nums = [7, 9, 11]; print(sum(nums))`?",
+      "text": "What is the output of Python code: `nums = [7, 9, 11]; print(sum(nums))`?",
       "options": [
         "27",
         "21",
@@ -3980,7 +3980,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 18] Which Python library is primarily used for numerical arrays and matrix operations in AI?",
+      "text": "Which Python library is primarily used for numerical arrays and matrix operations in AI?",
       "options": [
         "NumPy",
         "Turtle",
@@ -3995,7 +3995,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 18] In Python, which data structure is immutable and enclosed in parentheses `()`?",
+      "text": "In Python, which data structure is immutable and enclosed in parentheses `()`?",
       "options": [
         "Tuple",
         "List",
@@ -4010,7 +4010,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 18] What are the 4Ws in Problem Scoping of the AI Project Cycle?",
+      "text": "What are the 4Ws in Problem Scoping of the AI Project Cycle?",
       "options": [
         "Who, What, Where, Why",
         "When, Which, Whose, How",
@@ -4025,7 +4025,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 18] Which evaluation metric measures the proportion of predicted positives that are truly positive?",
+      "text": "Which evaluation metric measures the proportion of predicted positives that are truly positive?",
       "options": [
         "Precision",
         "Recall",
@@ -4040,7 +4040,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 18] Why must training datasets for medical/hiring AI models be audited for demographic representation?",
+      "text": "Why must training datasets for medical/hiring AI models be audited for demographic representation?",
       "options": [
         "To prevent algorithmic bias and unfair discrimination",
         "To increase file size",
@@ -4055,7 +4055,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 19] Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
+      "text": "Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
       "options": [
         "First Law",
         "Second Law",
@@ -4070,7 +4070,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 19] Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
+      "text": "Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
       "options": [
         "Industrial Articulated Robot",
         "Autonomous Underwater Vehicle",
@@ -4085,7 +4085,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 19] An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 2800 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
+      "text": "An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 2800 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
       "options": [
         "47.6 cm",
         "95.2 cm",
@@ -4100,7 +4100,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 19] Which sensor detects line-following black vs white contrast on a robot floor track?",
+      "text": "Which sensor detects line-following black vs white contrast on a robot floor track?",
       "options": [
         "IR (Infrared) Proximity/Reflectance Sensor",
         "DHT11 Temperature Sensor",
@@ -4115,7 +4115,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 19] Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
+      "text": "Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
       "options": [
         "Servo Motor",
         "DC Geared Motor without encoder",
@@ -4130,7 +4130,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 19] In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
+      "text": "In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
       "options": [
         "loop()",
         "main()",
@@ -4145,7 +4145,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 19] What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
+      "text": "What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
       "options": [
         "To limit current and prevent the LED from burning out",
         "To amplify voltage to 12 V",
@@ -4160,7 +4160,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 19] Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
+      "text": "Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
       "options": [
         "Supervised Learning",
         "Unsupervised Learning",
@@ -4175,7 +4175,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 19] Which AI domain enables a robot camera to detect stop signs and pedestrians?",
+      "text": "Which AI domain enables a robot camera to detect stop signs and pedestrians?",
       "options": [
         "Computer Vision",
         "Natural Language Processing",
@@ -4190,7 +4190,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 19] What is the output of Python code: `nums = [2, 4, 6]; print(sum(nums))`?",
+      "text": "What is the output of Python code: `nums = [2, 4, 6]; print(sum(nums))`?",
       "options": [
         "12",
         "6",
@@ -4205,7 +4205,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 19] Which Python library is primarily used for numerical arrays and matrix operations in AI?",
+      "text": "Which Python library is primarily used for numerical arrays and matrix operations in AI?",
       "options": [
         "NumPy",
         "Turtle",
@@ -4220,7 +4220,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 19] In Python, which data structure is immutable and enclosed in parentheses `()`?",
+      "text": "In Python, which data structure is immutable and enclosed in parentheses `()`?",
       "options": [
         "Tuple",
         "List",
@@ -4235,7 +4235,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 19] What are the 4Ws in Problem Scoping of the AI Project Cycle?",
+      "text": "What are the 4Ws in Problem Scoping of the AI Project Cycle?",
       "options": [
         "Who, What, Where, Why",
         "When, Which, Whose, How",
@@ -4250,7 +4250,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 19] Which evaluation metric measures the proportion of predicted positives that are truly positive?",
+      "text": "Which evaluation metric measures the proportion of predicted positives that are truly positive?",
       "options": [
         "Precision",
         "Recall",
@@ -4265,7 +4265,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 19] Why must training datasets for medical/hiring AI models be audited for demographic representation?",
+      "text": "Why must training datasets for medical/hiring AI models be audited for demographic representation?",
       "options": [
         "To prevent algorithmic bias and unfair discrimination",
         "To increase file size",
@@ -4280,7 +4280,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 20] Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
+      "text": "Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
       "options": [
         "First Law",
         "Second Law",
@@ -4295,7 +4295,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 20] Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
+      "text": "Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
       "options": [
         "Industrial Articulated Robot",
         "Autonomous Underwater Vehicle",
@@ -4310,7 +4310,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 20] An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 2900 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
+      "text": "An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 2900 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
       "options": [
         "49.3 cm",
         "98.6 cm",
@@ -4325,7 +4325,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 20] Which sensor detects line-following black vs white contrast on a robot floor track?",
+      "text": "Which sensor detects line-following black vs white contrast on a robot floor track?",
       "options": [
         "IR (Infrared) Proximity/Reflectance Sensor",
         "DHT11 Temperature Sensor",
@@ -4340,7 +4340,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 20] Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
+      "text": "Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
       "options": [
         "Servo Motor",
         "DC Geared Motor without encoder",
@@ -4355,7 +4355,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 20] In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
+      "text": "In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
       "options": [
         "loop()",
         "main()",
@@ -4370,7 +4370,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 20] What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
+      "text": "What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
       "options": [
         "To limit current and prevent the LED from burning out",
         "To amplify voltage to 12 V",
@@ -4385,7 +4385,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 20] Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
+      "text": "Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
       "options": [
         "Supervised Learning",
         "Unsupervised Learning",
@@ -4400,7 +4400,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 20] Which AI domain enables a robot camera to detect stop signs and pedestrians?",
+      "text": "Which AI domain enables a robot camera to detect stop signs and pedestrians?",
       "options": [
         "Computer Vision",
         "Natural Language Processing",
@@ -4415,7 +4415,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 20] What is the output of Python code: `nums = [3, 5, 7]; print(sum(nums))`?",
+      "text": "What is the output of Python code: `nums = [3, 5, 7]; print(sum(nums))`?",
       "options": [
         "15",
         "9",
@@ -4430,7 +4430,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 20] Which Python library is primarily used for numerical arrays and matrix operations in AI?",
+      "text": "Which Python library is primarily used for numerical arrays and matrix operations in AI?",
       "options": [
         "NumPy",
         "Turtle",
@@ -4445,7 +4445,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 20] In Python, which data structure is immutable and enclosed in parentheses `()`?",
+      "text": "In Python, which data structure is immutable and enclosed in parentheses `()`?",
       "options": [
         "Tuple",
         "List",
@@ -4460,7 +4460,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 20] What are the 4Ws in Problem Scoping of the AI Project Cycle?",
+      "text": "What are the 4Ws in Problem Scoping of the AI Project Cycle?",
       "options": [
         "Who, What, Where, Why",
         "When, Which, Whose, How",
@@ -4475,7 +4475,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 20] Which evaluation metric measures the proportion of predicted positives that are truly positive?",
+      "text": "Which evaluation metric measures the proportion of predicted positives that are truly positive?",
       "options": [
         "Precision",
         "Recall",
@@ -4490,7 +4490,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 20] Why must training datasets for medical/hiring AI models be audited for demographic representation?",
+      "text": "Why must training datasets for medical/hiring AI models be audited for demographic representation?",
       "options": [
         "To prevent algorithmic bias and unfair discrimination",
         "To increase file size",
@@ -4505,7 +4505,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 21] Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
+      "text": "Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
       "options": [
         "First Law",
         "Second Law",
@@ -4520,7 +4520,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 21] Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
+      "text": "Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
       "options": [
         "Industrial Articulated Robot",
         "Autonomous Underwater Vehicle",
@@ -4535,7 +4535,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 21] An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 3000 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
+      "text": "An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 3000 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
       "options": [
         "51.0 cm",
         "102.0 cm",
@@ -4550,7 +4550,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 21] Which sensor detects line-following black vs white contrast on a robot floor track?",
+      "text": "Which sensor detects line-following black vs white contrast on a robot floor track?",
       "options": [
         "IR (Infrared) Proximity/Reflectance Sensor",
         "DHT11 Temperature Sensor",
@@ -4565,7 +4565,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 21] Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
+      "text": "Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
       "options": [
         "Servo Motor",
         "DC Geared Motor without encoder",
@@ -4580,7 +4580,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 21] In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
+      "text": "In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
       "options": [
         "loop()",
         "main()",
@@ -4595,7 +4595,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 21] What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
+      "text": "What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
       "options": [
         "To limit current and prevent the LED from burning out",
         "To amplify voltage to 12 V",
@@ -4610,7 +4610,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 21] Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
+      "text": "Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
       "options": [
         "Supervised Learning",
         "Unsupervised Learning",
@@ -4625,7 +4625,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 21] Which AI domain enables a robot camera to detect stop signs and pedestrians?",
+      "text": "Which AI domain enables a robot camera to detect stop signs and pedestrians?",
       "options": [
         "Computer Vision",
         "Natural Language Processing",
@@ -4640,7 +4640,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 21] What is the output of Python code: `nums = [4, 6, 8]; print(sum(nums))`?",
+      "text": "What is the output of Python code: `nums = [4, 6, 8]; print(sum(nums))`?",
       "options": [
         "18",
         "12",
@@ -4655,7 +4655,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 21] Which Python library is primarily used for numerical arrays and matrix operations in AI?",
+      "text": "Which Python library is primarily used for numerical arrays and matrix operations in AI?",
       "options": [
         "NumPy",
         "Turtle",
@@ -4670,7 +4670,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 21] In Python, which data structure is immutable and enclosed in parentheses `()`?",
+      "text": "In Python, which data structure is immutable and enclosed in parentheses `()`?",
       "options": [
         "Tuple",
         "List",
@@ -4685,7 +4685,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 21] What are the 4Ws in Problem Scoping of the AI Project Cycle?",
+      "text": "What are the 4Ws in Problem Scoping of the AI Project Cycle?",
       "options": [
         "Who, What, Where, Why",
         "When, Which, Whose, How",
@@ -4700,7 +4700,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 21] Which evaluation metric measures the proportion of predicted positives that are truly positive?",
+      "text": "Which evaluation metric measures the proportion of predicted positives that are truly positive?",
       "options": [
         "Precision",
         "Recall",
@@ -4715,7 +4715,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 21] Why must training datasets for medical/hiring AI models be audited for demographic representation?",
+      "text": "Why must training datasets for medical/hiring AI models be audited for demographic representation?",
       "options": [
         "To prevent algorithmic bias and unfair discrimination",
         "To increase file size",
@@ -4730,7 +4730,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 22] Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
+      "text": "Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
       "options": [
         "First Law",
         "Second Law",
@@ -4745,7 +4745,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 22] Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
+      "text": "Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
       "options": [
         "Industrial Articulated Robot",
         "Autonomous Underwater Vehicle",
@@ -4760,7 +4760,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 22] An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 3100 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
+      "text": "An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 3100 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
       "options": [
         "52.7 cm",
         "105.4 cm",
@@ -4775,7 +4775,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 22] Which sensor detects line-following black vs white contrast on a robot floor track?",
+      "text": "Which sensor detects line-following black vs white contrast on a robot floor track?",
       "options": [
         "IR (Infrared) Proximity/Reflectance Sensor",
         "DHT11 Temperature Sensor",
@@ -4790,7 +4790,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 22] Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
+      "text": "Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
       "options": [
         "Servo Motor",
         "DC Geared Motor without encoder",
@@ -4805,7 +4805,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 22] In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
+      "text": "In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
       "options": [
         "loop()",
         "main()",
@@ -4820,7 +4820,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 22] What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
+      "text": "What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
       "options": [
         "To limit current and prevent the LED from burning out",
         "To amplify voltage to 12 V",
@@ -4835,7 +4835,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 22] Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
+      "text": "Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
       "options": [
         "Supervised Learning",
         "Unsupervised Learning",
@@ -4850,7 +4850,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 22] Which AI domain enables a robot camera to detect stop signs and pedestrians?",
+      "text": "Which AI domain enables a robot camera to detect stop signs and pedestrians?",
       "options": [
         "Computer Vision",
         "Natural Language Processing",
@@ -4865,7 +4865,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 22] What is the output of Python code: `nums = [5, 7, 9]; print(sum(nums))`?",
+      "text": "What is the output of Python code: `nums = [5, 7, 9]; print(sum(nums))`?",
       "options": [
         "21",
         "15",
@@ -4880,7 +4880,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 22] Which Python library is primarily used for numerical arrays and matrix operations in AI?",
+      "text": "Which Python library is primarily used for numerical arrays and matrix operations in AI?",
       "options": [
         "NumPy",
         "Turtle",
@@ -4895,7 +4895,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 22] In Python, which data structure is immutable and enclosed in parentheses `()`?",
+      "text": "In Python, which data structure is immutable and enclosed in parentheses `()`?",
       "options": [
         "Tuple",
         "List",
@@ -4910,7 +4910,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 22] What are the 4Ws in Problem Scoping of the AI Project Cycle?",
+      "text": "What are the 4Ws in Problem Scoping of the AI Project Cycle?",
       "options": [
         "Who, What, Where, Why",
         "When, Which, Whose, How",
@@ -4925,7 +4925,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 22] Which evaluation metric measures the proportion of predicted positives that are truly positive?",
+      "text": "Which evaluation metric measures the proportion of predicted positives that are truly positive?",
       "options": [
         "Precision",
         "Recall",
@@ -4940,7 +4940,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 22] Why must training datasets for medical/hiring AI models be audited for demographic representation?",
+      "text": "Why must training datasets for medical/hiring AI models be audited for demographic representation?",
       "options": [
         "To prevent algorithmic bias and unfair discrimination",
         "To increase file size",
@@ -4955,7 +4955,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 23] Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
+      "text": "Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
       "options": [
         "First Law",
         "Second Law",
@@ -4970,7 +4970,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 23] Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
+      "text": "Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
       "options": [
         "Industrial Articulated Robot",
         "Autonomous Underwater Vehicle",
@@ -4985,7 +4985,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 23] An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 3200 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
+      "text": "An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 3200 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
       "options": [
         "54.4 cm",
         "108.8 cm",
@@ -5000,7 +5000,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 23] Which sensor detects line-following black vs white contrast on a robot floor track?",
+      "text": "Which sensor detects line-following black vs white contrast on a robot floor track?",
       "options": [
         "IR (Infrared) Proximity/Reflectance Sensor",
         "DHT11 Temperature Sensor",
@@ -5015,7 +5015,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 23] Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
+      "text": "Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
       "options": [
         "Servo Motor",
         "DC Geared Motor without encoder",
@@ -5030,7 +5030,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 23] In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
+      "text": "In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
       "options": [
         "loop()",
         "main()",
@@ -5045,7 +5045,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 23] What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
+      "text": "What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
       "options": [
         "To limit current and prevent the LED from burning out",
         "To amplify voltage to 12 V",
@@ -5060,7 +5060,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 23] Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
+      "text": "Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
       "options": [
         "Supervised Learning",
         "Unsupervised Learning",
@@ -5075,7 +5075,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 23] Which AI domain enables a robot camera to detect stop signs and pedestrians?",
+      "text": "Which AI domain enables a robot camera to detect stop signs and pedestrians?",
       "options": [
         "Computer Vision",
         "Natural Language Processing",
@@ -5090,7 +5090,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 23] What is the output of Python code: `nums = [6, 8, 10]; print(sum(nums))`?",
+      "text": "What is the output of Python code: `nums = [6, 8, 10]; print(sum(nums))`?",
       "options": [
         "24",
         "18",
@@ -5105,7 +5105,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 23] Which Python library is primarily used for numerical arrays and matrix operations in AI?",
+      "text": "Which Python library is primarily used for numerical arrays and matrix operations in AI?",
       "options": [
         "NumPy",
         "Turtle",
@@ -5120,7 +5120,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 23] In Python, which data structure is immutable and enclosed in parentheses `()`?",
+      "text": "In Python, which data structure is immutable and enclosed in parentheses `()`?",
       "options": [
         "Tuple",
         "List",
@@ -5135,7 +5135,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 23] What are the 4Ws in Problem Scoping of the AI Project Cycle?",
+      "text": "What are the 4Ws in Problem Scoping of the AI Project Cycle?",
       "options": [
         "Who, What, Where, Why",
         "When, Which, Whose, How",
@@ -5150,7 +5150,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 23] Which evaluation metric measures the proportion of predicted positives that are truly positive?",
+      "text": "Which evaluation metric measures the proportion of predicted positives that are truly positive?",
       "options": [
         "Precision",
         "Recall",
@@ -5165,7 +5165,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 23] Why must training datasets for medical/hiring AI models be audited for demographic representation?",
+      "text": "Why must training datasets for medical/hiring AI models be audited for demographic representation?",
       "options": [
         "To prevent algorithmic bias and unfair discrimination",
         "To increase file size",
@@ -5180,7 +5180,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 24] Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
+      "text": "Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
       "options": [
         "First Law",
         "Second Law",
@@ -5195,7 +5195,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 24] Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
+      "text": "Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
       "options": [
         "Industrial Articulated Robot",
         "Autonomous Underwater Vehicle",
@@ -5210,7 +5210,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 24] An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 3300 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
+      "text": "An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 3300 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
       "options": [
         "56.1 cm",
         "112.2 cm",
@@ -5225,7 +5225,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 24] Which sensor detects line-following black vs white contrast on a robot floor track?",
+      "text": "Which sensor detects line-following black vs white contrast on a robot floor track?",
       "options": [
         "IR (Infrared) Proximity/Reflectance Sensor",
         "DHT11 Temperature Sensor",
@@ -5240,7 +5240,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 24] Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
+      "text": "Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
       "options": [
         "Servo Motor",
         "DC Geared Motor without encoder",
@@ -5255,7 +5255,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 24] In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
+      "text": "In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
       "options": [
         "loop()",
         "main()",
@@ -5270,7 +5270,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 24] What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
+      "text": "What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
       "options": [
         "To limit current and prevent the LED from burning out",
         "To amplify voltage to 12 V",
@@ -5285,7 +5285,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 24] Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
+      "text": "Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
       "options": [
         "Supervised Learning",
         "Unsupervised Learning",
@@ -5300,7 +5300,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 24] Which AI domain enables a robot camera to detect stop signs and pedestrians?",
+      "text": "Which AI domain enables a robot camera to detect stop signs and pedestrians?",
       "options": [
         "Computer Vision",
         "Natural Language Processing",
@@ -5315,7 +5315,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 24] What is the output of Python code: `nums = [7, 9, 11]; print(sum(nums))`?",
+      "text": "What is the output of Python code: `nums = [7, 9, 11]; print(sum(nums))`?",
       "options": [
         "27",
         "21",
@@ -5330,7 +5330,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 24] Which Python library is primarily used for numerical arrays and matrix operations in AI?",
+      "text": "Which Python library is primarily used for numerical arrays and matrix operations in AI?",
       "options": [
         "NumPy",
         "Turtle",
@@ -5345,7 +5345,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 24] In Python, which data structure is immutable and enclosed in parentheses `()`?",
+      "text": "In Python, which data structure is immutable and enclosed in parentheses `()`?",
       "options": [
         "Tuple",
         "List",
@@ -5360,7 +5360,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 24] What are the 4Ws in Problem Scoping of the AI Project Cycle?",
+      "text": "What are the 4Ws in Problem Scoping of the AI Project Cycle?",
       "options": [
         "Who, What, Where, Why",
         "When, Which, Whose, How",
@@ -5375,7 +5375,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 24] Which evaluation metric measures the proportion of predicted positives that are truly positive?",
+      "text": "Which evaluation metric measures the proportion of predicted positives that are truly positive?",
       "options": [
         "Precision",
         "Recall",
@@ -5390,7 +5390,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 24] Why must training datasets for medical/hiring AI models be audited for demographic representation?",
+      "text": "Why must training datasets for medical/hiring AI models be audited for demographic representation?",
       "options": [
         "To prevent algorithmic bias and unfair discrimination",
         "To increase file size",
@@ -5405,7 +5405,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 25] Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
+      "text": "Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
       "options": [
         "First Law",
         "Second Law",
@@ -5420,7 +5420,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 25] Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
+      "text": "Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
       "options": [
         "Industrial Articulated Robot",
         "Autonomous Underwater Vehicle",
@@ -5435,7 +5435,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 25] An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 3400 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
+      "text": "An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 3400 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
       "options": [
         "57.8 cm",
         "115.6 cm",
@@ -5450,7 +5450,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 25] Which sensor detects line-following black vs white contrast on a robot floor track?",
+      "text": "Which sensor detects line-following black vs white contrast on a robot floor track?",
       "options": [
         "IR (Infrared) Proximity/Reflectance Sensor",
         "DHT11 Temperature Sensor",
@@ -5465,7 +5465,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 25] Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
+      "text": "Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
       "options": [
         "Servo Motor",
         "DC Geared Motor without encoder",
@@ -5480,7 +5480,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 25] In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
+      "text": "In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
       "options": [
         "loop()",
         "main()",
@@ -5495,7 +5495,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 25] What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
+      "text": "What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
       "options": [
         "To limit current and prevent the LED from burning out",
         "To amplify voltage to 12 V",
@@ -5510,7 +5510,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 25] Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
+      "text": "Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
       "options": [
         "Supervised Learning",
         "Unsupervised Learning",
@@ -5525,7 +5525,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 25] Which AI domain enables a robot camera to detect stop signs and pedestrians?",
+      "text": "Which AI domain enables a robot camera to detect stop signs and pedestrians?",
       "options": [
         "Computer Vision",
         "Natural Language Processing",
@@ -5540,7 +5540,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 25] What is the output of Python code: `nums = [2, 4, 6]; print(sum(nums))`?",
+      "text": "What is the output of Python code: `nums = [2, 4, 6]; print(sum(nums))`?",
       "options": [
         "12",
         "6",
@@ -5555,7 +5555,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 25] Which Python library is primarily used for numerical arrays and matrix operations in AI?",
+      "text": "Which Python library is primarily used for numerical arrays and matrix operations in AI?",
       "options": [
         "NumPy",
         "Turtle",
@@ -5570,7 +5570,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 25] In Python, which data structure is immutable and enclosed in parentheses `()`?",
+      "text": "In Python, which data structure is immutable and enclosed in parentheses `()`?",
       "options": [
         "Tuple",
         "List",
@@ -5585,7 +5585,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 25] What are the 4Ws in Problem Scoping of the AI Project Cycle?",
+      "text": "What are the 4Ws in Problem Scoping of the AI Project Cycle?",
       "options": [
         "Who, What, Where, Why",
         "When, Which, Whose, How",
@@ -5600,7 +5600,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 25] Which evaluation metric measures the proportion of predicted positives that are truly positive?",
+      "text": "Which evaluation metric measures the proportion of predicted positives that are truly positive?",
       "options": [
         "Precision",
         "Recall",
@@ -5615,7 +5615,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 25] Why must training datasets for medical/hiring AI models be audited for demographic representation?",
+      "text": "Why must training datasets for medical/hiring AI models be audited for demographic representation?",
       "options": [
         "To prevent algorithmic bias and unfair discrimination",
         "To increase file size",
@@ -5630,7 +5630,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 26] Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
+      "text": "Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
       "options": [
         "First Law",
         "Second Law",
@@ -5645,7 +5645,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 26] Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
+      "text": "Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
       "options": [
         "Industrial Articulated Robot",
         "Autonomous Underwater Vehicle",
@@ -5660,7 +5660,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 26] An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 3500 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
+      "text": "An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 3500 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
       "options": [
         "59.5 cm",
         "119.0 cm",
@@ -5675,7 +5675,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 26] Which sensor detects line-following black vs white contrast on a robot floor track?",
+      "text": "Which sensor detects line-following black vs white contrast on a robot floor track?",
       "options": [
         "IR (Infrared) Proximity/Reflectance Sensor",
         "DHT11 Temperature Sensor",
@@ -5690,7 +5690,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 26] Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
+      "text": "Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
       "options": [
         "Servo Motor",
         "DC Geared Motor without encoder",
@@ -5705,7 +5705,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 26] In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
+      "text": "In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
       "options": [
         "loop()",
         "main()",
@@ -5720,7 +5720,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 26] What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
+      "text": "What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
       "options": [
         "To limit current and prevent the LED from burning out",
         "To amplify voltage to 12 V",
@@ -5735,7 +5735,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 26] Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
+      "text": "Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
       "options": [
         "Supervised Learning",
         "Unsupervised Learning",
@@ -5750,7 +5750,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 26] Which AI domain enables a robot camera to detect stop signs and pedestrians?",
+      "text": "Which AI domain enables a robot camera to detect stop signs and pedestrians?",
       "options": [
         "Computer Vision",
         "Natural Language Processing",
@@ -5765,7 +5765,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 26] What is the output of Python code: `nums = [3, 5, 7]; print(sum(nums))`?",
+      "text": "What is the output of Python code: `nums = [3, 5, 7]; print(sum(nums))`?",
       "options": [
         "15",
         "9",
@@ -5780,7 +5780,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 26] Which Python library is primarily used for numerical arrays and matrix operations in AI?",
+      "text": "Which Python library is primarily used for numerical arrays and matrix operations in AI?",
       "options": [
         "NumPy",
         "Turtle",
@@ -5795,7 +5795,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 26] In Python, which data structure is immutable and enclosed in parentheses `()`?",
+      "text": "In Python, which data structure is immutable and enclosed in parentheses `()`?",
       "options": [
         "Tuple",
         "List",
@@ -5810,7 +5810,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 26] What are the 4Ws in Problem Scoping of the AI Project Cycle?",
+      "text": "What are the 4Ws in Problem Scoping of the AI Project Cycle?",
       "options": [
         "Who, What, Where, Why",
         "When, Which, Whose, How",
@@ -5825,7 +5825,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 26] Which evaluation metric measures the proportion of predicted positives that are truly positive?",
+      "text": "Which evaluation metric measures the proportion of predicted positives that are truly positive?",
       "options": [
         "Precision",
         "Recall",
@@ -5840,7 +5840,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 26] Why must training datasets for medical/hiring AI models be audited for demographic representation?",
+      "text": "Why must training datasets for medical/hiring AI models be audited for demographic representation?",
       "options": [
         "To prevent algorithmic bias and unfair discrimination",
         "To increase file size",
@@ -5855,7 +5855,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 27] Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
+      "text": "Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
       "options": [
         "First Law",
         "Second Law",
@@ -5870,7 +5870,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 27] Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
+      "text": "Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
       "options": [
         "Industrial Articulated Robot",
         "Autonomous Underwater Vehicle",
@@ -5885,7 +5885,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 27] An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 3600 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
+      "text": "An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 3600 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
       "options": [
         "61.2 cm",
         "122.4 cm",
@@ -5900,7 +5900,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 27] Which sensor detects line-following black vs white contrast on a robot floor track?",
+      "text": "Which sensor detects line-following black vs white contrast on a robot floor track?",
       "options": [
         "IR (Infrared) Proximity/Reflectance Sensor",
         "DHT11 Temperature Sensor",
@@ -5915,7 +5915,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 27] Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
+      "text": "Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
       "options": [
         "Servo Motor",
         "DC Geared Motor without encoder",
@@ -5930,7 +5930,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 27] In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
+      "text": "In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
       "options": [
         "loop()",
         "main()",
@@ -5945,7 +5945,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 27] What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
+      "text": "What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
       "options": [
         "To limit current and prevent the LED from burning out",
         "To amplify voltage to 12 V",
@@ -5960,7 +5960,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 27] Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
+      "text": "Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
       "options": [
         "Supervised Learning",
         "Unsupervised Learning",
@@ -5975,7 +5975,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 27] Which AI domain enables a robot camera to detect stop signs and pedestrians?",
+      "text": "Which AI domain enables a robot camera to detect stop signs and pedestrians?",
       "options": [
         "Computer Vision",
         "Natural Language Processing",
@@ -5990,7 +5990,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 27] What is the output of Python code: `nums = [4, 6, 8]; print(sum(nums))`?",
+      "text": "What is the output of Python code: `nums = [4, 6, 8]; print(sum(nums))`?",
       "options": [
         "18",
         "12",
@@ -6005,7 +6005,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 27] Which Python library is primarily used for numerical arrays and matrix operations in AI?",
+      "text": "Which Python library is primarily used for numerical arrays and matrix operations in AI?",
       "options": [
         "NumPy",
         "Turtle",
@@ -6020,7 +6020,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 27] In Python, which data structure is immutable and enclosed in parentheses `()`?",
+      "text": "In Python, which data structure is immutable and enclosed in parentheses `()`?",
       "options": [
         "Tuple",
         "List",
@@ -6035,7 +6035,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 27] What are the 4Ws in Problem Scoping of the AI Project Cycle?",
+      "text": "What are the 4Ws in Problem Scoping of the AI Project Cycle?",
       "options": [
         "Who, What, Where, Why",
         "When, Which, Whose, How",
@@ -6050,7 +6050,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 27] Which evaluation metric measures the proportion of predicted positives that are truly positive?",
+      "text": "Which evaluation metric measures the proportion of predicted positives that are truly positive?",
       "options": [
         "Precision",
         "Recall",
@@ -6065,7 +6065,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 27] Why must training datasets for medical/hiring AI models be audited for demographic representation?",
+      "text": "Why must training datasets for medical/hiring AI models be audited for demographic representation?",
       "options": [
         "To prevent algorithmic bias and unfair discrimination",
         "To increase file size",
@@ -6080,7 +6080,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 28] Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
+      "text": "Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
       "options": [
         "First Law",
         "Second Law",
@@ -6095,7 +6095,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 28] Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
+      "text": "Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
       "options": [
         "Industrial Articulated Robot",
         "Autonomous Underwater Vehicle",
@@ -6110,7 +6110,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 28] An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 3700 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
+      "text": "An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 3700 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
       "options": [
         "62.9 cm",
         "125.8 cm",
@@ -6125,7 +6125,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 28] Which sensor detects line-following black vs white contrast on a robot floor track?",
+      "text": "Which sensor detects line-following black vs white contrast on a robot floor track?",
       "options": [
         "IR (Infrared) Proximity/Reflectance Sensor",
         "DHT11 Temperature Sensor",
@@ -6140,7 +6140,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 28] Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
+      "text": "Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
       "options": [
         "Servo Motor",
         "DC Geared Motor without encoder",
@@ -6155,7 +6155,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 28] In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
+      "text": "In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
       "options": [
         "loop()",
         "main()",
@@ -6170,7 +6170,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 28] What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
+      "text": "What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
       "options": [
         "To limit current and prevent the LED from burning out",
         "To amplify voltage to 12 V",
@@ -6185,7 +6185,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 28] Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
+      "text": "Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
       "options": [
         "Supervised Learning",
         "Unsupervised Learning",
@@ -6200,7 +6200,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 28] Which AI domain enables a robot camera to detect stop signs and pedestrians?",
+      "text": "Which AI domain enables a robot camera to detect stop signs and pedestrians?",
       "options": [
         "Computer Vision",
         "Natural Language Processing",
@@ -6215,7 +6215,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 28] What is the output of Python code: `nums = [5, 7, 9]; print(sum(nums))`?",
+      "text": "What is the output of Python code: `nums = [5, 7, 9]; print(sum(nums))`?",
       "options": [
         "21",
         "15",
@@ -6230,7 +6230,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 28] Which Python library is primarily used for numerical arrays and matrix operations in AI?",
+      "text": "Which Python library is primarily used for numerical arrays and matrix operations in AI?",
       "options": [
         "NumPy",
         "Turtle",
@@ -6245,7 +6245,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 28] In Python, which data structure is immutable and enclosed in parentheses `()`?",
+      "text": "In Python, which data structure is immutable and enclosed in parentheses `()`?",
       "options": [
         "Tuple",
         "List",
@@ -6260,7 +6260,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 28] What are the 4Ws in Problem Scoping of the AI Project Cycle?",
+      "text": "What are the 4Ws in Problem Scoping of the AI Project Cycle?",
       "options": [
         "Who, What, Where, Why",
         "When, Which, Whose, How",
@@ -6275,7 +6275,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 28] Which evaluation metric measures the proportion of predicted positives that are truly positive?",
+      "text": "Which evaluation metric measures the proportion of predicted positives that are truly positive?",
       "options": [
         "Precision",
         "Recall",
@@ -6290,7 +6290,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 28] Why must training datasets for medical/hiring AI models be audited for demographic representation?",
+      "text": "Why must training datasets for medical/hiring AI models be audited for demographic representation?",
       "options": [
         "To prevent algorithmic bias and unfair discrimination",
         "To increase file size",
@@ -6305,7 +6305,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 29] Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
+      "text": "Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
       "options": [
         "First Law",
         "Second Law",
@@ -6320,7 +6320,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 29] Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
+      "text": "Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
       "options": [
         "Industrial Articulated Robot",
         "Autonomous Underwater Vehicle",
@@ -6335,7 +6335,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 29] An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 3800 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
+      "text": "An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 3800 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
       "options": [
         "64.6 cm",
         "129.2 cm",
@@ -6350,7 +6350,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 29] Which sensor detects line-following black vs white contrast on a robot floor track?",
+      "text": "Which sensor detects line-following black vs white contrast on a robot floor track?",
       "options": [
         "IR (Infrared) Proximity/Reflectance Sensor",
         "DHT11 Temperature Sensor",
@@ -6365,7 +6365,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 29] Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
+      "text": "Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
       "options": [
         "Servo Motor",
         "DC Geared Motor without encoder",
@@ -6380,7 +6380,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 29] In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
+      "text": "In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
       "options": [
         "loop()",
         "main()",
@@ -6395,7 +6395,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 29] What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
+      "text": "What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
       "options": [
         "To limit current and prevent the LED from burning out",
         "To amplify voltage to 12 V",
@@ -6410,7 +6410,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 29] Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
+      "text": "Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
       "options": [
         "Supervised Learning",
         "Unsupervised Learning",
@@ -6425,7 +6425,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 29] Which AI domain enables a robot camera to detect stop signs and pedestrians?",
+      "text": "Which AI domain enables a robot camera to detect stop signs and pedestrians?",
       "options": [
         "Computer Vision",
         "Natural Language Processing",
@@ -6440,7 +6440,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 29] What is the output of Python code: `nums = [6, 8, 10]; print(sum(nums))`?",
+      "text": "What is the output of Python code: `nums = [6, 8, 10]; print(sum(nums))`?",
       "options": [
         "24",
         "18",
@@ -6455,7 +6455,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 29] Which Python library is primarily used for numerical arrays and matrix operations in AI?",
+      "text": "Which Python library is primarily used for numerical arrays and matrix operations in AI?",
       "options": [
         "NumPy",
         "Turtle",
@@ -6470,7 +6470,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 29] In Python, which data structure is immutable and enclosed in parentheses `()`?",
+      "text": "In Python, which data structure is immutable and enclosed in parentheses `()`?",
       "options": [
         "Tuple",
         "List",
@@ -6485,7 +6485,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 29] What are the 4Ws in Problem Scoping of the AI Project Cycle?",
+      "text": "What are the 4Ws in Problem Scoping of the AI Project Cycle?",
       "options": [
         "Who, What, Where, Why",
         "When, Which, Whose, How",
@@ -6500,7 +6500,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 29] Which evaluation metric measures the proportion of predicted positives that are truly positive?",
+      "text": "Which evaluation metric measures the proportion of predicted positives that are truly positive?",
       "options": [
         "Precision",
         "Recall",
@@ -6515,7 +6515,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 29] Why must training datasets for medical/hiring AI models be audited for demographic representation?",
+      "text": "Why must training datasets for medical/hiring AI models be audited for demographic representation?",
       "options": [
         "To prevent algorithmic bias and unfair discrimination",
         "To increase file size",
@@ -6530,7 +6530,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 30] Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
+      "text": "Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
       "options": [
         "First Law",
         "Second Law",
@@ -6545,7 +6545,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 30] Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
+      "text": "Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
       "options": [
         "Industrial Articulated Robot",
         "Autonomous Underwater Vehicle",
@@ -6560,7 +6560,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 30] An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 3900 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
+      "text": "An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 3900 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
       "options": [
         "66.3 cm",
         "132.6 cm",
@@ -6575,7 +6575,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 30] Which sensor detects line-following black vs white contrast on a robot floor track?",
+      "text": "Which sensor detects line-following black vs white contrast on a robot floor track?",
       "options": [
         "IR (Infrared) Proximity/Reflectance Sensor",
         "DHT11 Temperature Sensor",
@@ -6590,7 +6590,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 30] Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
+      "text": "Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
       "options": [
         "Servo Motor",
         "DC Geared Motor without encoder",
@@ -6605,7 +6605,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 30] In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
+      "text": "In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
       "options": [
         "loop()",
         "main()",
@@ -6620,7 +6620,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 30] What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
+      "text": "What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
       "options": [
         "To limit current and prevent the LED from burning out",
         "To amplify voltage to 12 V",
@@ -6635,7 +6635,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 30] Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
+      "text": "Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
       "options": [
         "Supervised Learning",
         "Unsupervised Learning",
@@ -6650,7 +6650,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 30] Which AI domain enables a robot camera to detect stop signs and pedestrians?",
+      "text": "Which AI domain enables a robot camera to detect stop signs and pedestrians?",
       "options": [
         "Computer Vision",
         "Natural Language Processing",
@@ -6665,7 +6665,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 30] What is the output of Python code: `nums = [7, 9, 11]; print(sum(nums))`?",
+      "text": "What is the output of Python code: `nums = [7, 9, 11]; print(sum(nums))`?",
       "options": [
         "27",
         "21",
@@ -6680,7 +6680,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 30] Which Python library is primarily used for numerical arrays and matrix operations in AI?",
+      "text": "Which Python library is primarily used for numerical arrays and matrix operations in AI?",
       "options": [
         "NumPy",
         "Turtle",
@@ -6695,7 +6695,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 30] In Python, which data structure is immutable and enclosed in parentheses `()`?",
+      "text": "In Python, which data structure is immutable and enclosed in parentheses `()`?",
       "options": [
         "Tuple",
         "List",
@@ -6710,7 +6710,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 30] What are the 4Ws in Problem Scoping of the AI Project Cycle?",
+      "text": "What are the 4Ws in Problem Scoping of the AI Project Cycle?",
       "options": [
         "Who, What, Where, Why",
         "When, Which, Whose, How",
@@ -6725,7 +6725,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 30] Which evaluation metric measures the proportion of predicted positives that are truly positive?",
+      "text": "Which evaluation metric measures the proportion of predicted positives that are truly positive?",
       "options": [
         "Precision",
         "Recall",
@@ -6740,7 +6740,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 30] Why must training datasets for medical/hiring AI models be audited for demographic representation?",
+      "text": "Why must training datasets for medical/hiring AI models be audited for demographic representation?",
       "options": [
         "To prevent algorithmic bias and unfair discrimination",
         "To increase file size",
@@ -6755,7 +6755,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 31] Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
+      "text": "Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
       "options": [
         "First Law",
         "Second Law",
@@ -6770,7 +6770,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 31] Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
+      "text": "Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
       "options": [
         "Industrial Articulated Robot",
         "Autonomous Underwater Vehicle",
@@ -6785,7 +6785,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 31] An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 4000 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
+      "text": "An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 4000 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
       "options": [
         "68.0 cm",
         "136.0 cm",
@@ -6800,7 +6800,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 31] Which sensor detects line-following black vs white contrast on a robot floor track?",
+      "text": "Which sensor detects line-following black vs white contrast on a robot floor track?",
       "options": [
         "IR (Infrared) Proximity/Reflectance Sensor",
         "DHT11 Temperature Sensor",
@@ -6815,7 +6815,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 31] Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
+      "text": "Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
       "options": [
         "Servo Motor",
         "DC Geared Motor without encoder",
@@ -6830,7 +6830,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 31] In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
+      "text": "In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
       "options": [
         "loop()",
         "main()",
@@ -6845,7 +6845,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 31] What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
+      "text": "What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
       "options": [
         "To limit current and prevent the LED from burning out",
         "To amplify voltage to 12 V",
@@ -6860,7 +6860,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 31] Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
+      "text": "Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
       "options": [
         "Supervised Learning",
         "Unsupervised Learning",
@@ -6875,7 +6875,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 31] Which AI domain enables a robot camera to detect stop signs and pedestrians?",
+      "text": "Which AI domain enables a robot camera to detect stop signs and pedestrians?",
       "options": [
         "Computer Vision",
         "Natural Language Processing",
@@ -6890,7 +6890,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 31] What is the output of Python code: `nums = [2, 4, 6]; print(sum(nums))`?",
+      "text": "What is the output of Python code: `nums = [2, 4, 6]; print(sum(nums))`?",
       "options": [
         "12",
         "6",
@@ -6905,7 +6905,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 31] Which Python library is primarily used for numerical arrays and matrix operations in AI?",
+      "text": "Which Python library is primarily used for numerical arrays and matrix operations in AI?",
       "options": [
         "NumPy",
         "Turtle",
@@ -6920,7 +6920,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 31] In Python, which data structure is immutable and enclosed in parentheses `()`?",
+      "text": "In Python, which data structure is immutable and enclosed in parentheses `()`?",
       "options": [
         "Tuple",
         "List",
@@ -6935,7 +6935,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 31] What are the 4Ws in Problem Scoping of the AI Project Cycle?",
+      "text": "What are the 4Ws in Problem Scoping of the AI Project Cycle?",
       "options": [
         "Who, What, Where, Why",
         "When, Which, Whose, How",
@@ -6950,7 +6950,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 31] Which evaluation metric measures the proportion of predicted positives that are truly positive?",
+      "text": "Which evaluation metric measures the proportion of predicted positives that are truly positive?",
       "options": [
         "Precision",
         "Recall",
@@ -6965,7 +6965,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 31] Why must training datasets for medical/hiring AI models be audited for demographic representation?",
+      "text": "Why must training datasets for medical/hiring AI models be audited for demographic representation?",
       "options": [
         "To prevent algorithmic bias and unfair discrimination",
         "To increase file size",
@@ -6980,7 +6980,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 32] Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
+      "text": "Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
       "options": [
         "First Law",
         "Second Law",
@@ -6995,7 +6995,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 32] Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
+      "text": "Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
       "options": [
         "Industrial Articulated Robot",
         "Autonomous Underwater Vehicle",
@@ -7010,7 +7010,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 32] An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 4100 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
+      "text": "An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 4100 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
       "options": [
         "69.7 cm",
         "139.4 cm",
@@ -7025,7 +7025,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 32] Which sensor detects line-following black vs white contrast on a robot floor track?",
+      "text": "Which sensor detects line-following black vs white contrast on a robot floor track?",
       "options": [
         "IR (Infrared) Proximity/Reflectance Sensor",
         "DHT11 Temperature Sensor",
@@ -7040,7 +7040,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 32] Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
+      "text": "Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
       "options": [
         "Servo Motor",
         "DC Geared Motor without encoder",
@@ -7055,7 +7055,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 32] In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
+      "text": "In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
       "options": [
         "loop()",
         "main()",
@@ -7070,7 +7070,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 32] What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
+      "text": "What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
       "options": [
         "To limit current and prevent the LED from burning out",
         "To amplify voltage to 12 V",
@@ -7085,7 +7085,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 32] Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
+      "text": "Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
       "options": [
         "Supervised Learning",
         "Unsupervised Learning",
@@ -7100,7 +7100,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 32] Which AI domain enables a robot camera to detect stop signs and pedestrians?",
+      "text": "Which AI domain enables a robot camera to detect stop signs and pedestrians?",
       "options": [
         "Computer Vision",
         "Natural Language Processing",
@@ -7115,7 +7115,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 32] What is the output of Python code: `nums = [3, 5, 7]; print(sum(nums))`?",
+      "text": "What is the output of Python code: `nums = [3, 5, 7]; print(sum(nums))`?",
       "options": [
         "15",
         "9",
@@ -7130,7 +7130,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 32] Which Python library is primarily used for numerical arrays and matrix operations in AI?",
+      "text": "Which Python library is primarily used for numerical arrays and matrix operations in AI?",
       "options": [
         "NumPy",
         "Turtle",
@@ -7145,7 +7145,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 32] In Python, which data structure is immutable and enclosed in parentheses `()`?",
+      "text": "In Python, which data structure is immutable and enclosed in parentheses `()`?",
       "options": [
         "Tuple",
         "List",
@@ -7160,7 +7160,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 32] What are the 4Ws in Problem Scoping of the AI Project Cycle?",
+      "text": "What are the 4Ws in Problem Scoping of the AI Project Cycle?",
       "options": [
         "Who, What, Where, Why",
         "When, Which, Whose, How",
@@ -7175,7 +7175,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 32] Which evaluation metric measures the proportion of predicted positives that are truly positive?",
+      "text": "Which evaluation metric measures the proportion of predicted positives that are truly positive?",
       "options": [
         "Precision",
         "Recall",
@@ -7190,7 +7190,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 32] Why must training datasets for medical/hiring AI models be audited for demographic representation?",
+      "text": "Why must training datasets for medical/hiring AI models be audited for demographic representation?",
       "options": [
         "To prevent algorithmic bias and unfair discrimination",
         "To increase file size",
@@ -7205,7 +7205,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 33] Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
+      "text": "Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
       "options": [
         "First Law",
         "Second Law",
@@ -7220,7 +7220,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 33] Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
+      "text": "Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
       "options": [
         "Industrial Articulated Robot",
         "Autonomous Underwater Vehicle",
@@ -7235,7 +7235,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 33] An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 4200 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
+      "text": "An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 4200 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
       "options": [
         "71.4 cm",
         "142.8 cm",
@@ -7250,7 +7250,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 33] Which sensor detects line-following black vs white contrast on a robot floor track?",
+      "text": "Which sensor detects line-following black vs white contrast on a robot floor track?",
       "options": [
         "IR (Infrared) Proximity/Reflectance Sensor",
         "DHT11 Temperature Sensor",
@@ -7265,7 +7265,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 33] Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
+      "text": "Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
       "options": [
         "Servo Motor",
         "DC Geared Motor without encoder",
@@ -7280,7 +7280,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 33] In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
+      "text": "In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
       "options": [
         "loop()",
         "main()",
@@ -7295,7 +7295,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 33] What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
+      "text": "What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
       "options": [
         "To limit current and prevent the LED from burning out",
         "To amplify voltage to 12 V",
@@ -7310,7 +7310,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 33] Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
+      "text": "Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
       "options": [
         "Supervised Learning",
         "Unsupervised Learning",
@@ -7325,7 +7325,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 33] Which AI domain enables a robot camera to detect stop signs and pedestrians?",
+      "text": "Which AI domain enables a robot camera to detect stop signs and pedestrians?",
       "options": [
         "Computer Vision",
         "Natural Language Processing",
@@ -7340,7 +7340,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 33] What is the output of Python code: `nums = [4, 6, 8]; print(sum(nums))`?",
+      "text": "What is the output of Python code: `nums = [4, 6, 8]; print(sum(nums))`?",
       "options": [
         "18",
         "12",
@@ -7355,7 +7355,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 33] Which Python library is primarily used for numerical arrays and matrix operations in AI?",
+      "text": "Which Python library is primarily used for numerical arrays and matrix operations in AI?",
       "options": [
         "NumPy",
         "Turtle",
@@ -7370,7 +7370,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 33] In Python, which data structure is immutable and enclosed in parentheses `()`?",
+      "text": "In Python, which data structure is immutable and enclosed in parentheses `()`?",
       "options": [
         "Tuple",
         "List",
@@ -7385,7 +7385,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 33] What are the 4Ws in Problem Scoping of the AI Project Cycle?",
+      "text": "What are the 4Ws in Problem Scoping of the AI Project Cycle?",
       "options": [
         "Who, What, Where, Why",
         "When, Which, Whose, How",
@@ -7400,7 +7400,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 33] Which evaluation metric measures the proportion of predicted positives that are truly positive?",
+      "text": "Which evaluation metric measures the proportion of predicted positives that are truly positive?",
       "options": [
         "Precision",
         "Recall",
@@ -7415,7 +7415,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 33] Why must training datasets for medical/hiring AI models be audited for demographic representation?",
+      "text": "Why must training datasets for medical/hiring AI models be audited for demographic representation?",
       "options": [
         "To prevent algorithmic bias and unfair discrimination",
         "To increase file size",
@@ -7430,7 +7430,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 34] Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
+      "text": "Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
       "options": [
         "First Law",
         "Second Law",
@@ -7445,7 +7445,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 34] Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
+      "text": "Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
       "options": [
         "Industrial Articulated Robot",
         "Autonomous Underwater Vehicle",
@@ -7460,7 +7460,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 34] An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 4300 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
+      "text": "An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 4300 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
       "options": [
         "73.1 cm",
         "146.2 cm",
@@ -7475,7 +7475,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 34] Which sensor detects line-following black vs white contrast on a robot floor track?",
+      "text": "Which sensor detects line-following black vs white contrast on a robot floor track?",
       "options": [
         "IR (Infrared) Proximity/Reflectance Sensor",
         "DHT11 Temperature Sensor",
@@ -7490,7 +7490,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 34] Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
+      "text": "Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
       "options": [
         "Servo Motor",
         "DC Geared Motor without encoder",
@@ -7505,7 +7505,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 34] In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
+      "text": "In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
       "options": [
         "loop()",
         "main()",
@@ -7520,7 +7520,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 34] What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
+      "text": "What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
       "options": [
         "To limit current and prevent the LED from burning out",
         "To amplify voltage to 12 V",
@@ -7535,7 +7535,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 34] Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
+      "text": "Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
       "options": [
         "Supervised Learning",
         "Unsupervised Learning",
@@ -7550,7 +7550,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 34] Which AI domain enables a robot camera to detect stop signs and pedestrians?",
+      "text": "Which AI domain enables a robot camera to detect stop signs and pedestrians?",
       "options": [
         "Computer Vision",
         "Natural Language Processing",
@@ -7565,7 +7565,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 34] What is the output of Python code: `nums = [5, 7, 9]; print(sum(nums))`?",
+      "text": "What is the output of Python code: `nums = [5, 7, 9]; print(sum(nums))`?",
       "options": [
         "21",
         "15",
@@ -7580,7 +7580,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 34] Which Python library is primarily used for numerical arrays and matrix operations in AI?",
+      "text": "Which Python library is primarily used for numerical arrays and matrix operations in AI?",
       "options": [
         "NumPy",
         "Turtle",
@@ -7595,7 +7595,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 34] In Python, which data structure is immutable and enclosed in parentheses `()`?",
+      "text": "In Python, which data structure is immutable and enclosed in parentheses `()`?",
       "options": [
         "Tuple",
         "List",
@@ -7610,7 +7610,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 34] What are the 4Ws in Problem Scoping of the AI Project Cycle?",
+      "text": "What are the 4Ws in Problem Scoping of the AI Project Cycle?",
       "options": [
         "Who, What, Where, Why",
         "When, Which, Whose, How",
@@ -7625,7 +7625,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 34] Which evaluation metric measures the proportion of predicted positives that are truly positive?",
+      "text": "Which evaluation metric measures the proportion of predicted positives that are truly positive?",
       "options": [
         "Precision",
         "Recall",
@@ -7640,7 +7640,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 34] Why must training datasets for medical/hiring AI models be audited for demographic representation?",
+      "text": "Why must training datasets for medical/hiring AI models be audited for demographic representation?",
       "options": [
         "To prevent algorithmic bias and unfair discrimination",
         "To increase file size",
@@ -7655,7 +7655,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 35] Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
+      "text": "Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
       "options": [
         "First Law",
         "Second Law",
@@ -7670,7 +7670,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 35] Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
+      "text": "Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
       "options": [
         "Industrial Articulated Robot",
         "Autonomous Underwater Vehicle",
@@ -7685,7 +7685,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 35] An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 4400 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
+      "text": "An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 4400 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
       "options": [
         "74.8 cm",
         "149.6 cm",
@@ -7700,7 +7700,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 35] Which sensor detects line-following black vs white contrast on a robot floor track?",
+      "text": "Which sensor detects line-following black vs white contrast on a robot floor track?",
       "options": [
         "IR (Infrared) Proximity/Reflectance Sensor",
         "DHT11 Temperature Sensor",
@@ -7715,7 +7715,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 35] Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
+      "text": "Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
       "options": [
         "Servo Motor",
         "DC Geared Motor without encoder",
@@ -7730,7 +7730,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 35] In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
+      "text": "In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
       "options": [
         "loop()",
         "main()",
@@ -7745,7 +7745,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 35] What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
+      "text": "What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
       "options": [
         "To limit current and prevent the LED from burning out",
         "To amplify voltage to 12 V",
@@ -7760,7 +7760,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 35] Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
+      "text": "Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
       "options": [
         "Supervised Learning",
         "Unsupervised Learning",
@@ -7775,7 +7775,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 35] Which AI domain enables a robot camera to detect stop signs and pedestrians?",
+      "text": "Which AI domain enables a robot camera to detect stop signs and pedestrians?",
       "options": [
         "Computer Vision",
         "Natural Language Processing",
@@ -7790,7 +7790,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 35] What is the output of Python code: `nums = [6, 8, 10]; print(sum(nums))`?",
+      "text": "What is the output of Python code: `nums = [6, 8, 10]; print(sum(nums))`?",
       "options": [
         "24",
         "18",
@@ -7805,7 +7805,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 35] Which Python library is primarily used for numerical arrays and matrix operations in AI?",
+      "text": "Which Python library is primarily used for numerical arrays and matrix operations in AI?",
       "options": [
         "NumPy",
         "Turtle",
@@ -7820,7 +7820,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 35] In Python, which data structure is immutable and enclosed in parentheses `()`?",
+      "text": "In Python, which data structure is immutable and enclosed in parentheses `()`?",
       "options": [
         "Tuple",
         "List",
@@ -7835,7 +7835,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 35] What are the 4Ws in Problem Scoping of the AI Project Cycle?",
+      "text": "What are the 4Ws in Problem Scoping of the AI Project Cycle?",
       "options": [
         "Who, What, Where, Why",
         "When, Which, Whose, How",
@@ -7850,7 +7850,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 35] Which evaluation metric measures the proportion of predicted positives that are truly positive?",
+      "text": "Which evaluation metric measures the proportion of predicted positives that are truly positive?",
       "options": [
         "Precision",
         "Recall",
@@ -7865,7 +7865,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 35] Why must training datasets for medical/hiring AI models be audited for demographic representation?",
+      "text": "Why must training datasets for medical/hiring AI models be audited for demographic representation?",
       "options": [
         "To prevent algorithmic bias and unfair discrimination",
         "To increase file size",
@@ -7880,7 +7880,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 36] Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
+      "text": "Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
       "options": [
         "First Law",
         "Second Law",
@@ -7895,7 +7895,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 36] Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
+      "text": "Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
       "options": [
         "Industrial Articulated Robot",
         "Autonomous Underwater Vehicle",
@@ -7910,7 +7910,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 36] An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 4500 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
+      "text": "An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 4500 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
       "options": [
         "76.5 cm",
         "153.0 cm",
@@ -7925,7 +7925,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 36] Which sensor detects line-following black vs white contrast on a robot floor track?",
+      "text": "Which sensor detects line-following black vs white contrast on a robot floor track?",
       "options": [
         "IR (Infrared) Proximity/Reflectance Sensor",
         "DHT11 Temperature Sensor",
@@ -7940,7 +7940,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 36] Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
+      "text": "Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
       "options": [
         "Servo Motor",
         "DC Geared Motor without encoder",
@@ -7955,7 +7955,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 36] In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
+      "text": "In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
       "options": [
         "loop()",
         "main()",
@@ -7970,7 +7970,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 36] What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
+      "text": "What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
       "options": [
         "To limit current and prevent the LED from burning out",
         "To amplify voltage to 12 V",
@@ -7985,7 +7985,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 36] Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
+      "text": "Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
       "options": [
         "Supervised Learning",
         "Unsupervised Learning",
@@ -8000,7 +8000,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 36] Which AI domain enables a robot camera to detect stop signs and pedestrians?",
+      "text": "Which AI domain enables a robot camera to detect stop signs and pedestrians?",
       "options": [
         "Computer Vision",
         "Natural Language Processing",
@@ -8015,7 +8015,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 36] What is the output of Python code: `nums = [7, 9, 11]; print(sum(nums))`?",
+      "text": "What is the output of Python code: `nums = [7, 9, 11]; print(sum(nums))`?",
       "options": [
         "27",
         "21",
@@ -8030,7 +8030,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 36] Which Python library is primarily used for numerical arrays and matrix operations in AI?",
+      "text": "Which Python library is primarily used for numerical arrays and matrix operations in AI?",
       "options": [
         "NumPy",
         "Turtle",
@@ -8045,7 +8045,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 36] In Python, which data structure is immutable and enclosed in parentheses `()`?",
+      "text": "In Python, which data structure is immutable and enclosed in parentheses `()`?",
       "options": [
         "Tuple",
         "List",
@@ -8060,7 +8060,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 36] What are the 4Ws in Problem Scoping of the AI Project Cycle?",
+      "text": "What are the 4Ws in Problem Scoping of the AI Project Cycle?",
       "options": [
         "Who, What, Where, Why",
         "When, Which, Whose, How",
@@ -8075,7 +8075,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 36] Which evaluation metric measures the proportion of predicted positives that are truly positive?",
+      "text": "Which evaluation metric measures the proportion of predicted positives that are truly positive?",
       "options": [
         "Precision",
         "Recall",
@@ -8090,7 +8090,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 36] Why must training datasets for medical/hiring AI models be audited for demographic representation?",
+      "text": "Why must training datasets for medical/hiring AI models be audited for demographic representation?",
       "options": [
         "To prevent algorithmic bias and unfair discrimination",
         "To increase file size",
@@ -8105,7 +8105,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 37] Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
+      "text": "Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
       "options": [
         "First Law",
         "Second Law",
@@ -8120,7 +8120,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 37] Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
+      "text": "Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
       "options": [
         "Industrial Articulated Robot",
         "Autonomous Underwater Vehicle",
@@ -8135,7 +8135,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 37] An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 4600 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
+      "text": "An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 4600 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
       "options": [
         "78.2 cm",
         "156.4 cm",
@@ -8150,7 +8150,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 37] Which sensor detects line-following black vs white contrast on a robot floor track?",
+      "text": "Which sensor detects line-following black vs white contrast on a robot floor track?",
       "options": [
         "IR (Infrared) Proximity/Reflectance Sensor",
         "DHT11 Temperature Sensor",
@@ -8165,7 +8165,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 37] Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
+      "text": "Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
       "options": [
         "Servo Motor",
         "DC Geared Motor without encoder",
@@ -8180,7 +8180,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 37] In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
+      "text": "In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
       "options": [
         "loop()",
         "main()",
@@ -8195,7 +8195,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 37] What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
+      "text": "What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
       "options": [
         "To limit current and prevent the LED from burning out",
         "To amplify voltage to 12 V",
@@ -8210,7 +8210,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 37] Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
+      "text": "Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
       "options": [
         "Supervised Learning",
         "Unsupervised Learning",
@@ -8225,7 +8225,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 37] Which AI domain enables a robot camera to detect stop signs and pedestrians?",
+      "text": "Which AI domain enables a robot camera to detect stop signs and pedestrians?",
       "options": [
         "Computer Vision",
         "Natural Language Processing",
@@ -8240,7 +8240,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 37] What is the output of Python code: `nums = [2, 4, 6]; print(sum(nums))`?",
+      "text": "What is the output of Python code: `nums = [2, 4, 6]; print(sum(nums))`?",
       "options": [
         "12",
         "6",
@@ -8255,7 +8255,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 37] Which Python library is primarily used for numerical arrays and matrix operations in AI?",
+      "text": "Which Python library is primarily used for numerical arrays and matrix operations in AI?",
       "options": [
         "NumPy",
         "Turtle",
@@ -8270,7 +8270,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 37] In Python, which data structure is immutable and enclosed in parentheses `()`?",
+      "text": "In Python, which data structure is immutable and enclosed in parentheses `()`?",
       "options": [
         "Tuple",
         "List",
@@ -8285,7 +8285,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 37] What are the 4Ws in Problem Scoping of the AI Project Cycle?",
+      "text": "What are the 4Ws in Problem Scoping of the AI Project Cycle?",
       "options": [
         "Who, What, Where, Why",
         "When, Which, Whose, How",
@@ -8300,7 +8300,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 37] Which evaluation metric measures the proportion of predicted positives that are truly positive?",
+      "text": "Which evaluation metric measures the proportion of predicted positives that are truly positive?",
       "options": [
         "Precision",
         "Recall",
@@ -8315,7 +8315,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 37] Why must training datasets for medical/hiring AI models be audited for demographic representation?",
+      "text": "Why must training datasets for medical/hiring AI models be audited for demographic representation?",
       "options": [
         "To prevent algorithmic bias and unfair discrimination",
         "To increase file size",
@@ -8330,7 +8330,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 38] Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
+      "text": "Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
       "options": [
         "First Law",
         "Second Law",
@@ -8345,7 +8345,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 38] Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
+      "text": "Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
       "options": [
         "Industrial Articulated Robot",
         "Autonomous Underwater Vehicle",
@@ -8360,7 +8360,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 38] An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 4700 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
+      "text": "An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 4700 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
       "options": [
         "79.9 cm",
         "159.8 cm",
@@ -8375,7 +8375,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 38] Which sensor detects line-following black vs white contrast on a robot floor track?",
+      "text": "Which sensor detects line-following black vs white contrast on a robot floor track?",
       "options": [
         "IR (Infrared) Proximity/Reflectance Sensor",
         "DHT11 Temperature Sensor",
@@ -8390,7 +8390,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 38] Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
+      "text": "Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
       "options": [
         "Servo Motor",
         "DC Geared Motor without encoder",
@@ -8405,7 +8405,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 38] In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
+      "text": "In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
       "options": [
         "loop()",
         "main()",
@@ -8420,7 +8420,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 38] What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
+      "text": "What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
       "options": [
         "To limit current and prevent the LED from burning out",
         "To amplify voltage to 12 V",
@@ -8435,7 +8435,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 38] Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
+      "text": "Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
       "options": [
         "Supervised Learning",
         "Unsupervised Learning",
@@ -8450,7 +8450,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 38] Which AI domain enables a robot camera to detect stop signs and pedestrians?",
+      "text": "Which AI domain enables a robot camera to detect stop signs and pedestrians?",
       "options": [
         "Computer Vision",
         "Natural Language Processing",
@@ -8465,7 +8465,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 38] What is the output of Python code: `nums = [3, 5, 7]; print(sum(nums))`?",
+      "text": "What is the output of Python code: `nums = [3, 5, 7]; print(sum(nums))`?",
       "options": [
         "15",
         "9",
@@ -8480,7 +8480,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 38] Which Python library is primarily used for numerical arrays and matrix operations in AI?",
+      "text": "Which Python library is primarily used for numerical arrays and matrix operations in AI?",
       "options": [
         "NumPy",
         "Turtle",
@@ -8495,7 +8495,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 38] In Python, which data structure is immutable and enclosed in parentheses `()`?",
+      "text": "In Python, which data structure is immutable and enclosed in parentheses `()`?",
       "options": [
         "Tuple",
         "List",
@@ -8510,7 +8510,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 38] What are the 4Ws in Problem Scoping of the AI Project Cycle?",
+      "text": "What are the 4Ws in Problem Scoping of the AI Project Cycle?",
       "options": [
         "Who, What, Where, Why",
         "When, Which, Whose, How",
@@ -8525,7 +8525,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 38] Which evaluation metric measures the proportion of predicted positives that are truly positive?",
+      "text": "Which evaluation metric measures the proportion of predicted positives that are truly positive?",
       "options": [
         "Precision",
         "Recall",
@@ -8540,7 +8540,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 38] Why must training datasets for medical/hiring AI models be audited for demographic representation?",
+      "text": "Why must training datasets for medical/hiring AI models be audited for demographic representation?",
       "options": [
         "To prevent algorithmic bias and unfair discrimination",
         "To increase file size",
@@ -8555,7 +8555,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 39] Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
+      "text": "Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
       "options": [
         "First Law",
         "Second Law",
@@ -8570,7 +8570,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 39] Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
+      "text": "Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
       "options": [
         "Industrial Articulated Robot",
         "Autonomous Underwater Vehicle",
@@ -8585,7 +8585,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 39] An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 4800 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
+      "text": "An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 4800 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
       "options": [
         "81.6 cm",
         "163.2 cm",
@@ -8600,7 +8600,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 39] Which sensor detects line-following black vs white contrast on a robot floor track?",
+      "text": "Which sensor detects line-following black vs white contrast on a robot floor track?",
       "options": [
         "IR (Infrared) Proximity/Reflectance Sensor",
         "DHT11 Temperature Sensor",
@@ -8615,7 +8615,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 39] Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
+      "text": "Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
       "options": [
         "Servo Motor",
         "DC Geared Motor without encoder",
@@ -8630,7 +8630,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 39] In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
+      "text": "In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
       "options": [
         "loop()",
         "main()",
@@ -8645,7 +8645,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 39] What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
+      "text": "What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
       "options": [
         "To limit current and prevent the LED from burning out",
         "To amplify voltage to 12 V",
@@ -8660,7 +8660,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 39] Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
+      "text": "Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
       "options": [
         "Supervised Learning",
         "Unsupervised Learning",
@@ -8675,7 +8675,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 39] Which AI domain enables a robot camera to detect stop signs and pedestrians?",
+      "text": "Which AI domain enables a robot camera to detect stop signs and pedestrians?",
       "options": [
         "Computer Vision",
         "Natural Language Processing",
@@ -8690,7 +8690,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 39] What is the output of Python code: `nums = [4, 6, 8]; print(sum(nums))`?",
+      "text": "What is the output of Python code: `nums = [4, 6, 8]; print(sum(nums))`?",
       "options": [
         "18",
         "12",
@@ -8705,7 +8705,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 39] Which Python library is primarily used for numerical arrays and matrix operations in AI?",
+      "text": "Which Python library is primarily used for numerical arrays and matrix operations in AI?",
       "options": [
         "NumPy",
         "Turtle",
@@ -8720,7 +8720,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 39] In Python, which data structure is immutable and enclosed in parentheses `()`?",
+      "text": "In Python, which data structure is immutable and enclosed in parentheses `()`?",
       "options": [
         "Tuple",
         "List",
@@ -8735,7 +8735,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 39] What are the 4Ws in Problem Scoping of the AI Project Cycle?",
+      "text": "What are the 4Ws in Problem Scoping of the AI Project Cycle?",
       "options": [
         "Who, What, Where, Why",
         "When, Which, Whose, How",
@@ -8750,7 +8750,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 39] Which evaluation metric measures the proportion of predicted positives that are truly positive?",
+      "text": "Which evaluation metric measures the proportion of predicted positives that are truly positive?",
       "options": [
         "Precision",
         "Recall",
@@ -8765,7 +8765,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 39] Why must training datasets for medical/hiring AI models be audited for demographic representation?",
+      "text": "Why must training datasets for medical/hiring AI models be audited for demographic representation?",
       "options": [
         "To prevent algorithmic bias and unfair discrimination",
         "To increase file size",
@@ -8780,7 +8780,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 40] Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
+      "text": "Which of Isaac Asimov's Three Laws of Robotics states that a robot may not injure a human being?",
       "options": [
         "First Law",
         "Second Law",
@@ -8795,7 +8795,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Robotics & Evolution of Robots",
       "topic": "Introduction to Robotics & Evolution of Robots",
       "difficulty": "Moderate",
-      "text": "[Set 40] Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
+      "text": "Which type of robot operates in factories on fixed assembly lines performing repetitive welding/painting?",
       "options": [
         "Industrial Articulated Robot",
         "Autonomous Underwater Vehicle",
@@ -8810,7 +8810,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 40] An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 4900 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
+      "text": "An HC-SR04 Ultrasonic sensor measures an echo round-trip time of 4900 µs (speed = 0.034 cm/µs). Distance to obstacle is:",
       "options": [
         "83.3 cm",
         "166.6 cm",
@@ -8825,7 +8825,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 40] Which sensor detects line-following black vs white contrast on a robot floor track?",
+      "text": "Which sensor detects line-following black vs white contrast on a robot floor track?",
       "options": [
         "IR (Infrared) Proximity/Reflectance Sensor",
         "DHT11 Temperature Sensor",
@@ -8840,7 +8840,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 40] Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
+      "text": "Which actuator rotates to a precise angular position (0°–180°) using PWM control signals?",
       "options": [
         "Servo Motor",
         "DC Geared Motor without encoder",
@@ -8855,7 +8855,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 40] In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
+      "text": "In Arduino/Tinkercad C++, which function runs continuously in an infinite cycle after `setup()`?",
       "options": [
         "loop()",
         "main()",
@@ -8870,7 +8870,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "topic": "Microcontrollers, Tinkercad Simulation & Embedded Control",
       "difficulty": "Moderate",
-      "text": "[Set 40] What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
+      "text": "What is the purpose of a `220 Ω` resistor placed in series with an LED on an Arduino digital pin?",
       "options": [
         "To limit current and prevent the LED from burning out",
         "To amplify voltage to 12 V",
@@ -8885,7 +8885,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 40] Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
+      "text": "Training a spam classifier using emails already labelled 'Spam' or 'Not Spam' is an example of:",
       "options": [
         "Supervised Learning",
         "Unsupervised Learning",
@@ -8900,7 +8900,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "topic": "Introduction to Artificial Intelligence & Machine Learning Foundations",
       "difficulty": "Moderate",
-      "text": "[Set 40] Which AI domain enables a robot camera to detect stop signs and pedestrians?",
+      "text": "Which AI domain enables a robot camera to detect stop signs and pedestrians?",
       "options": [
         "Computer Vision",
         "Natural Language Processing",
@@ -8915,7 +8915,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 40] What is the output of Python code: `nums = [5, 7, 9]; print(sum(nums))`?",
+      "text": "What is the output of Python code: `nums = [5, 7, 9]; print(sum(nums))`?",
       "options": [
         "21",
         "15",
@@ -8930,7 +8930,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 40] Which Python library is primarily used for numerical arrays and matrix operations in AI?",
+      "text": "Which Python library is primarily used for numerical arrays and matrix operations in AI?",
       "options": [
         "NumPy",
         "Turtle",
@@ -8945,7 +8945,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 40] In Python, which data structure is immutable and enclosed in parentheses `()`?",
+      "text": "In Python, which data structure is immutable and enclosed in parentheses `()`?",
       "options": [
         "Tuple",
         "List",
@@ -8960,7 +8960,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 40] What are the 4Ws in Problem Scoping of the AI Project Cycle?",
+      "text": "What are the 4Ws in Problem Scoping of the AI Project Cycle?",
       "options": [
         "Who, What, Where, Why",
         "When, Which, Whose, How",
@@ -8975,7 +8975,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 40] Which evaluation metric measures the proportion of predicted positives that are truly positive?",
+      "text": "Which evaluation metric measures the proportion of predicted positives that are truly positive?",
       "options": [
         "Precision",
         "Recall",
@@ -8990,7 +8990,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 40] Why must training datasets for medical/hiring AI models be audited for demographic representation?",
+      "text": "Why must training datasets for medical/hiring AI models be audited for demographic representation?",
       "options": [
         "To prevent algorithmic bias and unfair discrimination",
         "To increase file size",
@@ -9008,7 +9008,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 1] Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
+      "text": "Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
       "ans": "Open-loop has no feedback (e.g. simple timer toaster); Closed-loop uses sensor feedback to correct error (e.g. thermostat or line-follower PID robot).",
       "sol": "Feedback improves accuracy against disturbances.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9017,7 +9017,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(15)`.",
+      "text": "Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(15)`.",
       "ans": "def is_safe_dist(d): return 'STOP' if d < 20 else 'MOVE' -> STOP.",
       "sol": "Threshold check prevents obstacle collision.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9026,7 +9026,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 1] State two ethical concerns in deploying autonomous delivery robots in public spaces.",
+      "text": "State two ethical concerns in deploying autonomous delivery robots in public spaces.",
       "ans": "1. Pedestrian safety & liability in accidents. 2. Privacy concerns from continuous street cameras & job displacement.",
       "sol": "Requires safety standards and data governance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9035,7 +9035,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 2] Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
+      "text": "Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
       "ans": "Open-loop has no feedback (e.g. simple timer toaster); Closed-loop uses sensor feedback to correct error (e.g. thermostat or line-follower PID robot).",
       "sol": "Feedback improves accuracy against disturbances.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9044,7 +9044,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(16)`.",
+      "text": "Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(16)`.",
       "ans": "def is_safe_dist(d): return 'STOP' if d < 20 else 'MOVE' -> STOP.",
       "sol": "Threshold check prevents obstacle collision.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9053,7 +9053,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 2] State two ethical concerns in deploying autonomous delivery robots in public spaces.",
+      "text": "State two ethical concerns in deploying autonomous delivery robots in public spaces.",
       "ans": "1. Pedestrian safety & liability in accidents. 2. Privacy concerns from continuous street cameras & job displacement.",
       "sol": "Requires safety standards and data governance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9062,7 +9062,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 3] Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
+      "text": "Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
       "ans": "Open-loop has no feedback (e.g. simple timer toaster); Closed-loop uses sensor feedback to correct error (e.g. thermostat or line-follower PID robot).",
       "sol": "Feedback improves accuracy against disturbances.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9071,7 +9071,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(17)`.",
+      "text": "Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(17)`.",
       "ans": "def is_safe_dist(d): return 'STOP' if d < 20 else 'MOVE' -> STOP.",
       "sol": "Threshold check prevents obstacle collision.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9080,7 +9080,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 3] State two ethical concerns in deploying autonomous delivery robots in public spaces.",
+      "text": "State two ethical concerns in deploying autonomous delivery robots in public spaces.",
       "ans": "1. Pedestrian safety & liability in accidents. 2. Privacy concerns from continuous street cameras & job displacement.",
       "sol": "Requires safety standards and data governance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9089,7 +9089,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 4] Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
+      "text": "Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
       "ans": "Open-loop has no feedback (e.g. simple timer toaster); Closed-loop uses sensor feedback to correct error (e.g. thermostat or line-follower PID robot).",
       "sol": "Feedback improves accuracy against disturbances.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9098,7 +9098,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(18)`.",
+      "text": "Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(18)`.",
       "ans": "def is_safe_dist(d): return 'STOP' if d < 20 else 'MOVE' -> STOP.",
       "sol": "Threshold check prevents obstacle collision.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9107,7 +9107,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 4] State two ethical concerns in deploying autonomous delivery robots in public spaces.",
+      "text": "State two ethical concerns in deploying autonomous delivery robots in public spaces.",
       "ans": "1. Pedestrian safety & liability in accidents. 2. Privacy concerns from continuous street cameras & job displacement.",
       "sol": "Requires safety standards and data governance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9116,7 +9116,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 5] Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
+      "text": "Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
       "ans": "Open-loop has no feedback (e.g. simple timer toaster); Closed-loop uses sensor feedback to correct error (e.g. thermostat or line-follower PID robot).",
       "sol": "Feedback improves accuracy against disturbances.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9125,7 +9125,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(19)`.",
+      "text": "Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(19)`.",
       "ans": "def is_safe_dist(d): return 'STOP' if d < 20 else 'MOVE' -> STOP.",
       "sol": "Threshold check prevents obstacle collision.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9134,7 +9134,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 5] State two ethical concerns in deploying autonomous delivery robots in public spaces.",
+      "text": "State two ethical concerns in deploying autonomous delivery robots in public spaces.",
       "ans": "1. Pedestrian safety & liability in accidents. 2. Privacy concerns from continuous street cameras & job displacement.",
       "sol": "Requires safety standards and data governance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9143,7 +9143,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 6] Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
+      "text": "Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
       "ans": "Open-loop has no feedback (e.g. simple timer toaster); Closed-loop uses sensor feedback to correct error (e.g. thermostat or line-follower PID robot).",
       "sol": "Feedback improves accuracy against disturbances.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9152,7 +9152,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(20)`.",
+      "text": "Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(20)`.",
       "ans": "def is_safe_dist(d): return 'STOP' if d < 20 else 'MOVE' -> MOVE.",
       "sol": "Threshold check prevents obstacle collision.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9161,7 +9161,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 6] State two ethical concerns in deploying autonomous delivery robots in public spaces.",
+      "text": "State two ethical concerns in deploying autonomous delivery robots in public spaces.",
       "ans": "1. Pedestrian safety & liability in accidents. 2. Privacy concerns from continuous street cameras & job displacement.",
       "sol": "Requires safety standards and data governance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9170,7 +9170,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 7] Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
+      "text": "Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
       "ans": "Open-loop has no feedback (e.g. simple timer toaster); Closed-loop uses sensor feedback to correct error (e.g. thermostat or line-follower PID robot).",
       "sol": "Feedback improves accuracy against disturbances.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9179,7 +9179,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(21)`.",
+      "text": "Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(21)`.",
       "ans": "def is_safe_dist(d): return 'STOP' if d < 20 else 'MOVE' -> MOVE.",
       "sol": "Threshold check prevents obstacle collision.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9188,7 +9188,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 7] State two ethical concerns in deploying autonomous delivery robots in public spaces.",
+      "text": "State two ethical concerns in deploying autonomous delivery robots in public spaces.",
       "ans": "1. Pedestrian safety & liability in accidents. 2. Privacy concerns from continuous street cameras & job displacement.",
       "sol": "Requires safety standards and data governance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9197,7 +9197,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 8] Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
+      "text": "Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
       "ans": "Open-loop has no feedback (e.g. simple timer toaster); Closed-loop uses sensor feedback to correct error (e.g. thermostat or line-follower PID robot).",
       "sol": "Feedback improves accuracy against disturbances.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9206,7 +9206,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(22)`.",
+      "text": "Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(22)`.",
       "ans": "def is_safe_dist(d): return 'STOP' if d < 20 else 'MOVE' -> MOVE.",
       "sol": "Threshold check prevents obstacle collision.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9215,7 +9215,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 8] State two ethical concerns in deploying autonomous delivery robots in public spaces.",
+      "text": "State two ethical concerns in deploying autonomous delivery robots in public spaces.",
       "ans": "1. Pedestrian safety & liability in accidents. 2. Privacy concerns from continuous street cameras & job displacement.",
       "sol": "Requires safety standards and data governance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9224,7 +9224,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 9] Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
+      "text": "Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
       "ans": "Open-loop has no feedback (e.g. simple timer toaster); Closed-loop uses sensor feedback to correct error (e.g. thermostat or line-follower PID robot).",
       "sol": "Feedback improves accuracy against disturbances.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9233,7 +9233,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(23)`.",
+      "text": "Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(23)`.",
       "ans": "def is_safe_dist(d): return 'STOP' if d < 20 else 'MOVE' -> MOVE.",
       "sol": "Threshold check prevents obstacle collision.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9242,7 +9242,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 9] State two ethical concerns in deploying autonomous delivery robots in public spaces.",
+      "text": "State two ethical concerns in deploying autonomous delivery robots in public spaces.",
       "ans": "1. Pedestrian safety & liability in accidents. 2. Privacy concerns from continuous street cameras & job displacement.",
       "sol": "Requires safety standards and data governance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9251,7 +9251,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 10] Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
+      "text": "Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
       "ans": "Open-loop has no feedback (e.g. simple timer toaster); Closed-loop uses sensor feedback to correct error (e.g. thermostat or line-follower PID robot).",
       "sol": "Feedback improves accuracy against disturbances.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9260,7 +9260,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(24)`.",
+      "text": "Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(24)`.",
       "ans": "def is_safe_dist(d): return 'STOP' if d < 20 else 'MOVE' -> MOVE.",
       "sol": "Threshold check prevents obstacle collision.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9269,7 +9269,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 10] State two ethical concerns in deploying autonomous delivery robots in public spaces.",
+      "text": "State two ethical concerns in deploying autonomous delivery robots in public spaces.",
       "ans": "1. Pedestrian safety & liability in accidents. 2. Privacy concerns from continuous street cameras & job displacement.",
       "sol": "Requires safety standards and data governance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9278,7 +9278,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 11] Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
+      "text": "Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
       "ans": "Open-loop has no feedback (e.g. simple timer toaster); Closed-loop uses sensor feedback to correct error (e.g. thermostat or line-follower PID robot).",
       "sol": "Feedback improves accuracy against disturbances.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9287,7 +9287,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(15)`.",
+      "text": "Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(15)`.",
       "ans": "def is_safe_dist(d): return 'STOP' if d < 20 else 'MOVE' -> STOP.",
       "sol": "Threshold check prevents obstacle collision.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9296,7 +9296,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 11] State two ethical concerns in deploying autonomous delivery robots in public spaces.",
+      "text": "State two ethical concerns in deploying autonomous delivery robots in public spaces.",
       "ans": "1. Pedestrian safety & liability in accidents. 2. Privacy concerns from continuous street cameras & job displacement.",
       "sol": "Requires safety standards and data governance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9305,7 +9305,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 12] Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
+      "text": "Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
       "ans": "Open-loop has no feedback (e.g. simple timer toaster); Closed-loop uses sensor feedback to correct error (e.g. thermostat or line-follower PID robot).",
       "sol": "Feedback improves accuracy against disturbances.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9314,7 +9314,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(16)`.",
+      "text": "Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(16)`.",
       "ans": "def is_safe_dist(d): return 'STOP' if d < 20 else 'MOVE' -> STOP.",
       "sol": "Threshold check prevents obstacle collision.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9323,7 +9323,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 12] State two ethical concerns in deploying autonomous delivery robots in public spaces.",
+      "text": "State two ethical concerns in deploying autonomous delivery robots in public spaces.",
       "ans": "1. Pedestrian safety & liability in accidents. 2. Privacy concerns from continuous street cameras & job displacement.",
       "sol": "Requires safety standards and data governance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9332,7 +9332,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 13] Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
+      "text": "Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
       "ans": "Open-loop has no feedback (e.g. simple timer toaster); Closed-loop uses sensor feedback to correct error (e.g. thermostat or line-follower PID robot).",
       "sol": "Feedback improves accuracy against disturbances.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9341,7 +9341,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(17)`.",
+      "text": "Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(17)`.",
       "ans": "def is_safe_dist(d): return 'STOP' if d < 20 else 'MOVE' -> STOP.",
       "sol": "Threshold check prevents obstacle collision.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9350,7 +9350,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 13] State two ethical concerns in deploying autonomous delivery robots in public spaces.",
+      "text": "State two ethical concerns in deploying autonomous delivery robots in public spaces.",
       "ans": "1. Pedestrian safety & liability in accidents. 2. Privacy concerns from continuous street cameras & job displacement.",
       "sol": "Requires safety standards and data governance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9359,7 +9359,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 14] Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
+      "text": "Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
       "ans": "Open-loop has no feedback (e.g. simple timer toaster); Closed-loop uses sensor feedback to correct error (e.g. thermostat or line-follower PID robot).",
       "sol": "Feedback improves accuracy against disturbances.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9368,7 +9368,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(18)`.",
+      "text": "Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(18)`.",
       "ans": "def is_safe_dist(d): return 'STOP' if d < 20 else 'MOVE' -> STOP.",
       "sol": "Threshold check prevents obstacle collision.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9377,7 +9377,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 14] State two ethical concerns in deploying autonomous delivery robots in public spaces.",
+      "text": "State two ethical concerns in deploying autonomous delivery robots in public spaces.",
       "ans": "1. Pedestrian safety & liability in accidents. 2. Privacy concerns from continuous street cameras & job displacement.",
       "sol": "Requires safety standards and data governance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9386,7 +9386,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 15] Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
+      "text": "Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
       "ans": "Open-loop has no feedback (e.g. simple timer toaster); Closed-loop uses sensor feedback to correct error (e.g. thermostat or line-follower PID robot).",
       "sol": "Feedback improves accuracy against disturbances.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9395,7 +9395,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 15] Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(19)`.",
+      "text": "Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(19)`.",
       "ans": "def is_safe_dist(d): return 'STOP' if d < 20 else 'MOVE' -> STOP.",
       "sol": "Threshold check prevents obstacle collision.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9404,7 +9404,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 15] State two ethical concerns in deploying autonomous delivery robots in public spaces.",
+      "text": "State two ethical concerns in deploying autonomous delivery robots in public spaces.",
       "ans": "1. Pedestrian safety & liability in accidents. 2. Privacy concerns from continuous street cameras & job displacement.",
       "sol": "Requires safety standards and data governance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9413,7 +9413,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 16] Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
+      "text": "Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
       "ans": "Open-loop has no feedback (e.g. simple timer toaster); Closed-loop uses sensor feedback to correct error (e.g. thermostat or line-follower PID robot).",
       "sol": "Feedback improves accuracy against disturbances.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9422,7 +9422,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 16] Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(20)`.",
+      "text": "Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(20)`.",
       "ans": "def is_safe_dist(d): return 'STOP' if d < 20 else 'MOVE' -> MOVE.",
       "sol": "Threshold check prevents obstacle collision.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9431,7 +9431,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 16] State two ethical concerns in deploying autonomous delivery robots in public spaces.",
+      "text": "State two ethical concerns in deploying autonomous delivery robots in public spaces.",
       "ans": "1. Pedestrian safety & liability in accidents. 2. Privacy concerns from continuous street cameras & job displacement.",
       "sol": "Requires safety standards and data governance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9440,7 +9440,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 17] Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
+      "text": "Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
       "ans": "Open-loop has no feedback (e.g. simple timer toaster); Closed-loop uses sensor feedback to correct error (e.g. thermostat or line-follower PID robot).",
       "sol": "Feedback improves accuracy against disturbances.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9449,7 +9449,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 17] Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(21)`.",
+      "text": "Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(21)`.",
       "ans": "def is_safe_dist(d): return 'STOP' if d < 20 else 'MOVE' -> MOVE.",
       "sol": "Threshold check prevents obstacle collision.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9458,7 +9458,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 17] State two ethical concerns in deploying autonomous delivery robots in public spaces.",
+      "text": "State two ethical concerns in deploying autonomous delivery robots in public spaces.",
       "ans": "1. Pedestrian safety & liability in accidents. 2. Privacy concerns from continuous street cameras & job displacement.",
       "sol": "Requires safety standards and data governance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9467,7 +9467,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 18] Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
+      "text": "Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
       "ans": "Open-loop has no feedback (e.g. simple timer toaster); Closed-loop uses sensor feedback to correct error (e.g. thermostat or line-follower PID robot).",
       "sol": "Feedback improves accuracy against disturbances.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9476,7 +9476,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 18] Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(22)`.",
+      "text": "Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(22)`.",
       "ans": "def is_safe_dist(d): return 'STOP' if d < 20 else 'MOVE' -> MOVE.",
       "sol": "Threshold check prevents obstacle collision.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9485,7 +9485,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 18] State two ethical concerns in deploying autonomous delivery robots in public spaces.",
+      "text": "State two ethical concerns in deploying autonomous delivery robots in public spaces.",
       "ans": "1. Pedestrian safety & liability in accidents. 2. Privacy concerns from continuous street cameras & job displacement.",
       "sol": "Requires safety standards and data governance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9494,7 +9494,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 19] Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
+      "text": "Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
       "ans": "Open-loop has no feedback (e.g. simple timer toaster); Closed-loop uses sensor feedback to correct error (e.g. thermostat or line-follower PID robot).",
       "sol": "Feedback improves accuracy against disturbances.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9503,7 +9503,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 19] Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(23)`.",
+      "text": "Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(23)`.",
       "ans": "def is_safe_dist(d): return 'STOP' if d < 20 else 'MOVE' -> MOVE.",
       "sol": "Threshold check prevents obstacle collision.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9512,7 +9512,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 19] State two ethical concerns in deploying autonomous delivery robots in public spaces.",
+      "text": "State two ethical concerns in deploying autonomous delivery robots in public spaces.",
       "ans": "1. Pedestrian safety & liability in accidents. 2. Privacy concerns from continuous street cameras & job displacement.",
       "sol": "Requires safety standards and data governance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9521,7 +9521,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 20] Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
+      "text": "Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
       "ans": "Open-loop has no feedback (e.g. simple timer toaster); Closed-loop uses sensor feedback to correct error (e.g. thermostat or line-follower PID robot).",
       "sol": "Feedback improves accuracy against disturbances.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9530,7 +9530,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 20] Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(24)`.",
+      "text": "Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(24)`.",
       "ans": "def is_safe_dist(d): return 'STOP' if d < 20 else 'MOVE' -> MOVE.",
       "sol": "Threshold check prevents obstacle collision.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9539,7 +9539,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 20] State two ethical concerns in deploying autonomous delivery robots in public spaces.",
+      "text": "State two ethical concerns in deploying autonomous delivery robots in public spaces.",
       "ans": "1. Pedestrian safety & liability in accidents. 2. Privacy concerns from continuous street cameras & job displacement.",
       "sol": "Requires safety standards and data governance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9548,7 +9548,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 21] Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
+      "text": "Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
       "ans": "Open-loop has no feedback (e.g. simple timer toaster); Closed-loop uses sensor feedback to correct error (e.g. thermostat or line-follower PID robot).",
       "sol": "Feedback improves accuracy against disturbances.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9557,7 +9557,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 21] Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(15)`.",
+      "text": "Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(15)`.",
       "ans": "def is_safe_dist(d): return 'STOP' if d < 20 else 'MOVE' -> STOP.",
       "sol": "Threshold check prevents obstacle collision.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9566,7 +9566,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 21] State two ethical concerns in deploying autonomous delivery robots in public spaces.",
+      "text": "State two ethical concerns in deploying autonomous delivery robots in public spaces.",
       "ans": "1. Pedestrian safety & liability in accidents. 2. Privacy concerns from continuous street cameras & job displacement.",
       "sol": "Requires safety standards and data governance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9575,7 +9575,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 22] Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
+      "text": "Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
       "ans": "Open-loop has no feedback (e.g. simple timer toaster); Closed-loop uses sensor feedback to correct error (e.g. thermostat or line-follower PID robot).",
       "sol": "Feedback improves accuracy against disturbances.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9584,7 +9584,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 22] Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(16)`.",
+      "text": "Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(16)`.",
       "ans": "def is_safe_dist(d): return 'STOP' if d < 20 else 'MOVE' -> STOP.",
       "sol": "Threshold check prevents obstacle collision.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9593,7 +9593,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 22] State two ethical concerns in deploying autonomous delivery robots in public spaces.",
+      "text": "State two ethical concerns in deploying autonomous delivery robots in public spaces.",
       "ans": "1. Pedestrian safety & liability in accidents. 2. Privacy concerns from continuous street cameras & job displacement.",
       "sol": "Requires safety standards and data governance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9602,7 +9602,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 23] Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
+      "text": "Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
       "ans": "Open-loop has no feedback (e.g. simple timer toaster); Closed-loop uses sensor feedback to correct error (e.g. thermostat or line-follower PID robot).",
       "sol": "Feedback improves accuracy against disturbances.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9611,7 +9611,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 23] Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(17)`.",
+      "text": "Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(17)`.",
       "ans": "def is_safe_dist(d): return 'STOP' if d < 20 else 'MOVE' -> STOP.",
       "sol": "Threshold check prevents obstacle collision.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9620,7 +9620,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 23] State two ethical concerns in deploying autonomous delivery robots in public spaces.",
+      "text": "State two ethical concerns in deploying autonomous delivery robots in public spaces.",
       "ans": "1. Pedestrian safety & liability in accidents. 2. Privacy concerns from continuous street cameras & job displacement.",
       "sol": "Requires safety standards and data governance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9629,7 +9629,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 24] Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
+      "text": "Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
       "ans": "Open-loop has no feedback (e.g. simple timer toaster); Closed-loop uses sensor feedback to correct error (e.g. thermostat or line-follower PID robot).",
       "sol": "Feedback improves accuracy against disturbances.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9638,7 +9638,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 24] Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(18)`.",
+      "text": "Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(18)`.",
       "ans": "def is_safe_dist(d): return 'STOP' if d < 20 else 'MOVE' -> STOP.",
       "sol": "Threshold check prevents obstacle collision.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9647,7 +9647,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 24] State two ethical concerns in deploying autonomous delivery robots in public spaces.",
+      "text": "State two ethical concerns in deploying autonomous delivery robots in public spaces.",
       "ans": "1. Pedestrian safety & liability in accidents. 2. Privacy concerns from continuous street cameras & job displacement.",
       "sol": "Requires safety standards and data governance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9656,7 +9656,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 25] Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
+      "text": "Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
       "ans": "Open-loop has no feedback (e.g. simple timer toaster); Closed-loop uses sensor feedback to correct error (e.g. thermostat or line-follower PID robot).",
       "sol": "Feedback improves accuracy against disturbances.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9665,7 +9665,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 25] Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(19)`.",
+      "text": "Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(19)`.",
       "ans": "def is_safe_dist(d): return 'STOP' if d < 20 else 'MOVE' -> STOP.",
       "sol": "Threshold check prevents obstacle collision.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9674,7 +9674,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 25] State two ethical concerns in deploying autonomous delivery robots in public spaces.",
+      "text": "State two ethical concerns in deploying autonomous delivery robots in public spaces.",
       "ans": "1. Pedestrian safety & liability in accidents. 2. Privacy concerns from continuous street cameras & job displacement.",
       "sol": "Requires safety standards and data governance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9683,7 +9683,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 26] Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
+      "text": "Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
       "ans": "Open-loop has no feedback (e.g. simple timer toaster); Closed-loop uses sensor feedback to correct error (e.g. thermostat or line-follower PID robot).",
       "sol": "Feedback improves accuracy against disturbances.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9692,7 +9692,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 26] Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(20)`.",
+      "text": "Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(20)`.",
       "ans": "def is_safe_dist(d): return 'STOP' if d < 20 else 'MOVE' -> MOVE.",
       "sol": "Threshold check prevents obstacle collision.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9701,7 +9701,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 26] State two ethical concerns in deploying autonomous delivery robots in public spaces.",
+      "text": "State two ethical concerns in deploying autonomous delivery robots in public spaces.",
       "ans": "1. Pedestrian safety & liability in accidents. 2. Privacy concerns from continuous street cameras & job displacement.",
       "sol": "Requires safety standards and data governance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9710,7 +9710,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 27] Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
+      "text": "Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
       "ans": "Open-loop has no feedback (e.g. simple timer toaster); Closed-loop uses sensor feedback to correct error (e.g. thermostat or line-follower PID robot).",
       "sol": "Feedback improves accuracy against disturbances.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9719,7 +9719,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 27] Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(21)`.",
+      "text": "Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(21)`.",
       "ans": "def is_safe_dist(d): return 'STOP' if d < 20 else 'MOVE' -> MOVE.",
       "sol": "Threshold check prevents obstacle collision.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9728,7 +9728,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 27] State two ethical concerns in deploying autonomous delivery robots in public spaces.",
+      "text": "State two ethical concerns in deploying autonomous delivery robots in public spaces.",
       "ans": "1. Pedestrian safety & liability in accidents. 2. Privacy concerns from continuous street cameras & job displacement.",
       "sol": "Requires safety standards and data governance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9737,7 +9737,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 28] Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
+      "text": "Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
       "ans": "Open-loop has no feedback (e.g. simple timer toaster); Closed-loop uses sensor feedback to correct error (e.g. thermostat or line-follower PID robot).",
       "sol": "Feedback improves accuracy against disturbances.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9746,7 +9746,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 28] Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(22)`.",
+      "text": "Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(22)`.",
       "ans": "def is_safe_dist(d): return 'STOP' if d < 20 else 'MOVE' -> MOVE.",
       "sol": "Threshold check prevents obstacle collision.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9755,7 +9755,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 28] State two ethical concerns in deploying autonomous delivery robots in public spaces.",
+      "text": "State two ethical concerns in deploying autonomous delivery robots in public spaces.",
       "ans": "1. Pedestrian safety & liability in accidents. 2. Privacy concerns from continuous street cameras & job displacement.",
       "sol": "Requires safety standards and data governance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9764,7 +9764,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 29] Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
+      "text": "Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
       "ans": "Open-loop has no feedback (e.g. simple timer toaster); Closed-loop uses sensor feedback to correct error (e.g. thermostat or line-follower PID robot).",
       "sol": "Feedback improves accuracy against disturbances.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9773,7 +9773,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 29] Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(23)`.",
+      "text": "Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(23)`.",
       "ans": "def is_safe_dist(d): return 'STOP' if d < 20 else 'MOVE' -> MOVE.",
       "sol": "Threshold check prevents obstacle collision.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9782,7 +9782,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 29] State two ethical concerns in deploying autonomous delivery robots in public spaces.",
+      "text": "State two ethical concerns in deploying autonomous delivery robots in public spaces.",
       "ans": "1. Pedestrian safety & liability in accidents. 2. Privacy concerns from continuous street cameras & job displacement.",
       "sol": "Requires safety standards and data governance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9791,7 +9791,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 30] Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
+      "text": "Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
       "ans": "Open-loop has no feedback (e.g. simple timer toaster); Closed-loop uses sensor feedback to correct error (e.g. thermostat or line-follower PID robot).",
       "sol": "Feedback improves accuracy against disturbances.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9800,7 +9800,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 30] Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(24)`.",
+      "text": "Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(24)`.",
       "ans": "def is_safe_dist(d): return 'STOP' if d < 20 else 'MOVE' -> MOVE.",
       "sol": "Threshold check prevents obstacle collision.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9809,7 +9809,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 30] State two ethical concerns in deploying autonomous delivery robots in public spaces.",
+      "text": "State two ethical concerns in deploying autonomous delivery robots in public spaces.",
       "ans": "1. Pedestrian safety & liability in accidents. 2. Privacy concerns from continuous street cameras & job displacement.",
       "sol": "Requires safety standards and data governance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9818,7 +9818,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 31] Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
+      "text": "Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
       "ans": "Open-loop has no feedback (e.g. simple timer toaster); Closed-loop uses sensor feedback to correct error (e.g. thermostat or line-follower PID robot).",
       "sol": "Feedback improves accuracy against disturbances.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9827,7 +9827,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 31] Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(15)`.",
+      "text": "Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(15)`.",
       "ans": "def is_safe_dist(d): return 'STOP' if d < 20 else 'MOVE' -> STOP.",
       "sol": "Threshold check prevents obstacle collision.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9836,7 +9836,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 31] State two ethical concerns in deploying autonomous delivery robots in public spaces.",
+      "text": "State two ethical concerns in deploying autonomous delivery robots in public spaces.",
       "ans": "1. Pedestrian safety & liability in accidents. 2. Privacy concerns from continuous street cameras & job displacement.",
       "sol": "Requires safety standards and data governance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9845,7 +9845,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 32] Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
+      "text": "Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
       "ans": "Open-loop has no feedback (e.g. simple timer toaster); Closed-loop uses sensor feedback to correct error (e.g. thermostat or line-follower PID robot).",
       "sol": "Feedback improves accuracy against disturbances.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9854,7 +9854,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 32] Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(16)`.",
+      "text": "Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(16)`.",
       "ans": "def is_safe_dist(d): return 'STOP' if d < 20 else 'MOVE' -> STOP.",
       "sol": "Threshold check prevents obstacle collision.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9863,7 +9863,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 32] State two ethical concerns in deploying autonomous delivery robots in public spaces.",
+      "text": "State two ethical concerns in deploying autonomous delivery robots in public spaces.",
       "ans": "1. Pedestrian safety & liability in accidents. 2. Privacy concerns from continuous street cameras & job displacement.",
       "sol": "Requires safety standards and data governance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9872,7 +9872,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 33] Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
+      "text": "Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
       "ans": "Open-loop has no feedback (e.g. simple timer toaster); Closed-loop uses sensor feedback to correct error (e.g. thermostat or line-follower PID robot).",
       "sol": "Feedback improves accuracy against disturbances.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9881,7 +9881,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 33] Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(17)`.",
+      "text": "Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(17)`.",
       "ans": "def is_safe_dist(d): return 'STOP' if d < 20 else 'MOVE' -> STOP.",
       "sol": "Threshold check prevents obstacle collision.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9890,7 +9890,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 33] State two ethical concerns in deploying autonomous delivery robots in public spaces.",
+      "text": "State two ethical concerns in deploying autonomous delivery robots in public spaces.",
       "ans": "1. Pedestrian safety & liability in accidents. 2. Privacy concerns from continuous street cameras & job displacement.",
       "sol": "Requires safety standards and data governance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9899,7 +9899,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 34] Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
+      "text": "Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
       "ans": "Open-loop has no feedback (e.g. simple timer toaster); Closed-loop uses sensor feedback to correct error (e.g. thermostat or line-follower PID robot).",
       "sol": "Feedback improves accuracy against disturbances.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9908,7 +9908,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 34] Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(18)`.",
+      "text": "Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(18)`.",
       "ans": "def is_safe_dist(d): return 'STOP' if d < 20 else 'MOVE' -> STOP.",
       "sol": "Threshold check prevents obstacle collision.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9917,7 +9917,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 34] State two ethical concerns in deploying autonomous delivery robots in public spaces.",
+      "text": "State two ethical concerns in deploying autonomous delivery robots in public spaces.",
       "ans": "1. Pedestrian safety & liability in accidents. 2. Privacy concerns from continuous street cameras & job displacement.",
       "sol": "Requires safety standards and data governance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9926,7 +9926,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 35] Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
+      "text": "Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
       "ans": "Open-loop has no feedback (e.g. simple timer toaster); Closed-loop uses sensor feedback to correct error (e.g. thermostat or line-follower PID robot).",
       "sol": "Feedback improves accuracy against disturbances.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9935,7 +9935,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 35] Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(19)`.",
+      "text": "Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(19)`.",
       "ans": "def is_safe_dist(d): return 'STOP' if d < 20 else 'MOVE' -> STOP.",
       "sol": "Threshold check prevents obstacle collision.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9944,7 +9944,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 35] State two ethical concerns in deploying autonomous delivery robots in public spaces.",
+      "text": "State two ethical concerns in deploying autonomous delivery robots in public spaces.",
       "ans": "1. Pedestrian safety & liability in accidents. 2. Privacy concerns from continuous street cameras & job displacement.",
       "sol": "Requires safety standards and data governance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9953,7 +9953,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 36] Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
+      "text": "Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
       "ans": "Open-loop has no feedback (e.g. simple timer toaster); Closed-loop uses sensor feedback to correct error (e.g. thermostat or line-follower PID robot).",
       "sol": "Feedback improves accuracy against disturbances.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9962,7 +9962,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 36] Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(20)`.",
+      "text": "Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(20)`.",
       "ans": "def is_safe_dist(d): return 'STOP' if d < 20 else 'MOVE' -> MOVE.",
       "sol": "Threshold check prevents obstacle collision.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9971,7 +9971,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 36] State two ethical concerns in deploying autonomous delivery robots in public spaces.",
+      "text": "State two ethical concerns in deploying autonomous delivery robots in public spaces.",
       "ans": "1. Pedestrian safety & liability in accidents. 2. Privacy concerns from continuous street cameras & job displacement.",
       "sol": "Requires safety standards and data governance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9980,7 +9980,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 37] Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
+      "text": "Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
       "ans": "Open-loop has no feedback (e.g. simple timer toaster); Closed-loop uses sensor feedback to correct error (e.g. thermostat or line-follower PID robot).",
       "sol": "Feedback improves accuracy against disturbances.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9989,7 +9989,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 37] Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(21)`.",
+      "text": "Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(21)`.",
       "ans": "def is_safe_dist(d): return 'STOP' if d < 20 else 'MOVE' -> MOVE.",
       "sol": "Threshold check prevents obstacle collision.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9998,7 +9998,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 37] State two ethical concerns in deploying autonomous delivery robots in public spaces.",
+      "text": "State two ethical concerns in deploying autonomous delivery robots in public spaces.",
       "ans": "1. Pedestrian safety & liability in accidents. 2. Privacy concerns from continuous street cameras & job displacement.",
       "sol": "Requires safety standards and data governance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10007,7 +10007,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 38] Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
+      "text": "Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
       "ans": "Open-loop has no feedback (e.g. simple timer toaster); Closed-loop uses sensor feedback to correct error (e.g. thermostat or line-follower PID robot).",
       "sol": "Feedback improves accuracy against disturbances.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10016,7 +10016,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 38] Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(22)`.",
+      "text": "Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(22)`.",
       "ans": "def is_safe_dist(d): return 'STOP' if d < 20 else 'MOVE' -> MOVE.",
       "sol": "Threshold check prevents obstacle collision.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10025,7 +10025,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 38] State two ethical concerns in deploying autonomous delivery robots in public spaces.",
+      "text": "State two ethical concerns in deploying autonomous delivery robots in public spaces.",
       "ans": "1. Pedestrian safety & liability in accidents. 2. Privacy concerns from continuous street cameras & job displacement.",
       "sol": "Requires safety standards and data governance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10034,7 +10034,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 39] Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
+      "text": "Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
       "ans": "Open-loop has no feedback (e.g. simple timer toaster); Closed-loop uses sensor feedback to correct error (e.g. thermostat or line-follower PID robot).",
       "sol": "Feedback improves accuracy against disturbances.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10043,7 +10043,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 39] Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(23)`.",
+      "text": "Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(23)`.",
       "ans": "def is_safe_dist(d): return 'STOP' if d < 20 else 'MOVE' -> MOVE.",
       "sol": "Threshold check prevents obstacle collision.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10052,7 +10052,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 39] State two ethical concerns in deploying autonomous delivery robots in public spaces.",
+      "text": "State two ethical concerns in deploying autonomous delivery robots in public spaces.",
       "ans": "1. Pedestrian safety & liability in accidents. 2. Privacy concerns from continuous street cameras & job displacement.",
       "sol": "Requires safety standards and data governance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10061,7 +10061,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 40] Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
+      "text": "Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
       "ans": "Open-loop has no feedback (e.g. simple timer toaster); Closed-loop uses sensor feedback to correct error (e.g. thermostat or line-follower PID robot).",
       "sol": "Feedback improves accuracy against disturbances.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10070,7 +10070,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 40] Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(24)`.",
+      "text": "Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(24)`.",
       "ans": "def is_safe_dist(d): return 'STOP' if d < 20 else 'MOVE' -> MOVE.",
       "sol": "Threshold check prevents obstacle collision.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10079,7 +10079,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 40] State two ethical concerns in deploying autonomous delivery robots in public spaces.",
+      "text": "State two ethical concerns in deploying autonomous delivery robots in public spaces.",
       "ans": "1. Pedestrian safety & liability in accidents. 2. Privacy concerns from continuous street cameras & job displacement.",
       "sol": "Requires safety standards and data governance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10090,7 +10090,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 1] Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
+      "text": "Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
       "ans": "Open-loop has no feedback (e.g. simple timer toaster); Closed-loop uses sensor feedback to correct error (e.g. thermostat or line-follower PID robot).",
       "sol": "Feedback improves accuracy against disturbances.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10099,7 +10099,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(15)`.",
+      "text": "Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(15)`.",
       "ans": "def is_safe_dist(d): return 'STOP' if d < 20 else 'MOVE' -> STOP.",
       "sol": "Threshold check prevents obstacle collision.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10108,7 +10108,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 1] State two ethical concerns in deploying autonomous delivery robots in public spaces.",
+      "text": "State two ethical concerns in deploying autonomous delivery robots in public spaces.",
       "ans": "1. Pedestrian safety & liability in accidents. 2. Privacy concerns from continuous street cameras & job displacement.",
       "sol": "Requires safety standards and data governance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10117,7 +10117,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 2] Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
+      "text": "Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
       "ans": "Open-loop has no feedback (e.g. simple timer toaster); Closed-loop uses sensor feedback to correct error (e.g. thermostat or line-follower PID robot).",
       "sol": "Feedback improves accuracy against disturbances.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10126,7 +10126,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(16)`.",
+      "text": "Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(16)`.",
       "ans": "def is_safe_dist(d): return 'STOP' if d < 20 else 'MOVE' -> STOP.",
       "sol": "Threshold check prevents obstacle collision.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10135,7 +10135,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 2] State two ethical concerns in deploying autonomous delivery robots in public spaces.",
+      "text": "State two ethical concerns in deploying autonomous delivery robots in public spaces.",
       "ans": "1. Pedestrian safety & liability in accidents. 2. Privacy concerns from continuous street cameras & job displacement.",
       "sol": "Requires safety standards and data governance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10144,7 +10144,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 3] Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
+      "text": "Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
       "ans": "Open-loop has no feedback (e.g. simple timer toaster); Closed-loop uses sensor feedback to correct error (e.g. thermostat or line-follower PID robot).",
       "sol": "Feedback improves accuracy against disturbances.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10153,7 +10153,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(17)`.",
+      "text": "Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(17)`.",
       "ans": "def is_safe_dist(d): return 'STOP' if d < 20 else 'MOVE' -> STOP.",
       "sol": "Threshold check prevents obstacle collision.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10162,7 +10162,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 3] State two ethical concerns in deploying autonomous delivery robots in public spaces.",
+      "text": "State two ethical concerns in deploying autonomous delivery robots in public spaces.",
       "ans": "1. Pedestrian safety & liability in accidents. 2. Privacy concerns from continuous street cameras & job displacement.",
       "sol": "Requires safety standards and data governance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10171,7 +10171,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 4] Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
+      "text": "Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
       "ans": "Open-loop has no feedback (e.g. simple timer toaster); Closed-loop uses sensor feedback to correct error (e.g. thermostat or line-follower PID robot).",
       "sol": "Feedback improves accuracy against disturbances.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10180,7 +10180,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(18)`.",
+      "text": "Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(18)`.",
       "ans": "def is_safe_dist(d): return 'STOP' if d < 20 else 'MOVE' -> STOP.",
       "sol": "Threshold check prevents obstacle collision.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10189,7 +10189,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 4] State two ethical concerns in deploying autonomous delivery robots in public spaces.",
+      "text": "State two ethical concerns in deploying autonomous delivery robots in public spaces.",
       "ans": "1. Pedestrian safety & liability in accidents. 2. Privacy concerns from continuous street cameras & job displacement.",
       "sol": "Requires safety standards and data governance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10198,7 +10198,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 5] Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
+      "text": "Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
       "ans": "Open-loop has no feedback (e.g. simple timer toaster); Closed-loop uses sensor feedback to correct error (e.g. thermostat or line-follower PID robot).",
       "sol": "Feedback improves accuracy against disturbances.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10207,7 +10207,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(19)`.",
+      "text": "Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(19)`.",
       "ans": "def is_safe_dist(d): return 'STOP' if d < 20 else 'MOVE' -> STOP.",
       "sol": "Threshold check prevents obstacle collision.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10216,7 +10216,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 5] State two ethical concerns in deploying autonomous delivery robots in public spaces.",
+      "text": "State two ethical concerns in deploying autonomous delivery robots in public spaces.",
       "ans": "1. Pedestrian safety & liability in accidents. 2. Privacy concerns from continuous street cameras & job displacement.",
       "sol": "Requires safety standards and data governance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10225,7 +10225,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 6] Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
+      "text": "Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
       "ans": "Open-loop has no feedback (e.g. simple timer toaster); Closed-loop uses sensor feedback to correct error (e.g. thermostat or line-follower PID robot).",
       "sol": "Feedback improves accuracy against disturbances.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10234,7 +10234,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(20)`.",
+      "text": "Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(20)`.",
       "ans": "def is_safe_dist(d): return 'STOP' if d < 20 else 'MOVE' -> MOVE.",
       "sol": "Threshold check prevents obstacle collision.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10243,7 +10243,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 6] State two ethical concerns in deploying autonomous delivery robots in public spaces.",
+      "text": "State two ethical concerns in deploying autonomous delivery robots in public spaces.",
       "ans": "1. Pedestrian safety & liability in accidents. 2. Privacy concerns from continuous street cameras & job displacement.",
       "sol": "Requires safety standards and data governance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10252,7 +10252,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 7] Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
+      "text": "Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
       "ans": "Open-loop has no feedback (e.g. simple timer toaster); Closed-loop uses sensor feedback to correct error (e.g. thermostat or line-follower PID robot).",
       "sol": "Feedback improves accuracy against disturbances.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10261,7 +10261,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(21)`.",
+      "text": "Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(21)`.",
       "ans": "def is_safe_dist(d): return 'STOP' if d < 20 else 'MOVE' -> MOVE.",
       "sol": "Threshold check prevents obstacle collision.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10270,7 +10270,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 7] State two ethical concerns in deploying autonomous delivery robots in public spaces.",
+      "text": "State two ethical concerns in deploying autonomous delivery robots in public spaces.",
       "ans": "1. Pedestrian safety & liability in accidents. 2. Privacy concerns from continuous street cameras & job displacement.",
       "sol": "Requires safety standards and data governance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10279,7 +10279,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 8] Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
+      "text": "Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
       "ans": "Open-loop has no feedback (e.g. simple timer toaster); Closed-loop uses sensor feedback to correct error (e.g. thermostat or line-follower PID robot).",
       "sol": "Feedback improves accuracy against disturbances.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10288,7 +10288,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(22)`.",
+      "text": "Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(22)`.",
       "ans": "def is_safe_dist(d): return 'STOP' if d < 20 else 'MOVE' -> MOVE.",
       "sol": "Threshold check prevents obstacle collision.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10297,7 +10297,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 8] State two ethical concerns in deploying autonomous delivery robots in public spaces.",
+      "text": "State two ethical concerns in deploying autonomous delivery robots in public spaces.",
       "ans": "1. Pedestrian safety & liability in accidents. 2. Privacy concerns from continuous street cameras & job displacement.",
       "sol": "Requires safety standards and data governance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10306,7 +10306,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 9] Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
+      "text": "Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
       "ans": "Open-loop has no feedback (e.g. simple timer toaster); Closed-loop uses sensor feedback to correct error (e.g. thermostat or line-follower PID robot).",
       "sol": "Feedback improves accuracy against disturbances.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10315,7 +10315,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(23)`.",
+      "text": "Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(23)`.",
       "ans": "def is_safe_dist(d): return 'STOP' if d < 20 else 'MOVE' -> MOVE.",
       "sol": "Threshold check prevents obstacle collision.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10324,7 +10324,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 9] State two ethical concerns in deploying autonomous delivery robots in public spaces.",
+      "text": "State two ethical concerns in deploying autonomous delivery robots in public spaces.",
       "ans": "1. Pedestrian safety & liability in accidents. 2. Privacy concerns from continuous street cameras & job displacement.",
       "sol": "Requires safety standards and data governance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10333,7 +10333,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 10] Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
+      "text": "Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
       "ans": "Open-loop has no feedback (e.g. simple timer toaster); Closed-loop uses sensor feedback to correct error (e.g. thermostat or line-follower PID robot).",
       "sol": "Feedback improves accuracy against disturbances.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10342,7 +10342,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(24)`.",
+      "text": "Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(24)`.",
       "ans": "def is_safe_dist(d): return 'STOP' if d < 20 else 'MOVE' -> MOVE.",
       "sol": "Threshold check prevents obstacle collision.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10351,7 +10351,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 10] State two ethical concerns in deploying autonomous delivery robots in public spaces.",
+      "text": "State two ethical concerns in deploying autonomous delivery robots in public spaces.",
       "ans": "1. Pedestrian safety & liability in accidents. 2. Privacy concerns from continuous street cameras & job displacement.",
       "sol": "Requires safety standards and data governance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10360,7 +10360,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 11] Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
+      "text": "Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
       "ans": "Open-loop has no feedback (e.g. simple timer toaster); Closed-loop uses sensor feedback to correct error (e.g. thermostat or line-follower PID robot).",
       "sol": "Feedback improves accuracy against disturbances.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10369,7 +10369,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(15)`.",
+      "text": "Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(15)`.",
       "ans": "def is_safe_dist(d): return 'STOP' if d < 20 else 'MOVE' -> STOP.",
       "sol": "Threshold check prevents obstacle collision.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10378,7 +10378,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 11] State two ethical concerns in deploying autonomous delivery robots in public spaces.",
+      "text": "State two ethical concerns in deploying autonomous delivery robots in public spaces.",
       "ans": "1. Pedestrian safety & liability in accidents. 2. Privacy concerns from continuous street cameras & job displacement.",
       "sol": "Requires safety standards and data governance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10387,7 +10387,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 12] Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
+      "text": "Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
       "ans": "Open-loop has no feedback (e.g. simple timer toaster); Closed-loop uses sensor feedback to correct error (e.g. thermostat or line-follower PID robot).",
       "sol": "Feedback improves accuracy against disturbances.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10396,7 +10396,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(16)`.",
+      "text": "Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(16)`.",
       "ans": "def is_safe_dist(d): return 'STOP' if d < 20 else 'MOVE' -> STOP.",
       "sol": "Threshold check prevents obstacle collision.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10405,7 +10405,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 12] State two ethical concerns in deploying autonomous delivery robots in public spaces.",
+      "text": "State two ethical concerns in deploying autonomous delivery robots in public spaces.",
       "ans": "1. Pedestrian safety & liability in accidents. 2. Privacy concerns from continuous street cameras & job displacement.",
       "sol": "Requires safety standards and data governance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10414,7 +10414,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 13] Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
+      "text": "Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
       "ans": "Open-loop has no feedback (e.g. simple timer toaster); Closed-loop uses sensor feedback to correct error (e.g. thermostat or line-follower PID robot).",
       "sol": "Feedback improves accuracy against disturbances.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10423,7 +10423,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "topic": "Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(17)`.",
+      "text": "Write a Python function `is_safe_dist(d)` returning `'STOP'` if `d < 20` else `'MOVE'`, and trace `is_safe_dist(17)`.",
       "ans": "def is_safe_dist(d): return 'STOP' if d < 20 else 'MOVE' -> STOP.",
       "sol": "Threshold check prevents obstacle collision.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10432,7 +10432,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "topic": "AI Project Cycle, Data Visualization & Ethics in Robotics/AI",
       "difficulty": "Moderate",
-      "text": "[Set 13] State two ethical concerns in deploying autonomous delivery robots in public spaces.",
+      "text": "State two ethical concerns in deploying autonomous delivery robots in public spaces.",
       "ans": "1. Pedestrian safety & liability in accidents. 2. Privacy concerns from continuous street cameras & job displacement.",
       "sol": "Requires safety standards and data governance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10441,7 +10441,7 @@ export const ICSE_10_ROBOTICS_AI_BANK = {
       "chapter": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "topic": "Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators",
       "difficulty": "Moderate",
-      "text": "[Set 14] Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
+      "text": "Distinguish between Open-Loop and Closed-Loop robotic control systems with one example each.",
       "ans": "Open-loop has no feedback (e.g. simple timer toaster); Closed-loop uses sensor feedback to correct error (e.g. thermostat or line-follower PID robot).",
       "sol": "Feedback improves accuracy against disturbances.",
       "rubric": "2 marks for accurate explanation / working."

@@ -20,7 +20,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "topic": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "difficulty": "Moderate",
-      "text": "[Set 1] A recurring deposit of ₹500 per month for 12 months at 10% p.a. earns interest equal to:",
+      "text": "A recurring deposit of ₹500 per month for 12 months at 10% p.a. earns interest equal to:",
       "options": [
         "₹325",
         "₹375",
@@ -50,7 +50,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 1] What are the roots of x² -5x +6 = 0?",
+      "text": "What are the roots of x² -5x +6 = 0?",
       "options": [
         "2, 3",
         "-2, -3",
@@ -65,7 +65,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 1] If 2x - 3 ≤ 7 and x ∈ W (whole numbers), how many values satisfy the inequation?",
+      "text": "If 2x - 3 ≤ 7 and x ∈ W (whole numbers), how many values satisfy the inequation?",
       "options": [
         "6",
         "5",
@@ -95,7 +95,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "topic": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "difficulty": "Moderate",
-      "text": "[Set 1] If a:b = 3:4 and b:c = 4:5, what is (a+b):(b+c)?",
+      "text": "If a:b = 3:4 and b:c = 4:5, what is (a+b):(b+c)?",
       "options": [
         "7:9",
         "3:5",
@@ -125,7 +125,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "topic": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Find the 5th term of the GP with first term a = 2 and common ratio r = 2.",
+      "text": "Find the 5th term of the GP with first term a = 2 and common ratio r = 2.",
       "options": [
         "32",
         "16",
@@ -140,7 +140,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 1] What is the image of point P(3, -2) when reflected in the x-axis?",
+      "text": "What is the image of point P(3, -2) when reflected in the x-axis?",
       "options": [
         "(3, 2)",
         "(-3, -2)",
@@ -155,7 +155,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "topic": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "difficulty": "Moderate",
-      "text": "[Set 1] In a cyclic quadrilateral ABCD, if ∠A = 40°, what is ∠C?",
+      "text": "In a cyclic quadrilateral ABCD, if ∠A = 40°, what is ∠C?",
       "options": [
         "140°",
         "40°",
@@ -170,7 +170,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 1] Find the curved surface area of a cylinder of radius 7 cm and height 10 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cylinder of radius 7 cm and height 10 cm (π = 22/7).",
       "options": [
         "440 cm²",
         "484 cm²",
@@ -185,7 +185,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 1] Find the curved surface area of a cone of radius 7 cm and slant height 10 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cone of radius 7 cm and slant height 10 cm (π = 22/7).",
       "options": [
         "220 cm²",
         "242 cm²",
@@ -215,7 +215,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "topic": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "difficulty": "Moderate",
-      "text": "[Set 1] A fair die is thrown once. What is the probability of getting a prime number?",
+      "text": "A fair die is thrown once. What is the probability of getting a prime number?",
       "options": [
         "1/2",
         "1/3",
@@ -245,7 +245,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "topic": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "difficulty": "Moderate",
-      "text": "[Set 2] A recurring deposit of ₹600 per month for 12 months at 10% p.a. earns interest equal to:",
+      "text": "A recurring deposit of ₹600 per month for 12 months at 10% p.a. earns interest equal to:",
       "options": [
         "₹390",
         "₹440",
@@ -275,7 +275,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 2] What are the roots of x² -7x +12 = 0?",
+      "text": "What are the roots of x² -7x +12 = 0?",
       "options": [
         "3, 4",
         "-3, -4",
@@ -290,7 +290,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 2] If 2x - 3 ≤ 9 and x ∈ W (whole numbers), how many values satisfy the inequation?",
+      "text": "If 2x - 3 ≤ 9 and x ∈ W (whole numbers), how many values satisfy the inequation?",
       "options": [
         "7",
         "6",
@@ -320,7 +320,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "topic": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "difficulty": "Moderate",
-      "text": "[Set 2] If a:b = 4:5 and b:c = 5:6, what is (a+b):(b+c)?",
+      "text": "If a:b = 4:5 and b:c = 5:6, what is (a+b):(b+c)?",
       "options": [
         "9:11",
         "4:6",
@@ -350,7 +350,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "topic": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Find the 5th term of the GP with first term a = 3 and common ratio r = 2.",
+      "text": "Find the 5th term of the GP with first term a = 3 and common ratio r = 2.",
       "options": [
         "48",
         "24",
@@ -365,7 +365,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 2] What is the image of point P(4, -3) when reflected in the x-axis?",
+      "text": "What is the image of point P(4, -3) when reflected in the x-axis?",
       "options": [
         "(4, 3)",
         "(-4, -3)",
@@ -380,7 +380,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "topic": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "difficulty": "Moderate",
-      "text": "[Set 2] In a cyclic quadrilateral ABCD, if ∠A = 41°, what is ∠C?",
+      "text": "In a cyclic quadrilateral ABCD, if ∠A = 41°, what is ∠C?",
       "options": [
         "139°",
         "41°",
@@ -395,7 +395,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 2] Find the curved surface area of a cylinder of radius 7 cm and height 11 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cylinder of radius 7 cm and height 11 cm (π = 22/7).",
       "options": [
         "484 cm²",
         "528 cm²",
@@ -410,7 +410,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 2] Find the curved surface area of a cone of radius 7 cm and slant height 11 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cone of radius 7 cm and slant height 11 cm (π = 22/7).",
       "options": [
         "242 cm²",
         "264 cm²",
@@ -440,7 +440,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "topic": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "difficulty": "Moderate",
-      "text": "[Set 2] A fair die is thrown once. What is the probability of getting a prime number?",
+      "text": "A fair die is thrown once. What is the probability of getting a prime number?",
       "options": [
         "1/2",
         "1/3",
@@ -470,7 +470,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "topic": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "difficulty": "Moderate",
-      "text": "[Set 3] A recurring deposit of ₹700 per month for 12 months at 10% p.a. earns interest equal to:",
+      "text": "A recurring deposit of ₹700 per month for 12 months at 10% p.a. earns interest equal to:",
       "options": [
         "₹455",
         "₹505",
@@ -500,7 +500,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 3] What are the roots of x² -9x +20 = 0?",
+      "text": "What are the roots of x² -9x +20 = 0?",
       "options": [
         "4, 5",
         "-4, -5",
@@ -515,7 +515,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 3] If 2x - 3 ≤ 11 and x ∈ W (whole numbers), how many values satisfy the inequation?",
+      "text": "If 2x - 3 ≤ 11 and x ∈ W (whole numbers), how many values satisfy the inequation?",
       "options": [
         "8",
         "7",
@@ -545,7 +545,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "topic": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "difficulty": "Moderate",
-      "text": "[Set 3] If a:b = 5:6 and b:c = 6:7, what is (a+b):(b+c)?",
+      "text": "If a:b = 5:6 and b:c = 6:7, what is (a+b):(b+c)?",
       "options": [
         "11:13",
         "5:7",
@@ -575,7 +575,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "topic": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Find the 5th term of the GP with first term a = 4 and common ratio r = 2.",
+      "text": "Find the 5th term of the GP with first term a = 4 and common ratio r = 2.",
       "options": [
         "64",
         "32",
@@ -590,7 +590,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 3] What is the image of point P(5, -4) when reflected in the x-axis?",
+      "text": "What is the image of point P(5, -4) when reflected in the x-axis?",
       "options": [
         "(5, 4)",
         "(-5, -4)",
@@ -605,7 +605,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "topic": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "difficulty": "Moderate",
-      "text": "[Set 3] In a cyclic quadrilateral ABCD, if ∠A = 42°, what is ∠C?",
+      "text": "In a cyclic quadrilateral ABCD, if ∠A = 42°, what is ∠C?",
       "options": [
         "138°",
         "42°",
@@ -620,7 +620,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 3] Find the curved surface area of a cylinder of radius 7 cm and height 12 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cylinder of radius 7 cm and height 12 cm (π = 22/7).",
       "options": [
         "528 cm²",
         "572 cm²",
@@ -635,7 +635,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 3] Find the curved surface area of a cone of radius 7 cm and slant height 12 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cone of radius 7 cm and slant height 12 cm (π = 22/7).",
       "options": [
         "264 cm²",
         "286 cm²",
@@ -665,7 +665,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "topic": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "difficulty": "Moderate",
-      "text": "[Set 3] A fair die is thrown once. What is the probability of getting a prime number?",
+      "text": "A fair die is thrown once. What is the probability of getting a prime number?",
       "options": [
         "1/2",
         "1/3",
@@ -695,7 +695,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "topic": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "difficulty": "Moderate",
-      "text": "[Set 4] A recurring deposit of ₹800 per month for 12 months at 10% p.a. earns interest equal to:",
+      "text": "A recurring deposit of ₹800 per month for 12 months at 10% p.a. earns interest equal to:",
       "options": [
         "₹520",
         "₹570",
@@ -725,7 +725,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 4] What are the roots of x² -11x +30 = 0?",
+      "text": "What are the roots of x² -11x +30 = 0?",
       "options": [
         "5, 6",
         "-5, -6",
@@ -740,7 +740,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 4] If 2x - 3 ≤ 13 and x ∈ W (whole numbers), how many values satisfy the inequation?",
+      "text": "If 2x - 3 ≤ 13 and x ∈ W (whole numbers), how many values satisfy the inequation?",
       "options": [
         "9",
         "8",
@@ -770,7 +770,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "topic": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "difficulty": "Moderate",
-      "text": "[Set 4] If a:b = 3:4 and b:c = 4:5, what is (a+b):(b+c)?",
+      "text": "If a:b = 3:4 and b:c = 4:5, what is (a+b):(b+c)?",
       "options": [
         "7:9",
         "3:5",
@@ -800,7 +800,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "topic": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Find the 5th term of the GP with first term a = 5 and common ratio r = 2.",
+      "text": "Find the 5th term of the GP with first term a = 5 and common ratio r = 2.",
       "options": [
         "80",
         "40",
@@ -815,7 +815,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 4] What is the image of point P(6, -5) when reflected in the x-axis?",
+      "text": "What is the image of point P(6, -5) when reflected in the x-axis?",
       "options": [
         "(6, 5)",
         "(-6, -5)",
@@ -830,7 +830,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "topic": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "difficulty": "Moderate",
-      "text": "[Set 4] In a cyclic quadrilateral ABCD, if ∠A = 43°, what is ∠C?",
+      "text": "In a cyclic quadrilateral ABCD, if ∠A = 43°, what is ∠C?",
       "options": [
         "137°",
         "43°",
@@ -845,7 +845,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 4] Find the curved surface area of a cylinder of radius 7 cm and height 13 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cylinder of radius 7 cm and height 13 cm (π = 22/7).",
       "options": [
         "572 cm²",
         "616 cm²",
@@ -860,7 +860,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 4] Find the curved surface area of a cone of radius 7 cm and slant height 13 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cone of radius 7 cm and slant height 13 cm (π = 22/7).",
       "options": [
         "286 cm²",
         "308 cm²",
@@ -890,7 +890,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "topic": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "difficulty": "Moderate",
-      "text": "[Set 4] A fair die is thrown once. What is the probability of getting a prime number?",
+      "text": "A fair die is thrown once. What is the probability of getting a prime number?",
       "options": [
         "1/2",
         "1/3",
@@ -920,7 +920,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "topic": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "difficulty": "Moderate",
-      "text": "[Set 5] A recurring deposit of ₹900 per month for 12 months at 10% p.a. earns interest equal to:",
+      "text": "A recurring deposit of ₹900 per month for 12 months at 10% p.a. earns interest equal to:",
       "options": [
         "₹585",
         "₹635",
@@ -950,7 +950,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 5] What are the roots of x² -9x +18 = 0?",
+      "text": "What are the roots of x² -9x +18 = 0?",
       "options": [
         "6, 3",
         "-6, -3",
@@ -965,7 +965,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 5] If 2x - 3 ≤ 15 and x ∈ W (whole numbers), how many values satisfy the inequation?",
+      "text": "If 2x - 3 ≤ 15 and x ∈ W (whole numbers), how many values satisfy the inequation?",
       "options": [
         "10",
         "9",
@@ -995,7 +995,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "topic": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "difficulty": "Moderate",
-      "text": "[Set 5] If a:b = 4:5 and b:c = 5:6, what is (a+b):(b+c)?",
+      "text": "If a:b = 4:5 and b:c = 5:6, what is (a+b):(b+c)?",
       "options": [
         "9:11",
         "4:6",
@@ -1025,7 +1025,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "topic": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Find the 5th term of the GP with first term a = 2 and common ratio r = 2.",
+      "text": "Find the 5th term of the GP with first term a = 2 and common ratio r = 2.",
       "options": [
         "32",
         "16",
@@ -1040,7 +1040,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 5] What is the image of point P(7, -6) when reflected in the x-axis?",
+      "text": "What is the image of point P(7, -6) when reflected in the x-axis?",
       "options": [
         "(7, 6)",
         "(-7, -6)",
@@ -1055,7 +1055,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "topic": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "difficulty": "Moderate",
-      "text": "[Set 5] In a cyclic quadrilateral ABCD, if ∠A = 44°, what is ∠C?",
+      "text": "In a cyclic quadrilateral ABCD, if ∠A = 44°, what is ∠C?",
       "options": [
         "136°",
         "44°",
@@ -1070,7 +1070,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 5] Find the curved surface area of a cylinder of radius 7 cm and height 14 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cylinder of radius 7 cm and height 14 cm (π = 22/7).",
       "options": [
         "616 cm²",
         "660 cm²",
@@ -1085,7 +1085,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 5] Find the curved surface area of a cone of radius 7 cm and slant height 14 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cone of radius 7 cm and slant height 14 cm (π = 22/7).",
       "options": [
         "308 cm²",
         "330 cm²",
@@ -1115,7 +1115,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "topic": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "difficulty": "Moderate",
-      "text": "[Set 5] A fair die is thrown once. What is the probability of getting a prime number?",
+      "text": "A fair die is thrown once. What is the probability of getting a prime number?",
       "options": [
         "1/2",
         "1/3",
@@ -1145,7 +1145,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "topic": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "difficulty": "Moderate",
-      "text": "[Set 6] A recurring deposit of ₹1000 per month for 12 months at 10% p.a. earns interest equal to:",
+      "text": "A recurring deposit of ₹1000 per month for 12 months at 10% p.a. earns interest equal to:",
       "options": [
         "₹650",
         "₹700",
@@ -1175,7 +1175,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 6] What are the roots of x² -6x +8 = 0?",
+      "text": "What are the roots of x² -6x +8 = 0?",
       "options": [
         "2, 4",
         "-2, -4",
@@ -1190,7 +1190,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 6] If 2x - 3 ≤ 17 and x ∈ W (whole numbers), how many values satisfy the inequation?",
+      "text": "If 2x - 3 ≤ 17 and x ∈ W (whole numbers), how many values satisfy the inequation?",
       "options": [
         "11",
         "10",
@@ -1220,7 +1220,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "topic": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "difficulty": "Moderate",
-      "text": "[Set 6] If a:b = 5:6 and b:c = 6:7, what is (a+b):(b+c)?",
+      "text": "If a:b = 5:6 and b:c = 6:7, what is (a+b):(b+c)?",
       "options": [
         "11:13",
         "5:7",
@@ -1250,7 +1250,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "topic": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Find the 5th term of the GP with first term a = 3 and common ratio r = 2.",
+      "text": "Find the 5th term of the GP with first term a = 3 and common ratio r = 2.",
       "options": [
         "48",
         "24",
@@ -1265,7 +1265,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 6] What is the image of point P(8, -2) when reflected in the x-axis?",
+      "text": "What is the image of point P(8, -2) when reflected in the x-axis?",
       "options": [
         "(8, 2)",
         "(-8, -2)",
@@ -1280,7 +1280,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "topic": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "difficulty": "Moderate",
-      "text": "[Set 6] In a cyclic quadrilateral ABCD, if ∠A = 45°, what is ∠C?",
+      "text": "In a cyclic quadrilateral ABCD, if ∠A = 45°, what is ∠C?",
       "options": [
         "135°",
         "45°",
@@ -1295,7 +1295,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 6] Find the curved surface area of a cylinder of radius 7 cm and height 15 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cylinder of radius 7 cm and height 15 cm (π = 22/7).",
       "options": [
         "660 cm²",
         "704 cm²",
@@ -1310,7 +1310,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 6] Find the curved surface area of a cone of radius 7 cm and slant height 10 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cone of radius 7 cm and slant height 10 cm (π = 22/7).",
       "options": [
         "220 cm²",
         "242 cm²",
@@ -1340,7 +1340,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "topic": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "difficulty": "Moderate",
-      "text": "[Set 6] A fair die is thrown once. What is the probability of getting a prime number?",
+      "text": "A fair die is thrown once. What is the probability of getting a prime number?",
       "options": [
         "1/2",
         "1/3",
@@ -1370,7 +1370,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "topic": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "difficulty": "Moderate",
-      "text": "[Set 7] A recurring deposit of ₹1100 per month for 12 months at 10% p.a. earns interest equal to:",
+      "text": "A recurring deposit of ₹1100 per month for 12 months at 10% p.a. earns interest equal to:",
       "options": [
         "₹715",
         "₹765",
@@ -1400,7 +1400,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 7] What are the roots of x² -8x +15 = 0?",
+      "text": "What are the roots of x² -8x +15 = 0?",
       "options": [
         "3, 5",
         "-3, -5",
@@ -1415,7 +1415,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 7] If 2x - 3 ≤ 19 and x ∈ W (whole numbers), how many values satisfy the inequation?",
+      "text": "If 2x - 3 ≤ 19 and x ∈ W (whole numbers), how many values satisfy the inequation?",
       "options": [
         "12",
         "11",
@@ -1445,7 +1445,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "topic": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "difficulty": "Moderate",
-      "text": "[Set 7] If a:b = 3:4 and b:c = 4:5, what is (a+b):(b+c)?",
+      "text": "If a:b = 3:4 and b:c = 4:5, what is (a+b):(b+c)?",
       "options": [
         "7:9",
         "3:5",
@@ -1475,7 +1475,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "topic": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Find the 5th term of the GP with first term a = 4 and common ratio r = 2.",
+      "text": "Find the 5th term of the GP with first term a = 4 and common ratio r = 2.",
       "options": [
         "64",
         "32",
@@ -1490,7 +1490,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 7] What is the image of point P(9, -3) when reflected in the x-axis?",
+      "text": "What is the image of point P(9, -3) when reflected in the x-axis?",
       "options": [
         "(9, 3)",
         "(-9, -3)",
@@ -1505,7 +1505,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "topic": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "difficulty": "Moderate",
-      "text": "[Set 7] In a cyclic quadrilateral ABCD, if ∠A = 46°, what is ∠C?",
+      "text": "In a cyclic quadrilateral ABCD, if ∠A = 46°, what is ∠C?",
       "options": [
         "134°",
         "46°",
@@ -1520,7 +1520,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 7] Find the curved surface area of a cylinder of radius 7 cm and height 10 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cylinder of radius 7 cm and height 10 cm (π = 22/7).",
       "options": [
         "440 cm²",
         "484 cm²",
@@ -1535,7 +1535,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 7] Find the curved surface area of a cone of radius 7 cm and slant height 11 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cone of radius 7 cm and slant height 11 cm (π = 22/7).",
       "options": [
         "242 cm²",
         "264 cm²",
@@ -1565,7 +1565,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "topic": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "difficulty": "Moderate",
-      "text": "[Set 7] A fair die is thrown once. What is the probability of getting a prime number?",
+      "text": "A fair die is thrown once. What is the probability of getting a prime number?",
       "options": [
         "1/2",
         "1/3",
@@ -1595,7 +1595,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "topic": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "difficulty": "Moderate",
-      "text": "[Set 8] A recurring deposit of ₹1200 per month for 12 months at 10% p.a. earns interest equal to:",
+      "text": "A recurring deposit of ₹1200 per month for 12 months at 10% p.a. earns interest equal to:",
       "options": [
         "₹780",
         "₹830",
@@ -1625,7 +1625,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 8] What are the roots of x² -10x +24 = 0?",
+      "text": "What are the roots of x² -10x +24 = 0?",
       "options": [
         "4, 6",
         "-4, -6",
@@ -1640,7 +1640,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 8] If 2x - 3 ≤ 21 and x ∈ W (whole numbers), how many values satisfy the inequation?",
+      "text": "If 2x - 3 ≤ 21 and x ∈ W (whole numbers), how many values satisfy the inequation?",
       "options": [
         "13",
         "12",
@@ -1670,7 +1670,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "topic": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "difficulty": "Moderate",
-      "text": "[Set 8] If a:b = 4:5 and b:c = 5:6, what is (a+b):(b+c)?",
+      "text": "If a:b = 4:5 and b:c = 5:6, what is (a+b):(b+c)?",
       "options": [
         "9:11",
         "4:6",
@@ -1700,7 +1700,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "topic": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Find the 5th term of the GP with first term a = 5 and common ratio r = 2.",
+      "text": "Find the 5th term of the GP with first term a = 5 and common ratio r = 2.",
       "options": [
         "80",
         "40",
@@ -1715,7 +1715,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 8] What is the image of point P(3, -4) when reflected in the x-axis?",
+      "text": "What is the image of point P(3, -4) when reflected in the x-axis?",
       "options": [
         "(3, 4)",
         "(-3, -4)",
@@ -1730,7 +1730,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "topic": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "difficulty": "Moderate",
-      "text": "[Set 8] In a cyclic quadrilateral ABCD, if ∠A = 47°, what is ∠C?",
+      "text": "In a cyclic quadrilateral ABCD, if ∠A = 47°, what is ∠C?",
       "options": [
         "133°",
         "47°",
@@ -1745,7 +1745,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 8] Find the curved surface area of a cylinder of radius 7 cm and height 11 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cylinder of radius 7 cm and height 11 cm (π = 22/7).",
       "options": [
         "484 cm²",
         "528 cm²",
@@ -1760,7 +1760,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 8] Find the curved surface area of a cone of radius 7 cm and slant height 12 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cone of radius 7 cm and slant height 12 cm (π = 22/7).",
       "options": [
         "264 cm²",
         "286 cm²",
@@ -1790,7 +1790,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "topic": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "difficulty": "Moderate",
-      "text": "[Set 8] A fair die is thrown once. What is the probability of getting a prime number?",
+      "text": "A fair die is thrown once. What is the probability of getting a prime number?",
       "options": [
         "1/2",
         "1/3",
@@ -1820,7 +1820,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "topic": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "difficulty": "Moderate",
-      "text": "[Set 9] A recurring deposit of ₹500 per month for 12 months at 10% p.a. earns interest equal to:",
+      "text": "A recurring deposit of ₹500 per month for 12 months at 10% p.a. earns interest equal to:",
       "options": [
         "₹325",
         "₹375",
@@ -1850,7 +1850,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 9] What are the roots of x² -8x +15 = 0?",
+      "text": "What are the roots of x² -8x +15 = 0?",
       "options": [
         "5, 3",
         "-5, -3",
@@ -1865,7 +1865,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 9] If 2x - 3 ≤ 23 and x ∈ W (whole numbers), how many values satisfy the inequation?",
+      "text": "If 2x - 3 ≤ 23 and x ∈ W (whole numbers), how many values satisfy the inequation?",
       "options": [
         "14",
         "13",
@@ -1895,7 +1895,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "topic": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "difficulty": "Moderate",
-      "text": "[Set 9] If a:b = 5:6 and b:c = 6:7, what is (a+b):(b+c)?",
+      "text": "If a:b = 5:6 and b:c = 6:7, what is (a+b):(b+c)?",
       "options": [
         "11:13",
         "5:7",
@@ -1925,7 +1925,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "topic": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Find the 5th term of the GP with first term a = 2 and common ratio r = 2.",
+      "text": "Find the 5th term of the GP with first term a = 2 and common ratio r = 2.",
       "options": [
         "32",
         "16",
@@ -1940,7 +1940,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 9] What is the image of point P(4, -5) when reflected in the x-axis?",
+      "text": "What is the image of point P(4, -5) when reflected in the x-axis?",
       "options": [
         "(4, 5)",
         "(-4, -5)",
@@ -1955,7 +1955,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "topic": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "difficulty": "Moderate",
-      "text": "[Set 9] In a cyclic quadrilateral ABCD, if ∠A = 48°, what is ∠C?",
+      "text": "In a cyclic quadrilateral ABCD, if ∠A = 48°, what is ∠C?",
       "options": [
         "132°",
         "48°",
@@ -1970,7 +1970,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 9] Find the curved surface area of a cylinder of radius 7 cm and height 12 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cylinder of radius 7 cm and height 12 cm (π = 22/7).",
       "options": [
         "528 cm²",
         "572 cm²",
@@ -1985,7 +1985,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 9] Find the curved surface area of a cone of radius 7 cm and slant height 13 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cone of radius 7 cm and slant height 13 cm (π = 22/7).",
       "options": [
         "286 cm²",
         "308 cm²",
@@ -2015,7 +2015,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "topic": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "difficulty": "Moderate",
-      "text": "[Set 9] A fair die is thrown once. What is the probability of getting a prime number?",
+      "text": "A fair die is thrown once. What is the probability of getting a prime number?",
       "options": [
         "1/2",
         "1/3",
@@ -2045,7 +2045,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "topic": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "difficulty": "Moderate",
-      "text": "[Set 10] A recurring deposit of ₹600 per month for 12 months at 10% p.a. earns interest equal to:",
+      "text": "A recurring deposit of ₹600 per month for 12 months at 10% p.a. earns interest equal to:",
       "options": [
         "₹390",
         "₹440",
@@ -2075,7 +2075,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 10] What are the roots of x² -10x +24 = 0?",
+      "text": "What are the roots of x² -10x +24 = 0?",
       "options": [
         "6, 4",
         "-6, -4",
@@ -2090,7 +2090,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 10] If 2x - 3 ≤ 25 and x ∈ W (whole numbers), how many values satisfy the inequation?",
+      "text": "If 2x - 3 ≤ 25 and x ∈ W (whole numbers), how many values satisfy the inequation?",
       "options": [
         "15",
         "14",
@@ -2120,7 +2120,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "topic": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "difficulty": "Moderate",
-      "text": "[Set 10] If a:b = 3:4 and b:c = 4:5, what is (a+b):(b+c)?",
+      "text": "If a:b = 3:4 and b:c = 4:5, what is (a+b):(b+c)?",
       "options": [
         "7:9",
         "3:5",
@@ -2150,7 +2150,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "topic": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Find the 5th term of the GP with first term a = 3 and common ratio r = 2.",
+      "text": "Find the 5th term of the GP with first term a = 3 and common ratio r = 2.",
       "options": [
         "48",
         "24",
@@ -2165,7 +2165,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 10] What is the image of point P(5, -6) when reflected in the x-axis?",
+      "text": "What is the image of point P(5, -6) when reflected in the x-axis?",
       "options": [
         "(5, 6)",
         "(-5, -6)",
@@ -2180,7 +2180,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "topic": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "difficulty": "Moderate",
-      "text": "[Set 10] In a cyclic quadrilateral ABCD, if ∠A = 49°, what is ∠C?",
+      "text": "In a cyclic quadrilateral ABCD, if ∠A = 49°, what is ∠C?",
       "options": [
         "131°",
         "49°",
@@ -2195,7 +2195,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 10] Find the curved surface area of a cylinder of radius 7 cm and height 13 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cylinder of radius 7 cm and height 13 cm (π = 22/7).",
       "options": [
         "572 cm²",
         "616 cm²",
@@ -2210,7 +2210,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 10] Find the curved surface area of a cone of radius 7 cm and slant height 14 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cone of radius 7 cm and slant height 14 cm (π = 22/7).",
       "options": [
         "308 cm²",
         "330 cm²",
@@ -2240,7 +2240,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "topic": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "difficulty": "Moderate",
-      "text": "[Set 10] A fair die is thrown once. What is the probability of getting a prime number?",
+      "text": "A fair die is thrown once. What is the probability of getting a prime number?",
       "options": [
         "1/2",
         "1/3",
@@ -2270,7 +2270,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "topic": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "difficulty": "Moderate",
-      "text": "[Set 11] A recurring deposit of ₹700 per month for 12 months at 10% p.a. earns interest equal to:",
+      "text": "A recurring deposit of ₹700 per month for 12 months at 10% p.a. earns interest equal to:",
       "options": [
         "₹455",
         "₹505",
@@ -2300,7 +2300,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 11] What are the roots of x² -7x +10 = 0?",
+      "text": "What are the roots of x² -7x +10 = 0?",
       "options": [
         "2, 5",
         "-2, -5",
@@ -2315,7 +2315,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 11] If 2x - 3 ≤ 7 and x ∈ W (whole numbers), how many values satisfy the inequation?",
+      "text": "If 2x - 3 ≤ 7 and x ∈ W (whole numbers), how many values satisfy the inequation?",
       "options": [
         "6",
         "5",
@@ -2345,7 +2345,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "topic": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "difficulty": "Moderate",
-      "text": "[Set 11] If a:b = 4:5 and b:c = 5:6, what is (a+b):(b+c)?",
+      "text": "If a:b = 4:5 and b:c = 5:6, what is (a+b):(b+c)?",
       "options": [
         "9:11",
         "4:6",
@@ -2375,7 +2375,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "topic": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Find the 5th term of the GP with first term a = 4 and common ratio r = 2.",
+      "text": "Find the 5th term of the GP with first term a = 4 and common ratio r = 2.",
       "options": [
         "64",
         "32",
@@ -2390,7 +2390,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 11] What is the image of point P(6, -2) when reflected in the x-axis?",
+      "text": "What is the image of point P(6, -2) when reflected in the x-axis?",
       "options": [
         "(6, 2)",
         "(-6, -2)",
@@ -2405,7 +2405,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "topic": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "difficulty": "Moderate",
-      "text": "[Set 11] In a cyclic quadrilateral ABCD, if ∠A = 50°, what is ∠C?",
+      "text": "In a cyclic quadrilateral ABCD, if ∠A = 50°, what is ∠C?",
       "options": [
         "130°",
         "50°",
@@ -2420,7 +2420,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 11] Find the curved surface area of a cylinder of radius 7 cm and height 14 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cylinder of radius 7 cm and height 14 cm (π = 22/7).",
       "options": [
         "616 cm²",
         "660 cm²",
@@ -2435,7 +2435,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 11] Find the curved surface area of a cone of radius 7 cm and slant height 10 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cone of radius 7 cm and slant height 10 cm (π = 22/7).",
       "options": [
         "220 cm²",
         "242 cm²",
@@ -2465,7 +2465,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "topic": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "difficulty": "Moderate",
-      "text": "[Set 11] A fair die is thrown once. What is the probability of getting a prime number?",
+      "text": "A fair die is thrown once. What is the probability of getting a prime number?",
       "options": [
         "1/2",
         "1/3",
@@ -2495,7 +2495,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "topic": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "difficulty": "Moderate",
-      "text": "[Set 12] A recurring deposit of ₹800 per month for 12 months at 10% p.a. earns interest equal to:",
+      "text": "A recurring deposit of ₹800 per month for 12 months at 10% p.a. earns interest equal to:",
       "options": [
         "₹520",
         "₹570",
@@ -2525,7 +2525,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 12] What are the roots of x² -9x +18 = 0?",
+      "text": "What are the roots of x² -9x +18 = 0?",
       "options": [
         "3, 6",
         "-3, -6",
@@ -2540,7 +2540,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 12] If 2x - 3 ≤ 9 and x ∈ W (whole numbers), how many values satisfy the inequation?",
+      "text": "If 2x - 3 ≤ 9 and x ∈ W (whole numbers), how many values satisfy the inequation?",
       "options": [
         "7",
         "6",
@@ -2570,7 +2570,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "topic": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "difficulty": "Moderate",
-      "text": "[Set 12] If a:b = 5:6 and b:c = 6:7, what is (a+b):(b+c)?",
+      "text": "If a:b = 5:6 and b:c = 6:7, what is (a+b):(b+c)?",
       "options": [
         "11:13",
         "5:7",
@@ -2600,7 +2600,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "topic": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Find the 5th term of the GP with first term a = 5 and common ratio r = 2.",
+      "text": "Find the 5th term of the GP with first term a = 5 and common ratio r = 2.",
       "options": [
         "80",
         "40",
@@ -2615,7 +2615,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 12] What is the image of point P(7, -3) when reflected in the x-axis?",
+      "text": "What is the image of point P(7, -3) when reflected in the x-axis?",
       "options": [
         "(7, 3)",
         "(-7, -3)",
@@ -2630,7 +2630,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "topic": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "difficulty": "Moderate",
-      "text": "[Set 12] In a cyclic quadrilateral ABCD, if ∠A = 51°, what is ∠C?",
+      "text": "In a cyclic quadrilateral ABCD, if ∠A = 51°, what is ∠C?",
       "options": [
         "129°",
         "51°",
@@ -2645,7 +2645,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 12] Find the curved surface area of a cylinder of radius 7 cm and height 15 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cylinder of radius 7 cm and height 15 cm (π = 22/7).",
       "options": [
         "660 cm²",
         "704 cm²",
@@ -2660,7 +2660,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 12] Find the curved surface area of a cone of radius 7 cm and slant height 11 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cone of radius 7 cm and slant height 11 cm (π = 22/7).",
       "options": [
         "242 cm²",
         "264 cm²",
@@ -2690,7 +2690,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "topic": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "difficulty": "Moderate",
-      "text": "[Set 12] A fair die is thrown once. What is the probability of getting a prime number?",
+      "text": "A fair die is thrown once. What is the probability of getting a prime number?",
       "options": [
         "1/2",
         "1/3",
@@ -2720,7 +2720,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "topic": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "difficulty": "Moderate",
-      "text": "[Set 13] A recurring deposit of ₹900 per month for 12 months at 10% p.a. earns interest equal to:",
+      "text": "A recurring deposit of ₹900 per month for 12 months at 10% p.a. earns interest equal to:",
       "options": [
         "₹585",
         "₹635",
@@ -2750,7 +2750,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 13] What are the roots of x² -7x +12 = 0?",
+      "text": "What are the roots of x² -7x +12 = 0?",
       "options": [
         "4, 3",
         "-4, -3",
@@ -2765,7 +2765,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 13] If 2x - 3 ≤ 11 and x ∈ W (whole numbers), how many values satisfy the inequation?",
+      "text": "If 2x - 3 ≤ 11 and x ∈ W (whole numbers), how many values satisfy the inequation?",
       "options": [
         "8",
         "7",
@@ -2795,7 +2795,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "topic": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "difficulty": "Moderate",
-      "text": "[Set 13] If a:b = 3:4 and b:c = 4:5, what is (a+b):(b+c)?",
+      "text": "If a:b = 3:4 and b:c = 4:5, what is (a+b):(b+c)?",
       "options": [
         "7:9",
         "3:5",
@@ -2825,7 +2825,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "topic": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Find the 5th term of the GP with first term a = 2 and common ratio r = 2.",
+      "text": "Find the 5th term of the GP with first term a = 2 and common ratio r = 2.",
       "options": [
         "32",
         "16",
@@ -2840,7 +2840,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 13] What is the image of point P(8, -4) when reflected in the x-axis?",
+      "text": "What is the image of point P(8, -4) when reflected in the x-axis?",
       "options": [
         "(8, 4)",
         "(-8, -4)",
@@ -2855,7 +2855,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "topic": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "difficulty": "Moderate",
-      "text": "[Set 13] In a cyclic quadrilateral ABCD, if ∠A = 52°, what is ∠C?",
+      "text": "In a cyclic quadrilateral ABCD, if ∠A = 52°, what is ∠C?",
       "options": [
         "128°",
         "52°",
@@ -2870,7 +2870,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 13] Find the curved surface area of a cylinder of radius 7 cm and height 10 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cylinder of radius 7 cm and height 10 cm (π = 22/7).",
       "options": [
         "440 cm²",
         "484 cm²",
@@ -2885,7 +2885,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 13] Find the curved surface area of a cone of radius 7 cm and slant height 12 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cone of radius 7 cm and slant height 12 cm (π = 22/7).",
       "options": [
         "264 cm²",
         "286 cm²",
@@ -2915,7 +2915,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "topic": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "difficulty": "Moderate",
-      "text": "[Set 13] A fair die is thrown once. What is the probability of getting a prime number?",
+      "text": "A fair die is thrown once. What is the probability of getting a prime number?",
       "options": [
         "1/2",
         "1/3",
@@ -2945,7 +2945,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "topic": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "difficulty": "Moderate",
-      "text": "[Set 14] A recurring deposit of ₹1000 per month for 12 months at 10% p.a. earns interest equal to:",
+      "text": "A recurring deposit of ₹1000 per month for 12 months at 10% p.a. earns interest equal to:",
       "options": [
         "₹650",
         "₹700",
@@ -2975,7 +2975,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 14] What are the roots of x² -9x +20 = 0?",
+      "text": "What are the roots of x² -9x +20 = 0?",
       "options": [
         "5, 4",
         "-5, -4",
@@ -2990,7 +2990,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 14] If 2x - 3 ≤ 13 and x ∈ W (whole numbers), how many values satisfy the inequation?",
+      "text": "If 2x - 3 ≤ 13 and x ∈ W (whole numbers), how many values satisfy the inequation?",
       "options": [
         "9",
         "8",
@@ -3020,7 +3020,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "topic": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "difficulty": "Moderate",
-      "text": "[Set 14] If a:b = 4:5 and b:c = 5:6, what is (a+b):(b+c)?",
+      "text": "If a:b = 4:5 and b:c = 5:6, what is (a+b):(b+c)?",
       "options": [
         "9:11",
         "4:6",
@@ -3050,7 +3050,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "topic": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Find the 5th term of the GP with first term a = 3 and common ratio r = 2.",
+      "text": "Find the 5th term of the GP with first term a = 3 and common ratio r = 2.",
       "options": [
         "48",
         "24",
@@ -3065,7 +3065,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 14] What is the image of point P(9, -5) when reflected in the x-axis?",
+      "text": "What is the image of point P(9, -5) when reflected in the x-axis?",
       "options": [
         "(9, 5)",
         "(-9, -5)",
@@ -3080,7 +3080,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "topic": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "difficulty": "Moderate",
-      "text": "[Set 14] In a cyclic quadrilateral ABCD, if ∠A = 53°, what is ∠C?",
+      "text": "In a cyclic quadrilateral ABCD, if ∠A = 53°, what is ∠C?",
       "options": [
         "127°",
         "53°",
@@ -3095,7 +3095,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 14] Find the curved surface area of a cylinder of radius 7 cm and height 11 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cylinder of radius 7 cm and height 11 cm (π = 22/7).",
       "options": [
         "484 cm²",
         "528 cm²",
@@ -3110,7 +3110,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 14] Find the curved surface area of a cone of radius 7 cm and slant height 13 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cone of radius 7 cm and slant height 13 cm (π = 22/7).",
       "options": [
         "286 cm²",
         "308 cm²",
@@ -3140,7 +3140,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "topic": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "difficulty": "Moderate",
-      "text": "[Set 14] A fair die is thrown once. What is the probability of getting a prime number?",
+      "text": "A fair die is thrown once. What is the probability of getting a prime number?",
       "options": [
         "1/2",
         "1/3",
@@ -3170,7 +3170,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "topic": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "difficulty": "Moderate",
-      "text": "[Set 15] A recurring deposit of ₹1100 per month for 12 months at 10% p.a. earns interest equal to:",
+      "text": "A recurring deposit of ₹1100 per month for 12 months at 10% p.a. earns interest equal to:",
       "options": [
         "₹715",
         "₹765",
@@ -3200,7 +3200,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 15] What are the roots of x² -11x +30 = 0?",
+      "text": "What are the roots of x² -11x +30 = 0?",
       "options": [
         "6, 5",
         "-6, -5",
@@ -3215,7 +3215,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 15] If 2x - 3 ≤ 15 and x ∈ W (whole numbers), how many values satisfy the inequation?",
+      "text": "If 2x - 3 ≤ 15 and x ∈ W (whole numbers), how many values satisfy the inequation?",
       "options": [
         "10",
         "9",
@@ -3245,7 +3245,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "topic": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "difficulty": "Moderate",
-      "text": "[Set 15] If a:b = 5:6 and b:c = 6:7, what is (a+b):(b+c)?",
+      "text": "If a:b = 5:6 and b:c = 6:7, what is (a+b):(b+c)?",
       "options": [
         "11:13",
         "5:7",
@@ -3275,7 +3275,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "topic": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "difficulty": "Moderate",
-      "text": "[Set 15] Find the 5th term of the GP with first term a = 4 and common ratio r = 2.",
+      "text": "Find the 5th term of the GP with first term a = 4 and common ratio r = 2.",
       "options": [
         "64",
         "32",
@@ -3290,7 +3290,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 15] What is the image of point P(3, -6) when reflected in the x-axis?",
+      "text": "What is the image of point P(3, -6) when reflected in the x-axis?",
       "options": [
         "(3, 6)",
         "(-3, -6)",
@@ -3305,7 +3305,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "topic": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "difficulty": "Moderate",
-      "text": "[Set 15] In a cyclic quadrilateral ABCD, if ∠A = 54°, what is ∠C?",
+      "text": "In a cyclic quadrilateral ABCD, if ∠A = 54°, what is ∠C?",
       "options": [
         "126°",
         "54°",
@@ -3320,7 +3320,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 15] Find the curved surface area of a cylinder of radius 7 cm and height 12 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cylinder of radius 7 cm and height 12 cm (π = 22/7).",
       "options": [
         "528 cm²",
         "572 cm²",
@@ -3335,7 +3335,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 15] Find the curved surface area of a cone of radius 7 cm and slant height 14 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cone of radius 7 cm and slant height 14 cm (π = 22/7).",
       "options": [
         "308 cm²",
         "330 cm²",
@@ -3365,7 +3365,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "topic": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "difficulty": "Moderate",
-      "text": "[Set 15] A fair die is thrown once. What is the probability of getting a prime number?",
+      "text": "A fair die is thrown once. What is the probability of getting a prime number?",
       "options": [
         "1/2",
         "1/3",
@@ -3395,7 +3395,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "topic": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "difficulty": "Moderate",
-      "text": "[Set 16] A recurring deposit of ₹1200 per month for 12 months at 10% p.a. earns interest equal to:",
+      "text": "A recurring deposit of ₹1200 per month for 12 months at 10% p.a. earns interest equal to:",
       "options": [
         "₹780",
         "₹830",
@@ -3425,7 +3425,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 16] What are the roots of x² -8x +12 = 0?",
+      "text": "What are the roots of x² -8x +12 = 0?",
       "options": [
         "2, 6",
         "-2, -6",
@@ -3440,7 +3440,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 16] If 2x - 3 ≤ 17 and x ∈ W (whole numbers), how many values satisfy the inequation?",
+      "text": "If 2x - 3 ≤ 17 and x ∈ W (whole numbers), how many values satisfy the inequation?",
       "options": [
         "11",
         "10",
@@ -3470,7 +3470,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "topic": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "difficulty": "Moderate",
-      "text": "[Set 16] If a:b = 3:4 and b:c = 4:5, what is (a+b):(b+c)?",
+      "text": "If a:b = 3:4 and b:c = 4:5, what is (a+b):(b+c)?",
       "options": [
         "7:9",
         "3:5",
@@ -3500,7 +3500,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "topic": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "difficulty": "Moderate",
-      "text": "[Set 16] Find the 5th term of the GP with first term a = 5 and common ratio r = 2.",
+      "text": "Find the 5th term of the GP with first term a = 5 and common ratio r = 2.",
       "options": [
         "80",
         "40",
@@ -3515,7 +3515,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 16] What is the image of point P(4, -2) when reflected in the x-axis?",
+      "text": "What is the image of point P(4, -2) when reflected in the x-axis?",
       "options": [
         "(4, 2)",
         "(-4, -2)",
@@ -3530,7 +3530,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "topic": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "difficulty": "Moderate",
-      "text": "[Set 16] In a cyclic quadrilateral ABCD, if ∠A = 55°, what is ∠C?",
+      "text": "In a cyclic quadrilateral ABCD, if ∠A = 55°, what is ∠C?",
       "options": [
         "125°",
         "55°",
@@ -3545,7 +3545,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 16] Find the curved surface area of a cylinder of radius 7 cm and height 13 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cylinder of radius 7 cm and height 13 cm (π = 22/7).",
       "options": [
         "572 cm²",
         "616 cm²",
@@ -3560,7 +3560,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 16] Find the curved surface area of a cone of radius 7 cm and slant height 10 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cone of radius 7 cm and slant height 10 cm (π = 22/7).",
       "options": [
         "220 cm²",
         "242 cm²",
@@ -3590,7 +3590,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "topic": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "difficulty": "Moderate",
-      "text": "[Set 16] A fair die is thrown once. What is the probability of getting a prime number?",
+      "text": "A fair die is thrown once. What is the probability of getting a prime number?",
       "options": [
         "1/2",
         "1/3",
@@ -3620,7 +3620,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "topic": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "difficulty": "Moderate",
-      "text": "[Set 17] A recurring deposit of ₹500 per month for 12 months at 10% p.a. earns interest equal to:",
+      "text": "A recurring deposit of ₹500 per month for 12 months at 10% p.a. earns interest equal to:",
       "options": [
         "₹325",
         "₹375",
@@ -3650,7 +3650,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 17] What are the roots of x² -6x +9 = 0?",
+      "text": "What are the roots of x² -6x +9 = 0?",
       "options": [
         "3, 3",
         "-3, -3",
@@ -3665,7 +3665,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 17] If 2x - 3 ≤ 19 and x ∈ W (whole numbers), how many values satisfy the inequation?",
+      "text": "If 2x - 3 ≤ 19 and x ∈ W (whole numbers), how many values satisfy the inequation?",
       "options": [
         "12",
         "11",
@@ -3695,7 +3695,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "topic": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "difficulty": "Moderate",
-      "text": "[Set 17] If a:b = 4:5 and b:c = 5:6, what is (a+b):(b+c)?",
+      "text": "If a:b = 4:5 and b:c = 5:6, what is (a+b):(b+c)?",
       "options": [
         "9:11",
         "4:6",
@@ -3725,7 +3725,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "topic": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "difficulty": "Moderate",
-      "text": "[Set 17] Find the 5th term of the GP with first term a = 2 and common ratio r = 2.",
+      "text": "Find the 5th term of the GP with first term a = 2 and common ratio r = 2.",
       "options": [
         "32",
         "16",
@@ -3740,7 +3740,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 17] What is the image of point P(5, -3) when reflected in the x-axis?",
+      "text": "What is the image of point P(5, -3) when reflected in the x-axis?",
       "options": [
         "(5, 3)",
         "(-5, -3)",
@@ -3755,7 +3755,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "topic": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "difficulty": "Moderate",
-      "text": "[Set 17] In a cyclic quadrilateral ABCD, if ∠A = 56°, what is ∠C?",
+      "text": "In a cyclic quadrilateral ABCD, if ∠A = 56°, what is ∠C?",
       "options": [
         "124°",
         "56°",
@@ -3770,7 +3770,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 17] Find the curved surface area of a cylinder of radius 7 cm and height 14 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cylinder of radius 7 cm and height 14 cm (π = 22/7).",
       "options": [
         "616 cm²",
         "660 cm²",
@@ -3785,7 +3785,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 17] Find the curved surface area of a cone of radius 7 cm and slant height 11 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cone of radius 7 cm and slant height 11 cm (π = 22/7).",
       "options": [
         "242 cm²",
         "264 cm²",
@@ -3815,7 +3815,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "topic": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "difficulty": "Moderate",
-      "text": "[Set 17] A fair die is thrown once. What is the probability of getting a prime number?",
+      "text": "A fair die is thrown once. What is the probability of getting a prime number?",
       "options": [
         "1/2",
         "1/3",
@@ -3845,7 +3845,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "topic": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "difficulty": "Moderate",
-      "text": "[Set 18] A recurring deposit of ₹600 per month for 12 months at 10% p.a. earns interest equal to:",
+      "text": "A recurring deposit of ₹600 per month for 12 months at 10% p.a. earns interest equal to:",
       "options": [
         "₹390",
         "₹440",
@@ -3875,7 +3875,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 18] What are the roots of x² -8x +16 = 0?",
+      "text": "What are the roots of x² -8x +16 = 0?",
       "options": [
         "4, 4",
         "-4, -4",
@@ -3890,7 +3890,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 18] If 2x - 3 ≤ 21 and x ∈ W (whole numbers), how many values satisfy the inequation?",
+      "text": "If 2x - 3 ≤ 21 and x ∈ W (whole numbers), how many values satisfy the inequation?",
       "options": [
         "13",
         "12",
@@ -3920,7 +3920,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "topic": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "difficulty": "Moderate",
-      "text": "[Set 18] If a:b = 5:6 and b:c = 6:7, what is (a+b):(b+c)?",
+      "text": "If a:b = 5:6 and b:c = 6:7, what is (a+b):(b+c)?",
       "options": [
         "11:13",
         "5:7",
@@ -3950,7 +3950,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "topic": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "difficulty": "Moderate",
-      "text": "[Set 18] Find the 5th term of the GP with first term a = 3 and common ratio r = 2.",
+      "text": "Find the 5th term of the GP with first term a = 3 and common ratio r = 2.",
       "options": [
         "48",
         "24",
@@ -3965,7 +3965,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 18] What is the image of point P(6, -4) when reflected in the x-axis?",
+      "text": "What is the image of point P(6, -4) when reflected in the x-axis?",
       "options": [
         "(6, 4)",
         "(-6, -4)",
@@ -3980,7 +3980,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "topic": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "difficulty": "Moderate",
-      "text": "[Set 18] In a cyclic quadrilateral ABCD, if ∠A = 57°, what is ∠C?",
+      "text": "In a cyclic quadrilateral ABCD, if ∠A = 57°, what is ∠C?",
       "options": [
         "123°",
         "57°",
@@ -3995,7 +3995,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 18] Find the curved surface area of a cylinder of radius 7 cm and height 15 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cylinder of radius 7 cm and height 15 cm (π = 22/7).",
       "options": [
         "660 cm²",
         "704 cm²",
@@ -4010,7 +4010,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 18] Find the curved surface area of a cone of radius 7 cm and slant height 12 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cone of radius 7 cm and slant height 12 cm (π = 22/7).",
       "options": [
         "264 cm²",
         "286 cm²",
@@ -4040,7 +4040,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "topic": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "difficulty": "Moderate",
-      "text": "[Set 18] A fair die is thrown once. What is the probability of getting a prime number?",
+      "text": "A fair die is thrown once. What is the probability of getting a prime number?",
       "options": [
         "1/2",
         "1/3",
@@ -4070,7 +4070,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "topic": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "difficulty": "Moderate",
-      "text": "[Set 19] A recurring deposit of ₹700 per month for 12 months at 10% p.a. earns interest equal to:",
+      "text": "A recurring deposit of ₹700 per month for 12 months at 10% p.a. earns interest equal to:",
       "options": [
         "₹455",
         "₹505",
@@ -4100,7 +4100,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 19] What are the roots of x² -10x +25 = 0?",
+      "text": "What are the roots of x² -10x +25 = 0?",
       "options": [
         "5, 5",
         "-5, -5",
@@ -4115,7 +4115,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 19] If 2x - 3 ≤ 23 and x ∈ W (whole numbers), how many values satisfy the inequation?",
+      "text": "If 2x - 3 ≤ 23 and x ∈ W (whole numbers), how many values satisfy the inequation?",
       "options": [
         "14",
         "13",
@@ -4145,7 +4145,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "topic": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "difficulty": "Moderate",
-      "text": "[Set 19] If a:b = 3:4 and b:c = 4:5, what is (a+b):(b+c)?",
+      "text": "If a:b = 3:4 and b:c = 4:5, what is (a+b):(b+c)?",
       "options": [
         "7:9",
         "3:5",
@@ -4175,7 +4175,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "topic": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "difficulty": "Moderate",
-      "text": "[Set 19] Find the 5th term of the GP with first term a = 4 and common ratio r = 2.",
+      "text": "Find the 5th term of the GP with first term a = 4 and common ratio r = 2.",
       "options": [
         "64",
         "32",
@@ -4190,7 +4190,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 19] What is the image of point P(7, -5) when reflected in the x-axis?",
+      "text": "What is the image of point P(7, -5) when reflected in the x-axis?",
       "options": [
         "(7, 5)",
         "(-7, -5)",
@@ -4205,7 +4205,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "topic": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "difficulty": "Moderate",
-      "text": "[Set 19] In a cyclic quadrilateral ABCD, if ∠A = 58°, what is ∠C?",
+      "text": "In a cyclic quadrilateral ABCD, if ∠A = 58°, what is ∠C?",
       "options": [
         "122°",
         "58°",
@@ -4220,7 +4220,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 19] Find the curved surface area of a cylinder of radius 7 cm and height 10 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cylinder of radius 7 cm and height 10 cm (π = 22/7).",
       "options": [
         "440 cm²",
         "484 cm²",
@@ -4235,7 +4235,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 19] Find the curved surface area of a cone of radius 7 cm and slant height 13 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cone of radius 7 cm and slant height 13 cm (π = 22/7).",
       "options": [
         "286 cm²",
         "308 cm²",
@@ -4265,7 +4265,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "topic": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "difficulty": "Moderate",
-      "text": "[Set 19] A fair die is thrown once. What is the probability of getting a prime number?",
+      "text": "A fair die is thrown once. What is the probability of getting a prime number?",
       "options": [
         "1/2",
         "1/3",
@@ -4295,7 +4295,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "topic": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "difficulty": "Moderate",
-      "text": "[Set 20] A recurring deposit of ₹800 per month for 12 months at 10% p.a. earns interest equal to:",
+      "text": "A recurring deposit of ₹800 per month for 12 months at 10% p.a. earns interest equal to:",
       "options": [
         "₹520",
         "₹570",
@@ -4325,7 +4325,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 20] What are the roots of x² -12x +36 = 0?",
+      "text": "What are the roots of x² -12x +36 = 0?",
       "options": [
         "6, 6",
         "-6, -6",
@@ -4340,7 +4340,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 20] If 2x - 3 ≤ 25 and x ∈ W (whole numbers), how many values satisfy the inequation?",
+      "text": "If 2x - 3 ≤ 25 and x ∈ W (whole numbers), how many values satisfy the inequation?",
       "options": [
         "15",
         "14",
@@ -4370,7 +4370,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "topic": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "difficulty": "Moderate",
-      "text": "[Set 20] If a:b = 4:5 and b:c = 5:6, what is (a+b):(b+c)?",
+      "text": "If a:b = 4:5 and b:c = 5:6, what is (a+b):(b+c)?",
       "options": [
         "9:11",
         "4:6",
@@ -4400,7 +4400,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "topic": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "difficulty": "Moderate",
-      "text": "[Set 20] Find the 5th term of the GP with first term a = 5 and common ratio r = 2.",
+      "text": "Find the 5th term of the GP with first term a = 5 and common ratio r = 2.",
       "options": [
         "80",
         "40",
@@ -4415,7 +4415,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 20] What is the image of point P(8, -6) when reflected in the x-axis?",
+      "text": "What is the image of point P(8, -6) when reflected in the x-axis?",
       "options": [
         "(8, 6)",
         "(-8, -6)",
@@ -4430,7 +4430,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "topic": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "difficulty": "Moderate",
-      "text": "[Set 20] In a cyclic quadrilateral ABCD, if ∠A = 59°, what is ∠C?",
+      "text": "In a cyclic quadrilateral ABCD, if ∠A = 59°, what is ∠C?",
       "options": [
         "121°",
         "59°",
@@ -4445,7 +4445,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 20] Find the curved surface area of a cylinder of radius 7 cm and height 11 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cylinder of radius 7 cm and height 11 cm (π = 22/7).",
       "options": [
         "484 cm²",
         "528 cm²",
@@ -4460,7 +4460,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 20] Find the curved surface area of a cone of radius 7 cm and slant height 14 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cone of radius 7 cm and slant height 14 cm (π = 22/7).",
       "options": [
         "308 cm²",
         "330 cm²",
@@ -4490,7 +4490,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "topic": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "difficulty": "Moderate",
-      "text": "[Set 20] A fair die is thrown once. What is the probability of getting a prime number?",
+      "text": "A fair die is thrown once. What is the probability of getting a prime number?",
       "options": [
         "1/2",
         "1/3",
@@ -4520,7 +4520,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "topic": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "difficulty": "Moderate",
-      "text": "[Set 21] A recurring deposit of ₹900 per month for 12 months at 10% p.a. earns interest equal to:",
+      "text": "A recurring deposit of ₹900 per month for 12 months at 10% p.a. earns interest equal to:",
       "options": [
         "₹585",
         "₹635",
@@ -4550,7 +4550,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 21] What are the roots of x² -5x +6 = 0?",
+      "text": "What are the roots of x² -5x +6 = 0?",
       "options": [
         "2, 3",
         "-2, -3",
@@ -4565,7 +4565,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 21] If 2x - 3 ≤ 7 and x ∈ W (whole numbers), how many values satisfy the inequation?",
+      "text": "If 2x - 3 ≤ 7 and x ∈ W (whole numbers), how many values satisfy the inequation?",
       "options": [
         "6",
         "5",
@@ -4595,7 +4595,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "topic": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "difficulty": "Moderate",
-      "text": "[Set 21] If a:b = 5:6 and b:c = 6:7, what is (a+b):(b+c)?",
+      "text": "If a:b = 5:6 and b:c = 6:7, what is (a+b):(b+c)?",
       "options": [
         "11:13",
         "5:7",
@@ -4625,7 +4625,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "topic": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "difficulty": "Moderate",
-      "text": "[Set 21] Find the 5th term of the GP with first term a = 2 and common ratio r = 2.",
+      "text": "Find the 5th term of the GP with first term a = 2 and common ratio r = 2.",
       "options": [
         "32",
         "16",
@@ -4640,7 +4640,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 21] What is the image of point P(9, -2) when reflected in the x-axis?",
+      "text": "What is the image of point P(9, -2) when reflected in the x-axis?",
       "options": [
         "(9, 2)",
         "(-9, -2)",
@@ -4655,7 +4655,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "topic": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "difficulty": "Moderate",
-      "text": "[Set 21] In a cyclic quadrilateral ABCD, if ∠A = 60°, what is ∠C?",
+      "text": "In a cyclic quadrilateral ABCD, if ∠A = 60°, what is ∠C?",
       "options": [
         "120°",
         "60°",
@@ -4670,7 +4670,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 21] Find the curved surface area of a cylinder of radius 7 cm and height 12 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cylinder of radius 7 cm and height 12 cm (π = 22/7).",
       "options": [
         "528 cm²",
         "572 cm²",
@@ -4685,7 +4685,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 21] Find the curved surface area of a cone of radius 7 cm and slant height 10 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cone of radius 7 cm and slant height 10 cm (π = 22/7).",
       "options": [
         "220 cm²",
         "242 cm²",
@@ -4715,7 +4715,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "topic": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "difficulty": "Moderate",
-      "text": "[Set 21] A fair die is thrown once. What is the probability of getting a prime number?",
+      "text": "A fair die is thrown once. What is the probability of getting a prime number?",
       "options": [
         "1/2",
         "1/3",
@@ -4745,7 +4745,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "topic": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "difficulty": "Moderate",
-      "text": "[Set 22] A recurring deposit of ₹1000 per month for 12 months at 10% p.a. earns interest equal to:",
+      "text": "A recurring deposit of ₹1000 per month for 12 months at 10% p.a. earns interest equal to:",
       "options": [
         "₹650",
         "₹700",
@@ -4775,7 +4775,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 22] What are the roots of x² -7x +12 = 0?",
+      "text": "What are the roots of x² -7x +12 = 0?",
       "options": [
         "3, 4",
         "-3, -4",
@@ -4790,7 +4790,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 22] If 2x - 3 ≤ 9 and x ∈ W (whole numbers), how many values satisfy the inequation?",
+      "text": "If 2x - 3 ≤ 9 and x ∈ W (whole numbers), how many values satisfy the inequation?",
       "options": [
         "7",
         "6",
@@ -4820,7 +4820,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "topic": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "difficulty": "Moderate",
-      "text": "[Set 22] If a:b = 3:4 and b:c = 4:5, what is (a+b):(b+c)?",
+      "text": "If a:b = 3:4 and b:c = 4:5, what is (a+b):(b+c)?",
       "options": [
         "7:9",
         "3:5",
@@ -4850,7 +4850,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "topic": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "difficulty": "Moderate",
-      "text": "[Set 22] Find the 5th term of the GP with first term a = 3 and common ratio r = 2.",
+      "text": "Find the 5th term of the GP with first term a = 3 and common ratio r = 2.",
       "options": [
         "48",
         "24",
@@ -4865,7 +4865,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 22] What is the image of point P(3, -3) when reflected in the x-axis?",
+      "text": "What is the image of point P(3, -3) when reflected in the x-axis?",
       "options": [
         "(3, 3)",
         "(-3, -3)",
@@ -4880,7 +4880,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "topic": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "difficulty": "Moderate",
-      "text": "[Set 22] In a cyclic quadrilateral ABCD, if ∠A = 61°, what is ∠C?",
+      "text": "In a cyclic quadrilateral ABCD, if ∠A = 61°, what is ∠C?",
       "options": [
         "119°",
         "61°",
@@ -4895,7 +4895,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 22] Find the curved surface area of a cylinder of radius 7 cm and height 13 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cylinder of radius 7 cm and height 13 cm (π = 22/7).",
       "options": [
         "572 cm²",
         "616 cm²",
@@ -4910,7 +4910,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 22] Find the curved surface area of a cone of radius 7 cm and slant height 11 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cone of radius 7 cm and slant height 11 cm (π = 22/7).",
       "options": [
         "242 cm²",
         "264 cm²",
@@ -4940,7 +4940,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "topic": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "difficulty": "Moderate",
-      "text": "[Set 22] A fair die is thrown once. What is the probability of getting a prime number?",
+      "text": "A fair die is thrown once. What is the probability of getting a prime number?",
       "options": [
         "1/2",
         "1/3",
@@ -4970,7 +4970,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "topic": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "difficulty": "Moderate",
-      "text": "[Set 23] A recurring deposit of ₹1100 per month for 12 months at 10% p.a. earns interest equal to:",
+      "text": "A recurring deposit of ₹1100 per month for 12 months at 10% p.a. earns interest equal to:",
       "options": [
         "₹715",
         "₹765",
@@ -5000,7 +5000,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 23] What are the roots of x² -9x +20 = 0?",
+      "text": "What are the roots of x² -9x +20 = 0?",
       "options": [
         "4, 5",
         "-4, -5",
@@ -5015,7 +5015,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 23] If 2x - 3 ≤ 11 and x ∈ W (whole numbers), how many values satisfy the inequation?",
+      "text": "If 2x - 3 ≤ 11 and x ∈ W (whole numbers), how many values satisfy the inequation?",
       "options": [
         "8",
         "7",
@@ -5045,7 +5045,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "topic": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "difficulty": "Moderate",
-      "text": "[Set 23] If a:b = 4:5 and b:c = 5:6, what is (a+b):(b+c)?",
+      "text": "If a:b = 4:5 and b:c = 5:6, what is (a+b):(b+c)?",
       "options": [
         "9:11",
         "4:6",
@@ -5075,7 +5075,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "topic": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "difficulty": "Moderate",
-      "text": "[Set 23] Find the 5th term of the GP with first term a = 4 and common ratio r = 2.",
+      "text": "Find the 5th term of the GP with first term a = 4 and common ratio r = 2.",
       "options": [
         "64",
         "32",
@@ -5090,7 +5090,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 23] What is the image of point P(4, -4) when reflected in the x-axis?",
+      "text": "What is the image of point P(4, -4) when reflected in the x-axis?",
       "options": [
         "(4, 4)",
         "(-4, -4)",
@@ -5105,7 +5105,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "topic": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "difficulty": "Moderate",
-      "text": "[Set 23] In a cyclic quadrilateral ABCD, if ∠A = 62°, what is ∠C?",
+      "text": "In a cyclic quadrilateral ABCD, if ∠A = 62°, what is ∠C?",
       "options": [
         "118°",
         "62°",
@@ -5120,7 +5120,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 23] Find the curved surface area of a cylinder of radius 7 cm and height 14 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cylinder of radius 7 cm and height 14 cm (π = 22/7).",
       "options": [
         "616 cm²",
         "660 cm²",
@@ -5135,7 +5135,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 23] Find the curved surface area of a cone of radius 7 cm and slant height 12 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cone of radius 7 cm and slant height 12 cm (π = 22/7).",
       "options": [
         "264 cm²",
         "286 cm²",
@@ -5165,7 +5165,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "topic": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "difficulty": "Moderate",
-      "text": "[Set 23] A fair die is thrown once. What is the probability of getting a prime number?",
+      "text": "A fair die is thrown once. What is the probability of getting a prime number?",
       "options": [
         "1/2",
         "1/3",
@@ -5195,7 +5195,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "topic": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "difficulty": "Moderate",
-      "text": "[Set 24] A recurring deposit of ₹1200 per month for 12 months at 10% p.a. earns interest equal to:",
+      "text": "A recurring deposit of ₹1200 per month for 12 months at 10% p.a. earns interest equal to:",
       "options": [
         "₹780",
         "₹830",
@@ -5225,7 +5225,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 24] What are the roots of x² -11x +30 = 0?",
+      "text": "What are the roots of x² -11x +30 = 0?",
       "options": [
         "5, 6",
         "-5, -6",
@@ -5240,7 +5240,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 24] If 2x - 3 ≤ 13 and x ∈ W (whole numbers), how many values satisfy the inequation?",
+      "text": "If 2x - 3 ≤ 13 and x ∈ W (whole numbers), how many values satisfy the inequation?",
       "options": [
         "9",
         "8",
@@ -5270,7 +5270,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "topic": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "difficulty": "Moderate",
-      "text": "[Set 24] If a:b = 5:6 and b:c = 6:7, what is (a+b):(b+c)?",
+      "text": "If a:b = 5:6 and b:c = 6:7, what is (a+b):(b+c)?",
       "options": [
         "11:13",
         "5:7",
@@ -5300,7 +5300,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "topic": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "difficulty": "Moderate",
-      "text": "[Set 24] Find the 5th term of the GP with first term a = 5 and common ratio r = 2.",
+      "text": "Find the 5th term of the GP with first term a = 5 and common ratio r = 2.",
       "options": [
         "80",
         "40",
@@ -5315,7 +5315,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 24] What is the image of point P(5, -5) when reflected in the x-axis?",
+      "text": "What is the image of point P(5, -5) when reflected in the x-axis?",
       "options": [
         "(5, 5)",
         "(-5, -5)",
@@ -5330,7 +5330,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "topic": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "difficulty": "Moderate",
-      "text": "[Set 24] In a cyclic quadrilateral ABCD, if ∠A = 63°, what is ∠C?",
+      "text": "In a cyclic quadrilateral ABCD, if ∠A = 63°, what is ∠C?",
       "options": [
         "117°",
         "63°",
@@ -5345,7 +5345,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 24] Find the curved surface area of a cylinder of radius 7 cm and height 15 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cylinder of radius 7 cm and height 15 cm (π = 22/7).",
       "options": [
         "660 cm²",
         "704 cm²",
@@ -5360,7 +5360,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 24] Find the curved surface area of a cone of radius 7 cm and slant height 13 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cone of radius 7 cm and slant height 13 cm (π = 22/7).",
       "options": [
         "286 cm²",
         "308 cm²",
@@ -5390,7 +5390,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "topic": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "difficulty": "Moderate",
-      "text": "[Set 24] A fair die is thrown once. What is the probability of getting a prime number?",
+      "text": "A fair die is thrown once. What is the probability of getting a prime number?",
       "options": [
         "1/2",
         "1/3",
@@ -5420,7 +5420,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "topic": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "difficulty": "Moderate",
-      "text": "[Set 25] A recurring deposit of ₹500 per month for 12 months at 10% p.a. earns interest equal to:",
+      "text": "A recurring deposit of ₹500 per month for 12 months at 10% p.a. earns interest equal to:",
       "options": [
         "₹325",
         "₹375",
@@ -5450,7 +5450,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 25] What are the roots of x² -9x +18 = 0?",
+      "text": "What are the roots of x² -9x +18 = 0?",
       "options": [
         "6, 3",
         "-6, -3",
@@ -5465,7 +5465,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 25] If 2x - 3 ≤ 15 and x ∈ W (whole numbers), how many values satisfy the inequation?",
+      "text": "If 2x - 3 ≤ 15 and x ∈ W (whole numbers), how many values satisfy the inequation?",
       "options": [
         "10",
         "9",
@@ -5495,7 +5495,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "topic": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "difficulty": "Moderate",
-      "text": "[Set 25] If a:b = 3:4 and b:c = 4:5, what is (a+b):(b+c)?",
+      "text": "If a:b = 3:4 and b:c = 4:5, what is (a+b):(b+c)?",
       "options": [
         "7:9",
         "3:5",
@@ -5525,7 +5525,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "topic": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "difficulty": "Moderate",
-      "text": "[Set 25] Find the 5th term of the GP with first term a = 2 and common ratio r = 2.",
+      "text": "Find the 5th term of the GP with first term a = 2 and common ratio r = 2.",
       "options": [
         "32",
         "16",
@@ -5540,7 +5540,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 25] What is the image of point P(6, -6) when reflected in the x-axis?",
+      "text": "What is the image of point P(6, -6) when reflected in the x-axis?",
       "options": [
         "(6, 6)",
         "(-6, -6)",
@@ -5555,7 +5555,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "topic": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "difficulty": "Moderate",
-      "text": "[Set 25] In a cyclic quadrilateral ABCD, if ∠A = 64°, what is ∠C?",
+      "text": "In a cyclic quadrilateral ABCD, if ∠A = 64°, what is ∠C?",
       "options": [
         "116°",
         "64°",
@@ -5570,7 +5570,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 25] Find the curved surface area of a cylinder of radius 7 cm and height 10 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cylinder of radius 7 cm and height 10 cm (π = 22/7).",
       "options": [
         "440 cm²",
         "484 cm²",
@@ -5585,7 +5585,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 25] Find the curved surface area of a cone of radius 7 cm and slant height 14 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cone of radius 7 cm and slant height 14 cm (π = 22/7).",
       "options": [
         "308 cm²",
         "330 cm²",
@@ -5615,7 +5615,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "topic": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "difficulty": "Moderate",
-      "text": "[Set 25] A fair die is thrown once. What is the probability of getting a prime number?",
+      "text": "A fair die is thrown once. What is the probability of getting a prime number?",
       "options": [
         "1/2",
         "1/3",
@@ -5645,7 +5645,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "topic": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "difficulty": "Moderate",
-      "text": "[Set 26] A recurring deposit of ₹600 per month for 12 months at 10% p.a. earns interest equal to:",
+      "text": "A recurring deposit of ₹600 per month for 12 months at 10% p.a. earns interest equal to:",
       "options": [
         "₹390",
         "₹440",
@@ -5675,7 +5675,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 26] What are the roots of x² -6x +8 = 0?",
+      "text": "What are the roots of x² -6x +8 = 0?",
       "options": [
         "2, 4",
         "-2, -4",
@@ -5690,7 +5690,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 26] If 2x - 3 ≤ 17 and x ∈ W (whole numbers), how many values satisfy the inequation?",
+      "text": "If 2x - 3 ≤ 17 and x ∈ W (whole numbers), how many values satisfy the inequation?",
       "options": [
         "11",
         "10",
@@ -5720,7 +5720,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "topic": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "difficulty": "Moderate",
-      "text": "[Set 26] If a:b = 4:5 and b:c = 5:6, what is (a+b):(b+c)?",
+      "text": "If a:b = 4:5 and b:c = 5:6, what is (a+b):(b+c)?",
       "options": [
         "9:11",
         "4:6",
@@ -5750,7 +5750,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "topic": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "difficulty": "Moderate",
-      "text": "[Set 26] Find the 5th term of the GP with first term a = 3 and common ratio r = 2.",
+      "text": "Find the 5th term of the GP with first term a = 3 and common ratio r = 2.",
       "options": [
         "48",
         "24",
@@ -5765,7 +5765,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 26] What is the image of point P(7, -2) when reflected in the x-axis?",
+      "text": "What is the image of point P(7, -2) when reflected in the x-axis?",
       "options": [
         "(7, 2)",
         "(-7, -2)",
@@ -5780,7 +5780,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "topic": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "difficulty": "Moderate",
-      "text": "[Set 26] In a cyclic quadrilateral ABCD, if ∠A = 40°, what is ∠C?",
+      "text": "In a cyclic quadrilateral ABCD, if ∠A = 40°, what is ∠C?",
       "options": [
         "140°",
         "40°",
@@ -5795,7 +5795,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 26] Find the curved surface area of a cylinder of radius 7 cm and height 11 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cylinder of radius 7 cm and height 11 cm (π = 22/7).",
       "options": [
         "484 cm²",
         "528 cm²",
@@ -5810,7 +5810,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 26] Find the curved surface area of a cone of radius 7 cm and slant height 10 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cone of radius 7 cm and slant height 10 cm (π = 22/7).",
       "options": [
         "220 cm²",
         "242 cm²",
@@ -5840,7 +5840,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "topic": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "difficulty": "Moderate",
-      "text": "[Set 26] A fair die is thrown once. What is the probability of getting a prime number?",
+      "text": "A fair die is thrown once. What is the probability of getting a prime number?",
       "options": [
         "1/2",
         "1/3",
@@ -5870,7 +5870,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "topic": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "difficulty": "Moderate",
-      "text": "[Set 27] A recurring deposit of ₹700 per month for 12 months at 10% p.a. earns interest equal to:",
+      "text": "A recurring deposit of ₹700 per month for 12 months at 10% p.a. earns interest equal to:",
       "options": [
         "₹455",
         "₹505",
@@ -5900,7 +5900,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 27] What are the roots of x² -8x +15 = 0?",
+      "text": "What are the roots of x² -8x +15 = 0?",
       "options": [
         "3, 5",
         "-3, -5",
@@ -5915,7 +5915,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 27] If 2x - 3 ≤ 19 and x ∈ W (whole numbers), how many values satisfy the inequation?",
+      "text": "If 2x - 3 ≤ 19 and x ∈ W (whole numbers), how many values satisfy the inequation?",
       "options": [
         "12",
         "11",
@@ -5945,7 +5945,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "topic": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "difficulty": "Moderate",
-      "text": "[Set 27] If a:b = 5:6 and b:c = 6:7, what is (a+b):(b+c)?",
+      "text": "If a:b = 5:6 and b:c = 6:7, what is (a+b):(b+c)?",
       "options": [
         "11:13",
         "5:7",
@@ -5975,7 +5975,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "topic": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "difficulty": "Moderate",
-      "text": "[Set 27] Find the 5th term of the GP with first term a = 4 and common ratio r = 2.",
+      "text": "Find the 5th term of the GP with first term a = 4 and common ratio r = 2.",
       "options": [
         "64",
         "32",
@@ -5990,7 +5990,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 27] What is the image of point P(8, -3) when reflected in the x-axis?",
+      "text": "What is the image of point P(8, -3) when reflected in the x-axis?",
       "options": [
         "(8, 3)",
         "(-8, -3)",
@@ -6005,7 +6005,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "topic": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "difficulty": "Moderate",
-      "text": "[Set 27] In a cyclic quadrilateral ABCD, if ∠A = 41°, what is ∠C?",
+      "text": "In a cyclic quadrilateral ABCD, if ∠A = 41°, what is ∠C?",
       "options": [
         "139°",
         "41°",
@@ -6020,7 +6020,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 27] Find the curved surface area of a cylinder of radius 7 cm and height 12 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cylinder of radius 7 cm and height 12 cm (π = 22/7).",
       "options": [
         "528 cm²",
         "572 cm²",
@@ -6035,7 +6035,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 27] Find the curved surface area of a cone of radius 7 cm and slant height 11 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cone of radius 7 cm and slant height 11 cm (π = 22/7).",
       "options": [
         "242 cm²",
         "264 cm²",
@@ -6065,7 +6065,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "topic": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "difficulty": "Moderate",
-      "text": "[Set 27] A fair die is thrown once. What is the probability of getting a prime number?",
+      "text": "A fair die is thrown once. What is the probability of getting a prime number?",
       "options": [
         "1/2",
         "1/3",
@@ -6095,7 +6095,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "topic": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "difficulty": "Moderate",
-      "text": "[Set 28] A recurring deposit of ₹800 per month for 12 months at 10% p.a. earns interest equal to:",
+      "text": "A recurring deposit of ₹800 per month for 12 months at 10% p.a. earns interest equal to:",
       "options": [
         "₹520",
         "₹570",
@@ -6125,7 +6125,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 28] What are the roots of x² -10x +24 = 0?",
+      "text": "What are the roots of x² -10x +24 = 0?",
       "options": [
         "4, 6",
         "-4, -6",
@@ -6140,7 +6140,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 28] If 2x - 3 ≤ 21 and x ∈ W (whole numbers), how many values satisfy the inequation?",
+      "text": "If 2x - 3 ≤ 21 and x ∈ W (whole numbers), how many values satisfy the inequation?",
       "options": [
         "13",
         "12",
@@ -6170,7 +6170,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "topic": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "difficulty": "Moderate",
-      "text": "[Set 28] If a:b = 3:4 and b:c = 4:5, what is (a+b):(b+c)?",
+      "text": "If a:b = 3:4 and b:c = 4:5, what is (a+b):(b+c)?",
       "options": [
         "7:9",
         "3:5",
@@ -6200,7 +6200,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "topic": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "difficulty": "Moderate",
-      "text": "[Set 28] Find the 5th term of the GP with first term a = 5 and common ratio r = 2.",
+      "text": "Find the 5th term of the GP with first term a = 5 and common ratio r = 2.",
       "options": [
         "80",
         "40",
@@ -6215,7 +6215,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 28] What is the image of point P(9, -4) when reflected in the x-axis?",
+      "text": "What is the image of point P(9, -4) when reflected in the x-axis?",
       "options": [
         "(9, 4)",
         "(-9, -4)",
@@ -6230,7 +6230,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "topic": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "difficulty": "Moderate",
-      "text": "[Set 28] In a cyclic quadrilateral ABCD, if ∠A = 42°, what is ∠C?",
+      "text": "In a cyclic quadrilateral ABCD, if ∠A = 42°, what is ∠C?",
       "options": [
         "138°",
         "42°",
@@ -6245,7 +6245,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 28] Find the curved surface area of a cylinder of radius 7 cm and height 13 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cylinder of radius 7 cm and height 13 cm (π = 22/7).",
       "options": [
         "572 cm²",
         "616 cm²",
@@ -6260,7 +6260,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 28] Find the curved surface area of a cone of radius 7 cm and slant height 12 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cone of radius 7 cm and slant height 12 cm (π = 22/7).",
       "options": [
         "264 cm²",
         "286 cm²",
@@ -6290,7 +6290,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "topic": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "difficulty": "Moderate",
-      "text": "[Set 28] A fair die is thrown once. What is the probability of getting a prime number?",
+      "text": "A fair die is thrown once. What is the probability of getting a prime number?",
       "options": [
         "1/2",
         "1/3",
@@ -6320,7 +6320,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "topic": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "difficulty": "Moderate",
-      "text": "[Set 29] A recurring deposit of ₹900 per month for 12 months at 10% p.a. earns interest equal to:",
+      "text": "A recurring deposit of ₹900 per month for 12 months at 10% p.a. earns interest equal to:",
       "options": [
         "₹585",
         "₹635",
@@ -6350,7 +6350,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 29] What are the roots of x² -8x +15 = 0?",
+      "text": "What are the roots of x² -8x +15 = 0?",
       "options": [
         "5, 3",
         "-5, -3",
@@ -6365,7 +6365,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 29] If 2x - 3 ≤ 23 and x ∈ W (whole numbers), how many values satisfy the inequation?",
+      "text": "If 2x - 3 ≤ 23 and x ∈ W (whole numbers), how many values satisfy the inequation?",
       "options": [
         "14",
         "13",
@@ -6395,7 +6395,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "topic": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "difficulty": "Moderate",
-      "text": "[Set 29] If a:b = 4:5 and b:c = 5:6, what is (a+b):(b+c)?",
+      "text": "If a:b = 4:5 and b:c = 5:6, what is (a+b):(b+c)?",
       "options": [
         "9:11",
         "4:6",
@@ -6425,7 +6425,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "topic": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "difficulty": "Moderate",
-      "text": "[Set 29] Find the 5th term of the GP with first term a = 2 and common ratio r = 2.",
+      "text": "Find the 5th term of the GP with first term a = 2 and common ratio r = 2.",
       "options": [
         "32",
         "16",
@@ -6440,7 +6440,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 29] What is the image of point P(3, -5) when reflected in the x-axis?",
+      "text": "What is the image of point P(3, -5) when reflected in the x-axis?",
       "options": [
         "(3, 5)",
         "(-3, -5)",
@@ -6455,7 +6455,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "topic": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "difficulty": "Moderate",
-      "text": "[Set 29] In a cyclic quadrilateral ABCD, if ∠A = 43°, what is ∠C?",
+      "text": "In a cyclic quadrilateral ABCD, if ∠A = 43°, what is ∠C?",
       "options": [
         "137°",
         "43°",
@@ -6470,7 +6470,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 29] Find the curved surface area of a cylinder of radius 7 cm and height 14 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cylinder of radius 7 cm and height 14 cm (π = 22/7).",
       "options": [
         "616 cm²",
         "660 cm²",
@@ -6485,7 +6485,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 29] Find the curved surface area of a cone of radius 7 cm and slant height 13 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cone of radius 7 cm and slant height 13 cm (π = 22/7).",
       "options": [
         "286 cm²",
         "308 cm²",
@@ -6515,7 +6515,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "topic": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "difficulty": "Moderate",
-      "text": "[Set 29] A fair die is thrown once. What is the probability of getting a prime number?",
+      "text": "A fair die is thrown once. What is the probability of getting a prime number?",
       "options": [
         "1/2",
         "1/3",
@@ -6545,7 +6545,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "topic": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "difficulty": "Moderate",
-      "text": "[Set 30] A recurring deposit of ₹1000 per month for 12 months at 10% p.a. earns interest equal to:",
+      "text": "A recurring deposit of ₹1000 per month for 12 months at 10% p.a. earns interest equal to:",
       "options": [
         "₹650",
         "₹700",
@@ -6575,7 +6575,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 30] What are the roots of x² -10x +24 = 0?",
+      "text": "What are the roots of x² -10x +24 = 0?",
       "options": [
         "6, 4",
         "-6, -4",
@@ -6590,7 +6590,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 30] If 2x - 3 ≤ 25 and x ∈ W (whole numbers), how many values satisfy the inequation?",
+      "text": "If 2x - 3 ≤ 25 and x ∈ W (whole numbers), how many values satisfy the inequation?",
       "options": [
         "15",
         "14",
@@ -6620,7 +6620,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "topic": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "difficulty": "Moderate",
-      "text": "[Set 30] If a:b = 5:6 and b:c = 6:7, what is (a+b):(b+c)?",
+      "text": "If a:b = 5:6 and b:c = 6:7, what is (a+b):(b+c)?",
       "options": [
         "11:13",
         "5:7",
@@ -6650,7 +6650,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "topic": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "difficulty": "Moderate",
-      "text": "[Set 30] Find the 5th term of the GP with first term a = 3 and common ratio r = 2.",
+      "text": "Find the 5th term of the GP with first term a = 3 and common ratio r = 2.",
       "options": [
         "48",
         "24",
@@ -6665,7 +6665,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 30] What is the image of point P(4, -6) when reflected in the x-axis?",
+      "text": "What is the image of point P(4, -6) when reflected in the x-axis?",
       "options": [
         "(4, 6)",
         "(-4, -6)",
@@ -6680,7 +6680,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "topic": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "difficulty": "Moderate",
-      "text": "[Set 30] In a cyclic quadrilateral ABCD, if ∠A = 44°, what is ∠C?",
+      "text": "In a cyclic quadrilateral ABCD, if ∠A = 44°, what is ∠C?",
       "options": [
         "136°",
         "44°",
@@ -6695,7 +6695,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 30] Find the curved surface area of a cylinder of radius 7 cm and height 15 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cylinder of radius 7 cm and height 15 cm (π = 22/7).",
       "options": [
         "660 cm²",
         "704 cm²",
@@ -6710,7 +6710,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 30] Find the curved surface area of a cone of radius 7 cm and slant height 14 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cone of radius 7 cm and slant height 14 cm (π = 22/7).",
       "options": [
         "308 cm²",
         "330 cm²",
@@ -6740,7 +6740,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "topic": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "difficulty": "Moderate",
-      "text": "[Set 30] A fair die is thrown once. What is the probability of getting a prime number?",
+      "text": "A fair die is thrown once. What is the probability of getting a prime number?",
       "options": [
         "1/2",
         "1/3",
@@ -6770,7 +6770,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "topic": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "difficulty": "Moderate",
-      "text": "[Set 31] A recurring deposit of ₹1100 per month for 12 months at 10% p.a. earns interest equal to:",
+      "text": "A recurring deposit of ₹1100 per month for 12 months at 10% p.a. earns interest equal to:",
       "options": [
         "₹715",
         "₹765",
@@ -6800,7 +6800,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 31] What are the roots of x² -7x +10 = 0?",
+      "text": "What are the roots of x² -7x +10 = 0?",
       "options": [
         "2, 5",
         "-2, -5",
@@ -6815,7 +6815,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 31] If 2x - 3 ≤ 7 and x ∈ W (whole numbers), how many values satisfy the inequation?",
+      "text": "If 2x - 3 ≤ 7 and x ∈ W (whole numbers), how many values satisfy the inequation?",
       "options": [
         "6",
         "5",
@@ -6845,7 +6845,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "topic": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "difficulty": "Moderate",
-      "text": "[Set 31] If a:b = 3:4 and b:c = 4:5, what is (a+b):(b+c)?",
+      "text": "If a:b = 3:4 and b:c = 4:5, what is (a+b):(b+c)?",
       "options": [
         "7:9",
         "3:5",
@@ -6875,7 +6875,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "topic": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "difficulty": "Moderate",
-      "text": "[Set 31] Find the 5th term of the GP with first term a = 4 and common ratio r = 2.",
+      "text": "Find the 5th term of the GP with first term a = 4 and common ratio r = 2.",
       "options": [
         "64",
         "32",
@@ -6890,7 +6890,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 31] What is the image of point P(5, -2) when reflected in the x-axis?",
+      "text": "What is the image of point P(5, -2) when reflected in the x-axis?",
       "options": [
         "(5, 2)",
         "(-5, -2)",
@@ -6905,7 +6905,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "topic": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "difficulty": "Moderate",
-      "text": "[Set 31] In a cyclic quadrilateral ABCD, if ∠A = 45°, what is ∠C?",
+      "text": "In a cyclic quadrilateral ABCD, if ∠A = 45°, what is ∠C?",
       "options": [
         "135°",
         "45°",
@@ -6920,7 +6920,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 31] Find the curved surface area of a cylinder of radius 7 cm and height 10 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cylinder of radius 7 cm and height 10 cm (π = 22/7).",
       "options": [
         "440 cm²",
         "484 cm²",
@@ -6935,7 +6935,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 31] Find the curved surface area of a cone of radius 7 cm and slant height 10 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cone of radius 7 cm and slant height 10 cm (π = 22/7).",
       "options": [
         "220 cm²",
         "242 cm²",
@@ -6965,7 +6965,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "topic": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "difficulty": "Moderate",
-      "text": "[Set 31] A fair die is thrown once. What is the probability of getting a prime number?",
+      "text": "A fair die is thrown once. What is the probability of getting a prime number?",
       "options": [
         "1/2",
         "1/3",
@@ -6995,7 +6995,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "topic": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "difficulty": "Moderate",
-      "text": "[Set 32] A recurring deposit of ₹1200 per month for 12 months at 10% p.a. earns interest equal to:",
+      "text": "A recurring deposit of ₹1200 per month for 12 months at 10% p.a. earns interest equal to:",
       "options": [
         "₹780",
         "₹830",
@@ -7025,7 +7025,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 32] What are the roots of x² -9x +18 = 0?",
+      "text": "What are the roots of x² -9x +18 = 0?",
       "options": [
         "3, 6",
         "-3, -6",
@@ -7040,7 +7040,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 32] If 2x - 3 ≤ 9 and x ∈ W (whole numbers), how many values satisfy the inequation?",
+      "text": "If 2x - 3 ≤ 9 and x ∈ W (whole numbers), how many values satisfy the inequation?",
       "options": [
         "7",
         "6",
@@ -7070,7 +7070,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "topic": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "difficulty": "Moderate",
-      "text": "[Set 32] If a:b = 4:5 and b:c = 5:6, what is (a+b):(b+c)?",
+      "text": "If a:b = 4:5 and b:c = 5:6, what is (a+b):(b+c)?",
       "options": [
         "9:11",
         "4:6",
@@ -7100,7 +7100,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "topic": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "difficulty": "Moderate",
-      "text": "[Set 32] Find the 5th term of the GP with first term a = 5 and common ratio r = 2.",
+      "text": "Find the 5th term of the GP with first term a = 5 and common ratio r = 2.",
       "options": [
         "80",
         "40",
@@ -7115,7 +7115,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 32] What is the image of point P(6, -3) when reflected in the x-axis?",
+      "text": "What is the image of point P(6, -3) when reflected in the x-axis?",
       "options": [
         "(6, 3)",
         "(-6, -3)",
@@ -7130,7 +7130,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "topic": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "difficulty": "Moderate",
-      "text": "[Set 32] In a cyclic quadrilateral ABCD, if ∠A = 46°, what is ∠C?",
+      "text": "In a cyclic quadrilateral ABCD, if ∠A = 46°, what is ∠C?",
       "options": [
         "134°",
         "46°",
@@ -7145,7 +7145,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 32] Find the curved surface area of a cylinder of radius 7 cm and height 11 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cylinder of radius 7 cm and height 11 cm (π = 22/7).",
       "options": [
         "484 cm²",
         "528 cm²",
@@ -7160,7 +7160,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 32] Find the curved surface area of a cone of radius 7 cm and slant height 11 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cone of radius 7 cm and slant height 11 cm (π = 22/7).",
       "options": [
         "242 cm²",
         "264 cm²",
@@ -7190,7 +7190,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "topic": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "difficulty": "Moderate",
-      "text": "[Set 32] A fair die is thrown once. What is the probability of getting a prime number?",
+      "text": "A fair die is thrown once. What is the probability of getting a prime number?",
       "options": [
         "1/2",
         "1/3",
@@ -7220,7 +7220,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "topic": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "difficulty": "Moderate",
-      "text": "[Set 33] A recurring deposit of ₹500 per month for 12 months at 10% p.a. earns interest equal to:",
+      "text": "A recurring deposit of ₹500 per month for 12 months at 10% p.a. earns interest equal to:",
       "options": [
         "₹325",
         "₹375",
@@ -7250,7 +7250,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 33] What are the roots of x² -7x +12 = 0?",
+      "text": "What are the roots of x² -7x +12 = 0?",
       "options": [
         "4, 3",
         "-4, -3",
@@ -7265,7 +7265,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 33] If 2x - 3 ≤ 11 and x ∈ W (whole numbers), how many values satisfy the inequation?",
+      "text": "If 2x - 3 ≤ 11 and x ∈ W (whole numbers), how many values satisfy the inequation?",
       "options": [
         "8",
         "7",
@@ -7295,7 +7295,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "topic": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "difficulty": "Moderate",
-      "text": "[Set 33] If a:b = 5:6 and b:c = 6:7, what is (a+b):(b+c)?",
+      "text": "If a:b = 5:6 and b:c = 6:7, what is (a+b):(b+c)?",
       "options": [
         "11:13",
         "5:7",
@@ -7325,7 +7325,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "topic": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "difficulty": "Moderate",
-      "text": "[Set 33] Find the 5th term of the GP with first term a = 2 and common ratio r = 2.",
+      "text": "Find the 5th term of the GP with first term a = 2 and common ratio r = 2.",
       "options": [
         "32",
         "16",
@@ -7340,7 +7340,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 33] What is the image of point P(7, -4) when reflected in the x-axis?",
+      "text": "What is the image of point P(7, -4) when reflected in the x-axis?",
       "options": [
         "(7, 4)",
         "(-7, -4)",
@@ -7355,7 +7355,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "topic": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "difficulty": "Moderate",
-      "text": "[Set 33] In a cyclic quadrilateral ABCD, if ∠A = 47°, what is ∠C?",
+      "text": "In a cyclic quadrilateral ABCD, if ∠A = 47°, what is ∠C?",
       "options": [
         "133°",
         "47°",
@@ -7370,7 +7370,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 33] Find the curved surface area of a cylinder of radius 7 cm and height 12 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cylinder of radius 7 cm and height 12 cm (π = 22/7).",
       "options": [
         "528 cm²",
         "572 cm²",
@@ -7385,7 +7385,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 33] Find the curved surface area of a cone of radius 7 cm and slant height 12 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cone of radius 7 cm and slant height 12 cm (π = 22/7).",
       "options": [
         "264 cm²",
         "286 cm²",
@@ -7415,7 +7415,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "topic": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "difficulty": "Moderate",
-      "text": "[Set 33] A fair die is thrown once. What is the probability of getting a prime number?",
+      "text": "A fair die is thrown once. What is the probability of getting a prime number?",
       "options": [
         "1/2",
         "1/3",
@@ -7445,7 +7445,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "topic": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "difficulty": "Moderate",
-      "text": "[Set 34] A recurring deposit of ₹600 per month for 12 months at 10% p.a. earns interest equal to:",
+      "text": "A recurring deposit of ₹600 per month for 12 months at 10% p.a. earns interest equal to:",
       "options": [
         "₹390",
         "₹440",
@@ -7475,7 +7475,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 34] What are the roots of x² -9x +20 = 0?",
+      "text": "What are the roots of x² -9x +20 = 0?",
       "options": [
         "5, 4",
         "-5, -4",
@@ -7490,7 +7490,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 34] If 2x - 3 ≤ 13 and x ∈ W (whole numbers), how many values satisfy the inequation?",
+      "text": "If 2x - 3 ≤ 13 and x ∈ W (whole numbers), how many values satisfy the inequation?",
       "options": [
         "9",
         "8",
@@ -7520,7 +7520,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "topic": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "difficulty": "Moderate",
-      "text": "[Set 34] If a:b = 3:4 and b:c = 4:5, what is (a+b):(b+c)?",
+      "text": "If a:b = 3:4 and b:c = 4:5, what is (a+b):(b+c)?",
       "options": [
         "7:9",
         "3:5",
@@ -7550,7 +7550,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "topic": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "difficulty": "Moderate",
-      "text": "[Set 34] Find the 5th term of the GP with first term a = 3 and common ratio r = 2.",
+      "text": "Find the 5th term of the GP with first term a = 3 and common ratio r = 2.",
       "options": [
         "48",
         "24",
@@ -7565,7 +7565,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 34] What is the image of point P(8, -5) when reflected in the x-axis?",
+      "text": "What is the image of point P(8, -5) when reflected in the x-axis?",
       "options": [
         "(8, 5)",
         "(-8, -5)",
@@ -7580,7 +7580,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "topic": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "difficulty": "Moderate",
-      "text": "[Set 34] In a cyclic quadrilateral ABCD, if ∠A = 48°, what is ∠C?",
+      "text": "In a cyclic quadrilateral ABCD, if ∠A = 48°, what is ∠C?",
       "options": [
         "132°",
         "48°",
@@ -7595,7 +7595,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 34] Find the curved surface area of a cylinder of radius 7 cm and height 13 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cylinder of radius 7 cm and height 13 cm (π = 22/7).",
       "options": [
         "572 cm²",
         "616 cm²",
@@ -7610,7 +7610,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 34] Find the curved surface area of a cone of radius 7 cm and slant height 13 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cone of radius 7 cm and slant height 13 cm (π = 22/7).",
       "options": [
         "286 cm²",
         "308 cm²",
@@ -7640,7 +7640,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "topic": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "difficulty": "Moderate",
-      "text": "[Set 34] A fair die is thrown once. What is the probability of getting a prime number?",
+      "text": "A fair die is thrown once. What is the probability of getting a prime number?",
       "options": [
         "1/2",
         "1/3",
@@ -7670,7 +7670,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "topic": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "difficulty": "Moderate",
-      "text": "[Set 35] A recurring deposit of ₹700 per month for 12 months at 10% p.a. earns interest equal to:",
+      "text": "A recurring deposit of ₹700 per month for 12 months at 10% p.a. earns interest equal to:",
       "options": [
         "₹455",
         "₹505",
@@ -7700,7 +7700,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 35] What are the roots of x² -11x +30 = 0?",
+      "text": "What are the roots of x² -11x +30 = 0?",
       "options": [
         "6, 5",
         "-6, -5",
@@ -7715,7 +7715,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 35] If 2x - 3 ≤ 15 and x ∈ W (whole numbers), how many values satisfy the inequation?",
+      "text": "If 2x - 3 ≤ 15 and x ∈ W (whole numbers), how many values satisfy the inequation?",
       "options": [
         "10",
         "9",
@@ -7745,7 +7745,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "topic": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "difficulty": "Moderate",
-      "text": "[Set 35] If a:b = 4:5 and b:c = 5:6, what is (a+b):(b+c)?",
+      "text": "If a:b = 4:5 and b:c = 5:6, what is (a+b):(b+c)?",
       "options": [
         "9:11",
         "4:6",
@@ -7775,7 +7775,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "topic": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "difficulty": "Moderate",
-      "text": "[Set 35] Find the 5th term of the GP with first term a = 4 and common ratio r = 2.",
+      "text": "Find the 5th term of the GP with first term a = 4 and common ratio r = 2.",
       "options": [
         "64",
         "32",
@@ -7790,7 +7790,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 35] What is the image of point P(9, -6) when reflected in the x-axis?",
+      "text": "What is the image of point P(9, -6) when reflected in the x-axis?",
       "options": [
         "(9, 6)",
         "(-9, -6)",
@@ -7805,7 +7805,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "topic": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "difficulty": "Moderate",
-      "text": "[Set 35] In a cyclic quadrilateral ABCD, if ∠A = 49°, what is ∠C?",
+      "text": "In a cyclic quadrilateral ABCD, if ∠A = 49°, what is ∠C?",
       "options": [
         "131°",
         "49°",
@@ -7820,7 +7820,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 35] Find the curved surface area of a cylinder of radius 7 cm and height 14 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cylinder of radius 7 cm and height 14 cm (π = 22/7).",
       "options": [
         "616 cm²",
         "660 cm²",
@@ -7835,7 +7835,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 35] Find the curved surface area of a cone of radius 7 cm and slant height 14 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cone of radius 7 cm and slant height 14 cm (π = 22/7).",
       "options": [
         "308 cm²",
         "330 cm²",
@@ -7865,7 +7865,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "topic": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "difficulty": "Moderate",
-      "text": "[Set 35] A fair die is thrown once. What is the probability of getting a prime number?",
+      "text": "A fair die is thrown once. What is the probability of getting a prime number?",
       "options": [
         "1/2",
         "1/3",
@@ -7895,7 +7895,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "topic": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "difficulty": "Moderate",
-      "text": "[Set 36] A recurring deposit of ₹800 per month for 12 months at 10% p.a. earns interest equal to:",
+      "text": "A recurring deposit of ₹800 per month for 12 months at 10% p.a. earns interest equal to:",
       "options": [
         "₹520",
         "₹570",
@@ -7925,7 +7925,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 36] What are the roots of x² -8x +12 = 0?",
+      "text": "What are the roots of x² -8x +12 = 0?",
       "options": [
         "2, 6",
         "-2, -6",
@@ -7940,7 +7940,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 36] If 2x - 3 ≤ 17 and x ∈ W (whole numbers), how many values satisfy the inequation?",
+      "text": "If 2x - 3 ≤ 17 and x ∈ W (whole numbers), how many values satisfy the inequation?",
       "options": [
         "11",
         "10",
@@ -7970,7 +7970,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "topic": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "difficulty": "Moderate",
-      "text": "[Set 36] If a:b = 5:6 and b:c = 6:7, what is (a+b):(b+c)?",
+      "text": "If a:b = 5:6 and b:c = 6:7, what is (a+b):(b+c)?",
       "options": [
         "11:13",
         "5:7",
@@ -8000,7 +8000,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "topic": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "difficulty": "Moderate",
-      "text": "[Set 36] Find the 5th term of the GP with first term a = 5 and common ratio r = 2.",
+      "text": "Find the 5th term of the GP with first term a = 5 and common ratio r = 2.",
       "options": [
         "80",
         "40",
@@ -8015,7 +8015,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 36] What is the image of point P(3, -2) when reflected in the x-axis?",
+      "text": "What is the image of point P(3, -2) when reflected in the x-axis?",
       "options": [
         "(3, 2)",
         "(-3, -2)",
@@ -8030,7 +8030,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "topic": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "difficulty": "Moderate",
-      "text": "[Set 36] In a cyclic quadrilateral ABCD, if ∠A = 50°, what is ∠C?",
+      "text": "In a cyclic quadrilateral ABCD, if ∠A = 50°, what is ∠C?",
       "options": [
         "130°",
         "50°",
@@ -8045,7 +8045,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 36] Find the curved surface area of a cylinder of radius 7 cm and height 15 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cylinder of radius 7 cm and height 15 cm (π = 22/7).",
       "options": [
         "660 cm²",
         "704 cm²",
@@ -8060,7 +8060,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 36] Find the curved surface area of a cone of radius 7 cm and slant height 10 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cone of radius 7 cm and slant height 10 cm (π = 22/7).",
       "options": [
         "220 cm²",
         "242 cm²",
@@ -8090,7 +8090,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "topic": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "difficulty": "Moderate",
-      "text": "[Set 36] A fair die is thrown once. What is the probability of getting a prime number?",
+      "text": "A fair die is thrown once. What is the probability of getting a prime number?",
       "options": [
         "1/2",
         "1/3",
@@ -8120,7 +8120,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "topic": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "difficulty": "Moderate",
-      "text": "[Set 37] A recurring deposit of ₹900 per month for 12 months at 10% p.a. earns interest equal to:",
+      "text": "A recurring deposit of ₹900 per month for 12 months at 10% p.a. earns interest equal to:",
       "options": [
         "₹585",
         "₹635",
@@ -8150,7 +8150,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 37] What are the roots of x² -6x +9 = 0?",
+      "text": "What are the roots of x² -6x +9 = 0?",
       "options": [
         "3, 3",
         "-3, -3",
@@ -8165,7 +8165,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 37] If 2x - 3 ≤ 19 and x ∈ W (whole numbers), how many values satisfy the inequation?",
+      "text": "If 2x - 3 ≤ 19 and x ∈ W (whole numbers), how many values satisfy the inequation?",
       "options": [
         "12",
         "11",
@@ -8195,7 +8195,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "topic": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "difficulty": "Moderate",
-      "text": "[Set 37] If a:b = 3:4 and b:c = 4:5, what is (a+b):(b+c)?",
+      "text": "If a:b = 3:4 and b:c = 4:5, what is (a+b):(b+c)?",
       "options": [
         "7:9",
         "3:5",
@@ -8225,7 +8225,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "topic": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "difficulty": "Moderate",
-      "text": "[Set 37] Find the 5th term of the GP with first term a = 2 and common ratio r = 2.",
+      "text": "Find the 5th term of the GP with first term a = 2 and common ratio r = 2.",
       "options": [
         "32",
         "16",
@@ -8240,7 +8240,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 37] What is the image of point P(4, -3) when reflected in the x-axis?",
+      "text": "What is the image of point P(4, -3) when reflected in the x-axis?",
       "options": [
         "(4, 3)",
         "(-4, -3)",
@@ -8255,7 +8255,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "topic": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "difficulty": "Moderate",
-      "text": "[Set 37] In a cyclic quadrilateral ABCD, if ∠A = 51°, what is ∠C?",
+      "text": "In a cyclic quadrilateral ABCD, if ∠A = 51°, what is ∠C?",
       "options": [
         "129°",
         "51°",
@@ -8270,7 +8270,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 37] Find the curved surface area of a cylinder of radius 7 cm and height 10 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cylinder of radius 7 cm and height 10 cm (π = 22/7).",
       "options": [
         "440 cm²",
         "484 cm²",
@@ -8285,7 +8285,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 37] Find the curved surface area of a cone of radius 7 cm and slant height 11 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cone of radius 7 cm and slant height 11 cm (π = 22/7).",
       "options": [
         "242 cm²",
         "264 cm²",
@@ -8315,7 +8315,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "topic": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "difficulty": "Moderate",
-      "text": "[Set 37] A fair die is thrown once. What is the probability of getting a prime number?",
+      "text": "A fair die is thrown once. What is the probability of getting a prime number?",
       "options": [
         "1/2",
         "1/3",
@@ -8345,7 +8345,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "topic": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "difficulty": "Moderate",
-      "text": "[Set 38] A recurring deposit of ₹1000 per month for 12 months at 10% p.a. earns interest equal to:",
+      "text": "A recurring deposit of ₹1000 per month for 12 months at 10% p.a. earns interest equal to:",
       "options": [
         "₹650",
         "₹700",
@@ -8375,7 +8375,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 38] What are the roots of x² -8x +16 = 0?",
+      "text": "What are the roots of x² -8x +16 = 0?",
       "options": [
         "4, 4",
         "-4, -4",
@@ -8390,7 +8390,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 38] If 2x - 3 ≤ 21 and x ∈ W (whole numbers), how many values satisfy the inequation?",
+      "text": "If 2x - 3 ≤ 21 and x ∈ W (whole numbers), how many values satisfy the inequation?",
       "options": [
         "13",
         "12",
@@ -8420,7 +8420,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "topic": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "difficulty": "Moderate",
-      "text": "[Set 38] If a:b = 4:5 and b:c = 5:6, what is (a+b):(b+c)?",
+      "text": "If a:b = 4:5 and b:c = 5:6, what is (a+b):(b+c)?",
       "options": [
         "9:11",
         "4:6",
@@ -8450,7 +8450,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "topic": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "difficulty": "Moderate",
-      "text": "[Set 38] Find the 5th term of the GP with first term a = 3 and common ratio r = 2.",
+      "text": "Find the 5th term of the GP with first term a = 3 and common ratio r = 2.",
       "options": [
         "48",
         "24",
@@ -8465,7 +8465,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 38] What is the image of point P(5, -4) when reflected in the x-axis?",
+      "text": "What is the image of point P(5, -4) when reflected in the x-axis?",
       "options": [
         "(5, 4)",
         "(-5, -4)",
@@ -8480,7 +8480,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "topic": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "difficulty": "Moderate",
-      "text": "[Set 38] In a cyclic quadrilateral ABCD, if ∠A = 52°, what is ∠C?",
+      "text": "In a cyclic quadrilateral ABCD, if ∠A = 52°, what is ∠C?",
       "options": [
         "128°",
         "52°",
@@ -8495,7 +8495,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 38] Find the curved surface area of a cylinder of radius 7 cm and height 11 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cylinder of radius 7 cm and height 11 cm (π = 22/7).",
       "options": [
         "484 cm²",
         "528 cm²",
@@ -8510,7 +8510,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 38] Find the curved surface area of a cone of radius 7 cm and slant height 12 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cone of radius 7 cm and slant height 12 cm (π = 22/7).",
       "options": [
         "264 cm²",
         "286 cm²",
@@ -8540,7 +8540,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "topic": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "difficulty": "Moderate",
-      "text": "[Set 38] A fair die is thrown once. What is the probability of getting a prime number?",
+      "text": "A fair die is thrown once. What is the probability of getting a prime number?",
       "options": [
         "1/2",
         "1/3",
@@ -8570,7 +8570,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "topic": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "difficulty": "Moderate",
-      "text": "[Set 39] A recurring deposit of ₹1100 per month for 12 months at 10% p.a. earns interest equal to:",
+      "text": "A recurring deposit of ₹1100 per month for 12 months at 10% p.a. earns interest equal to:",
       "options": [
         "₹715",
         "₹765",
@@ -8600,7 +8600,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 39] What are the roots of x² -10x +25 = 0?",
+      "text": "What are the roots of x² -10x +25 = 0?",
       "options": [
         "5, 5",
         "-5, -5",
@@ -8615,7 +8615,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 39] If 2x - 3 ≤ 23 and x ∈ W (whole numbers), how many values satisfy the inequation?",
+      "text": "If 2x - 3 ≤ 23 and x ∈ W (whole numbers), how many values satisfy the inequation?",
       "options": [
         "14",
         "13",
@@ -8645,7 +8645,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "topic": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "difficulty": "Moderate",
-      "text": "[Set 39] If a:b = 5:6 and b:c = 6:7, what is (a+b):(b+c)?",
+      "text": "If a:b = 5:6 and b:c = 6:7, what is (a+b):(b+c)?",
       "options": [
         "11:13",
         "5:7",
@@ -8675,7 +8675,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "topic": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "difficulty": "Moderate",
-      "text": "[Set 39] Find the 5th term of the GP with first term a = 4 and common ratio r = 2.",
+      "text": "Find the 5th term of the GP with first term a = 4 and common ratio r = 2.",
       "options": [
         "64",
         "32",
@@ -8690,7 +8690,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 39] What is the image of point P(6, -5) when reflected in the x-axis?",
+      "text": "What is the image of point P(6, -5) when reflected in the x-axis?",
       "options": [
         "(6, 5)",
         "(-6, -5)",
@@ -8705,7 +8705,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "topic": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "difficulty": "Moderate",
-      "text": "[Set 39] In a cyclic quadrilateral ABCD, if ∠A = 53°, what is ∠C?",
+      "text": "In a cyclic quadrilateral ABCD, if ∠A = 53°, what is ∠C?",
       "options": [
         "127°",
         "53°",
@@ -8720,7 +8720,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 39] Find the curved surface area of a cylinder of radius 7 cm and height 12 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cylinder of radius 7 cm and height 12 cm (π = 22/7).",
       "options": [
         "528 cm²",
         "572 cm²",
@@ -8735,7 +8735,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 39] Find the curved surface area of a cone of radius 7 cm and slant height 13 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cone of radius 7 cm and slant height 13 cm (π = 22/7).",
       "options": [
         "286 cm²",
         "308 cm²",
@@ -8765,7 +8765,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "topic": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "difficulty": "Moderate",
-      "text": "[Set 39] A fair die is thrown once. What is the probability of getting a prime number?",
+      "text": "A fair die is thrown once. What is the probability of getting a prime number?",
       "options": [
         "1/2",
         "1/3",
@@ -8795,7 +8795,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "topic": "Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends",
       "difficulty": "Moderate",
-      "text": "[Set 40] A recurring deposit of ₹1200 per month for 12 months at 10% p.a. earns interest equal to:",
+      "text": "A recurring deposit of ₹1200 per month for 12 months at 10% p.a. earns interest equal to:",
       "options": [
         "₹780",
         "₹830",
@@ -8825,7 +8825,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 40] What are the roots of x² -12x +36 = 0?",
+      "text": "What are the roots of x² -12x +36 = 0?",
       "options": [
         "6, 6",
         "-6, -6",
@@ -8840,7 +8840,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Linear Inequations & Quadratic Equations in One Variable",
       "topic": "Linear Inequations & Quadratic Equations in One Variable",
       "difficulty": "Moderate",
-      "text": "[Set 40] If 2x - 3 ≤ 25 and x ∈ W (whole numbers), how many values satisfy the inequation?",
+      "text": "If 2x - 3 ≤ 25 and x ∈ W (whole numbers), how many values satisfy the inequation?",
       "options": [
         "15",
         "14",
@@ -8870,7 +8870,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "topic": "Ratio and Proportion, Factorisation (Remainder & Factor Theorems)",
       "difficulty": "Moderate",
-      "text": "[Set 40] If a:b = 3:4 and b:c = 4:5, what is (a+b):(b+c)?",
+      "text": "If a:b = 3:4 and b:c = 4:5, what is (a+b):(b+c)?",
       "options": [
         "7:9",
         "3:5",
@@ -8900,7 +8900,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "topic": "Matrices & Arithmetic and Geometric Progressions (AP & GP)",
       "difficulty": "Moderate",
-      "text": "[Set 40] Find the 5th term of the GP with first term a = 5 and common ratio r = 2.",
+      "text": "Find the 5th term of the GP with first term a = 5 and common ratio r = 2.",
       "options": [
         "80",
         "40",
@@ -8915,7 +8915,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 40] What is the image of point P(7, -6) when reflected in the x-axis?",
+      "text": "What is the image of point P(7, -6) when reflected in the x-axis?",
       "options": [
         "(7, 6)",
         "(-7, -6)",
@@ -8930,7 +8930,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "topic": "Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)",
       "difficulty": "Moderate",
-      "text": "[Set 40] In a cyclic quadrilateral ABCD, if ∠A = 54°, what is ∠C?",
+      "text": "In a cyclic quadrilateral ABCD, if ∠A = 54°, what is ∠C?",
       "options": [
         "126°",
         "54°",
@@ -8945,7 +8945,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 40] Find the curved surface area of a cylinder of radius 7 cm and height 13 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cylinder of radius 7 cm and height 13 cm (π = 22/7).",
       "options": [
         "572 cm²",
         "616 cm²",
@@ -8960,7 +8960,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 40] Find the curved surface area of a cone of radius 7 cm and slant height 14 cm (π = 22/7).",
+      "text": "Find the curved surface area of a cone of radius 7 cm and slant height 14 cm (π = 22/7).",
       "options": [
         "308 cm²",
         "330 cm²",
@@ -8990,7 +8990,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "topic": "Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability",
       "difficulty": "Moderate",
-      "text": "[Set 40] A fair die is thrown once. What is the probability of getting a prime number?",
+      "text": "A fair die is thrown once. What is the probability of getting a prime number?",
       "options": [
         "1/2",
         "1/3",
@@ -9017,7 +9017,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Find the slope and y-intercept of the line 2y = 4x + 6.",
+      "text": "Find the slope and y-intercept of the line 2y = 4x + 6.",
       "ans": "Slope m = 2, y-intercept c = 3.",
       "sol": "Divide by coefficient of y to express in y = mx + c form.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9044,7 +9044,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Find the slope and y-intercept of the line 3y = 6x + 9.",
+      "text": "Find the slope and y-intercept of the line 3y = 6x + 9.",
       "ans": "Slope m = 2, y-intercept c = 3.",
       "sol": "Divide by coefficient of y to express in y = mx + c form.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9071,7 +9071,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Find the slope and y-intercept of the line 4y = 8x + 12.",
+      "text": "Find the slope and y-intercept of the line 4y = 8x + 12.",
       "ans": "Slope m = 2, y-intercept c = 3.",
       "sol": "Divide by coefficient of y to express in y = mx + c form.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9098,7 +9098,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Find the slope and y-intercept of the line 5y = 10x + 15.",
+      "text": "Find the slope and y-intercept of the line 5y = 10x + 15.",
       "ans": "Slope m = 2, y-intercept c = 3.",
       "sol": "Divide by coefficient of y to express in y = mx + c form.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9125,7 +9125,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Find the slope and y-intercept of the line 6y = 12x + 18.",
+      "text": "Find the slope and y-intercept of the line 6y = 12x + 18.",
       "ans": "Slope m = 2, y-intercept c = 3.",
       "sol": "Divide by coefficient of y to express in y = mx + c form.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9152,7 +9152,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Find the slope and y-intercept of the line 2y = 4x + 6.",
+      "text": "Find the slope and y-intercept of the line 2y = 4x + 6.",
       "ans": "Slope m = 2, y-intercept c = 3.",
       "sol": "Divide by coefficient of y to express in y = mx + c form.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9179,7 +9179,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Find the slope and y-intercept of the line 3y = 6x + 9.",
+      "text": "Find the slope and y-intercept of the line 3y = 6x + 9.",
       "ans": "Slope m = 2, y-intercept c = 3.",
       "sol": "Divide by coefficient of y to express in y = mx + c form.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9206,7 +9206,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Find the slope and y-intercept of the line 4y = 8x + 12.",
+      "text": "Find the slope and y-intercept of the line 4y = 8x + 12.",
       "ans": "Slope m = 2, y-intercept c = 3.",
       "sol": "Divide by coefficient of y to express in y = mx + c form.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9233,7 +9233,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Find the slope and y-intercept of the line 5y = 10x + 15.",
+      "text": "Find the slope and y-intercept of the line 5y = 10x + 15.",
       "ans": "Slope m = 2, y-intercept c = 3.",
       "sol": "Divide by coefficient of y to express in y = mx + c form.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9260,7 +9260,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Find the slope and y-intercept of the line 6y = 12x + 18.",
+      "text": "Find the slope and y-intercept of the line 6y = 12x + 18.",
       "ans": "Slope m = 2, y-intercept c = 3.",
       "sol": "Divide by coefficient of y to express in y = mx + c form.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9287,7 +9287,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Find the slope and y-intercept of the line 2y = 4x + 6.",
+      "text": "Find the slope and y-intercept of the line 2y = 4x + 6.",
       "ans": "Slope m = 2, y-intercept c = 3.",
       "sol": "Divide by coefficient of y to express in y = mx + c form.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9314,7 +9314,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Find the slope and y-intercept of the line 3y = 6x + 9.",
+      "text": "Find the slope and y-intercept of the line 3y = 6x + 9.",
       "ans": "Slope m = 2, y-intercept c = 3.",
       "sol": "Divide by coefficient of y to express in y = mx + c form.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9341,7 +9341,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Find the slope and y-intercept of the line 4y = 8x + 12.",
+      "text": "Find the slope and y-intercept of the line 4y = 8x + 12.",
       "ans": "Slope m = 2, y-intercept c = 3.",
       "sol": "Divide by coefficient of y to express in y = mx + c form.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9368,7 +9368,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Find the slope and y-intercept of the line 5y = 10x + 15.",
+      "text": "Find the slope and y-intercept of the line 5y = 10x + 15.",
       "ans": "Slope m = 2, y-intercept c = 3.",
       "sol": "Divide by coefficient of y to express in y = mx + c form.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9395,7 +9395,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 15] Find the slope and y-intercept of the line 6y = 12x + 18.",
+      "text": "Find the slope and y-intercept of the line 6y = 12x + 18.",
       "ans": "Slope m = 2, y-intercept c = 3.",
       "sol": "Divide by coefficient of y to express in y = mx + c form.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9422,7 +9422,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 16] Find the slope and y-intercept of the line 2y = 4x + 6.",
+      "text": "Find the slope and y-intercept of the line 2y = 4x + 6.",
       "ans": "Slope m = 2, y-intercept c = 3.",
       "sol": "Divide by coefficient of y to express in y = mx + c form.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9449,7 +9449,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 17] Find the slope and y-intercept of the line 3y = 6x + 9.",
+      "text": "Find the slope and y-intercept of the line 3y = 6x + 9.",
       "ans": "Slope m = 2, y-intercept c = 3.",
       "sol": "Divide by coefficient of y to express in y = mx + c form.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9476,7 +9476,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 18] Find the slope and y-intercept of the line 4y = 8x + 12.",
+      "text": "Find the slope and y-intercept of the line 4y = 8x + 12.",
       "ans": "Slope m = 2, y-intercept c = 3.",
       "sol": "Divide by coefficient of y to express in y = mx + c form.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9503,7 +9503,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 19] Find the slope and y-intercept of the line 5y = 10x + 15.",
+      "text": "Find the slope and y-intercept of the line 5y = 10x + 15.",
       "ans": "Slope m = 2, y-intercept c = 3.",
       "sol": "Divide by coefficient of y to express in y = mx + c form.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9530,7 +9530,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 20] Find the slope and y-intercept of the line 6y = 12x + 18.",
+      "text": "Find the slope and y-intercept of the line 6y = 12x + 18.",
       "ans": "Slope m = 2, y-intercept c = 3.",
       "sol": "Divide by coefficient of y to express in y = mx + c form.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9557,7 +9557,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 21] Find the slope and y-intercept of the line 2y = 4x + 6.",
+      "text": "Find the slope and y-intercept of the line 2y = 4x + 6.",
       "ans": "Slope m = 2, y-intercept c = 3.",
       "sol": "Divide by coefficient of y to express in y = mx + c form.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9584,7 +9584,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 22] Find the slope and y-intercept of the line 3y = 6x + 9.",
+      "text": "Find the slope and y-intercept of the line 3y = 6x + 9.",
       "ans": "Slope m = 2, y-intercept c = 3.",
       "sol": "Divide by coefficient of y to express in y = mx + c form.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9611,7 +9611,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 23] Find the slope and y-intercept of the line 4y = 8x + 12.",
+      "text": "Find the slope and y-intercept of the line 4y = 8x + 12.",
       "ans": "Slope m = 2, y-intercept c = 3.",
       "sol": "Divide by coefficient of y to express in y = mx + c form.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9638,7 +9638,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 24] Find the slope and y-intercept of the line 5y = 10x + 15.",
+      "text": "Find the slope and y-intercept of the line 5y = 10x + 15.",
       "ans": "Slope m = 2, y-intercept c = 3.",
       "sol": "Divide by coefficient of y to express in y = mx + c form.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9665,7 +9665,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 25] Find the slope and y-intercept of the line 6y = 12x + 18.",
+      "text": "Find the slope and y-intercept of the line 6y = 12x + 18.",
       "ans": "Slope m = 2, y-intercept c = 3.",
       "sol": "Divide by coefficient of y to express in y = mx + c form.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9692,7 +9692,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 26] Find the slope and y-intercept of the line 2y = 4x + 6.",
+      "text": "Find the slope and y-intercept of the line 2y = 4x + 6.",
       "ans": "Slope m = 2, y-intercept c = 3.",
       "sol": "Divide by coefficient of y to express in y = mx + c form.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9719,7 +9719,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 27] Find the slope and y-intercept of the line 3y = 6x + 9.",
+      "text": "Find the slope and y-intercept of the line 3y = 6x + 9.",
       "ans": "Slope m = 2, y-intercept c = 3.",
       "sol": "Divide by coefficient of y to express in y = mx + c form.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9746,7 +9746,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 28] Find the slope and y-intercept of the line 4y = 8x + 12.",
+      "text": "Find the slope and y-intercept of the line 4y = 8x + 12.",
       "ans": "Slope m = 2, y-intercept c = 3.",
       "sol": "Divide by coefficient of y to express in y = mx + c form.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9773,7 +9773,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 29] Find the slope and y-intercept of the line 5y = 10x + 15.",
+      "text": "Find the slope and y-intercept of the line 5y = 10x + 15.",
       "ans": "Slope m = 2, y-intercept c = 3.",
       "sol": "Divide by coefficient of y to express in y = mx + c form.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9800,7 +9800,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 30] Find the slope and y-intercept of the line 6y = 12x + 18.",
+      "text": "Find the slope and y-intercept of the line 6y = 12x + 18.",
       "ans": "Slope m = 2, y-intercept c = 3.",
       "sol": "Divide by coefficient of y to express in y = mx + c form.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9827,7 +9827,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 31] Find the slope and y-intercept of the line 2y = 4x + 6.",
+      "text": "Find the slope and y-intercept of the line 2y = 4x + 6.",
       "ans": "Slope m = 2, y-intercept c = 3.",
       "sol": "Divide by coefficient of y to express in y = mx + c form.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9854,7 +9854,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 32] Find the slope and y-intercept of the line 3y = 6x + 9.",
+      "text": "Find the slope and y-intercept of the line 3y = 6x + 9.",
       "ans": "Slope m = 2, y-intercept c = 3.",
       "sol": "Divide by coefficient of y to express in y = mx + c form.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9881,7 +9881,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 33] Find the slope and y-intercept of the line 4y = 8x + 12.",
+      "text": "Find the slope and y-intercept of the line 4y = 8x + 12.",
       "ans": "Slope m = 2, y-intercept c = 3.",
       "sol": "Divide by coefficient of y to express in y = mx + c form.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9908,7 +9908,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 34] Find the slope and y-intercept of the line 5y = 10x + 15.",
+      "text": "Find the slope and y-intercept of the line 5y = 10x + 15.",
       "ans": "Slope m = 2, y-intercept c = 3.",
       "sol": "Divide by coefficient of y to express in y = mx + c form.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9935,7 +9935,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 35] Find the slope and y-intercept of the line 6y = 12x + 18.",
+      "text": "Find the slope and y-intercept of the line 6y = 12x + 18.",
       "ans": "Slope m = 2, y-intercept c = 3.",
       "sol": "Divide by coefficient of y to express in y = mx + c form.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9962,7 +9962,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 36] Find the slope and y-intercept of the line 2y = 4x + 6.",
+      "text": "Find the slope and y-intercept of the line 2y = 4x + 6.",
       "ans": "Slope m = 2, y-intercept c = 3.",
       "sol": "Divide by coefficient of y to express in y = mx + c form.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9989,7 +9989,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 37] Find the slope and y-intercept of the line 3y = 6x + 9.",
+      "text": "Find the slope and y-intercept of the line 3y = 6x + 9.",
       "ans": "Slope m = 2, y-intercept c = 3.",
       "sol": "Divide by coefficient of y to express in y = mx + c form.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10016,7 +10016,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 38] Find the slope and y-intercept of the line 4y = 8x + 12.",
+      "text": "Find the slope and y-intercept of the line 4y = 8x + 12.",
       "ans": "Slope m = 2, y-intercept c = 3.",
       "sol": "Divide by coefficient of y to express in y = mx + c form.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10043,7 +10043,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 39] Find the slope and y-intercept of the line 5y = 10x + 15.",
+      "text": "Find the slope and y-intercept of the line 5y = 10x + 15.",
       "ans": "Slope m = 2, y-intercept c = 3.",
       "sol": "Divide by coefficient of y to express in y = mx + c form.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10070,7 +10070,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 40] Find the slope and y-intercept of the line 6y = 12x + 18.",
+      "text": "Find the slope and y-intercept of the line 6y = 12x + 18.",
       "ans": "Slope m = 2, y-intercept c = 3.",
       "sol": "Divide by coefficient of y to express in y = mx + c form.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10099,7 +10099,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Find the slope and y-intercept of the line 2y = 4x + 6.",
+      "text": "Find the slope and y-intercept of the line 2y = 4x + 6.",
       "ans": "Slope m = 2, y-intercept c = 3.",
       "sol": "Divide by coefficient of y to express in y = mx + c form.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10126,7 +10126,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Find the slope and y-intercept of the line 3y = 6x + 9.",
+      "text": "Find the slope and y-intercept of the line 3y = 6x + 9.",
       "ans": "Slope m = 2, y-intercept c = 3.",
       "sol": "Divide by coefficient of y to express in y = mx + c form.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10153,7 +10153,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Find the slope and y-intercept of the line 4y = 8x + 12.",
+      "text": "Find the slope and y-intercept of the line 4y = 8x + 12.",
       "ans": "Slope m = 2, y-intercept c = 3.",
       "sol": "Divide by coefficient of y to express in y = mx + c form.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10180,7 +10180,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Find the slope and y-intercept of the line 5y = 10x + 15.",
+      "text": "Find the slope and y-intercept of the line 5y = 10x + 15.",
       "ans": "Slope m = 2, y-intercept c = 3.",
       "sol": "Divide by coefficient of y to express in y = mx + c form.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10207,7 +10207,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Find the slope and y-intercept of the line 6y = 12x + 18.",
+      "text": "Find the slope and y-intercept of the line 6y = 12x + 18.",
       "ans": "Slope m = 2, y-intercept c = 3.",
       "sol": "Divide by coefficient of y to express in y = mx + c form.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10234,7 +10234,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Find the slope and y-intercept of the line 2y = 4x + 6.",
+      "text": "Find the slope and y-intercept of the line 2y = 4x + 6.",
       "ans": "Slope m = 2, y-intercept c = 3.",
       "sol": "Divide by coefficient of y to express in y = mx + c form.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10261,7 +10261,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Find the slope and y-intercept of the line 3y = 6x + 9.",
+      "text": "Find the slope and y-intercept of the line 3y = 6x + 9.",
       "ans": "Slope m = 2, y-intercept c = 3.",
       "sol": "Divide by coefficient of y to express in y = mx + c form.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10288,7 +10288,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Find the slope and y-intercept of the line 4y = 8x + 12.",
+      "text": "Find the slope and y-intercept of the line 4y = 8x + 12.",
       "ans": "Slope m = 2, y-intercept c = 3.",
       "sol": "Divide by coefficient of y to express in y = mx + c form.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10315,7 +10315,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Find the slope and y-intercept of the line 5y = 10x + 15.",
+      "text": "Find the slope and y-intercept of the line 5y = 10x + 15.",
       "ans": "Slope m = 2, y-intercept c = 3.",
       "sol": "Divide by coefficient of y to express in y = mx + c form.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10342,7 +10342,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Find the slope and y-intercept of the line 6y = 12x + 18.",
+      "text": "Find the slope and y-intercept of the line 6y = 12x + 18.",
       "ans": "Slope m = 2, y-intercept c = 3.",
       "sol": "Divide by coefficient of y to express in y = mx + c form.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10369,7 +10369,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Find the slope and y-intercept of the line 2y = 4x + 6.",
+      "text": "Find the slope and y-intercept of the line 2y = 4x + 6.",
       "ans": "Slope m = 2, y-intercept c = 3.",
       "sol": "Divide by coefficient of y to express in y = mx + c form.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10396,7 +10396,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Find the slope and y-intercept of the line 3y = 6x + 9.",
+      "text": "Find the slope and y-intercept of the line 3y = 6x + 9.",
       "ans": "Slope m = 2, y-intercept c = 3.",
       "sol": "Divide by coefficient of y to express in y = mx + c form.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10423,7 +10423,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "topic": "Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Find the slope and y-intercept of the line 4y = 8x + 12.",
+      "text": "Find the slope and y-intercept of the line 4y = 8x + 12.",
       "ans": "Slope m = 2, y-intercept c = 3.",
       "sol": "Divide by coefficient of y to express in y = mx + c form.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10488,7 +10488,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 1] A solid consists of a cylinder of radius 7 cm, height 10 cm surmounted by a cone of slant height 10 cm.",
+      "text": "A solid consists of a cylinder of radius 7 cm, height 10 cm surmounted by a cone of slant height 10 cm.",
       "ans": "440 cm². | 220 cm². | 814 cm².",
       "sol": "(i) 440 cm².\n(ii) 220 cm².\n(iii) 814 cm².",
       "rubric": "Structured marking per CISCE 2027 sub-parts."
@@ -10542,7 +10542,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 2] A solid consists of a cylinder of radius 7 cm, height 11 cm surmounted by a cone of slant height 11 cm.",
+      "text": "A solid consists of a cylinder of radius 7 cm, height 11 cm surmounted by a cone of slant height 11 cm.",
       "ans": "484 cm². | 242 cm². | 880 cm².",
       "sol": "(i) 484 cm².\n(ii) 242 cm².\n(iii) 880 cm².",
       "rubric": "Structured marking per CISCE 2027 sub-parts."
@@ -10596,7 +10596,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 3] A solid consists of a cylinder of radius 7 cm, height 12 cm surmounted by a cone of slant height 12 cm.",
+      "text": "A solid consists of a cylinder of radius 7 cm, height 12 cm surmounted by a cone of slant height 12 cm.",
       "ans": "528 cm². | 264 cm². | 946 cm².",
       "sol": "(i) 528 cm².\n(ii) 264 cm².\n(iii) 946 cm².",
       "rubric": "Structured marking per CISCE 2027 sub-parts."
@@ -10650,7 +10650,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 4] A solid consists of a cylinder of radius 7 cm, height 13 cm surmounted by a cone of slant height 13 cm.",
+      "text": "A solid consists of a cylinder of radius 7 cm, height 13 cm surmounted by a cone of slant height 13 cm.",
       "ans": "572 cm². | 286 cm². | 1012 cm².",
       "sol": "(i) 572 cm².\n(ii) 286 cm².\n(iii) 1012 cm².",
       "rubric": "Structured marking per CISCE 2027 sub-parts."
@@ -10704,7 +10704,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 5] A solid consists of a cylinder of radius 7 cm, height 14 cm surmounted by a cone of slant height 14 cm.",
+      "text": "A solid consists of a cylinder of radius 7 cm, height 14 cm surmounted by a cone of slant height 14 cm.",
       "ans": "616 cm². | 308 cm². | 1078 cm².",
       "sol": "(i) 616 cm².\n(ii) 308 cm².\n(iii) 1078 cm².",
       "rubric": "Structured marking per CISCE 2027 sub-parts."
@@ -10758,7 +10758,7 @@ export const ICSE_10_MATH_BANK = {
       "chapter": "Mensuration: Cylinder, Cone and Sphere",
       "topic": "Mensuration: Cylinder, Cone and Sphere",
       "difficulty": "Moderate",
-      "text": "[Set 6] A solid consists of a cylinder of radius 7 cm, height 15 cm surmounted by a cone of slant height 10 cm.",
+      "text": "A solid consists of a cylinder of radius 7 cm, height 15 cm surmounted by a cone of slant height 10 cm.",
       "ans": "660 cm². | 220 cm². | 1034 cm².",
       "sol": "(i) 660 cm².\n(ii) 220 cm².\n(iii) 1034 cm².",
       "rubric": "Structured marking per CISCE 2027 sub-parts."
@@ -10932,7 +10932,7 @@ export const ICSE_10_MATH_BANK = {
       "title": "Mensuration: Solid Combination (1)",
       "marks": 10,
       "difficulty": "Moderate",
-      "text": "[Set 1] A solid consists of a cylinder of radius 7 cm, height 10 cm surmounted by a cone of slant height 10 cm.",
+      "text": "A solid consists of a cylinder of radius 7 cm, height 10 cm surmounted by a cone of slant height 10 cm.",
       "subQuestions": [
         {
           "subId": "(i)",
@@ -11106,7 +11106,7 @@ export const ICSE_10_MATH_BANK = {
       "title": "Mensuration: Solid Combination (2)",
       "marks": 10,
       "difficulty": "Moderate",
-      "text": "[Set 2] A solid consists of a cylinder of radius 7 cm, height 11 cm surmounted by a cone of slant height 11 cm.",
+      "text": "A solid consists of a cylinder of radius 7 cm, height 11 cm surmounted by a cone of slant height 11 cm.",
       "subQuestions": [
         {
           "subId": "(i)",
@@ -11280,7 +11280,7 @@ export const ICSE_10_MATH_BANK = {
       "title": "Mensuration: Solid Combination (3)",
       "marks": 10,
       "difficulty": "Moderate",
-      "text": "[Set 3] A solid consists of a cylinder of radius 7 cm, height 12 cm surmounted by a cone of slant height 12 cm.",
+      "text": "A solid consists of a cylinder of radius 7 cm, height 12 cm surmounted by a cone of slant height 12 cm.",
       "subQuestions": [
         {
           "subId": "(i)",
@@ -11454,7 +11454,7 @@ export const ICSE_10_MATH_BANK = {
       "title": "Mensuration: Solid Combination (4)",
       "marks": 10,
       "difficulty": "Moderate",
-      "text": "[Set 4] A solid consists of a cylinder of radius 7 cm, height 13 cm surmounted by a cone of slant height 13 cm.",
+      "text": "A solid consists of a cylinder of radius 7 cm, height 13 cm surmounted by a cone of slant height 13 cm.",
       "subQuestions": [
         {
           "subId": "(i)",
@@ -11628,7 +11628,7 @@ export const ICSE_10_MATH_BANK = {
       "title": "Mensuration: Solid Combination (5)",
       "marks": 10,
       "difficulty": "Moderate",
-      "text": "[Set 5] A solid consists of a cylinder of radius 7 cm, height 14 cm surmounted by a cone of slant height 14 cm.",
+      "text": "A solid consists of a cylinder of radius 7 cm, height 14 cm surmounted by a cone of slant height 14 cm.",
       "subQuestions": [
         {
           "subId": "(i)",
@@ -11802,7 +11802,7 @@ export const ICSE_10_MATH_BANK = {
       "title": "Mensuration: Solid Combination (6)",
       "marks": 10,
       "difficulty": "Moderate",
-      "text": "[Set 6] A solid consists of a cylinder of radius 7 cm, height 15 cm surmounted by a cone of slant height 10 cm.",
+      "text": "A solid consists of a cylinder of radius 7 cm, height 15 cm surmounted by a cone of slant height 10 cm.",
       "subQuestions": [
         {
           "subId": "(i)",
@@ -11976,7 +11976,7 @@ export const ICSE_10_MATH_BANK = {
       "title": "Mensuration: Solid Combination (7)",
       "marks": 10,
       "difficulty": "Moderate",
-      "text": "[Set 7] A solid consists of a cylinder of radius 7 cm, height 10 cm surmounted by a cone of slant height 11 cm.",
+      "text": "A solid consists of a cylinder of radius 7 cm, height 10 cm surmounted by a cone of slant height 11 cm.",
       "subQuestions": [
         {
           "subId": "(i)",
@@ -12150,7 +12150,7 @@ export const ICSE_10_MATH_BANK = {
       "title": "Mensuration: Solid Combination (8)",
       "marks": 10,
       "difficulty": "Moderate",
-      "text": "[Set 8] A solid consists of a cylinder of radius 7 cm, height 11 cm surmounted by a cone of slant height 12 cm.",
+      "text": "A solid consists of a cylinder of radius 7 cm, height 11 cm surmounted by a cone of slant height 12 cm.",
       "subQuestions": [
         {
           "subId": "(i)",
@@ -12324,7 +12324,7 @@ export const ICSE_10_MATH_BANK = {
       "title": "Mensuration: Solid Combination (9)",
       "marks": 10,
       "difficulty": "Moderate",
-      "text": "[Set 9] A solid consists of a cylinder of radius 7 cm, height 12 cm surmounted by a cone of slant height 13 cm.",
+      "text": "A solid consists of a cylinder of radius 7 cm, height 12 cm surmounted by a cone of slant height 13 cm.",
       "subQuestions": [
         {
           "subId": "(i)",
@@ -12498,7 +12498,7 @@ export const ICSE_10_MATH_BANK = {
       "title": "Mensuration: Solid Combination (10)",
       "marks": 10,
       "difficulty": "Moderate",
-      "text": "[Set 10] A solid consists of a cylinder of radius 7 cm, height 13 cm surmounted by a cone of slant height 14 cm.",
+      "text": "A solid consists of a cylinder of radius 7 cm, height 13 cm surmounted by a cone of slant height 14 cm.",
       "subQuestions": [
         {
           "subId": "(i)",
@@ -12672,7 +12672,7 @@ export const ICSE_10_MATH_BANK = {
       "title": "Mensuration: Solid Combination (11)",
       "marks": 10,
       "difficulty": "Moderate",
-      "text": "[Set 11] A solid consists of a cylinder of radius 7 cm, height 14 cm surmounted by a cone of slant height 10 cm.",
+      "text": "A solid consists of a cylinder of radius 7 cm, height 14 cm surmounted by a cone of slant height 10 cm.",
       "subQuestions": [
         {
           "subId": "(i)",
@@ -12846,7 +12846,7 @@ export const ICSE_10_MATH_BANK = {
       "title": "Mensuration: Solid Combination (12)",
       "marks": 10,
       "difficulty": "Moderate",
-      "text": "[Set 12] A solid consists of a cylinder of radius 7 cm, height 15 cm surmounted by a cone of slant height 11 cm.",
+      "text": "A solid consists of a cylinder of radius 7 cm, height 15 cm surmounted by a cone of slant height 11 cm.",
       "subQuestions": [
         {
           "subId": "(i)",
@@ -13020,7 +13020,7 @@ export const ICSE_10_MATH_BANK = {
       "title": "Mensuration: Solid Combination (13)",
       "marks": 10,
       "difficulty": "Moderate",
-      "text": "[Set 13] A solid consists of a cylinder of radius 7 cm, height 10 cm surmounted by a cone of slant height 12 cm.",
+      "text": "A solid consists of a cylinder of radius 7 cm, height 10 cm surmounted by a cone of slant height 12 cm.",
       "subQuestions": [
         {
           "subId": "(i)",
@@ -13194,7 +13194,7 @@ export const ICSE_10_MATH_BANK = {
       "title": "Mensuration: Solid Combination (14)",
       "marks": 10,
       "difficulty": "Moderate",
-      "text": "[Set 14] A solid consists of a cylinder of radius 7 cm, height 11 cm surmounted by a cone of slant height 13 cm.",
+      "text": "A solid consists of a cylinder of radius 7 cm, height 11 cm surmounted by a cone of slant height 13 cm.",
       "subQuestions": [
         {
           "subId": "(i)",
@@ -13368,7 +13368,7 @@ export const ICSE_10_MATH_BANK = {
       "title": "Mensuration: Solid Combination (15)",
       "marks": 10,
       "difficulty": "Moderate",
-      "text": "[Set 15] A solid consists of a cylinder of radius 7 cm, height 12 cm surmounted by a cone of slant height 14 cm.",
+      "text": "A solid consists of a cylinder of radius 7 cm, height 12 cm surmounted by a cone of slant height 14 cm.",
       "subQuestions": [
         {
           "subId": "(i)",
@@ -13542,7 +13542,7 @@ export const ICSE_10_MATH_BANK = {
       "title": "Mensuration: Solid Combination (16)",
       "marks": 10,
       "difficulty": "Moderate",
-      "text": "[Set 16] A solid consists of a cylinder of radius 7 cm, height 13 cm surmounted by a cone of slant height 10 cm.",
+      "text": "A solid consists of a cylinder of radius 7 cm, height 13 cm surmounted by a cone of slant height 10 cm.",
       "subQuestions": [
         {
           "subId": "(i)",
@@ -13716,7 +13716,7 @@ export const ICSE_10_MATH_BANK = {
       "title": "Mensuration: Solid Combination (17)",
       "marks": 10,
       "difficulty": "Moderate",
-      "text": "[Set 17] A solid consists of a cylinder of radius 7 cm, height 14 cm surmounted by a cone of slant height 11 cm.",
+      "text": "A solid consists of a cylinder of radius 7 cm, height 14 cm surmounted by a cone of slant height 11 cm.",
       "subQuestions": [
         {
           "subId": "(i)",
@@ -13890,7 +13890,7 @@ export const ICSE_10_MATH_BANK = {
       "title": "Mensuration: Solid Combination (18)",
       "marks": 10,
       "difficulty": "Moderate",
-      "text": "[Set 18] A solid consists of a cylinder of radius 7 cm, height 15 cm surmounted by a cone of slant height 12 cm.",
+      "text": "A solid consists of a cylinder of radius 7 cm, height 15 cm surmounted by a cone of slant height 12 cm.",
       "subQuestions": [
         {
           "subId": "(i)",
@@ -14064,7 +14064,7 @@ export const ICSE_10_MATH_BANK = {
       "title": "Mensuration: Solid Combination (19)",
       "marks": 10,
       "difficulty": "Moderate",
-      "text": "[Set 19] A solid consists of a cylinder of radius 7 cm, height 10 cm surmounted by a cone of slant height 13 cm.",
+      "text": "A solid consists of a cylinder of radius 7 cm, height 10 cm surmounted by a cone of slant height 13 cm.",
       "subQuestions": [
         {
           "subId": "(i)",
@@ -14238,7 +14238,7 @@ export const ICSE_10_MATH_BANK = {
       "title": "Mensuration: Solid Combination (20)",
       "marks": 10,
       "difficulty": "Moderate",
-      "text": "[Set 20] A solid consists of a cylinder of radius 7 cm, height 11 cm surmounted by a cone of slant height 14 cm.",
+      "text": "A solid consists of a cylinder of radius 7 cm, height 11 cm surmounted by a cone of slant height 14 cm.",
       "subQuestions": [
         {
           "subId": "(i)",
@@ -14412,7 +14412,7 @@ export const ICSE_10_MATH_BANK = {
       "title": "Mensuration: Solid Combination (21)",
       "marks": 10,
       "difficulty": "Moderate",
-      "text": "[Set 21] A solid consists of a cylinder of radius 7 cm, height 12 cm surmounted by a cone of slant height 10 cm.",
+      "text": "A solid consists of a cylinder of radius 7 cm, height 12 cm surmounted by a cone of slant height 10 cm.",
       "subQuestions": [
         {
           "subId": "(i)",
@@ -14586,7 +14586,7 @@ export const ICSE_10_MATH_BANK = {
       "title": "Mensuration: Solid Combination (22)",
       "marks": 10,
       "difficulty": "Moderate",
-      "text": "[Set 22] A solid consists of a cylinder of radius 7 cm, height 13 cm surmounted by a cone of slant height 11 cm.",
+      "text": "A solid consists of a cylinder of radius 7 cm, height 13 cm surmounted by a cone of slant height 11 cm.",
       "subQuestions": [
         {
           "subId": "(i)",
@@ -14760,7 +14760,7 @@ export const ICSE_10_MATH_BANK = {
       "title": "Mensuration: Solid Combination (23)",
       "marks": 10,
       "difficulty": "Moderate",
-      "text": "[Set 23] A solid consists of a cylinder of radius 7 cm, height 14 cm surmounted by a cone of slant height 12 cm.",
+      "text": "A solid consists of a cylinder of radius 7 cm, height 14 cm surmounted by a cone of slant height 12 cm.",
       "subQuestions": [
         {
           "subId": "(i)",
@@ -14934,7 +14934,7 @@ export const ICSE_10_MATH_BANK = {
       "title": "Mensuration: Solid Combination (24)",
       "marks": 10,
       "difficulty": "Moderate",
-      "text": "[Set 24] A solid consists of a cylinder of radius 7 cm, height 15 cm surmounted by a cone of slant height 13 cm.",
+      "text": "A solid consists of a cylinder of radius 7 cm, height 15 cm surmounted by a cone of slant height 13 cm.",
       "subQuestions": [
         {
           "subId": "(i)",
@@ -15108,7 +15108,7 @@ export const ICSE_10_MATH_BANK = {
       "title": "Mensuration: Solid Combination (25)",
       "marks": 10,
       "difficulty": "Moderate",
-      "text": "[Set 25] A solid consists of a cylinder of radius 7 cm, height 10 cm surmounted by a cone of slant height 14 cm.",
+      "text": "A solid consists of a cylinder of radius 7 cm, height 10 cm surmounted by a cone of slant height 14 cm.",
       "subQuestions": [
         {
           "subId": "(i)",
@@ -15282,7 +15282,7 @@ export const ICSE_10_MATH_BANK = {
       "title": "Mensuration: Solid Combination (26)",
       "marks": 10,
       "difficulty": "Moderate",
-      "text": "[Set 26] A solid consists of a cylinder of radius 7 cm, height 11 cm surmounted by a cone of slant height 10 cm.",
+      "text": "A solid consists of a cylinder of radius 7 cm, height 11 cm surmounted by a cone of slant height 10 cm.",
       "subQuestions": [
         {
           "subId": "(i)",
@@ -15456,7 +15456,7 @@ export const ICSE_10_MATH_BANK = {
       "title": "Mensuration: Solid Combination (27)",
       "marks": 10,
       "difficulty": "Moderate",
-      "text": "[Set 27] A solid consists of a cylinder of radius 7 cm, height 12 cm surmounted by a cone of slant height 11 cm.",
+      "text": "A solid consists of a cylinder of radius 7 cm, height 12 cm surmounted by a cone of slant height 11 cm.",
       "subQuestions": [
         {
           "subId": "(i)",
@@ -15630,7 +15630,7 @@ export const ICSE_10_MATH_BANK = {
       "title": "Mensuration: Solid Combination (28)",
       "marks": 10,
       "difficulty": "Moderate",
-      "text": "[Set 28] A solid consists of a cylinder of radius 7 cm, height 13 cm surmounted by a cone of slant height 12 cm.",
+      "text": "A solid consists of a cylinder of radius 7 cm, height 13 cm surmounted by a cone of slant height 12 cm.",
       "subQuestions": [
         {
           "subId": "(i)",
@@ -15804,7 +15804,7 @@ export const ICSE_10_MATH_BANK = {
       "title": "Mensuration: Solid Combination (29)",
       "marks": 10,
       "difficulty": "Moderate",
-      "text": "[Set 29] A solid consists of a cylinder of radius 7 cm, height 14 cm surmounted by a cone of slant height 13 cm.",
+      "text": "A solid consists of a cylinder of radius 7 cm, height 14 cm surmounted by a cone of slant height 13 cm.",
       "subQuestions": [
         {
           "subId": "(i)",
@@ -15978,7 +15978,7 @@ export const ICSE_10_MATH_BANK = {
       "title": "Mensuration: Solid Combination (30)",
       "marks": 10,
       "difficulty": "Moderate",
-      "text": "[Set 30] A solid consists of a cylinder of radius 7 cm, height 15 cm surmounted by a cone of slant height 14 cm.",
+      "text": "A solid consists of a cylinder of radius 7 cm, height 15 cm surmounted by a cone of slant height 14 cm.",
       "subQuestions": [
         {
           "subId": "(i)",
@@ -16152,7 +16152,7 @@ export const ICSE_10_MATH_BANK = {
       "title": "Mensuration: Solid Combination (31)",
       "marks": 10,
       "difficulty": "Moderate",
-      "text": "[Set 31] A solid consists of a cylinder of radius 7 cm, height 10 cm surmounted by a cone of slant height 10 cm.",
+      "text": "A solid consists of a cylinder of radius 7 cm, height 10 cm surmounted by a cone of slant height 10 cm.",
       "subQuestions": [
         {
           "subId": "(i)",
@@ -16326,7 +16326,7 @@ export const ICSE_10_MATH_BANK = {
       "title": "Mensuration: Solid Combination (32)",
       "marks": 10,
       "difficulty": "Moderate",
-      "text": "[Set 32] A solid consists of a cylinder of radius 7 cm, height 11 cm surmounted by a cone of slant height 11 cm.",
+      "text": "A solid consists of a cylinder of radius 7 cm, height 11 cm surmounted by a cone of slant height 11 cm.",
       "subQuestions": [
         {
           "subId": "(i)",
@@ -16500,7 +16500,7 @@ export const ICSE_10_MATH_BANK = {
       "title": "Mensuration: Solid Combination (33)",
       "marks": 10,
       "difficulty": "Moderate",
-      "text": "[Set 33] A solid consists of a cylinder of radius 7 cm, height 12 cm surmounted by a cone of slant height 12 cm.",
+      "text": "A solid consists of a cylinder of radius 7 cm, height 12 cm surmounted by a cone of slant height 12 cm.",
       "subQuestions": [
         {
           "subId": "(i)",
@@ -16674,7 +16674,7 @@ export const ICSE_10_MATH_BANK = {
       "title": "Mensuration: Solid Combination (34)",
       "marks": 10,
       "difficulty": "Moderate",
-      "text": "[Set 34] A solid consists of a cylinder of radius 7 cm, height 13 cm surmounted by a cone of slant height 13 cm.",
+      "text": "A solid consists of a cylinder of radius 7 cm, height 13 cm surmounted by a cone of slant height 13 cm.",
       "subQuestions": [
         {
           "subId": "(i)",
@@ -16848,7 +16848,7 @@ export const ICSE_10_MATH_BANK = {
       "title": "Mensuration: Solid Combination (35)",
       "marks": 10,
       "difficulty": "Moderate",
-      "text": "[Set 35] A solid consists of a cylinder of radius 7 cm, height 14 cm surmounted by a cone of slant height 14 cm.",
+      "text": "A solid consists of a cylinder of radius 7 cm, height 14 cm surmounted by a cone of slant height 14 cm.",
       "subQuestions": [
         {
           "subId": "(i)",
@@ -17022,7 +17022,7 @@ export const ICSE_10_MATH_BANK = {
       "title": "Mensuration: Solid Combination (36)",
       "marks": 10,
       "difficulty": "Moderate",
-      "text": "[Set 36] A solid consists of a cylinder of radius 7 cm, height 15 cm surmounted by a cone of slant height 10 cm.",
+      "text": "A solid consists of a cylinder of radius 7 cm, height 15 cm surmounted by a cone of slant height 10 cm.",
       "subQuestions": [
         {
           "subId": "(i)",
@@ -17196,7 +17196,7 @@ export const ICSE_10_MATH_BANK = {
       "title": "Mensuration: Solid Combination (37)",
       "marks": 10,
       "difficulty": "Moderate",
-      "text": "[Set 37] A solid consists of a cylinder of radius 7 cm, height 10 cm surmounted by a cone of slant height 11 cm.",
+      "text": "A solid consists of a cylinder of radius 7 cm, height 10 cm surmounted by a cone of slant height 11 cm.",
       "subQuestions": [
         {
           "subId": "(i)",
@@ -17370,7 +17370,7 @@ export const ICSE_10_MATH_BANK = {
       "title": "Mensuration: Solid Combination (38)",
       "marks": 10,
       "difficulty": "Moderate",
-      "text": "[Set 38] A solid consists of a cylinder of radius 7 cm, height 11 cm surmounted by a cone of slant height 12 cm.",
+      "text": "A solid consists of a cylinder of radius 7 cm, height 11 cm surmounted by a cone of slant height 12 cm.",
       "subQuestions": [
         {
           "subId": "(i)",
@@ -17544,7 +17544,7 @@ export const ICSE_10_MATH_BANK = {
       "title": "Mensuration: Solid Combination (39)",
       "marks": 10,
       "difficulty": "Moderate",
-      "text": "[Set 39] A solid consists of a cylinder of radius 7 cm, height 12 cm surmounted by a cone of slant height 13 cm.",
+      "text": "A solid consists of a cylinder of radius 7 cm, height 12 cm surmounted by a cone of slant height 13 cm.",
       "subQuestions": [
         {
           "subId": "(i)",
@@ -17718,7 +17718,7 @@ export const ICSE_10_MATH_BANK = {
       "title": "Mensuration: Solid Combination (40)",
       "marks": 10,
       "difficulty": "Moderate",
-      "text": "[Set 40] A solid consists of a cylinder of radius 7 cm, height 13 cm surmounted by a cone of slant height 14 cm.",
+      "text": "A solid consists of a cylinder of radius 7 cm, height 13 cm surmounted by a cone of slant height 14 cm.",
       "subQuestions": [
         {
           "subId": "(i)",

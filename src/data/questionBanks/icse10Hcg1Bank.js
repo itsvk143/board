@@ -5,7 +5,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 1] What is the minimum quorum required to constitute a sitting of either House of Parliament?",
+      "text": "What is the minimum quorum required to constitute a sitting of either House of Parliament?",
       "options": [
         "One-tenth of the total membership",
         "One-fourth of the total membership",
@@ -20,7 +20,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
+      "text": "Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
       "options": [
         "Adjournment Motion",
         "Question Hour",
@@ -35,7 +35,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 1] How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
+      "text": "How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
       "options": [
         "12",
         "2",
@@ -50,7 +50,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
+      "text": "Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
       "options": [
         "Article 352",
         "Article 356",
@@ -65,7 +65,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
+      "text": "Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
       "options": [
         "The Prime Minister",
         "The Speaker of Lok Sabha",
@@ -80,7 +80,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
+      "text": "Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
       "options": [
         "Mandamus",
         "Habeas Corpus",
@@ -95,7 +95,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 1] What is the retirement age of a Supreme Court Judge in India?",
+      "text": "What is the retirement age of a Supreme Court Judge in India?",
       "options": [
         "65 years",
         "62 years",
@@ -110,7 +110,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 1] Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
+      "text": "Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
       "options": [
         "Lord Wellesley",
         "Lord Dalhousie",
@@ -125,7 +125,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 1] Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
+      "text": "Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
       "options": [
         "Gopal Krishna Gokhale",
         "Bal Gangadhar Tilak",
@@ -140,7 +140,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 1] Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
+      "text": "Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
       "options": [
         "Ambica Charan Mazumdar",
         "Annie Besant",
@@ -155,7 +155,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 1] Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
+      "text": "Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
       "options": [
         "Chauri Chaura Incident",
         "Jallianwala Bagh Massacre",
@@ -170,7 +170,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 1] In which year did Subhas Chandra Bose establish the Forward Bloc?",
+      "text": "In which year did Subhas Chandra Bose establish the Forward Bloc?",
       "options": [
         "1939",
         "1942",
@@ -185,7 +185,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 1] Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
+      "text": "Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
       "options": [
         "Treaty of Versailles",
         "Treaty of Brest-Litovsk",
@@ -200,7 +200,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 1] Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
+      "text": "Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
       "options": [
         "Germany's invasion of Poland",
         "Attack on Pearl Harbor",
@@ -215,7 +215,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Where is the permanent headquarters of the International Court of Justice (ICJ)?",
+      "text": "Where is the permanent headquarters of the International Court of Justice (ICJ)?",
       "options": [
         "The Hague (Netherlands)",
         "Geneva (Switzerland)",
@@ -230,7 +230,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 2] What is the minimum quorum required to constitute a sitting of either House of Parliament?",
+      "text": "What is the minimum quorum required to constitute a sitting of either House of Parliament?",
       "options": [
         "One-tenth of the total membership",
         "One-fourth of the total membership",
@@ -245,7 +245,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
+      "text": "Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
       "options": [
         "Adjournment Motion",
         "Question Hour",
@@ -260,7 +260,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 2] How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
+      "text": "How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
       "options": [
         "12",
         "2",
@@ -275,7 +275,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
+      "text": "Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
       "options": [
         "Article 352",
         "Article 356",
@@ -290,7 +290,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
+      "text": "Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
       "options": [
         "The Prime Minister",
         "The Speaker of Lok Sabha",
@@ -305,7 +305,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
+      "text": "Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
       "options": [
         "Mandamus",
         "Habeas Corpus",
@@ -320,7 +320,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 2] What is the retirement age of a Supreme Court Judge in India?",
+      "text": "What is the retirement age of a Supreme Court Judge in India?",
       "options": [
         "65 years",
         "62 years",
@@ -335,7 +335,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 2] Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
+      "text": "Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
       "options": [
         "Lord Wellesley",
         "Lord Dalhousie",
@@ -350,7 +350,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 2] Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
+      "text": "Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
       "options": [
         "Gopal Krishna Gokhale",
         "Bal Gangadhar Tilak",
@@ -365,7 +365,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 2] Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
+      "text": "Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
       "options": [
         "Ambica Charan Mazumdar",
         "Annie Besant",
@@ -380,7 +380,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 2] Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
+      "text": "Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
       "options": [
         "Chauri Chaura Incident",
         "Jallianwala Bagh Massacre",
@@ -395,7 +395,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 2] In which year did Subhas Chandra Bose establish the Forward Bloc?",
+      "text": "In which year did Subhas Chandra Bose establish the Forward Bloc?",
       "options": [
         "1939",
         "1942",
@@ -410,7 +410,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 2] Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
+      "text": "Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
       "options": [
         "Treaty of Versailles",
         "Treaty of Brest-Litovsk",
@@ -425,7 +425,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 2] Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
+      "text": "Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
       "options": [
         "Germany's invasion of Poland",
         "Attack on Pearl Harbor",
@@ -440,7 +440,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Where is the permanent headquarters of the International Court of Justice (ICJ)?",
+      "text": "Where is the permanent headquarters of the International Court of Justice (ICJ)?",
       "options": [
         "The Hague (Netherlands)",
         "Geneva (Switzerland)",
@@ -455,7 +455,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 3] What is the minimum quorum required to constitute a sitting of either House of Parliament?",
+      "text": "What is the minimum quorum required to constitute a sitting of either House of Parliament?",
       "options": [
         "One-tenth of the total membership",
         "One-fourth of the total membership",
@@ -470,7 +470,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
+      "text": "Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
       "options": [
         "Adjournment Motion",
         "Question Hour",
@@ -485,7 +485,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 3] How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
+      "text": "How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
       "options": [
         "12",
         "2",
@@ -500,7 +500,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
+      "text": "Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
       "options": [
         "Article 352",
         "Article 356",
@@ -515,7 +515,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
+      "text": "Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
       "options": [
         "The Prime Minister",
         "The Speaker of Lok Sabha",
@@ -530,7 +530,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
+      "text": "Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
       "options": [
         "Mandamus",
         "Habeas Corpus",
@@ -545,7 +545,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 3] What is the retirement age of a Supreme Court Judge in India?",
+      "text": "What is the retirement age of a Supreme Court Judge in India?",
       "options": [
         "65 years",
         "62 years",
@@ -560,7 +560,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 3] Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
+      "text": "Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
       "options": [
         "Lord Wellesley",
         "Lord Dalhousie",
@@ -575,7 +575,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 3] Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
+      "text": "Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
       "options": [
         "Gopal Krishna Gokhale",
         "Bal Gangadhar Tilak",
@@ -590,7 +590,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 3] Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
+      "text": "Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
       "options": [
         "Ambica Charan Mazumdar",
         "Annie Besant",
@@ -605,7 +605,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 3] Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
+      "text": "Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
       "options": [
         "Chauri Chaura Incident",
         "Jallianwala Bagh Massacre",
@@ -620,7 +620,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 3] In which year did Subhas Chandra Bose establish the Forward Bloc?",
+      "text": "In which year did Subhas Chandra Bose establish the Forward Bloc?",
       "options": [
         "1939",
         "1942",
@@ -635,7 +635,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 3] Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
+      "text": "Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
       "options": [
         "Treaty of Versailles",
         "Treaty of Brest-Litovsk",
@@ -650,7 +650,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 3] Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
+      "text": "Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
       "options": [
         "Germany's invasion of Poland",
         "Attack on Pearl Harbor",
@@ -665,7 +665,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Where is the permanent headquarters of the International Court of Justice (ICJ)?",
+      "text": "Where is the permanent headquarters of the International Court of Justice (ICJ)?",
       "options": [
         "The Hague (Netherlands)",
         "Geneva (Switzerland)",
@@ -680,7 +680,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 4] What is the minimum quorum required to constitute a sitting of either House of Parliament?",
+      "text": "What is the minimum quorum required to constitute a sitting of either House of Parliament?",
       "options": [
         "One-tenth of the total membership",
         "One-fourth of the total membership",
@@ -695,7 +695,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
+      "text": "Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
       "options": [
         "Adjournment Motion",
         "Question Hour",
@@ -710,7 +710,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 4] How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
+      "text": "How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
       "options": [
         "12",
         "2",
@@ -725,7 +725,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
+      "text": "Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
       "options": [
         "Article 352",
         "Article 356",
@@ -740,7 +740,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
+      "text": "Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
       "options": [
         "The Prime Minister",
         "The Speaker of Lok Sabha",
@@ -755,7 +755,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
+      "text": "Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
       "options": [
         "Mandamus",
         "Habeas Corpus",
@@ -770,7 +770,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 4] What is the retirement age of a Supreme Court Judge in India?",
+      "text": "What is the retirement age of a Supreme Court Judge in India?",
       "options": [
         "65 years",
         "62 years",
@@ -785,7 +785,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 4] Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
+      "text": "Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
       "options": [
         "Lord Wellesley",
         "Lord Dalhousie",
@@ -800,7 +800,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 4] Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
+      "text": "Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
       "options": [
         "Gopal Krishna Gokhale",
         "Bal Gangadhar Tilak",
@@ -815,7 +815,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 4] Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
+      "text": "Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
       "options": [
         "Ambica Charan Mazumdar",
         "Annie Besant",
@@ -830,7 +830,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 4] Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
+      "text": "Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
       "options": [
         "Chauri Chaura Incident",
         "Jallianwala Bagh Massacre",
@@ -845,7 +845,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 4] In which year did Subhas Chandra Bose establish the Forward Bloc?",
+      "text": "In which year did Subhas Chandra Bose establish the Forward Bloc?",
       "options": [
         "1939",
         "1942",
@@ -860,7 +860,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 4] Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
+      "text": "Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
       "options": [
         "Treaty of Versailles",
         "Treaty of Brest-Litovsk",
@@ -875,7 +875,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 4] Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
+      "text": "Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
       "options": [
         "Germany's invasion of Poland",
         "Attack on Pearl Harbor",
@@ -890,7 +890,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Where is the permanent headquarters of the International Court of Justice (ICJ)?",
+      "text": "Where is the permanent headquarters of the International Court of Justice (ICJ)?",
       "options": [
         "The Hague (Netherlands)",
         "Geneva (Switzerland)",
@@ -905,7 +905,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 5] What is the minimum quorum required to constitute a sitting of either House of Parliament?",
+      "text": "What is the minimum quorum required to constitute a sitting of either House of Parliament?",
       "options": [
         "One-tenth of the total membership",
         "One-fourth of the total membership",
@@ -920,7 +920,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
+      "text": "Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
       "options": [
         "Adjournment Motion",
         "Question Hour",
@@ -935,7 +935,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 5] How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
+      "text": "How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
       "options": [
         "12",
         "2",
@@ -950,7 +950,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
+      "text": "Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
       "options": [
         "Article 352",
         "Article 356",
@@ -965,7 +965,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
+      "text": "Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
       "options": [
         "The Prime Minister",
         "The Speaker of Lok Sabha",
@@ -980,7 +980,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
+      "text": "Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
       "options": [
         "Mandamus",
         "Habeas Corpus",
@@ -995,7 +995,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 5] What is the retirement age of a Supreme Court Judge in India?",
+      "text": "What is the retirement age of a Supreme Court Judge in India?",
       "options": [
         "65 years",
         "62 years",
@@ -1010,7 +1010,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 5] Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
+      "text": "Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
       "options": [
         "Lord Wellesley",
         "Lord Dalhousie",
@@ -1025,7 +1025,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 5] Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
+      "text": "Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
       "options": [
         "Gopal Krishna Gokhale",
         "Bal Gangadhar Tilak",
@@ -1040,7 +1040,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 5] Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
+      "text": "Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
       "options": [
         "Ambica Charan Mazumdar",
         "Annie Besant",
@@ -1055,7 +1055,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 5] Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
+      "text": "Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
       "options": [
         "Chauri Chaura Incident",
         "Jallianwala Bagh Massacre",
@@ -1070,7 +1070,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 5] In which year did Subhas Chandra Bose establish the Forward Bloc?",
+      "text": "In which year did Subhas Chandra Bose establish the Forward Bloc?",
       "options": [
         "1939",
         "1942",
@@ -1085,7 +1085,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 5] Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
+      "text": "Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
       "options": [
         "Treaty of Versailles",
         "Treaty of Brest-Litovsk",
@@ -1100,7 +1100,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 5] Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
+      "text": "Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
       "options": [
         "Germany's invasion of Poland",
         "Attack on Pearl Harbor",
@@ -1115,7 +1115,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Where is the permanent headquarters of the International Court of Justice (ICJ)?",
+      "text": "Where is the permanent headquarters of the International Court of Justice (ICJ)?",
       "options": [
         "The Hague (Netherlands)",
         "Geneva (Switzerland)",
@@ -1130,7 +1130,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 6] What is the minimum quorum required to constitute a sitting of either House of Parliament?",
+      "text": "What is the minimum quorum required to constitute a sitting of either House of Parliament?",
       "options": [
         "One-tenth of the total membership",
         "One-fourth of the total membership",
@@ -1145,7 +1145,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
+      "text": "Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
       "options": [
         "Adjournment Motion",
         "Question Hour",
@@ -1160,7 +1160,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 6] How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
+      "text": "How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
       "options": [
         "12",
         "2",
@@ -1175,7 +1175,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
+      "text": "Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
       "options": [
         "Article 352",
         "Article 356",
@@ -1190,7 +1190,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
+      "text": "Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
       "options": [
         "The Prime Minister",
         "The Speaker of Lok Sabha",
@@ -1205,7 +1205,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
+      "text": "Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
       "options": [
         "Mandamus",
         "Habeas Corpus",
@@ -1220,7 +1220,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 6] What is the retirement age of a Supreme Court Judge in India?",
+      "text": "What is the retirement age of a Supreme Court Judge in India?",
       "options": [
         "65 years",
         "62 years",
@@ -1235,7 +1235,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 6] Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
+      "text": "Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
       "options": [
         "Lord Wellesley",
         "Lord Dalhousie",
@@ -1250,7 +1250,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 6] Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
+      "text": "Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
       "options": [
         "Gopal Krishna Gokhale",
         "Bal Gangadhar Tilak",
@@ -1265,7 +1265,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 6] Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
+      "text": "Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
       "options": [
         "Ambica Charan Mazumdar",
         "Annie Besant",
@@ -1280,7 +1280,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 6] Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
+      "text": "Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
       "options": [
         "Chauri Chaura Incident",
         "Jallianwala Bagh Massacre",
@@ -1295,7 +1295,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 6] In which year did Subhas Chandra Bose establish the Forward Bloc?",
+      "text": "In which year did Subhas Chandra Bose establish the Forward Bloc?",
       "options": [
         "1939",
         "1942",
@@ -1310,7 +1310,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 6] Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
+      "text": "Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
       "options": [
         "Treaty of Versailles",
         "Treaty of Brest-Litovsk",
@@ -1325,7 +1325,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 6] Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
+      "text": "Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
       "options": [
         "Germany's invasion of Poland",
         "Attack on Pearl Harbor",
@@ -1340,7 +1340,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Where is the permanent headquarters of the International Court of Justice (ICJ)?",
+      "text": "Where is the permanent headquarters of the International Court of Justice (ICJ)?",
       "options": [
         "The Hague (Netherlands)",
         "Geneva (Switzerland)",
@@ -1355,7 +1355,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 7] What is the minimum quorum required to constitute a sitting of either House of Parliament?",
+      "text": "What is the minimum quorum required to constitute a sitting of either House of Parliament?",
       "options": [
         "One-tenth of the total membership",
         "One-fourth of the total membership",
@@ -1370,7 +1370,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
+      "text": "Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
       "options": [
         "Adjournment Motion",
         "Question Hour",
@@ -1385,7 +1385,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 7] How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
+      "text": "How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
       "options": [
         "12",
         "2",
@@ -1400,7 +1400,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
+      "text": "Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
       "options": [
         "Article 352",
         "Article 356",
@@ -1415,7 +1415,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
+      "text": "Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
       "options": [
         "The Prime Minister",
         "The Speaker of Lok Sabha",
@@ -1430,7 +1430,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
+      "text": "Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
       "options": [
         "Mandamus",
         "Habeas Corpus",
@@ -1445,7 +1445,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 7] What is the retirement age of a Supreme Court Judge in India?",
+      "text": "What is the retirement age of a Supreme Court Judge in India?",
       "options": [
         "65 years",
         "62 years",
@@ -1460,7 +1460,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 7] Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
+      "text": "Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
       "options": [
         "Lord Wellesley",
         "Lord Dalhousie",
@@ -1475,7 +1475,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 7] Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
+      "text": "Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
       "options": [
         "Gopal Krishna Gokhale",
         "Bal Gangadhar Tilak",
@@ -1490,7 +1490,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 7] Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
+      "text": "Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
       "options": [
         "Ambica Charan Mazumdar",
         "Annie Besant",
@@ -1505,7 +1505,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 7] Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
+      "text": "Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
       "options": [
         "Chauri Chaura Incident",
         "Jallianwala Bagh Massacre",
@@ -1520,7 +1520,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 7] In which year did Subhas Chandra Bose establish the Forward Bloc?",
+      "text": "In which year did Subhas Chandra Bose establish the Forward Bloc?",
       "options": [
         "1939",
         "1942",
@@ -1535,7 +1535,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 7] Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
+      "text": "Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
       "options": [
         "Treaty of Versailles",
         "Treaty of Brest-Litovsk",
@@ -1550,7 +1550,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 7] Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
+      "text": "Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
       "options": [
         "Germany's invasion of Poland",
         "Attack on Pearl Harbor",
@@ -1565,7 +1565,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Where is the permanent headquarters of the International Court of Justice (ICJ)?",
+      "text": "Where is the permanent headquarters of the International Court of Justice (ICJ)?",
       "options": [
         "The Hague (Netherlands)",
         "Geneva (Switzerland)",
@@ -1580,7 +1580,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 8] What is the minimum quorum required to constitute a sitting of either House of Parliament?",
+      "text": "What is the minimum quorum required to constitute a sitting of either House of Parliament?",
       "options": [
         "One-tenth of the total membership",
         "One-fourth of the total membership",
@@ -1595,7 +1595,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
+      "text": "Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
       "options": [
         "Adjournment Motion",
         "Question Hour",
@@ -1610,7 +1610,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 8] How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
+      "text": "How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
       "options": [
         "12",
         "2",
@@ -1625,7 +1625,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
+      "text": "Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
       "options": [
         "Article 352",
         "Article 356",
@@ -1640,7 +1640,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
+      "text": "Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
       "options": [
         "The Prime Minister",
         "The Speaker of Lok Sabha",
@@ -1655,7 +1655,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
+      "text": "Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
       "options": [
         "Mandamus",
         "Habeas Corpus",
@@ -1670,7 +1670,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 8] What is the retirement age of a Supreme Court Judge in India?",
+      "text": "What is the retirement age of a Supreme Court Judge in India?",
       "options": [
         "65 years",
         "62 years",
@@ -1685,7 +1685,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 8] Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
+      "text": "Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
       "options": [
         "Lord Wellesley",
         "Lord Dalhousie",
@@ -1700,7 +1700,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 8] Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
+      "text": "Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
       "options": [
         "Gopal Krishna Gokhale",
         "Bal Gangadhar Tilak",
@@ -1715,7 +1715,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 8] Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
+      "text": "Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
       "options": [
         "Ambica Charan Mazumdar",
         "Annie Besant",
@@ -1730,7 +1730,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 8] Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
+      "text": "Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
       "options": [
         "Chauri Chaura Incident",
         "Jallianwala Bagh Massacre",
@@ -1745,7 +1745,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 8] In which year did Subhas Chandra Bose establish the Forward Bloc?",
+      "text": "In which year did Subhas Chandra Bose establish the Forward Bloc?",
       "options": [
         "1939",
         "1942",
@@ -1760,7 +1760,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 8] Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
+      "text": "Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
       "options": [
         "Treaty of Versailles",
         "Treaty of Brest-Litovsk",
@@ -1775,7 +1775,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 8] Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
+      "text": "Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
       "options": [
         "Germany's invasion of Poland",
         "Attack on Pearl Harbor",
@@ -1790,7 +1790,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Where is the permanent headquarters of the International Court of Justice (ICJ)?",
+      "text": "Where is the permanent headquarters of the International Court of Justice (ICJ)?",
       "options": [
         "The Hague (Netherlands)",
         "Geneva (Switzerland)",
@@ -1805,7 +1805,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 9] What is the minimum quorum required to constitute a sitting of either House of Parliament?",
+      "text": "What is the minimum quorum required to constitute a sitting of either House of Parliament?",
       "options": [
         "One-tenth of the total membership",
         "One-fourth of the total membership",
@@ -1820,7 +1820,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
+      "text": "Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
       "options": [
         "Adjournment Motion",
         "Question Hour",
@@ -1835,7 +1835,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 9] How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
+      "text": "How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
       "options": [
         "12",
         "2",
@@ -1850,7 +1850,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
+      "text": "Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
       "options": [
         "Article 352",
         "Article 356",
@@ -1865,7 +1865,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
+      "text": "Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
       "options": [
         "The Prime Minister",
         "The Speaker of Lok Sabha",
@@ -1880,7 +1880,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
+      "text": "Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
       "options": [
         "Mandamus",
         "Habeas Corpus",
@@ -1895,7 +1895,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 9] What is the retirement age of a Supreme Court Judge in India?",
+      "text": "What is the retirement age of a Supreme Court Judge in India?",
       "options": [
         "65 years",
         "62 years",
@@ -1910,7 +1910,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 9] Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
+      "text": "Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
       "options": [
         "Lord Wellesley",
         "Lord Dalhousie",
@@ -1925,7 +1925,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 9] Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
+      "text": "Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
       "options": [
         "Gopal Krishna Gokhale",
         "Bal Gangadhar Tilak",
@@ -1940,7 +1940,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 9] Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
+      "text": "Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
       "options": [
         "Ambica Charan Mazumdar",
         "Annie Besant",
@@ -1955,7 +1955,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 9] Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
+      "text": "Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
       "options": [
         "Chauri Chaura Incident",
         "Jallianwala Bagh Massacre",
@@ -1970,7 +1970,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 9] In which year did Subhas Chandra Bose establish the Forward Bloc?",
+      "text": "In which year did Subhas Chandra Bose establish the Forward Bloc?",
       "options": [
         "1939",
         "1942",
@@ -1985,7 +1985,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 9] Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
+      "text": "Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
       "options": [
         "Treaty of Versailles",
         "Treaty of Brest-Litovsk",
@@ -2000,7 +2000,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 9] Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
+      "text": "Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
       "options": [
         "Germany's invasion of Poland",
         "Attack on Pearl Harbor",
@@ -2015,7 +2015,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Where is the permanent headquarters of the International Court of Justice (ICJ)?",
+      "text": "Where is the permanent headquarters of the International Court of Justice (ICJ)?",
       "options": [
         "The Hague (Netherlands)",
         "Geneva (Switzerland)",
@@ -2030,7 +2030,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 10] What is the minimum quorum required to constitute a sitting of either House of Parliament?",
+      "text": "What is the minimum quorum required to constitute a sitting of either House of Parliament?",
       "options": [
         "One-tenth of the total membership",
         "One-fourth of the total membership",
@@ -2045,7 +2045,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
+      "text": "Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
       "options": [
         "Adjournment Motion",
         "Question Hour",
@@ -2060,7 +2060,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 10] How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
+      "text": "How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
       "options": [
         "12",
         "2",
@@ -2075,7 +2075,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
+      "text": "Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
       "options": [
         "Article 352",
         "Article 356",
@@ -2090,7 +2090,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
+      "text": "Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
       "options": [
         "The Prime Minister",
         "The Speaker of Lok Sabha",
@@ -2105,7 +2105,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
+      "text": "Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
       "options": [
         "Mandamus",
         "Habeas Corpus",
@@ -2120,7 +2120,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 10] What is the retirement age of a Supreme Court Judge in India?",
+      "text": "What is the retirement age of a Supreme Court Judge in India?",
       "options": [
         "65 years",
         "62 years",
@@ -2135,7 +2135,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 10] Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
+      "text": "Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
       "options": [
         "Lord Wellesley",
         "Lord Dalhousie",
@@ -2150,7 +2150,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 10] Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
+      "text": "Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
       "options": [
         "Gopal Krishna Gokhale",
         "Bal Gangadhar Tilak",
@@ -2165,7 +2165,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 10] Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
+      "text": "Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
       "options": [
         "Ambica Charan Mazumdar",
         "Annie Besant",
@@ -2180,7 +2180,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 10] Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
+      "text": "Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
       "options": [
         "Chauri Chaura Incident",
         "Jallianwala Bagh Massacre",
@@ -2195,7 +2195,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 10] In which year did Subhas Chandra Bose establish the Forward Bloc?",
+      "text": "In which year did Subhas Chandra Bose establish the Forward Bloc?",
       "options": [
         "1939",
         "1942",
@@ -2210,7 +2210,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 10] Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
+      "text": "Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
       "options": [
         "Treaty of Versailles",
         "Treaty of Brest-Litovsk",
@@ -2225,7 +2225,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 10] Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
+      "text": "Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
       "options": [
         "Germany's invasion of Poland",
         "Attack on Pearl Harbor",
@@ -2240,7 +2240,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Where is the permanent headquarters of the International Court of Justice (ICJ)?",
+      "text": "Where is the permanent headquarters of the International Court of Justice (ICJ)?",
       "options": [
         "The Hague (Netherlands)",
         "Geneva (Switzerland)",
@@ -2255,7 +2255,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 11] What is the minimum quorum required to constitute a sitting of either House of Parliament?",
+      "text": "What is the minimum quorum required to constitute a sitting of either House of Parliament?",
       "options": [
         "One-tenth of the total membership",
         "One-fourth of the total membership",
@@ -2270,7 +2270,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
+      "text": "Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
       "options": [
         "Adjournment Motion",
         "Question Hour",
@@ -2285,7 +2285,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 11] How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
+      "text": "How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
       "options": [
         "12",
         "2",
@@ -2300,7 +2300,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
+      "text": "Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
       "options": [
         "Article 352",
         "Article 356",
@@ -2315,7 +2315,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
+      "text": "Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
       "options": [
         "The Prime Minister",
         "The Speaker of Lok Sabha",
@@ -2330,7 +2330,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
+      "text": "Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
       "options": [
         "Mandamus",
         "Habeas Corpus",
@@ -2345,7 +2345,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 11] What is the retirement age of a Supreme Court Judge in India?",
+      "text": "What is the retirement age of a Supreme Court Judge in India?",
       "options": [
         "65 years",
         "62 years",
@@ -2360,7 +2360,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 11] Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
+      "text": "Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
       "options": [
         "Lord Wellesley",
         "Lord Dalhousie",
@@ -2375,7 +2375,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 11] Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
+      "text": "Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
       "options": [
         "Gopal Krishna Gokhale",
         "Bal Gangadhar Tilak",
@@ -2390,7 +2390,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 11] Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
+      "text": "Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
       "options": [
         "Ambica Charan Mazumdar",
         "Annie Besant",
@@ -2405,7 +2405,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 11] Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
+      "text": "Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
       "options": [
         "Chauri Chaura Incident",
         "Jallianwala Bagh Massacre",
@@ -2420,7 +2420,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 11] In which year did Subhas Chandra Bose establish the Forward Bloc?",
+      "text": "In which year did Subhas Chandra Bose establish the Forward Bloc?",
       "options": [
         "1939",
         "1942",
@@ -2435,7 +2435,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 11] Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
+      "text": "Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
       "options": [
         "Treaty of Versailles",
         "Treaty of Brest-Litovsk",
@@ -2450,7 +2450,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 11] Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
+      "text": "Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
       "options": [
         "Germany's invasion of Poland",
         "Attack on Pearl Harbor",
@@ -2465,7 +2465,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Where is the permanent headquarters of the International Court of Justice (ICJ)?",
+      "text": "Where is the permanent headquarters of the International Court of Justice (ICJ)?",
       "options": [
         "The Hague (Netherlands)",
         "Geneva (Switzerland)",
@@ -2480,7 +2480,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 12] What is the minimum quorum required to constitute a sitting of either House of Parliament?",
+      "text": "What is the minimum quorum required to constitute a sitting of either House of Parliament?",
       "options": [
         "One-tenth of the total membership",
         "One-fourth of the total membership",
@@ -2495,7 +2495,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
+      "text": "Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
       "options": [
         "Adjournment Motion",
         "Question Hour",
@@ -2510,7 +2510,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 12] How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
+      "text": "How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
       "options": [
         "12",
         "2",
@@ -2525,7 +2525,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
+      "text": "Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
       "options": [
         "Article 352",
         "Article 356",
@@ -2540,7 +2540,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
+      "text": "Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
       "options": [
         "The Prime Minister",
         "The Speaker of Lok Sabha",
@@ -2555,7 +2555,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
+      "text": "Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
       "options": [
         "Mandamus",
         "Habeas Corpus",
@@ -2570,7 +2570,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 12] What is the retirement age of a Supreme Court Judge in India?",
+      "text": "What is the retirement age of a Supreme Court Judge in India?",
       "options": [
         "65 years",
         "62 years",
@@ -2585,7 +2585,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 12] Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
+      "text": "Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
       "options": [
         "Lord Wellesley",
         "Lord Dalhousie",
@@ -2600,7 +2600,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 12] Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
+      "text": "Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
       "options": [
         "Gopal Krishna Gokhale",
         "Bal Gangadhar Tilak",
@@ -2615,7 +2615,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 12] Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
+      "text": "Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
       "options": [
         "Ambica Charan Mazumdar",
         "Annie Besant",
@@ -2630,7 +2630,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 12] Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
+      "text": "Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
       "options": [
         "Chauri Chaura Incident",
         "Jallianwala Bagh Massacre",
@@ -2645,7 +2645,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 12] In which year did Subhas Chandra Bose establish the Forward Bloc?",
+      "text": "In which year did Subhas Chandra Bose establish the Forward Bloc?",
       "options": [
         "1939",
         "1942",
@@ -2660,7 +2660,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 12] Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
+      "text": "Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
       "options": [
         "Treaty of Versailles",
         "Treaty of Brest-Litovsk",
@@ -2675,7 +2675,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 12] Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
+      "text": "Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
       "options": [
         "Germany's invasion of Poland",
         "Attack on Pearl Harbor",
@@ -2690,7 +2690,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Where is the permanent headquarters of the International Court of Justice (ICJ)?",
+      "text": "Where is the permanent headquarters of the International Court of Justice (ICJ)?",
       "options": [
         "The Hague (Netherlands)",
         "Geneva (Switzerland)",
@@ -2705,7 +2705,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 13] What is the minimum quorum required to constitute a sitting of either House of Parliament?",
+      "text": "What is the minimum quorum required to constitute a sitting of either House of Parliament?",
       "options": [
         "One-tenth of the total membership",
         "One-fourth of the total membership",
@@ -2720,7 +2720,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
+      "text": "Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
       "options": [
         "Adjournment Motion",
         "Question Hour",
@@ -2735,7 +2735,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 13] How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
+      "text": "How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
       "options": [
         "12",
         "2",
@@ -2750,7 +2750,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
+      "text": "Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
       "options": [
         "Article 352",
         "Article 356",
@@ -2765,7 +2765,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
+      "text": "Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
       "options": [
         "The Prime Minister",
         "The Speaker of Lok Sabha",
@@ -2780,7 +2780,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
+      "text": "Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
       "options": [
         "Mandamus",
         "Habeas Corpus",
@@ -2795,7 +2795,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 13] What is the retirement age of a Supreme Court Judge in India?",
+      "text": "What is the retirement age of a Supreme Court Judge in India?",
       "options": [
         "65 years",
         "62 years",
@@ -2810,7 +2810,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 13] Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
+      "text": "Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
       "options": [
         "Lord Wellesley",
         "Lord Dalhousie",
@@ -2825,7 +2825,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 13] Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
+      "text": "Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
       "options": [
         "Gopal Krishna Gokhale",
         "Bal Gangadhar Tilak",
@@ -2840,7 +2840,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 13] Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
+      "text": "Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
       "options": [
         "Ambica Charan Mazumdar",
         "Annie Besant",
@@ -2855,7 +2855,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 13] Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
+      "text": "Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
       "options": [
         "Chauri Chaura Incident",
         "Jallianwala Bagh Massacre",
@@ -2870,7 +2870,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 13] In which year did Subhas Chandra Bose establish the Forward Bloc?",
+      "text": "In which year did Subhas Chandra Bose establish the Forward Bloc?",
       "options": [
         "1939",
         "1942",
@@ -2885,7 +2885,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 13] Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
+      "text": "Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
       "options": [
         "Treaty of Versailles",
         "Treaty of Brest-Litovsk",
@@ -2900,7 +2900,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 13] Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
+      "text": "Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
       "options": [
         "Germany's invasion of Poland",
         "Attack on Pearl Harbor",
@@ -2915,7 +2915,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Where is the permanent headquarters of the International Court of Justice (ICJ)?",
+      "text": "Where is the permanent headquarters of the International Court of Justice (ICJ)?",
       "options": [
         "The Hague (Netherlands)",
         "Geneva (Switzerland)",
@@ -2930,7 +2930,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 14] What is the minimum quorum required to constitute a sitting of either House of Parliament?",
+      "text": "What is the minimum quorum required to constitute a sitting of either House of Parliament?",
       "options": [
         "One-tenth of the total membership",
         "One-fourth of the total membership",
@@ -2945,7 +2945,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
+      "text": "Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
       "options": [
         "Adjournment Motion",
         "Question Hour",
@@ -2960,7 +2960,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 14] How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
+      "text": "How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
       "options": [
         "12",
         "2",
@@ -2975,7 +2975,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
+      "text": "Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
       "options": [
         "Article 352",
         "Article 356",
@@ -2990,7 +2990,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
+      "text": "Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
       "options": [
         "The Prime Minister",
         "The Speaker of Lok Sabha",
@@ -3005,7 +3005,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
+      "text": "Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
       "options": [
         "Mandamus",
         "Habeas Corpus",
@@ -3020,7 +3020,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 14] What is the retirement age of a Supreme Court Judge in India?",
+      "text": "What is the retirement age of a Supreme Court Judge in India?",
       "options": [
         "65 years",
         "62 years",
@@ -3035,7 +3035,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 14] Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
+      "text": "Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
       "options": [
         "Lord Wellesley",
         "Lord Dalhousie",
@@ -3050,7 +3050,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 14] Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
+      "text": "Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
       "options": [
         "Gopal Krishna Gokhale",
         "Bal Gangadhar Tilak",
@@ -3065,7 +3065,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 14] Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
+      "text": "Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
       "options": [
         "Ambica Charan Mazumdar",
         "Annie Besant",
@@ -3080,7 +3080,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 14] Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
+      "text": "Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
       "options": [
         "Chauri Chaura Incident",
         "Jallianwala Bagh Massacre",
@@ -3095,7 +3095,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 14] In which year did Subhas Chandra Bose establish the Forward Bloc?",
+      "text": "In which year did Subhas Chandra Bose establish the Forward Bloc?",
       "options": [
         "1939",
         "1942",
@@ -3110,7 +3110,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 14] Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
+      "text": "Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
       "options": [
         "Treaty of Versailles",
         "Treaty of Brest-Litovsk",
@@ -3125,7 +3125,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 14] Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
+      "text": "Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
       "options": [
         "Germany's invasion of Poland",
         "Attack on Pearl Harbor",
@@ -3140,7 +3140,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Where is the permanent headquarters of the International Court of Justice (ICJ)?",
+      "text": "Where is the permanent headquarters of the International Court of Justice (ICJ)?",
       "options": [
         "The Hague (Netherlands)",
         "Geneva (Switzerland)",
@@ -3155,7 +3155,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 15] What is the minimum quorum required to constitute a sitting of either House of Parliament?",
+      "text": "What is the minimum quorum required to constitute a sitting of either House of Parliament?",
       "options": [
         "One-tenth of the total membership",
         "One-fourth of the total membership",
@@ -3170,7 +3170,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 15] Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
+      "text": "Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
       "options": [
         "Adjournment Motion",
         "Question Hour",
@@ -3185,7 +3185,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 15] How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
+      "text": "How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
       "options": [
         "12",
         "2",
@@ -3200,7 +3200,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 15] Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
+      "text": "Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
       "options": [
         "Article 352",
         "Article 356",
@@ -3215,7 +3215,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 15] Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
+      "text": "Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
       "options": [
         "The Prime Minister",
         "The Speaker of Lok Sabha",
@@ -3230,7 +3230,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 15] Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
+      "text": "Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
       "options": [
         "Mandamus",
         "Habeas Corpus",
@@ -3245,7 +3245,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 15] What is the retirement age of a Supreme Court Judge in India?",
+      "text": "What is the retirement age of a Supreme Court Judge in India?",
       "options": [
         "65 years",
         "62 years",
@@ -3260,7 +3260,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 15] Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
+      "text": "Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
       "options": [
         "Lord Wellesley",
         "Lord Dalhousie",
@@ -3275,7 +3275,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 15] Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
+      "text": "Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
       "options": [
         "Gopal Krishna Gokhale",
         "Bal Gangadhar Tilak",
@@ -3290,7 +3290,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 15] Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
+      "text": "Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
       "options": [
         "Ambica Charan Mazumdar",
         "Annie Besant",
@@ -3305,7 +3305,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 15] Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
+      "text": "Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
       "options": [
         "Chauri Chaura Incident",
         "Jallianwala Bagh Massacre",
@@ -3320,7 +3320,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 15] In which year did Subhas Chandra Bose establish the Forward Bloc?",
+      "text": "In which year did Subhas Chandra Bose establish the Forward Bloc?",
       "options": [
         "1939",
         "1942",
@@ -3335,7 +3335,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 15] Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
+      "text": "Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
       "options": [
         "Treaty of Versailles",
         "Treaty of Brest-Litovsk",
@@ -3350,7 +3350,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 15] Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
+      "text": "Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
       "options": [
         "Germany's invasion of Poland",
         "Attack on Pearl Harbor",
@@ -3365,7 +3365,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 15] Where is the permanent headquarters of the International Court of Justice (ICJ)?",
+      "text": "Where is the permanent headquarters of the International Court of Justice (ICJ)?",
       "options": [
         "The Hague (Netherlands)",
         "Geneva (Switzerland)",
@@ -3380,7 +3380,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 16] What is the minimum quorum required to constitute a sitting of either House of Parliament?",
+      "text": "What is the minimum quorum required to constitute a sitting of either House of Parliament?",
       "options": [
         "One-tenth of the total membership",
         "One-fourth of the total membership",
@@ -3395,7 +3395,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 16] Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
+      "text": "Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
       "options": [
         "Adjournment Motion",
         "Question Hour",
@@ -3410,7 +3410,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 16] How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
+      "text": "How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
       "options": [
         "12",
         "2",
@@ -3425,7 +3425,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 16] Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
+      "text": "Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
       "options": [
         "Article 352",
         "Article 356",
@@ -3440,7 +3440,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 16] Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
+      "text": "Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
       "options": [
         "The Prime Minister",
         "The Speaker of Lok Sabha",
@@ -3455,7 +3455,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 16] Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
+      "text": "Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
       "options": [
         "Mandamus",
         "Habeas Corpus",
@@ -3470,7 +3470,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 16] What is the retirement age of a Supreme Court Judge in India?",
+      "text": "What is the retirement age of a Supreme Court Judge in India?",
       "options": [
         "65 years",
         "62 years",
@@ -3485,7 +3485,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 16] Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
+      "text": "Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
       "options": [
         "Lord Wellesley",
         "Lord Dalhousie",
@@ -3500,7 +3500,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 16] Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
+      "text": "Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
       "options": [
         "Gopal Krishna Gokhale",
         "Bal Gangadhar Tilak",
@@ -3515,7 +3515,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 16] Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
+      "text": "Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
       "options": [
         "Ambica Charan Mazumdar",
         "Annie Besant",
@@ -3530,7 +3530,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 16] Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
+      "text": "Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
       "options": [
         "Chauri Chaura Incident",
         "Jallianwala Bagh Massacre",
@@ -3545,7 +3545,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 16] In which year did Subhas Chandra Bose establish the Forward Bloc?",
+      "text": "In which year did Subhas Chandra Bose establish the Forward Bloc?",
       "options": [
         "1939",
         "1942",
@@ -3560,7 +3560,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 16] Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
+      "text": "Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
       "options": [
         "Treaty of Versailles",
         "Treaty of Brest-Litovsk",
@@ -3575,7 +3575,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 16] Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
+      "text": "Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
       "options": [
         "Germany's invasion of Poland",
         "Attack on Pearl Harbor",
@@ -3590,7 +3590,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 16] Where is the permanent headquarters of the International Court of Justice (ICJ)?",
+      "text": "Where is the permanent headquarters of the International Court of Justice (ICJ)?",
       "options": [
         "The Hague (Netherlands)",
         "Geneva (Switzerland)",
@@ -3605,7 +3605,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 17] What is the minimum quorum required to constitute a sitting of either House of Parliament?",
+      "text": "What is the minimum quorum required to constitute a sitting of either House of Parliament?",
       "options": [
         "One-tenth of the total membership",
         "One-fourth of the total membership",
@@ -3620,7 +3620,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 17] Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
+      "text": "Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
       "options": [
         "Adjournment Motion",
         "Question Hour",
@@ -3635,7 +3635,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 17] How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
+      "text": "How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
       "options": [
         "12",
         "2",
@@ -3650,7 +3650,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 17] Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
+      "text": "Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
       "options": [
         "Article 352",
         "Article 356",
@@ -3665,7 +3665,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 17] Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
+      "text": "Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
       "options": [
         "The Prime Minister",
         "The Speaker of Lok Sabha",
@@ -3680,7 +3680,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 17] Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
+      "text": "Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
       "options": [
         "Mandamus",
         "Habeas Corpus",
@@ -3695,7 +3695,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 17] What is the retirement age of a Supreme Court Judge in India?",
+      "text": "What is the retirement age of a Supreme Court Judge in India?",
       "options": [
         "65 years",
         "62 years",
@@ -3710,7 +3710,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 17] Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
+      "text": "Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
       "options": [
         "Lord Wellesley",
         "Lord Dalhousie",
@@ -3725,7 +3725,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 17] Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
+      "text": "Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
       "options": [
         "Gopal Krishna Gokhale",
         "Bal Gangadhar Tilak",
@@ -3740,7 +3740,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 17] Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
+      "text": "Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
       "options": [
         "Ambica Charan Mazumdar",
         "Annie Besant",
@@ -3755,7 +3755,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 17] Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
+      "text": "Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
       "options": [
         "Chauri Chaura Incident",
         "Jallianwala Bagh Massacre",
@@ -3770,7 +3770,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 17] In which year did Subhas Chandra Bose establish the Forward Bloc?",
+      "text": "In which year did Subhas Chandra Bose establish the Forward Bloc?",
       "options": [
         "1939",
         "1942",
@@ -3785,7 +3785,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 17] Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
+      "text": "Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
       "options": [
         "Treaty of Versailles",
         "Treaty of Brest-Litovsk",
@@ -3800,7 +3800,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 17] Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
+      "text": "Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
       "options": [
         "Germany's invasion of Poland",
         "Attack on Pearl Harbor",
@@ -3815,7 +3815,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 17] Where is the permanent headquarters of the International Court of Justice (ICJ)?",
+      "text": "Where is the permanent headquarters of the International Court of Justice (ICJ)?",
       "options": [
         "The Hague (Netherlands)",
         "Geneva (Switzerland)",
@@ -3830,7 +3830,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 18] What is the minimum quorum required to constitute a sitting of either House of Parliament?",
+      "text": "What is the minimum quorum required to constitute a sitting of either House of Parliament?",
       "options": [
         "One-tenth of the total membership",
         "One-fourth of the total membership",
@@ -3845,7 +3845,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 18] Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
+      "text": "Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
       "options": [
         "Adjournment Motion",
         "Question Hour",
@@ -3860,7 +3860,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 18] How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
+      "text": "How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
       "options": [
         "12",
         "2",
@@ -3875,7 +3875,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 18] Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
+      "text": "Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
       "options": [
         "Article 352",
         "Article 356",
@@ -3890,7 +3890,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 18] Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
+      "text": "Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
       "options": [
         "The Prime Minister",
         "The Speaker of Lok Sabha",
@@ -3905,7 +3905,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 18] Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
+      "text": "Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
       "options": [
         "Mandamus",
         "Habeas Corpus",
@@ -3920,7 +3920,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 18] What is the retirement age of a Supreme Court Judge in India?",
+      "text": "What is the retirement age of a Supreme Court Judge in India?",
       "options": [
         "65 years",
         "62 years",
@@ -3935,7 +3935,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 18] Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
+      "text": "Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
       "options": [
         "Lord Wellesley",
         "Lord Dalhousie",
@@ -3950,7 +3950,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 18] Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
+      "text": "Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
       "options": [
         "Gopal Krishna Gokhale",
         "Bal Gangadhar Tilak",
@@ -3965,7 +3965,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 18] Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
+      "text": "Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
       "options": [
         "Ambica Charan Mazumdar",
         "Annie Besant",
@@ -3980,7 +3980,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 18] Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
+      "text": "Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
       "options": [
         "Chauri Chaura Incident",
         "Jallianwala Bagh Massacre",
@@ -3995,7 +3995,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 18] In which year did Subhas Chandra Bose establish the Forward Bloc?",
+      "text": "In which year did Subhas Chandra Bose establish the Forward Bloc?",
       "options": [
         "1939",
         "1942",
@@ -4010,7 +4010,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 18] Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
+      "text": "Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
       "options": [
         "Treaty of Versailles",
         "Treaty of Brest-Litovsk",
@@ -4025,7 +4025,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 18] Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
+      "text": "Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
       "options": [
         "Germany's invasion of Poland",
         "Attack on Pearl Harbor",
@@ -4040,7 +4040,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 18] Where is the permanent headquarters of the International Court of Justice (ICJ)?",
+      "text": "Where is the permanent headquarters of the International Court of Justice (ICJ)?",
       "options": [
         "The Hague (Netherlands)",
         "Geneva (Switzerland)",
@@ -4055,7 +4055,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 19] What is the minimum quorum required to constitute a sitting of either House of Parliament?",
+      "text": "What is the minimum quorum required to constitute a sitting of either House of Parliament?",
       "options": [
         "One-tenth of the total membership",
         "One-fourth of the total membership",
@@ -4070,7 +4070,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 19] Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
+      "text": "Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
       "options": [
         "Adjournment Motion",
         "Question Hour",
@@ -4085,7 +4085,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 19] How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
+      "text": "How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
       "options": [
         "12",
         "2",
@@ -4100,7 +4100,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 19] Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
+      "text": "Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
       "options": [
         "Article 352",
         "Article 356",
@@ -4115,7 +4115,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 19] Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
+      "text": "Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
       "options": [
         "The Prime Minister",
         "The Speaker of Lok Sabha",
@@ -4130,7 +4130,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 19] Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
+      "text": "Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
       "options": [
         "Mandamus",
         "Habeas Corpus",
@@ -4145,7 +4145,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 19] What is the retirement age of a Supreme Court Judge in India?",
+      "text": "What is the retirement age of a Supreme Court Judge in India?",
       "options": [
         "65 years",
         "62 years",
@@ -4160,7 +4160,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 19] Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
+      "text": "Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
       "options": [
         "Lord Wellesley",
         "Lord Dalhousie",
@@ -4175,7 +4175,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 19] Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
+      "text": "Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
       "options": [
         "Gopal Krishna Gokhale",
         "Bal Gangadhar Tilak",
@@ -4190,7 +4190,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 19] Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
+      "text": "Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
       "options": [
         "Ambica Charan Mazumdar",
         "Annie Besant",
@@ -4205,7 +4205,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 19] Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
+      "text": "Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
       "options": [
         "Chauri Chaura Incident",
         "Jallianwala Bagh Massacre",
@@ -4220,7 +4220,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 19] In which year did Subhas Chandra Bose establish the Forward Bloc?",
+      "text": "In which year did Subhas Chandra Bose establish the Forward Bloc?",
       "options": [
         "1939",
         "1942",
@@ -4235,7 +4235,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 19] Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
+      "text": "Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
       "options": [
         "Treaty of Versailles",
         "Treaty of Brest-Litovsk",
@@ -4250,7 +4250,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 19] Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
+      "text": "Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
       "options": [
         "Germany's invasion of Poland",
         "Attack on Pearl Harbor",
@@ -4265,7 +4265,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 19] Where is the permanent headquarters of the International Court of Justice (ICJ)?",
+      "text": "Where is the permanent headquarters of the International Court of Justice (ICJ)?",
       "options": [
         "The Hague (Netherlands)",
         "Geneva (Switzerland)",
@@ -4280,7 +4280,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 20] What is the minimum quorum required to constitute a sitting of either House of Parliament?",
+      "text": "What is the minimum quorum required to constitute a sitting of either House of Parliament?",
       "options": [
         "One-tenth of the total membership",
         "One-fourth of the total membership",
@@ -4295,7 +4295,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 20] Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
+      "text": "Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
       "options": [
         "Adjournment Motion",
         "Question Hour",
@@ -4310,7 +4310,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 20] How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
+      "text": "How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
       "options": [
         "12",
         "2",
@@ -4325,7 +4325,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 20] Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
+      "text": "Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
       "options": [
         "Article 352",
         "Article 356",
@@ -4340,7 +4340,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 20] Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
+      "text": "Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
       "options": [
         "The Prime Minister",
         "The Speaker of Lok Sabha",
@@ -4355,7 +4355,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 20] Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
+      "text": "Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
       "options": [
         "Mandamus",
         "Habeas Corpus",
@@ -4370,7 +4370,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 20] What is the retirement age of a Supreme Court Judge in India?",
+      "text": "What is the retirement age of a Supreme Court Judge in India?",
       "options": [
         "65 years",
         "62 years",
@@ -4385,7 +4385,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 20] Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
+      "text": "Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
       "options": [
         "Lord Wellesley",
         "Lord Dalhousie",
@@ -4400,7 +4400,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 20] Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
+      "text": "Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
       "options": [
         "Gopal Krishna Gokhale",
         "Bal Gangadhar Tilak",
@@ -4415,7 +4415,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 20] Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
+      "text": "Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
       "options": [
         "Ambica Charan Mazumdar",
         "Annie Besant",
@@ -4430,7 +4430,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 20] Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
+      "text": "Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
       "options": [
         "Chauri Chaura Incident",
         "Jallianwala Bagh Massacre",
@@ -4445,7 +4445,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 20] In which year did Subhas Chandra Bose establish the Forward Bloc?",
+      "text": "In which year did Subhas Chandra Bose establish the Forward Bloc?",
       "options": [
         "1939",
         "1942",
@@ -4460,7 +4460,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 20] Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
+      "text": "Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
       "options": [
         "Treaty of Versailles",
         "Treaty of Brest-Litovsk",
@@ -4475,7 +4475,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 20] Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
+      "text": "Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
       "options": [
         "Germany's invasion of Poland",
         "Attack on Pearl Harbor",
@@ -4490,7 +4490,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 20] Where is the permanent headquarters of the International Court of Justice (ICJ)?",
+      "text": "Where is the permanent headquarters of the International Court of Justice (ICJ)?",
       "options": [
         "The Hague (Netherlands)",
         "Geneva (Switzerland)",
@@ -4505,7 +4505,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 21] What is the minimum quorum required to constitute a sitting of either House of Parliament?",
+      "text": "What is the minimum quorum required to constitute a sitting of either House of Parliament?",
       "options": [
         "One-tenth of the total membership",
         "One-fourth of the total membership",
@@ -4520,7 +4520,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 21] Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
+      "text": "Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
       "options": [
         "Adjournment Motion",
         "Question Hour",
@@ -4535,7 +4535,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 21] How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
+      "text": "How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
       "options": [
         "12",
         "2",
@@ -4550,7 +4550,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 21] Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
+      "text": "Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
       "options": [
         "Article 352",
         "Article 356",
@@ -4565,7 +4565,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 21] Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
+      "text": "Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
       "options": [
         "The Prime Minister",
         "The Speaker of Lok Sabha",
@@ -4580,7 +4580,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 21] Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
+      "text": "Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
       "options": [
         "Mandamus",
         "Habeas Corpus",
@@ -4595,7 +4595,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 21] What is the retirement age of a Supreme Court Judge in India?",
+      "text": "What is the retirement age of a Supreme Court Judge in India?",
       "options": [
         "65 years",
         "62 years",
@@ -4610,7 +4610,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 21] Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
+      "text": "Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
       "options": [
         "Lord Wellesley",
         "Lord Dalhousie",
@@ -4625,7 +4625,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 21] Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
+      "text": "Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
       "options": [
         "Gopal Krishna Gokhale",
         "Bal Gangadhar Tilak",
@@ -4640,7 +4640,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 21] Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
+      "text": "Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
       "options": [
         "Ambica Charan Mazumdar",
         "Annie Besant",
@@ -4655,7 +4655,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 21] Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
+      "text": "Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
       "options": [
         "Chauri Chaura Incident",
         "Jallianwala Bagh Massacre",
@@ -4670,7 +4670,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 21] In which year did Subhas Chandra Bose establish the Forward Bloc?",
+      "text": "In which year did Subhas Chandra Bose establish the Forward Bloc?",
       "options": [
         "1939",
         "1942",
@@ -4685,7 +4685,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 21] Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
+      "text": "Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
       "options": [
         "Treaty of Versailles",
         "Treaty of Brest-Litovsk",
@@ -4700,7 +4700,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 21] Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
+      "text": "Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
       "options": [
         "Germany's invasion of Poland",
         "Attack on Pearl Harbor",
@@ -4715,7 +4715,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 21] Where is the permanent headquarters of the International Court of Justice (ICJ)?",
+      "text": "Where is the permanent headquarters of the International Court of Justice (ICJ)?",
       "options": [
         "The Hague (Netherlands)",
         "Geneva (Switzerland)",
@@ -4730,7 +4730,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 22] What is the minimum quorum required to constitute a sitting of either House of Parliament?",
+      "text": "What is the minimum quorum required to constitute a sitting of either House of Parliament?",
       "options": [
         "One-tenth of the total membership",
         "One-fourth of the total membership",
@@ -4745,7 +4745,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 22] Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
+      "text": "Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
       "options": [
         "Adjournment Motion",
         "Question Hour",
@@ -4760,7 +4760,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 22] How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
+      "text": "How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
       "options": [
         "12",
         "2",
@@ -4775,7 +4775,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 22] Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
+      "text": "Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
       "options": [
         "Article 352",
         "Article 356",
@@ -4790,7 +4790,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 22] Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
+      "text": "Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
       "options": [
         "The Prime Minister",
         "The Speaker of Lok Sabha",
@@ -4805,7 +4805,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 22] Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
+      "text": "Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
       "options": [
         "Mandamus",
         "Habeas Corpus",
@@ -4820,7 +4820,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 22] What is the retirement age of a Supreme Court Judge in India?",
+      "text": "What is the retirement age of a Supreme Court Judge in India?",
       "options": [
         "65 years",
         "62 years",
@@ -4835,7 +4835,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 22] Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
+      "text": "Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
       "options": [
         "Lord Wellesley",
         "Lord Dalhousie",
@@ -4850,7 +4850,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 22] Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
+      "text": "Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
       "options": [
         "Gopal Krishna Gokhale",
         "Bal Gangadhar Tilak",
@@ -4865,7 +4865,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 22] Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
+      "text": "Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
       "options": [
         "Ambica Charan Mazumdar",
         "Annie Besant",
@@ -4880,7 +4880,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 22] Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
+      "text": "Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
       "options": [
         "Chauri Chaura Incident",
         "Jallianwala Bagh Massacre",
@@ -4895,7 +4895,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 22] In which year did Subhas Chandra Bose establish the Forward Bloc?",
+      "text": "In which year did Subhas Chandra Bose establish the Forward Bloc?",
       "options": [
         "1939",
         "1942",
@@ -4910,7 +4910,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 22] Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
+      "text": "Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
       "options": [
         "Treaty of Versailles",
         "Treaty of Brest-Litovsk",
@@ -4925,7 +4925,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 22] Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
+      "text": "Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
       "options": [
         "Germany's invasion of Poland",
         "Attack on Pearl Harbor",
@@ -4940,7 +4940,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 22] Where is the permanent headquarters of the International Court of Justice (ICJ)?",
+      "text": "Where is the permanent headquarters of the International Court of Justice (ICJ)?",
       "options": [
         "The Hague (Netherlands)",
         "Geneva (Switzerland)",
@@ -4955,7 +4955,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 23] What is the minimum quorum required to constitute a sitting of either House of Parliament?",
+      "text": "What is the minimum quorum required to constitute a sitting of either House of Parliament?",
       "options": [
         "One-tenth of the total membership",
         "One-fourth of the total membership",
@@ -4970,7 +4970,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 23] Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
+      "text": "Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
       "options": [
         "Adjournment Motion",
         "Question Hour",
@@ -4985,7 +4985,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 23] How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
+      "text": "How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
       "options": [
         "12",
         "2",
@@ -5000,7 +5000,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 23] Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
+      "text": "Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
       "options": [
         "Article 352",
         "Article 356",
@@ -5015,7 +5015,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 23] Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
+      "text": "Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
       "options": [
         "The Prime Minister",
         "The Speaker of Lok Sabha",
@@ -5030,7 +5030,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 23] Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
+      "text": "Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
       "options": [
         "Mandamus",
         "Habeas Corpus",
@@ -5045,7 +5045,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 23] What is the retirement age of a Supreme Court Judge in India?",
+      "text": "What is the retirement age of a Supreme Court Judge in India?",
       "options": [
         "65 years",
         "62 years",
@@ -5060,7 +5060,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 23] Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
+      "text": "Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
       "options": [
         "Lord Wellesley",
         "Lord Dalhousie",
@@ -5075,7 +5075,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 23] Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
+      "text": "Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
       "options": [
         "Gopal Krishna Gokhale",
         "Bal Gangadhar Tilak",
@@ -5090,7 +5090,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 23] Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
+      "text": "Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
       "options": [
         "Ambica Charan Mazumdar",
         "Annie Besant",
@@ -5105,7 +5105,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 23] Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
+      "text": "Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
       "options": [
         "Chauri Chaura Incident",
         "Jallianwala Bagh Massacre",
@@ -5120,7 +5120,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 23] In which year did Subhas Chandra Bose establish the Forward Bloc?",
+      "text": "In which year did Subhas Chandra Bose establish the Forward Bloc?",
       "options": [
         "1939",
         "1942",
@@ -5135,7 +5135,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 23] Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
+      "text": "Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
       "options": [
         "Treaty of Versailles",
         "Treaty of Brest-Litovsk",
@@ -5150,7 +5150,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 23] Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
+      "text": "Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
       "options": [
         "Germany's invasion of Poland",
         "Attack on Pearl Harbor",
@@ -5165,7 +5165,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 23] Where is the permanent headquarters of the International Court of Justice (ICJ)?",
+      "text": "Where is the permanent headquarters of the International Court of Justice (ICJ)?",
       "options": [
         "The Hague (Netherlands)",
         "Geneva (Switzerland)",
@@ -5180,7 +5180,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 24] What is the minimum quorum required to constitute a sitting of either House of Parliament?",
+      "text": "What is the minimum quorum required to constitute a sitting of either House of Parliament?",
       "options": [
         "One-tenth of the total membership",
         "One-fourth of the total membership",
@@ -5195,7 +5195,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 24] Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
+      "text": "Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
       "options": [
         "Adjournment Motion",
         "Question Hour",
@@ -5210,7 +5210,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 24] How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
+      "text": "How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
       "options": [
         "12",
         "2",
@@ -5225,7 +5225,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 24] Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
+      "text": "Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
       "options": [
         "Article 352",
         "Article 356",
@@ -5240,7 +5240,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 24] Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
+      "text": "Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
       "options": [
         "The Prime Minister",
         "The Speaker of Lok Sabha",
@@ -5255,7 +5255,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 24] Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
+      "text": "Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
       "options": [
         "Mandamus",
         "Habeas Corpus",
@@ -5270,7 +5270,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 24] What is the retirement age of a Supreme Court Judge in India?",
+      "text": "What is the retirement age of a Supreme Court Judge in India?",
       "options": [
         "65 years",
         "62 years",
@@ -5285,7 +5285,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 24] Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
+      "text": "Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
       "options": [
         "Lord Wellesley",
         "Lord Dalhousie",
@@ -5300,7 +5300,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 24] Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
+      "text": "Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
       "options": [
         "Gopal Krishna Gokhale",
         "Bal Gangadhar Tilak",
@@ -5315,7 +5315,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 24] Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
+      "text": "Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
       "options": [
         "Ambica Charan Mazumdar",
         "Annie Besant",
@@ -5330,7 +5330,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 24] Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
+      "text": "Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
       "options": [
         "Chauri Chaura Incident",
         "Jallianwala Bagh Massacre",
@@ -5345,7 +5345,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 24] In which year did Subhas Chandra Bose establish the Forward Bloc?",
+      "text": "In which year did Subhas Chandra Bose establish the Forward Bloc?",
       "options": [
         "1939",
         "1942",
@@ -5360,7 +5360,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 24] Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
+      "text": "Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
       "options": [
         "Treaty of Versailles",
         "Treaty of Brest-Litovsk",
@@ -5375,7 +5375,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 24] Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
+      "text": "Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
       "options": [
         "Germany's invasion of Poland",
         "Attack on Pearl Harbor",
@@ -5390,7 +5390,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 24] Where is the permanent headquarters of the International Court of Justice (ICJ)?",
+      "text": "Where is the permanent headquarters of the International Court of Justice (ICJ)?",
       "options": [
         "The Hague (Netherlands)",
         "Geneva (Switzerland)",
@@ -5405,7 +5405,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 25] What is the minimum quorum required to constitute a sitting of either House of Parliament?",
+      "text": "What is the minimum quorum required to constitute a sitting of either House of Parliament?",
       "options": [
         "One-tenth of the total membership",
         "One-fourth of the total membership",
@@ -5420,7 +5420,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 25] Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
+      "text": "Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
       "options": [
         "Adjournment Motion",
         "Question Hour",
@@ -5435,7 +5435,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 25] How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
+      "text": "How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
       "options": [
         "12",
         "2",
@@ -5450,7 +5450,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 25] Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
+      "text": "Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
       "options": [
         "Article 352",
         "Article 356",
@@ -5465,7 +5465,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 25] Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
+      "text": "Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
       "options": [
         "The Prime Minister",
         "The Speaker of Lok Sabha",
@@ -5480,7 +5480,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 25] Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
+      "text": "Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
       "options": [
         "Mandamus",
         "Habeas Corpus",
@@ -5495,7 +5495,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 25] What is the retirement age of a Supreme Court Judge in India?",
+      "text": "What is the retirement age of a Supreme Court Judge in India?",
       "options": [
         "65 years",
         "62 years",
@@ -5510,7 +5510,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 25] Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
+      "text": "Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
       "options": [
         "Lord Wellesley",
         "Lord Dalhousie",
@@ -5525,7 +5525,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 25] Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
+      "text": "Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
       "options": [
         "Gopal Krishna Gokhale",
         "Bal Gangadhar Tilak",
@@ -5540,7 +5540,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 25] Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
+      "text": "Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
       "options": [
         "Ambica Charan Mazumdar",
         "Annie Besant",
@@ -5555,7 +5555,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 25] Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
+      "text": "Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
       "options": [
         "Chauri Chaura Incident",
         "Jallianwala Bagh Massacre",
@@ -5570,7 +5570,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 25] In which year did Subhas Chandra Bose establish the Forward Bloc?",
+      "text": "In which year did Subhas Chandra Bose establish the Forward Bloc?",
       "options": [
         "1939",
         "1942",
@@ -5585,7 +5585,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 25] Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
+      "text": "Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
       "options": [
         "Treaty of Versailles",
         "Treaty of Brest-Litovsk",
@@ -5600,7 +5600,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 25] Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
+      "text": "Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
       "options": [
         "Germany's invasion of Poland",
         "Attack on Pearl Harbor",
@@ -5615,7 +5615,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 25] Where is the permanent headquarters of the International Court of Justice (ICJ)?",
+      "text": "Where is the permanent headquarters of the International Court of Justice (ICJ)?",
       "options": [
         "The Hague (Netherlands)",
         "Geneva (Switzerland)",
@@ -5630,7 +5630,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 26] What is the minimum quorum required to constitute a sitting of either House of Parliament?",
+      "text": "What is the minimum quorum required to constitute a sitting of either House of Parliament?",
       "options": [
         "One-tenth of the total membership",
         "One-fourth of the total membership",
@@ -5645,7 +5645,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 26] Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
+      "text": "Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
       "options": [
         "Adjournment Motion",
         "Question Hour",
@@ -5660,7 +5660,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 26] How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
+      "text": "How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
       "options": [
         "12",
         "2",
@@ -5675,7 +5675,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 26] Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
+      "text": "Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
       "options": [
         "Article 352",
         "Article 356",
@@ -5690,7 +5690,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 26] Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
+      "text": "Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
       "options": [
         "The Prime Minister",
         "The Speaker of Lok Sabha",
@@ -5705,7 +5705,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 26] Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
+      "text": "Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
       "options": [
         "Mandamus",
         "Habeas Corpus",
@@ -5720,7 +5720,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 26] What is the retirement age of a Supreme Court Judge in India?",
+      "text": "What is the retirement age of a Supreme Court Judge in India?",
       "options": [
         "65 years",
         "62 years",
@@ -5735,7 +5735,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 26] Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
+      "text": "Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
       "options": [
         "Lord Wellesley",
         "Lord Dalhousie",
@@ -5750,7 +5750,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 26] Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
+      "text": "Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
       "options": [
         "Gopal Krishna Gokhale",
         "Bal Gangadhar Tilak",
@@ -5765,7 +5765,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 26] Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
+      "text": "Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
       "options": [
         "Ambica Charan Mazumdar",
         "Annie Besant",
@@ -5780,7 +5780,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 26] Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
+      "text": "Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
       "options": [
         "Chauri Chaura Incident",
         "Jallianwala Bagh Massacre",
@@ -5795,7 +5795,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 26] In which year did Subhas Chandra Bose establish the Forward Bloc?",
+      "text": "In which year did Subhas Chandra Bose establish the Forward Bloc?",
       "options": [
         "1939",
         "1942",
@@ -5810,7 +5810,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 26] Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
+      "text": "Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
       "options": [
         "Treaty of Versailles",
         "Treaty of Brest-Litovsk",
@@ -5825,7 +5825,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 26] Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
+      "text": "Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
       "options": [
         "Germany's invasion of Poland",
         "Attack on Pearl Harbor",
@@ -5840,7 +5840,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 26] Where is the permanent headquarters of the International Court of Justice (ICJ)?",
+      "text": "Where is the permanent headquarters of the International Court of Justice (ICJ)?",
       "options": [
         "The Hague (Netherlands)",
         "Geneva (Switzerland)",
@@ -5855,7 +5855,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 27] What is the minimum quorum required to constitute a sitting of either House of Parliament?",
+      "text": "What is the minimum quorum required to constitute a sitting of either House of Parliament?",
       "options": [
         "One-tenth of the total membership",
         "One-fourth of the total membership",
@@ -5870,7 +5870,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 27] Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
+      "text": "Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
       "options": [
         "Adjournment Motion",
         "Question Hour",
@@ -5885,7 +5885,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 27] How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
+      "text": "How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
       "options": [
         "12",
         "2",
@@ -5900,7 +5900,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 27] Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
+      "text": "Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
       "options": [
         "Article 352",
         "Article 356",
@@ -5915,7 +5915,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 27] Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
+      "text": "Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
       "options": [
         "The Prime Minister",
         "The Speaker of Lok Sabha",
@@ -5930,7 +5930,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 27] Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
+      "text": "Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
       "options": [
         "Mandamus",
         "Habeas Corpus",
@@ -5945,7 +5945,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 27] What is the retirement age of a Supreme Court Judge in India?",
+      "text": "What is the retirement age of a Supreme Court Judge in India?",
       "options": [
         "65 years",
         "62 years",
@@ -5960,7 +5960,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 27] Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
+      "text": "Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
       "options": [
         "Lord Wellesley",
         "Lord Dalhousie",
@@ -5975,7 +5975,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 27] Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
+      "text": "Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
       "options": [
         "Gopal Krishna Gokhale",
         "Bal Gangadhar Tilak",
@@ -5990,7 +5990,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 27] Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
+      "text": "Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
       "options": [
         "Ambica Charan Mazumdar",
         "Annie Besant",
@@ -6005,7 +6005,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 27] Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
+      "text": "Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
       "options": [
         "Chauri Chaura Incident",
         "Jallianwala Bagh Massacre",
@@ -6020,7 +6020,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 27] In which year did Subhas Chandra Bose establish the Forward Bloc?",
+      "text": "In which year did Subhas Chandra Bose establish the Forward Bloc?",
       "options": [
         "1939",
         "1942",
@@ -6035,7 +6035,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 27] Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
+      "text": "Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
       "options": [
         "Treaty of Versailles",
         "Treaty of Brest-Litovsk",
@@ -6050,7 +6050,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 27] Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
+      "text": "Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
       "options": [
         "Germany's invasion of Poland",
         "Attack on Pearl Harbor",
@@ -6065,7 +6065,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 27] Where is the permanent headquarters of the International Court of Justice (ICJ)?",
+      "text": "Where is the permanent headquarters of the International Court of Justice (ICJ)?",
       "options": [
         "The Hague (Netherlands)",
         "Geneva (Switzerland)",
@@ -6080,7 +6080,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 28] What is the minimum quorum required to constitute a sitting of either House of Parliament?",
+      "text": "What is the minimum quorum required to constitute a sitting of either House of Parliament?",
       "options": [
         "One-tenth of the total membership",
         "One-fourth of the total membership",
@@ -6095,7 +6095,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 28] Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
+      "text": "Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
       "options": [
         "Adjournment Motion",
         "Question Hour",
@@ -6110,7 +6110,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 28] How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
+      "text": "How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
       "options": [
         "12",
         "2",
@@ -6125,7 +6125,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 28] Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
+      "text": "Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
       "options": [
         "Article 352",
         "Article 356",
@@ -6140,7 +6140,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 28] Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
+      "text": "Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
       "options": [
         "The Prime Minister",
         "The Speaker of Lok Sabha",
@@ -6155,7 +6155,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 28] Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
+      "text": "Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
       "options": [
         "Mandamus",
         "Habeas Corpus",
@@ -6170,7 +6170,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 28] What is the retirement age of a Supreme Court Judge in India?",
+      "text": "What is the retirement age of a Supreme Court Judge in India?",
       "options": [
         "65 years",
         "62 years",
@@ -6185,7 +6185,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 28] Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
+      "text": "Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
       "options": [
         "Lord Wellesley",
         "Lord Dalhousie",
@@ -6200,7 +6200,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 28] Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
+      "text": "Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
       "options": [
         "Gopal Krishna Gokhale",
         "Bal Gangadhar Tilak",
@@ -6215,7 +6215,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 28] Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
+      "text": "Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
       "options": [
         "Ambica Charan Mazumdar",
         "Annie Besant",
@@ -6230,7 +6230,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 28] Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
+      "text": "Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
       "options": [
         "Chauri Chaura Incident",
         "Jallianwala Bagh Massacre",
@@ -6245,7 +6245,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 28] In which year did Subhas Chandra Bose establish the Forward Bloc?",
+      "text": "In which year did Subhas Chandra Bose establish the Forward Bloc?",
       "options": [
         "1939",
         "1942",
@@ -6260,7 +6260,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 28] Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
+      "text": "Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
       "options": [
         "Treaty of Versailles",
         "Treaty of Brest-Litovsk",
@@ -6275,7 +6275,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 28] Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
+      "text": "Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
       "options": [
         "Germany's invasion of Poland",
         "Attack on Pearl Harbor",
@@ -6290,7 +6290,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 28] Where is the permanent headquarters of the International Court of Justice (ICJ)?",
+      "text": "Where is the permanent headquarters of the International Court of Justice (ICJ)?",
       "options": [
         "The Hague (Netherlands)",
         "Geneva (Switzerland)",
@@ -6305,7 +6305,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 29] What is the minimum quorum required to constitute a sitting of either House of Parliament?",
+      "text": "What is the minimum quorum required to constitute a sitting of either House of Parliament?",
       "options": [
         "One-tenth of the total membership",
         "One-fourth of the total membership",
@@ -6320,7 +6320,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 29] Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
+      "text": "Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
       "options": [
         "Adjournment Motion",
         "Question Hour",
@@ -6335,7 +6335,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 29] How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
+      "text": "How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
       "options": [
         "12",
         "2",
@@ -6350,7 +6350,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 29] Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
+      "text": "Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
       "options": [
         "Article 352",
         "Article 356",
@@ -6365,7 +6365,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 29] Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
+      "text": "Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
       "options": [
         "The Prime Minister",
         "The Speaker of Lok Sabha",
@@ -6380,7 +6380,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 29] Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
+      "text": "Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
       "options": [
         "Mandamus",
         "Habeas Corpus",
@@ -6395,7 +6395,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 29] What is the retirement age of a Supreme Court Judge in India?",
+      "text": "What is the retirement age of a Supreme Court Judge in India?",
       "options": [
         "65 years",
         "62 years",
@@ -6410,7 +6410,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 29] Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
+      "text": "Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
       "options": [
         "Lord Wellesley",
         "Lord Dalhousie",
@@ -6425,7 +6425,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 29] Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
+      "text": "Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
       "options": [
         "Gopal Krishna Gokhale",
         "Bal Gangadhar Tilak",
@@ -6440,7 +6440,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 29] Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
+      "text": "Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
       "options": [
         "Ambica Charan Mazumdar",
         "Annie Besant",
@@ -6455,7 +6455,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 29] Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
+      "text": "Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
       "options": [
         "Chauri Chaura Incident",
         "Jallianwala Bagh Massacre",
@@ -6470,7 +6470,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 29] In which year did Subhas Chandra Bose establish the Forward Bloc?",
+      "text": "In which year did Subhas Chandra Bose establish the Forward Bloc?",
       "options": [
         "1939",
         "1942",
@@ -6485,7 +6485,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 29] Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
+      "text": "Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
       "options": [
         "Treaty of Versailles",
         "Treaty of Brest-Litovsk",
@@ -6500,7 +6500,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 29] Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
+      "text": "Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
       "options": [
         "Germany's invasion of Poland",
         "Attack on Pearl Harbor",
@@ -6515,7 +6515,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 29] Where is the permanent headquarters of the International Court of Justice (ICJ)?",
+      "text": "Where is the permanent headquarters of the International Court of Justice (ICJ)?",
       "options": [
         "The Hague (Netherlands)",
         "Geneva (Switzerland)",
@@ -6530,7 +6530,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 30] What is the minimum quorum required to constitute a sitting of either House of Parliament?",
+      "text": "What is the minimum quorum required to constitute a sitting of either House of Parliament?",
       "options": [
         "One-tenth of the total membership",
         "One-fourth of the total membership",
@@ -6545,7 +6545,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 30] Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
+      "text": "Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
       "options": [
         "Adjournment Motion",
         "Question Hour",
@@ -6560,7 +6560,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 30] How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
+      "text": "How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
       "options": [
         "12",
         "2",
@@ -6575,7 +6575,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 30] Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
+      "text": "Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
       "options": [
         "Article 352",
         "Article 356",
@@ -6590,7 +6590,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 30] Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
+      "text": "Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
       "options": [
         "The Prime Minister",
         "The Speaker of Lok Sabha",
@@ -6605,7 +6605,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 30] Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
+      "text": "Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
       "options": [
         "Mandamus",
         "Habeas Corpus",
@@ -6620,7 +6620,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 30] What is the retirement age of a Supreme Court Judge in India?",
+      "text": "What is the retirement age of a Supreme Court Judge in India?",
       "options": [
         "65 years",
         "62 years",
@@ -6635,7 +6635,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 30] Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
+      "text": "Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
       "options": [
         "Lord Wellesley",
         "Lord Dalhousie",
@@ -6650,7 +6650,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 30] Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
+      "text": "Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
       "options": [
         "Gopal Krishna Gokhale",
         "Bal Gangadhar Tilak",
@@ -6665,7 +6665,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 30] Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
+      "text": "Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
       "options": [
         "Ambica Charan Mazumdar",
         "Annie Besant",
@@ -6680,7 +6680,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 30] Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
+      "text": "Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
       "options": [
         "Chauri Chaura Incident",
         "Jallianwala Bagh Massacre",
@@ -6695,7 +6695,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 30] In which year did Subhas Chandra Bose establish the Forward Bloc?",
+      "text": "In which year did Subhas Chandra Bose establish the Forward Bloc?",
       "options": [
         "1939",
         "1942",
@@ -6710,7 +6710,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 30] Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
+      "text": "Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
       "options": [
         "Treaty of Versailles",
         "Treaty of Brest-Litovsk",
@@ -6725,7 +6725,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 30] Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
+      "text": "Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
       "options": [
         "Germany's invasion of Poland",
         "Attack on Pearl Harbor",
@@ -6740,7 +6740,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 30] Where is the permanent headquarters of the International Court of Justice (ICJ)?",
+      "text": "Where is the permanent headquarters of the International Court of Justice (ICJ)?",
       "options": [
         "The Hague (Netherlands)",
         "Geneva (Switzerland)",
@@ -6755,7 +6755,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 31] What is the minimum quorum required to constitute a sitting of either House of Parliament?",
+      "text": "What is the minimum quorum required to constitute a sitting of either House of Parliament?",
       "options": [
         "One-tenth of the total membership",
         "One-fourth of the total membership",
@@ -6770,7 +6770,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 31] Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
+      "text": "Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
       "options": [
         "Adjournment Motion",
         "Question Hour",
@@ -6785,7 +6785,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 31] How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
+      "text": "How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
       "options": [
         "12",
         "2",
@@ -6800,7 +6800,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 31] Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
+      "text": "Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
       "options": [
         "Article 352",
         "Article 356",
@@ -6815,7 +6815,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 31] Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
+      "text": "Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
       "options": [
         "The Prime Minister",
         "The Speaker of Lok Sabha",
@@ -6830,7 +6830,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 31] Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
+      "text": "Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
       "options": [
         "Mandamus",
         "Habeas Corpus",
@@ -6845,7 +6845,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 31] What is the retirement age of a Supreme Court Judge in India?",
+      "text": "What is the retirement age of a Supreme Court Judge in India?",
       "options": [
         "65 years",
         "62 years",
@@ -6860,7 +6860,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 31] Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
+      "text": "Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
       "options": [
         "Lord Wellesley",
         "Lord Dalhousie",
@@ -6875,7 +6875,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 31] Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
+      "text": "Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
       "options": [
         "Gopal Krishna Gokhale",
         "Bal Gangadhar Tilak",
@@ -6890,7 +6890,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 31] Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
+      "text": "Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
       "options": [
         "Ambica Charan Mazumdar",
         "Annie Besant",
@@ -6905,7 +6905,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 31] Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
+      "text": "Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
       "options": [
         "Chauri Chaura Incident",
         "Jallianwala Bagh Massacre",
@@ -6920,7 +6920,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 31] In which year did Subhas Chandra Bose establish the Forward Bloc?",
+      "text": "In which year did Subhas Chandra Bose establish the Forward Bloc?",
       "options": [
         "1939",
         "1942",
@@ -6935,7 +6935,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 31] Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
+      "text": "Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
       "options": [
         "Treaty of Versailles",
         "Treaty of Brest-Litovsk",
@@ -6950,7 +6950,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 31] Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
+      "text": "Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
       "options": [
         "Germany's invasion of Poland",
         "Attack on Pearl Harbor",
@@ -6965,7 +6965,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 31] Where is the permanent headquarters of the International Court of Justice (ICJ)?",
+      "text": "Where is the permanent headquarters of the International Court of Justice (ICJ)?",
       "options": [
         "The Hague (Netherlands)",
         "Geneva (Switzerland)",
@@ -6980,7 +6980,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 32] What is the minimum quorum required to constitute a sitting of either House of Parliament?",
+      "text": "What is the minimum quorum required to constitute a sitting of either House of Parliament?",
       "options": [
         "One-tenth of the total membership",
         "One-fourth of the total membership",
@@ -6995,7 +6995,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 32] Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
+      "text": "Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
       "options": [
         "Adjournment Motion",
         "Question Hour",
@@ -7010,7 +7010,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 32] How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
+      "text": "How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
       "options": [
         "12",
         "2",
@@ -7025,7 +7025,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 32] Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
+      "text": "Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
       "options": [
         "Article 352",
         "Article 356",
@@ -7040,7 +7040,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 32] Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
+      "text": "Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
       "options": [
         "The Prime Minister",
         "The Speaker of Lok Sabha",
@@ -7055,7 +7055,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 32] Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
+      "text": "Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
       "options": [
         "Mandamus",
         "Habeas Corpus",
@@ -7070,7 +7070,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 32] What is the retirement age of a Supreme Court Judge in India?",
+      "text": "What is the retirement age of a Supreme Court Judge in India?",
       "options": [
         "65 years",
         "62 years",
@@ -7085,7 +7085,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 32] Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
+      "text": "Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
       "options": [
         "Lord Wellesley",
         "Lord Dalhousie",
@@ -7100,7 +7100,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 32] Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
+      "text": "Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
       "options": [
         "Gopal Krishna Gokhale",
         "Bal Gangadhar Tilak",
@@ -7115,7 +7115,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 32] Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
+      "text": "Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
       "options": [
         "Ambica Charan Mazumdar",
         "Annie Besant",
@@ -7130,7 +7130,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 32] Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
+      "text": "Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
       "options": [
         "Chauri Chaura Incident",
         "Jallianwala Bagh Massacre",
@@ -7145,7 +7145,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 32] In which year did Subhas Chandra Bose establish the Forward Bloc?",
+      "text": "In which year did Subhas Chandra Bose establish the Forward Bloc?",
       "options": [
         "1939",
         "1942",
@@ -7160,7 +7160,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 32] Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
+      "text": "Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
       "options": [
         "Treaty of Versailles",
         "Treaty of Brest-Litovsk",
@@ -7175,7 +7175,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 32] Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
+      "text": "Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
       "options": [
         "Germany's invasion of Poland",
         "Attack on Pearl Harbor",
@@ -7190,7 +7190,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 32] Where is the permanent headquarters of the International Court of Justice (ICJ)?",
+      "text": "Where is the permanent headquarters of the International Court of Justice (ICJ)?",
       "options": [
         "The Hague (Netherlands)",
         "Geneva (Switzerland)",
@@ -7205,7 +7205,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 33] What is the minimum quorum required to constitute a sitting of either House of Parliament?",
+      "text": "What is the minimum quorum required to constitute a sitting of either House of Parliament?",
       "options": [
         "One-tenth of the total membership",
         "One-fourth of the total membership",
@@ -7220,7 +7220,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 33] Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
+      "text": "Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
       "options": [
         "Adjournment Motion",
         "Question Hour",
@@ -7235,7 +7235,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 33] How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
+      "text": "How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
       "options": [
         "12",
         "2",
@@ -7250,7 +7250,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 33] Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
+      "text": "Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
       "options": [
         "Article 352",
         "Article 356",
@@ -7265,7 +7265,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 33] Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
+      "text": "Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
       "options": [
         "The Prime Minister",
         "The Speaker of Lok Sabha",
@@ -7280,7 +7280,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 33] Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
+      "text": "Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
       "options": [
         "Mandamus",
         "Habeas Corpus",
@@ -7295,7 +7295,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 33] What is the retirement age of a Supreme Court Judge in India?",
+      "text": "What is the retirement age of a Supreme Court Judge in India?",
       "options": [
         "65 years",
         "62 years",
@@ -7310,7 +7310,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 33] Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
+      "text": "Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
       "options": [
         "Lord Wellesley",
         "Lord Dalhousie",
@@ -7325,7 +7325,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 33] Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
+      "text": "Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
       "options": [
         "Gopal Krishna Gokhale",
         "Bal Gangadhar Tilak",
@@ -7340,7 +7340,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 33] Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
+      "text": "Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
       "options": [
         "Ambica Charan Mazumdar",
         "Annie Besant",
@@ -7355,7 +7355,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 33] Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
+      "text": "Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
       "options": [
         "Chauri Chaura Incident",
         "Jallianwala Bagh Massacre",
@@ -7370,7 +7370,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 33] In which year did Subhas Chandra Bose establish the Forward Bloc?",
+      "text": "In which year did Subhas Chandra Bose establish the Forward Bloc?",
       "options": [
         "1939",
         "1942",
@@ -7385,7 +7385,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 33] Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
+      "text": "Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
       "options": [
         "Treaty of Versailles",
         "Treaty of Brest-Litovsk",
@@ -7400,7 +7400,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 33] Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
+      "text": "Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
       "options": [
         "Germany's invasion of Poland",
         "Attack on Pearl Harbor",
@@ -7415,7 +7415,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 33] Where is the permanent headquarters of the International Court of Justice (ICJ)?",
+      "text": "Where is the permanent headquarters of the International Court of Justice (ICJ)?",
       "options": [
         "The Hague (Netherlands)",
         "Geneva (Switzerland)",
@@ -7430,7 +7430,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 34] What is the minimum quorum required to constitute a sitting of either House of Parliament?",
+      "text": "What is the minimum quorum required to constitute a sitting of either House of Parliament?",
       "options": [
         "One-tenth of the total membership",
         "One-fourth of the total membership",
@@ -7445,7 +7445,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 34] Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
+      "text": "Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
       "options": [
         "Adjournment Motion",
         "Question Hour",
@@ -7460,7 +7460,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 34] How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
+      "text": "How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
       "options": [
         "12",
         "2",
@@ -7475,7 +7475,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 34] Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
+      "text": "Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
       "options": [
         "Article 352",
         "Article 356",
@@ -7490,7 +7490,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 34] Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
+      "text": "Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
       "options": [
         "The Prime Minister",
         "The Speaker of Lok Sabha",
@@ -7505,7 +7505,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 34] Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
+      "text": "Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
       "options": [
         "Mandamus",
         "Habeas Corpus",
@@ -7520,7 +7520,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 34] What is the retirement age of a Supreme Court Judge in India?",
+      "text": "What is the retirement age of a Supreme Court Judge in India?",
       "options": [
         "65 years",
         "62 years",
@@ -7535,7 +7535,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 34] Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
+      "text": "Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
       "options": [
         "Lord Wellesley",
         "Lord Dalhousie",
@@ -7550,7 +7550,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 34] Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
+      "text": "Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
       "options": [
         "Gopal Krishna Gokhale",
         "Bal Gangadhar Tilak",
@@ -7565,7 +7565,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 34] Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
+      "text": "Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
       "options": [
         "Ambica Charan Mazumdar",
         "Annie Besant",
@@ -7580,7 +7580,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 34] Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
+      "text": "Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
       "options": [
         "Chauri Chaura Incident",
         "Jallianwala Bagh Massacre",
@@ -7595,7 +7595,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 34] In which year did Subhas Chandra Bose establish the Forward Bloc?",
+      "text": "In which year did Subhas Chandra Bose establish the Forward Bloc?",
       "options": [
         "1939",
         "1942",
@@ -7610,7 +7610,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 34] Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
+      "text": "Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
       "options": [
         "Treaty of Versailles",
         "Treaty of Brest-Litovsk",
@@ -7625,7 +7625,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 34] Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
+      "text": "Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
       "options": [
         "Germany's invasion of Poland",
         "Attack on Pearl Harbor",
@@ -7640,7 +7640,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 34] Where is the permanent headquarters of the International Court of Justice (ICJ)?",
+      "text": "Where is the permanent headquarters of the International Court of Justice (ICJ)?",
       "options": [
         "The Hague (Netherlands)",
         "Geneva (Switzerland)",
@@ -7655,7 +7655,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 35] What is the minimum quorum required to constitute a sitting of either House of Parliament?",
+      "text": "What is the minimum quorum required to constitute a sitting of either House of Parliament?",
       "options": [
         "One-tenth of the total membership",
         "One-fourth of the total membership",
@@ -7670,7 +7670,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 35] Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
+      "text": "Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
       "options": [
         "Adjournment Motion",
         "Question Hour",
@@ -7685,7 +7685,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 35] How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
+      "text": "How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
       "options": [
         "12",
         "2",
@@ -7700,7 +7700,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 35] Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
+      "text": "Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
       "options": [
         "Article 352",
         "Article 356",
@@ -7715,7 +7715,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 35] Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
+      "text": "Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
       "options": [
         "The Prime Minister",
         "The Speaker of Lok Sabha",
@@ -7730,7 +7730,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 35] Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
+      "text": "Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
       "options": [
         "Mandamus",
         "Habeas Corpus",
@@ -7745,7 +7745,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 35] What is the retirement age of a Supreme Court Judge in India?",
+      "text": "What is the retirement age of a Supreme Court Judge in India?",
       "options": [
         "65 years",
         "62 years",
@@ -7760,7 +7760,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 35] Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
+      "text": "Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
       "options": [
         "Lord Wellesley",
         "Lord Dalhousie",
@@ -7775,7 +7775,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 35] Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
+      "text": "Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
       "options": [
         "Gopal Krishna Gokhale",
         "Bal Gangadhar Tilak",
@@ -7790,7 +7790,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 35] Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
+      "text": "Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
       "options": [
         "Ambica Charan Mazumdar",
         "Annie Besant",
@@ -7805,7 +7805,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 35] Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
+      "text": "Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
       "options": [
         "Chauri Chaura Incident",
         "Jallianwala Bagh Massacre",
@@ -7820,7 +7820,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 35] In which year did Subhas Chandra Bose establish the Forward Bloc?",
+      "text": "In which year did Subhas Chandra Bose establish the Forward Bloc?",
       "options": [
         "1939",
         "1942",
@@ -7835,7 +7835,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 35] Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
+      "text": "Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
       "options": [
         "Treaty of Versailles",
         "Treaty of Brest-Litovsk",
@@ -7850,7 +7850,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 35] Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
+      "text": "Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
       "options": [
         "Germany's invasion of Poland",
         "Attack on Pearl Harbor",
@@ -7865,7 +7865,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 35] Where is the permanent headquarters of the International Court of Justice (ICJ)?",
+      "text": "Where is the permanent headquarters of the International Court of Justice (ICJ)?",
       "options": [
         "The Hague (Netherlands)",
         "Geneva (Switzerland)",
@@ -7880,7 +7880,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 36] What is the minimum quorum required to constitute a sitting of either House of Parliament?",
+      "text": "What is the minimum quorum required to constitute a sitting of either House of Parliament?",
       "options": [
         "One-tenth of the total membership",
         "One-fourth of the total membership",
@@ -7895,7 +7895,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 36] Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
+      "text": "Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
       "options": [
         "Adjournment Motion",
         "Question Hour",
@@ -7910,7 +7910,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 36] How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
+      "text": "How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
       "options": [
         "12",
         "2",
@@ -7925,7 +7925,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 36] Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
+      "text": "Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
       "options": [
         "Article 352",
         "Article 356",
@@ -7940,7 +7940,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 36] Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
+      "text": "Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
       "options": [
         "The Prime Minister",
         "The Speaker of Lok Sabha",
@@ -7955,7 +7955,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 36] Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
+      "text": "Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
       "options": [
         "Mandamus",
         "Habeas Corpus",
@@ -7970,7 +7970,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 36] What is the retirement age of a Supreme Court Judge in India?",
+      "text": "What is the retirement age of a Supreme Court Judge in India?",
       "options": [
         "65 years",
         "62 years",
@@ -7985,7 +7985,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 36] Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
+      "text": "Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
       "options": [
         "Lord Wellesley",
         "Lord Dalhousie",
@@ -8000,7 +8000,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 36] Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
+      "text": "Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
       "options": [
         "Gopal Krishna Gokhale",
         "Bal Gangadhar Tilak",
@@ -8015,7 +8015,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 36] Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
+      "text": "Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
       "options": [
         "Ambica Charan Mazumdar",
         "Annie Besant",
@@ -8030,7 +8030,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 36] Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
+      "text": "Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
       "options": [
         "Chauri Chaura Incident",
         "Jallianwala Bagh Massacre",
@@ -8045,7 +8045,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 36] In which year did Subhas Chandra Bose establish the Forward Bloc?",
+      "text": "In which year did Subhas Chandra Bose establish the Forward Bloc?",
       "options": [
         "1939",
         "1942",
@@ -8060,7 +8060,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 36] Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
+      "text": "Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
       "options": [
         "Treaty of Versailles",
         "Treaty of Brest-Litovsk",
@@ -8075,7 +8075,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 36] Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
+      "text": "Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
       "options": [
         "Germany's invasion of Poland",
         "Attack on Pearl Harbor",
@@ -8090,7 +8090,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 36] Where is the permanent headquarters of the International Court of Justice (ICJ)?",
+      "text": "Where is the permanent headquarters of the International Court of Justice (ICJ)?",
       "options": [
         "The Hague (Netherlands)",
         "Geneva (Switzerland)",
@@ -8105,7 +8105,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 37] What is the minimum quorum required to constitute a sitting of either House of Parliament?",
+      "text": "What is the minimum quorum required to constitute a sitting of either House of Parliament?",
       "options": [
         "One-tenth of the total membership",
         "One-fourth of the total membership",
@@ -8120,7 +8120,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 37] Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
+      "text": "Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
       "options": [
         "Adjournment Motion",
         "Question Hour",
@@ -8135,7 +8135,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 37] How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
+      "text": "How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
       "options": [
         "12",
         "2",
@@ -8150,7 +8150,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 37] Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
+      "text": "Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
       "options": [
         "Article 352",
         "Article 356",
@@ -8165,7 +8165,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 37] Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
+      "text": "Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
       "options": [
         "The Prime Minister",
         "The Speaker of Lok Sabha",
@@ -8180,7 +8180,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 37] Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
+      "text": "Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
       "options": [
         "Mandamus",
         "Habeas Corpus",
@@ -8195,7 +8195,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 37] What is the retirement age of a Supreme Court Judge in India?",
+      "text": "What is the retirement age of a Supreme Court Judge in India?",
       "options": [
         "65 years",
         "62 years",
@@ -8210,7 +8210,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 37] Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
+      "text": "Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
       "options": [
         "Lord Wellesley",
         "Lord Dalhousie",
@@ -8225,7 +8225,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 37] Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
+      "text": "Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
       "options": [
         "Gopal Krishna Gokhale",
         "Bal Gangadhar Tilak",
@@ -8240,7 +8240,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 37] Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
+      "text": "Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
       "options": [
         "Ambica Charan Mazumdar",
         "Annie Besant",
@@ -8255,7 +8255,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 37] Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
+      "text": "Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
       "options": [
         "Chauri Chaura Incident",
         "Jallianwala Bagh Massacre",
@@ -8270,7 +8270,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 37] In which year did Subhas Chandra Bose establish the Forward Bloc?",
+      "text": "In which year did Subhas Chandra Bose establish the Forward Bloc?",
       "options": [
         "1939",
         "1942",
@@ -8285,7 +8285,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 37] Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
+      "text": "Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
       "options": [
         "Treaty of Versailles",
         "Treaty of Brest-Litovsk",
@@ -8300,7 +8300,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 37] Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
+      "text": "Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
       "options": [
         "Germany's invasion of Poland",
         "Attack on Pearl Harbor",
@@ -8315,7 +8315,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 37] Where is the permanent headquarters of the International Court of Justice (ICJ)?",
+      "text": "Where is the permanent headquarters of the International Court of Justice (ICJ)?",
       "options": [
         "The Hague (Netherlands)",
         "Geneva (Switzerland)",
@@ -8330,7 +8330,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 38] What is the minimum quorum required to constitute a sitting of either House of Parliament?",
+      "text": "What is the minimum quorum required to constitute a sitting of either House of Parliament?",
       "options": [
         "One-tenth of the total membership",
         "One-fourth of the total membership",
@@ -8345,7 +8345,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 38] Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
+      "text": "Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
       "options": [
         "Adjournment Motion",
         "Question Hour",
@@ -8360,7 +8360,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 38] How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
+      "text": "How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
       "options": [
         "12",
         "2",
@@ -8375,7 +8375,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 38] Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
+      "text": "Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
       "options": [
         "Article 352",
         "Article 356",
@@ -8390,7 +8390,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 38] Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
+      "text": "Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
       "options": [
         "The Prime Minister",
         "The Speaker of Lok Sabha",
@@ -8405,7 +8405,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 38] Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
+      "text": "Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
       "options": [
         "Mandamus",
         "Habeas Corpus",
@@ -8420,7 +8420,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 38] What is the retirement age of a Supreme Court Judge in India?",
+      "text": "What is the retirement age of a Supreme Court Judge in India?",
       "options": [
         "65 years",
         "62 years",
@@ -8435,7 +8435,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 38] Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
+      "text": "Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
       "options": [
         "Lord Wellesley",
         "Lord Dalhousie",
@@ -8450,7 +8450,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 38] Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
+      "text": "Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
       "options": [
         "Gopal Krishna Gokhale",
         "Bal Gangadhar Tilak",
@@ -8465,7 +8465,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 38] Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
+      "text": "Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
       "options": [
         "Ambica Charan Mazumdar",
         "Annie Besant",
@@ -8480,7 +8480,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 38] Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
+      "text": "Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
       "options": [
         "Chauri Chaura Incident",
         "Jallianwala Bagh Massacre",
@@ -8495,7 +8495,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 38] In which year did Subhas Chandra Bose establish the Forward Bloc?",
+      "text": "In which year did Subhas Chandra Bose establish the Forward Bloc?",
       "options": [
         "1939",
         "1942",
@@ -8510,7 +8510,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 38] Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
+      "text": "Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
       "options": [
         "Treaty of Versailles",
         "Treaty of Brest-Litovsk",
@@ -8525,7 +8525,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 38] Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
+      "text": "Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
       "options": [
         "Germany's invasion of Poland",
         "Attack on Pearl Harbor",
@@ -8540,7 +8540,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 38] Where is the permanent headquarters of the International Court of Justice (ICJ)?",
+      "text": "Where is the permanent headquarters of the International Court of Justice (ICJ)?",
       "options": [
         "The Hague (Netherlands)",
         "Geneva (Switzerland)",
@@ -8555,7 +8555,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 39] What is the minimum quorum required to constitute a sitting of either House of Parliament?",
+      "text": "What is the minimum quorum required to constitute a sitting of either House of Parliament?",
       "options": [
         "One-tenth of the total membership",
         "One-fourth of the total membership",
@@ -8570,7 +8570,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 39] Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
+      "text": "Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
       "options": [
         "Adjournment Motion",
         "Question Hour",
@@ -8585,7 +8585,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 39] How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
+      "text": "How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
       "options": [
         "12",
         "2",
@@ -8600,7 +8600,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 39] Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
+      "text": "Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
       "options": [
         "Article 352",
         "Article 356",
@@ -8615,7 +8615,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 39] Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
+      "text": "Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
       "options": [
         "The Prime Minister",
         "The Speaker of Lok Sabha",
@@ -8630,7 +8630,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 39] Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
+      "text": "Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
       "options": [
         "Mandamus",
         "Habeas Corpus",
@@ -8645,7 +8645,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 39] What is the retirement age of a Supreme Court Judge in India?",
+      "text": "What is the retirement age of a Supreme Court Judge in India?",
       "options": [
         "65 years",
         "62 years",
@@ -8660,7 +8660,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 39] Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
+      "text": "Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
       "options": [
         "Lord Wellesley",
         "Lord Dalhousie",
@@ -8675,7 +8675,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 39] Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
+      "text": "Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
       "options": [
         "Gopal Krishna Gokhale",
         "Bal Gangadhar Tilak",
@@ -8690,7 +8690,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 39] Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
+      "text": "Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
       "options": [
         "Ambica Charan Mazumdar",
         "Annie Besant",
@@ -8705,7 +8705,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 39] Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
+      "text": "Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
       "options": [
         "Chauri Chaura Incident",
         "Jallianwala Bagh Massacre",
@@ -8720,7 +8720,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 39] In which year did Subhas Chandra Bose establish the Forward Bloc?",
+      "text": "In which year did Subhas Chandra Bose establish the Forward Bloc?",
       "options": [
         "1939",
         "1942",
@@ -8735,7 +8735,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 39] Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
+      "text": "Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
       "options": [
         "Treaty of Versailles",
         "Treaty of Brest-Litovsk",
@@ -8750,7 +8750,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 39] Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
+      "text": "Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
       "options": [
         "Germany's invasion of Poland",
         "Attack on Pearl Harbor",
@@ -8765,7 +8765,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 39] Where is the permanent headquarters of the International Court of Justice (ICJ)?",
+      "text": "Where is the permanent headquarters of the International Court of Justice (ICJ)?",
       "options": [
         "The Hague (Netherlands)",
         "Geneva (Switzerland)",
@@ -8780,7 +8780,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 40] What is the minimum quorum required to constitute a sitting of either House of Parliament?",
+      "text": "What is the minimum quorum required to constitute a sitting of either House of Parliament?",
       "options": [
         "One-tenth of the total membership",
         "One-fourth of the total membership",
@@ -8795,7 +8795,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 40] Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
+      "text": "Which Parliamentary device allows members to raise a matter of urgent public importance without prior notice, suspending normal business?",
       "options": [
         "Adjournment Motion",
         "Question Hour",
@@ -8810,7 +8810,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 40] How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
+      "text": "How many members can the President nominate to the Rajya Sabha from fields of literature, science, art, and social service?",
       "options": [
         "12",
         "2",
@@ -8825,7 +8825,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 40] Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
+      "text": "Under which Article can the President of India declare a National Emergency due to war, external aggression, or armed rebellion?",
       "options": [
         "Article 352",
         "Article 356",
@@ -8840,7 +8840,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "topic": "The Union Executive (President, Prime Minister & Council of Ministers)",
       "difficulty": "Moderate",
-      "text": "[Set 40] Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
+      "text": "Who presides over the meetings of the Union Cabinet and acts as chief advisor to the President?",
       "options": [
         "The Prime Minister",
         "The Speaker of Lok Sabha",
@@ -8855,7 +8855,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 40] Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
+      "text": "Which writ is issued by the Supreme Court or High Court to compel a public official to perform a legal duty?",
       "options": [
         "Mandamus",
         "Habeas Corpus",
@@ -8870,7 +8870,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "topic": "The Judiciary (Supreme Court, High Courts & Subordinate Courts)",
       "difficulty": "Moderate",
-      "text": "[Set 40] What is the retirement age of a Supreme Court Judge in India?",
+      "text": "What is the retirement age of a Supreme Court Judge in India?",
       "options": [
         "65 years",
         "62 years",
@@ -8885,7 +8885,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 40] Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
+      "text": "Which Viceroy introduced the Subsidiary Alliance system, forcing Indian rulers to maintain British troops?",
       "options": [
         "Lord Wellesley",
         "Lord Dalhousie",
@@ -8900,7 +8900,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 40] Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
+      "text": "Who founded the Servants of India Society in 1905 and was a leading Early Nationalist?",
       "options": [
         "Gopal Krishna Gokhale",
         "Bal Gangadhar Tilak",
@@ -8915,7 +8915,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "topic": "The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists",
       "difficulty": "Moderate",
-      "text": "[Set 40] Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
+      "text": "Who presided over the historic 1916 Lucknow Session that saw the Lucknow Pact between Congress and Muslim League?",
       "options": [
         "Ambica Charan Mazumdar",
         "Annie Besant",
@@ -8930,7 +8930,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 40] Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
+      "text": "Which event in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement?",
       "options": [
         "Chauri Chaura Incident",
         "Jallianwala Bagh Massacre",
@@ -8945,7 +8945,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 40] In which year did Subhas Chandra Bose establish the Forward Bloc?",
+      "text": "In which year did Subhas Chandra Bose establish the Forward Bloc?",
       "options": [
         "1939",
         "1942",
@@ -8960,7 +8960,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 40] Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
+      "text": "Which treaty placed full 'war guilt' and heavy reparations on Germany in 1919?",
       "options": [
         "Treaty of Versailles",
         "Treaty of Brest-Litovsk",
@@ -8975,7 +8975,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "topic": "The Contemporary World: First & Second World Wars, Rise of Dictatorships",
       "difficulty": "Moderate",
-      "text": "[Set 40] Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
+      "text": "Which immediate event triggered the outbreak of the Second World War on 1 September 1939?",
       "options": [
         "Germany's invasion of Poland",
         "Attack on Pearl Harbor",
@@ -8990,7 +8990,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 40] Where is the permanent headquarters of the International Court of Justice (ICJ)?",
+      "text": "Where is the permanent headquarters of the International Court of Justice (ICJ)?",
       "options": [
         "The Hague (Netherlands)",
         "Geneva (Switzerland)",
@@ -9008,7 +9008,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 1] State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
+      "text": "State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
       "ans": "1. Money Bills can only be introduced in Lok Sabha. 2. A No-Confidence Motion against the Council of Ministers can only be passed in Lok Sabha.",
       "sol": "Articles 75(3) and 110 establish Lok Sabha supremacy on confidence and money bills.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9017,7 +9017,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 1] Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
+      "text": "Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
       "ans": "1. Armed struggle to liberate India from British rule. 2. Mobilising overseas Indians ('Total Mobilisation') and forming the Provisional Government of Free India.",
       "sol": "INA fought under slogans 'Delhi Chalo' and 'Jai Hind'.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9026,7 +9026,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
+      "text": "Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
       "ans": "Founders: Jawaharlal Nehru (India), Josip Broz Tito (Yugoslavia), Gamal Abdel Nasser (Egypt). Objective: Maintain independence from Cold War military blocs.",
       "sol": "NAM promoted peaceful coexistence (Panchsheel) and anti-colonialism.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9035,7 +9035,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 2] State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
+      "text": "State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
       "ans": "1. Money Bills can only be introduced in Lok Sabha. 2. A No-Confidence Motion against the Council of Ministers can only be passed in Lok Sabha.",
       "sol": "Articles 75(3) and 110 establish Lok Sabha supremacy on confidence and money bills.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9044,7 +9044,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 2] Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
+      "text": "Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
       "ans": "1. Armed struggle to liberate India from British rule. 2. Mobilising overseas Indians ('Total Mobilisation') and forming the Provisional Government of Free India.",
       "sol": "INA fought under slogans 'Delhi Chalo' and 'Jai Hind'.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9053,7 +9053,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
+      "text": "Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
       "ans": "Founders: Jawaharlal Nehru (India), Josip Broz Tito (Yugoslavia), Gamal Abdel Nasser (Egypt). Objective: Maintain independence from Cold War military blocs.",
       "sol": "NAM promoted peaceful coexistence (Panchsheel) and anti-colonialism.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9062,7 +9062,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 3] State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
+      "text": "State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
       "ans": "1. Money Bills can only be introduced in Lok Sabha. 2. A No-Confidence Motion against the Council of Ministers can only be passed in Lok Sabha.",
       "sol": "Articles 75(3) and 110 establish Lok Sabha supremacy on confidence and money bills.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9071,7 +9071,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 3] Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
+      "text": "Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
       "ans": "1. Armed struggle to liberate India from British rule. 2. Mobilising overseas Indians ('Total Mobilisation') and forming the Provisional Government of Free India.",
       "sol": "INA fought under slogans 'Delhi Chalo' and 'Jai Hind'.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9080,7 +9080,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
+      "text": "Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
       "ans": "Founders: Jawaharlal Nehru (India), Josip Broz Tito (Yugoslavia), Gamal Abdel Nasser (Egypt). Objective: Maintain independence from Cold War military blocs.",
       "sol": "NAM promoted peaceful coexistence (Panchsheel) and anti-colonialism.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9089,7 +9089,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 4] State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
+      "text": "State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
       "ans": "1. Money Bills can only be introduced in Lok Sabha. 2. A No-Confidence Motion against the Council of Ministers can only be passed in Lok Sabha.",
       "sol": "Articles 75(3) and 110 establish Lok Sabha supremacy on confidence and money bills.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9098,7 +9098,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 4] Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
+      "text": "Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
       "ans": "1. Armed struggle to liberate India from British rule. 2. Mobilising overseas Indians ('Total Mobilisation') and forming the Provisional Government of Free India.",
       "sol": "INA fought under slogans 'Delhi Chalo' and 'Jai Hind'.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9107,7 +9107,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
+      "text": "Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
       "ans": "Founders: Jawaharlal Nehru (India), Josip Broz Tito (Yugoslavia), Gamal Abdel Nasser (Egypt). Objective: Maintain independence from Cold War military blocs.",
       "sol": "NAM promoted peaceful coexistence (Panchsheel) and anti-colonialism.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9116,7 +9116,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 5] State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
+      "text": "State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
       "ans": "1. Money Bills can only be introduced in Lok Sabha. 2. A No-Confidence Motion against the Council of Ministers can only be passed in Lok Sabha.",
       "sol": "Articles 75(3) and 110 establish Lok Sabha supremacy on confidence and money bills.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9125,7 +9125,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 5] Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
+      "text": "Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
       "ans": "1. Armed struggle to liberate India from British rule. 2. Mobilising overseas Indians ('Total Mobilisation') and forming the Provisional Government of Free India.",
       "sol": "INA fought under slogans 'Delhi Chalo' and 'Jai Hind'.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9134,7 +9134,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
+      "text": "Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
       "ans": "Founders: Jawaharlal Nehru (India), Josip Broz Tito (Yugoslavia), Gamal Abdel Nasser (Egypt). Objective: Maintain independence from Cold War military blocs.",
       "sol": "NAM promoted peaceful coexistence (Panchsheel) and anti-colonialism.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9143,7 +9143,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 6] State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
+      "text": "State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
       "ans": "1. Money Bills can only be introduced in Lok Sabha. 2. A No-Confidence Motion against the Council of Ministers can only be passed in Lok Sabha.",
       "sol": "Articles 75(3) and 110 establish Lok Sabha supremacy on confidence and money bills.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9152,7 +9152,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 6] Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
+      "text": "Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
       "ans": "1. Armed struggle to liberate India from British rule. 2. Mobilising overseas Indians ('Total Mobilisation') and forming the Provisional Government of Free India.",
       "sol": "INA fought under slogans 'Delhi Chalo' and 'Jai Hind'.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9161,7 +9161,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
+      "text": "Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
       "ans": "Founders: Jawaharlal Nehru (India), Josip Broz Tito (Yugoslavia), Gamal Abdel Nasser (Egypt). Objective: Maintain independence from Cold War military blocs.",
       "sol": "NAM promoted peaceful coexistence (Panchsheel) and anti-colonialism.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9170,7 +9170,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 7] State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
+      "text": "State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
       "ans": "1. Money Bills can only be introduced in Lok Sabha. 2. A No-Confidence Motion against the Council of Ministers can only be passed in Lok Sabha.",
       "sol": "Articles 75(3) and 110 establish Lok Sabha supremacy on confidence and money bills.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9179,7 +9179,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 7] Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
+      "text": "Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
       "ans": "1. Armed struggle to liberate India from British rule. 2. Mobilising overseas Indians ('Total Mobilisation') and forming the Provisional Government of Free India.",
       "sol": "INA fought under slogans 'Delhi Chalo' and 'Jai Hind'.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9188,7 +9188,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
+      "text": "Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
       "ans": "Founders: Jawaharlal Nehru (India), Josip Broz Tito (Yugoslavia), Gamal Abdel Nasser (Egypt). Objective: Maintain independence from Cold War military blocs.",
       "sol": "NAM promoted peaceful coexistence (Panchsheel) and anti-colonialism.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9197,7 +9197,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 8] State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
+      "text": "State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
       "ans": "1. Money Bills can only be introduced in Lok Sabha. 2. A No-Confidence Motion against the Council of Ministers can only be passed in Lok Sabha.",
       "sol": "Articles 75(3) and 110 establish Lok Sabha supremacy on confidence and money bills.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9206,7 +9206,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 8] Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
+      "text": "Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
       "ans": "1. Armed struggle to liberate India from British rule. 2. Mobilising overseas Indians ('Total Mobilisation') and forming the Provisional Government of Free India.",
       "sol": "INA fought under slogans 'Delhi Chalo' and 'Jai Hind'.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9215,7 +9215,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
+      "text": "Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
       "ans": "Founders: Jawaharlal Nehru (India), Josip Broz Tito (Yugoslavia), Gamal Abdel Nasser (Egypt). Objective: Maintain independence from Cold War military blocs.",
       "sol": "NAM promoted peaceful coexistence (Panchsheel) and anti-colonialism.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9224,7 +9224,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 9] State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
+      "text": "State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
       "ans": "1. Money Bills can only be introduced in Lok Sabha. 2. A No-Confidence Motion against the Council of Ministers can only be passed in Lok Sabha.",
       "sol": "Articles 75(3) and 110 establish Lok Sabha supremacy on confidence and money bills.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9233,7 +9233,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 9] Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
+      "text": "Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
       "ans": "1. Armed struggle to liberate India from British rule. 2. Mobilising overseas Indians ('Total Mobilisation') and forming the Provisional Government of Free India.",
       "sol": "INA fought under slogans 'Delhi Chalo' and 'Jai Hind'.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9242,7 +9242,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
+      "text": "Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
       "ans": "Founders: Jawaharlal Nehru (India), Josip Broz Tito (Yugoslavia), Gamal Abdel Nasser (Egypt). Objective: Maintain independence from Cold War military blocs.",
       "sol": "NAM promoted peaceful coexistence (Panchsheel) and anti-colonialism.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9251,7 +9251,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 10] State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
+      "text": "State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
       "ans": "1. Money Bills can only be introduced in Lok Sabha. 2. A No-Confidence Motion against the Council of Ministers can only be passed in Lok Sabha.",
       "sol": "Articles 75(3) and 110 establish Lok Sabha supremacy on confidence and money bills.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9260,7 +9260,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 10] Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
+      "text": "Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
       "ans": "1. Armed struggle to liberate India from British rule. 2. Mobilising overseas Indians ('Total Mobilisation') and forming the Provisional Government of Free India.",
       "sol": "INA fought under slogans 'Delhi Chalo' and 'Jai Hind'.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9269,7 +9269,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
+      "text": "Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
       "ans": "Founders: Jawaharlal Nehru (India), Josip Broz Tito (Yugoslavia), Gamal Abdel Nasser (Egypt). Objective: Maintain independence from Cold War military blocs.",
       "sol": "NAM promoted peaceful coexistence (Panchsheel) and anti-colonialism.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9278,7 +9278,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 11] State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
+      "text": "State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
       "ans": "1. Money Bills can only be introduced in Lok Sabha. 2. A No-Confidence Motion against the Council of Ministers can only be passed in Lok Sabha.",
       "sol": "Articles 75(3) and 110 establish Lok Sabha supremacy on confidence and money bills.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9287,7 +9287,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 11] Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
+      "text": "Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
       "ans": "1. Armed struggle to liberate India from British rule. 2. Mobilising overseas Indians ('Total Mobilisation') and forming the Provisional Government of Free India.",
       "sol": "INA fought under slogans 'Delhi Chalo' and 'Jai Hind'.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9296,7 +9296,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
+      "text": "Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
       "ans": "Founders: Jawaharlal Nehru (India), Josip Broz Tito (Yugoslavia), Gamal Abdel Nasser (Egypt). Objective: Maintain independence from Cold War military blocs.",
       "sol": "NAM promoted peaceful coexistence (Panchsheel) and anti-colonialism.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9305,7 +9305,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 12] State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
+      "text": "State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
       "ans": "1. Money Bills can only be introduced in Lok Sabha. 2. A No-Confidence Motion against the Council of Ministers can only be passed in Lok Sabha.",
       "sol": "Articles 75(3) and 110 establish Lok Sabha supremacy on confidence and money bills.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9314,7 +9314,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 12] Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
+      "text": "Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
       "ans": "1. Armed struggle to liberate India from British rule. 2. Mobilising overseas Indians ('Total Mobilisation') and forming the Provisional Government of Free India.",
       "sol": "INA fought under slogans 'Delhi Chalo' and 'Jai Hind'.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9323,7 +9323,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
+      "text": "Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
       "ans": "Founders: Jawaharlal Nehru (India), Josip Broz Tito (Yugoslavia), Gamal Abdel Nasser (Egypt). Objective: Maintain independence from Cold War military blocs.",
       "sol": "NAM promoted peaceful coexistence (Panchsheel) and anti-colonialism.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9332,7 +9332,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 13] State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
+      "text": "State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
       "ans": "1. Money Bills can only be introduced in Lok Sabha. 2. A No-Confidence Motion against the Council of Ministers can only be passed in Lok Sabha.",
       "sol": "Articles 75(3) and 110 establish Lok Sabha supremacy on confidence and money bills.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9341,7 +9341,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 13] Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
+      "text": "Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
       "ans": "1. Armed struggle to liberate India from British rule. 2. Mobilising overseas Indians ('Total Mobilisation') and forming the Provisional Government of Free India.",
       "sol": "INA fought under slogans 'Delhi Chalo' and 'Jai Hind'.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9350,7 +9350,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
+      "text": "Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
       "ans": "Founders: Jawaharlal Nehru (India), Josip Broz Tito (Yugoslavia), Gamal Abdel Nasser (Egypt). Objective: Maintain independence from Cold War military blocs.",
       "sol": "NAM promoted peaceful coexistence (Panchsheel) and anti-colonialism.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9359,7 +9359,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 14] State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
+      "text": "State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
       "ans": "1. Money Bills can only be introduced in Lok Sabha. 2. A No-Confidence Motion against the Council of Ministers can only be passed in Lok Sabha.",
       "sol": "Articles 75(3) and 110 establish Lok Sabha supremacy on confidence and money bills.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9368,7 +9368,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 14] Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
+      "text": "Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
       "ans": "1. Armed struggle to liberate India from British rule. 2. Mobilising overseas Indians ('Total Mobilisation') and forming the Provisional Government of Free India.",
       "sol": "INA fought under slogans 'Delhi Chalo' and 'Jai Hind'.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9377,7 +9377,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
+      "text": "Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
       "ans": "Founders: Jawaharlal Nehru (India), Josip Broz Tito (Yugoslavia), Gamal Abdel Nasser (Egypt). Objective: Maintain independence from Cold War military blocs.",
       "sol": "NAM promoted peaceful coexistence (Panchsheel) and anti-colonialism.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9386,7 +9386,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 15] State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
+      "text": "State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
       "ans": "1. Money Bills can only be introduced in Lok Sabha. 2. A No-Confidence Motion against the Council of Ministers can only be passed in Lok Sabha.",
       "sol": "Articles 75(3) and 110 establish Lok Sabha supremacy on confidence and money bills.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9395,7 +9395,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 15] Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
+      "text": "Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
       "ans": "1. Armed struggle to liberate India from British rule. 2. Mobilising overseas Indians ('Total Mobilisation') and forming the Provisional Government of Free India.",
       "sol": "INA fought under slogans 'Delhi Chalo' and 'Jai Hind'.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9404,7 +9404,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 15] Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
+      "text": "Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
       "ans": "Founders: Jawaharlal Nehru (India), Josip Broz Tito (Yugoslavia), Gamal Abdel Nasser (Egypt). Objective: Maintain independence from Cold War military blocs.",
       "sol": "NAM promoted peaceful coexistence (Panchsheel) and anti-colonialism.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9413,7 +9413,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 16] State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
+      "text": "State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
       "ans": "1. Money Bills can only be introduced in Lok Sabha. 2. A No-Confidence Motion against the Council of Ministers can only be passed in Lok Sabha.",
       "sol": "Articles 75(3) and 110 establish Lok Sabha supremacy on confidence and money bills.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9422,7 +9422,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 16] Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
+      "text": "Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
       "ans": "1. Armed struggle to liberate India from British rule. 2. Mobilising overseas Indians ('Total Mobilisation') and forming the Provisional Government of Free India.",
       "sol": "INA fought under slogans 'Delhi Chalo' and 'Jai Hind'.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9431,7 +9431,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 16] Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
+      "text": "Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
       "ans": "Founders: Jawaharlal Nehru (India), Josip Broz Tito (Yugoslavia), Gamal Abdel Nasser (Egypt). Objective: Maintain independence from Cold War military blocs.",
       "sol": "NAM promoted peaceful coexistence (Panchsheel) and anti-colonialism.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9440,7 +9440,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 17] State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
+      "text": "State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
       "ans": "1. Money Bills can only be introduced in Lok Sabha. 2. A No-Confidence Motion against the Council of Ministers can only be passed in Lok Sabha.",
       "sol": "Articles 75(3) and 110 establish Lok Sabha supremacy on confidence and money bills.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9449,7 +9449,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 17] Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
+      "text": "Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
       "ans": "1. Armed struggle to liberate India from British rule. 2. Mobilising overseas Indians ('Total Mobilisation') and forming the Provisional Government of Free India.",
       "sol": "INA fought under slogans 'Delhi Chalo' and 'Jai Hind'.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9458,7 +9458,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 17] Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
+      "text": "Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
       "ans": "Founders: Jawaharlal Nehru (India), Josip Broz Tito (Yugoslavia), Gamal Abdel Nasser (Egypt). Objective: Maintain independence from Cold War military blocs.",
       "sol": "NAM promoted peaceful coexistence (Panchsheel) and anti-colonialism.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9467,7 +9467,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 18] State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
+      "text": "State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
       "ans": "1. Money Bills can only be introduced in Lok Sabha. 2. A No-Confidence Motion against the Council of Ministers can only be passed in Lok Sabha.",
       "sol": "Articles 75(3) and 110 establish Lok Sabha supremacy on confidence and money bills.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9476,7 +9476,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 18] Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
+      "text": "Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
       "ans": "1. Armed struggle to liberate India from British rule. 2. Mobilising overseas Indians ('Total Mobilisation') and forming the Provisional Government of Free India.",
       "sol": "INA fought under slogans 'Delhi Chalo' and 'Jai Hind'.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9485,7 +9485,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 18] Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
+      "text": "Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
       "ans": "Founders: Jawaharlal Nehru (India), Josip Broz Tito (Yugoslavia), Gamal Abdel Nasser (Egypt). Objective: Maintain independence from Cold War military blocs.",
       "sol": "NAM promoted peaceful coexistence (Panchsheel) and anti-colonialism.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9494,7 +9494,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 19] State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
+      "text": "State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
       "ans": "1. Money Bills can only be introduced in Lok Sabha. 2. A No-Confidence Motion against the Council of Ministers can only be passed in Lok Sabha.",
       "sol": "Articles 75(3) and 110 establish Lok Sabha supremacy on confidence and money bills.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9503,7 +9503,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 19] Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
+      "text": "Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
       "ans": "1. Armed struggle to liberate India from British rule. 2. Mobilising overseas Indians ('Total Mobilisation') and forming the Provisional Government of Free India.",
       "sol": "INA fought under slogans 'Delhi Chalo' and 'Jai Hind'.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9512,7 +9512,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 19] Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
+      "text": "Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
       "ans": "Founders: Jawaharlal Nehru (India), Josip Broz Tito (Yugoslavia), Gamal Abdel Nasser (Egypt). Objective: Maintain independence from Cold War military blocs.",
       "sol": "NAM promoted peaceful coexistence (Panchsheel) and anti-colonialism.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9521,7 +9521,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 20] State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
+      "text": "State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
       "ans": "1. Money Bills can only be introduced in Lok Sabha. 2. A No-Confidence Motion against the Council of Ministers can only be passed in Lok Sabha.",
       "sol": "Articles 75(3) and 110 establish Lok Sabha supremacy on confidence and money bills.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9530,7 +9530,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 20] Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
+      "text": "Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
       "ans": "1. Armed struggle to liberate India from British rule. 2. Mobilising overseas Indians ('Total Mobilisation') and forming the Provisional Government of Free India.",
       "sol": "INA fought under slogans 'Delhi Chalo' and 'Jai Hind'.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9539,7 +9539,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 20] Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
+      "text": "Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
       "ans": "Founders: Jawaharlal Nehru (India), Josip Broz Tito (Yugoslavia), Gamal Abdel Nasser (Egypt). Objective: Maintain independence from Cold War military blocs.",
       "sol": "NAM promoted peaceful coexistence (Panchsheel) and anti-colonialism.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9548,7 +9548,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 21] State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
+      "text": "State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
       "ans": "1. Money Bills can only be introduced in Lok Sabha. 2. A No-Confidence Motion against the Council of Ministers can only be passed in Lok Sabha.",
       "sol": "Articles 75(3) and 110 establish Lok Sabha supremacy on confidence and money bills.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9557,7 +9557,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 21] Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
+      "text": "Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
       "ans": "1. Armed struggle to liberate India from British rule. 2. Mobilising overseas Indians ('Total Mobilisation') and forming the Provisional Government of Free India.",
       "sol": "INA fought under slogans 'Delhi Chalo' and 'Jai Hind'.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9566,7 +9566,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 21] Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
+      "text": "Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
       "ans": "Founders: Jawaharlal Nehru (India), Josip Broz Tito (Yugoslavia), Gamal Abdel Nasser (Egypt). Objective: Maintain independence from Cold War military blocs.",
       "sol": "NAM promoted peaceful coexistence (Panchsheel) and anti-colonialism.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9575,7 +9575,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 22] State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
+      "text": "State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
       "ans": "1. Money Bills can only be introduced in Lok Sabha. 2. A No-Confidence Motion against the Council of Ministers can only be passed in Lok Sabha.",
       "sol": "Articles 75(3) and 110 establish Lok Sabha supremacy on confidence and money bills.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9584,7 +9584,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 22] Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
+      "text": "Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
       "ans": "1. Armed struggle to liberate India from British rule. 2. Mobilising overseas Indians ('Total Mobilisation') and forming the Provisional Government of Free India.",
       "sol": "INA fought under slogans 'Delhi Chalo' and 'Jai Hind'.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9593,7 +9593,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 22] Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
+      "text": "Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
       "ans": "Founders: Jawaharlal Nehru (India), Josip Broz Tito (Yugoslavia), Gamal Abdel Nasser (Egypt). Objective: Maintain independence from Cold War military blocs.",
       "sol": "NAM promoted peaceful coexistence (Panchsheel) and anti-colonialism.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9602,7 +9602,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 23] State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
+      "text": "State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
       "ans": "1. Money Bills can only be introduced in Lok Sabha. 2. A No-Confidence Motion against the Council of Ministers can only be passed in Lok Sabha.",
       "sol": "Articles 75(3) and 110 establish Lok Sabha supremacy on confidence and money bills.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9611,7 +9611,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 23] Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
+      "text": "Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
       "ans": "1. Armed struggle to liberate India from British rule. 2. Mobilising overseas Indians ('Total Mobilisation') and forming the Provisional Government of Free India.",
       "sol": "INA fought under slogans 'Delhi Chalo' and 'Jai Hind'.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9620,7 +9620,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 23] Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
+      "text": "Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
       "ans": "Founders: Jawaharlal Nehru (India), Josip Broz Tito (Yugoslavia), Gamal Abdel Nasser (Egypt). Objective: Maintain independence from Cold War military blocs.",
       "sol": "NAM promoted peaceful coexistence (Panchsheel) and anti-colonialism.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9629,7 +9629,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 24] State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
+      "text": "State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
       "ans": "1. Money Bills can only be introduced in Lok Sabha. 2. A No-Confidence Motion against the Council of Ministers can only be passed in Lok Sabha.",
       "sol": "Articles 75(3) and 110 establish Lok Sabha supremacy on confidence and money bills.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9638,7 +9638,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 24] Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
+      "text": "Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
       "ans": "1. Armed struggle to liberate India from British rule. 2. Mobilising overseas Indians ('Total Mobilisation') and forming the Provisional Government of Free India.",
       "sol": "INA fought under slogans 'Delhi Chalo' and 'Jai Hind'.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9647,7 +9647,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 24] Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
+      "text": "Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
       "ans": "Founders: Jawaharlal Nehru (India), Josip Broz Tito (Yugoslavia), Gamal Abdel Nasser (Egypt). Objective: Maintain independence from Cold War military blocs.",
       "sol": "NAM promoted peaceful coexistence (Panchsheel) and anti-colonialism.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9656,7 +9656,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 25] State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
+      "text": "State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
       "ans": "1. Money Bills can only be introduced in Lok Sabha. 2. A No-Confidence Motion against the Council of Ministers can only be passed in Lok Sabha.",
       "sol": "Articles 75(3) and 110 establish Lok Sabha supremacy on confidence and money bills.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9665,7 +9665,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 25] Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
+      "text": "Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
       "ans": "1. Armed struggle to liberate India from British rule. 2. Mobilising overseas Indians ('Total Mobilisation') and forming the Provisional Government of Free India.",
       "sol": "INA fought under slogans 'Delhi Chalo' and 'Jai Hind'.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9674,7 +9674,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 25] Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
+      "text": "Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
       "ans": "Founders: Jawaharlal Nehru (India), Josip Broz Tito (Yugoslavia), Gamal Abdel Nasser (Egypt). Objective: Maintain independence from Cold War military blocs.",
       "sol": "NAM promoted peaceful coexistence (Panchsheel) and anti-colonialism.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9683,7 +9683,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 26] State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
+      "text": "State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
       "ans": "1. Money Bills can only be introduced in Lok Sabha. 2. A No-Confidence Motion against the Council of Ministers can only be passed in Lok Sabha.",
       "sol": "Articles 75(3) and 110 establish Lok Sabha supremacy on confidence and money bills.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9692,7 +9692,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 26] Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
+      "text": "Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
       "ans": "1. Armed struggle to liberate India from British rule. 2. Mobilising overseas Indians ('Total Mobilisation') and forming the Provisional Government of Free India.",
       "sol": "INA fought under slogans 'Delhi Chalo' and 'Jai Hind'.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9701,7 +9701,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 26] Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
+      "text": "Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
       "ans": "Founders: Jawaharlal Nehru (India), Josip Broz Tito (Yugoslavia), Gamal Abdel Nasser (Egypt). Objective: Maintain independence from Cold War military blocs.",
       "sol": "NAM promoted peaceful coexistence (Panchsheel) and anti-colonialism.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9710,7 +9710,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 27] State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
+      "text": "State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
       "ans": "1. Money Bills can only be introduced in Lok Sabha. 2. A No-Confidence Motion against the Council of Ministers can only be passed in Lok Sabha.",
       "sol": "Articles 75(3) and 110 establish Lok Sabha supremacy on confidence and money bills.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9719,7 +9719,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 27] Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
+      "text": "Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
       "ans": "1. Armed struggle to liberate India from British rule. 2. Mobilising overseas Indians ('Total Mobilisation') and forming the Provisional Government of Free India.",
       "sol": "INA fought under slogans 'Delhi Chalo' and 'Jai Hind'.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9728,7 +9728,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 27] Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
+      "text": "Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
       "ans": "Founders: Jawaharlal Nehru (India), Josip Broz Tito (Yugoslavia), Gamal Abdel Nasser (Egypt). Objective: Maintain independence from Cold War military blocs.",
       "sol": "NAM promoted peaceful coexistence (Panchsheel) and anti-colonialism.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9737,7 +9737,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 28] State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
+      "text": "State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
       "ans": "1. Money Bills can only be introduced in Lok Sabha. 2. A No-Confidence Motion against the Council of Ministers can only be passed in Lok Sabha.",
       "sol": "Articles 75(3) and 110 establish Lok Sabha supremacy on confidence and money bills.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9746,7 +9746,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 28] Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
+      "text": "Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
       "ans": "1. Armed struggle to liberate India from British rule. 2. Mobilising overseas Indians ('Total Mobilisation') and forming the Provisional Government of Free India.",
       "sol": "INA fought under slogans 'Delhi Chalo' and 'Jai Hind'.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9755,7 +9755,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 28] Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
+      "text": "Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
       "ans": "Founders: Jawaharlal Nehru (India), Josip Broz Tito (Yugoslavia), Gamal Abdel Nasser (Egypt). Objective: Maintain independence from Cold War military blocs.",
       "sol": "NAM promoted peaceful coexistence (Panchsheel) and anti-colonialism.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9764,7 +9764,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 29] State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
+      "text": "State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
       "ans": "1. Money Bills can only be introduced in Lok Sabha. 2. A No-Confidence Motion against the Council of Ministers can only be passed in Lok Sabha.",
       "sol": "Articles 75(3) and 110 establish Lok Sabha supremacy on confidence and money bills.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9773,7 +9773,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 29] Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
+      "text": "Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
       "ans": "1. Armed struggle to liberate India from British rule. 2. Mobilising overseas Indians ('Total Mobilisation') and forming the Provisional Government of Free India.",
       "sol": "INA fought under slogans 'Delhi Chalo' and 'Jai Hind'.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9782,7 +9782,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 29] Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
+      "text": "Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
       "ans": "Founders: Jawaharlal Nehru (India), Josip Broz Tito (Yugoslavia), Gamal Abdel Nasser (Egypt). Objective: Maintain independence from Cold War military blocs.",
       "sol": "NAM promoted peaceful coexistence (Panchsheel) and anti-colonialism.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9791,7 +9791,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 30] State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
+      "text": "State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
       "ans": "1. Money Bills can only be introduced in Lok Sabha. 2. A No-Confidence Motion against the Council of Ministers can only be passed in Lok Sabha.",
       "sol": "Articles 75(3) and 110 establish Lok Sabha supremacy on confidence and money bills.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9800,7 +9800,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 30] Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
+      "text": "Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
       "ans": "1. Armed struggle to liberate India from British rule. 2. Mobilising overseas Indians ('Total Mobilisation') and forming the Provisional Government of Free India.",
       "sol": "INA fought under slogans 'Delhi Chalo' and 'Jai Hind'.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9809,7 +9809,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 30] Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
+      "text": "Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
       "ans": "Founders: Jawaharlal Nehru (India), Josip Broz Tito (Yugoslavia), Gamal Abdel Nasser (Egypt). Objective: Maintain independence from Cold War military blocs.",
       "sol": "NAM promoted peaceful coexistence (Panchsheel) and anti-colonialism.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9818,7 +9818,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 31] State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
+      "text": "State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
       "ans": "1. Money Bills can only be introduced in Lok Sabha. 2. A No-Confidence Motion against the Council of Ministers can only be passed in Lok Sabha.",
       "sol": "Articles 75(3) and 110 establish Lok Sabha supremacy on confidence and money bills.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9827,7 +9827,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 31] Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
+      "text": "Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
       "ans": "1. Armed struggle to liberate India from British rule. 2. Mobilising overseas Indians ('Total Mobilisation') and forming the Provisional Government of Free India.",
       "sol": "INA fought under slogans 'Delhi Chalo' and 'Jai Hind'.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9836,7 +9836,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 31] Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
+      "text": "Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
       "ans": "Founders: Jawaharlal Nehru (India), Josip Broz Tito (Yugoslavia), Gamal Abdel Nasser (Egypt). Objective: Maintain independence from Cold War military blocs.",
       "sol": "NAM promoted peaceful coexistence (Panchsheel) and anti-colonialism.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9845,7 +9845,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 32] State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
+      "text": "State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
       "ans": "1. Money Bills can only be introduced in Lok Sabha. 2. A No-Confidence Motion against the Council of Ministers can only be passed in Lok Sabha.",
       "sol": "Articles 75(3) and 110 establish Lok Sabha supremacy on confidence and money bills.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9854,7 +9854,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 32] Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
+      "text": "Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
       "ans": "1. Armed struggle to liberate India from British rule. 2. Mobilising overseas Indians ('Total Mobilisation') and forming the Provisional Government of Free India.",
       "sol": "INA fought under slogans 'Delhi Chalo' and 'Jai Hind'.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9863,7 +9863,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 32] Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
+      "text": "Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
       "ans": "Founders: Jawaharlal Nehru (India), Josip Broz Tito (Yugoslavia), Gamal Abdel Nasser (Egypt). Objective: Maintain independence from Cold War military blocs.",
       "sol": "NAM promoted peaceful coexistence (Panchsheel) and anti-colonialism.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9872,7 +9872,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 33] State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
+      "text": "State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
       "ans": "1. Money Bills can only be introduced in Lok Sabha. 2. A No-Confidence Motion against the Council of Ministers can only be passed in Lok Sabha.",
       "sol": "Articles 75(3) and 110 establish Lok Sabha supremacy on confidence and money bills.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9881,7 +9881,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 33] Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
+      "text": "Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
       "ans": "1. Armed struggle to liberate India from British rule. 2. Mobilising overseas Indians ('Total Mobilisation') and forming the Provisional Government of Free India.",
       "sol": "INA fought under slogans 'Delhi Chalo' and 'Jai Hind'.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9890,7 +9890,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 33] Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
+      "text": "Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
       "ans": "Founders: Jawaharlal Nehru (India), Josip Broz Tito (Yugoslavia), Gamal Abdel Nasser (Egypt). Objective: Maintain independence from Cold War military blocs.",
       "sol": "NAM promoted peaceful coexistence (Panchsheel) and anti-colonialism.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9899,7 +9899,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 34] State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
+      "text": "State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
       "ans": "1. Money Bills can only be introduced in Lok Sabha. 2. A No-Confidence Motion against the Council of Ministers can only be passed in Lok Sabha.",
       "sol": "Articles 75(3) and 110 establish Lok Sabha supremacy on confidence and money bills.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9908,7 +9908,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 34] Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
+      "text": "Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
       "ans": "1. Armed struggle to liberate India from British rule. 2. Mobilising overseas Indians ('Total Mobilisation') and forming the Provisional Government of Free India.",
       "sol": "INA fought under slogans 'Delhi Chalo' and 'Jai Hind'.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9917,7 +9917,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 34] Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
+      "text": "Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
       "ans": "Founders: Jawaharlal Nehru (India), Josip Broz Tito (Yugoslavia), Gamal Abdel Nasser (Egypt). Objective: Maintain independence from Cold War military blocs.",
       "sol": "NAM promoted peaceful coexistence (Panchsheel) and anti-colonialism.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9926,7 +9926,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 35] State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
+      "text": "State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
       "ans": "1. Money Bills can only be introduced in Lok Sabha. 2. A No-Confidence Motion against the Council of Ministers can only be passed in Lok Sabha.",
       "sol": "Articles 75(3) and 110 establish Lok Sabha supremacy on confidence and money bills.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9935,7 +9935,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 35] Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
+      "text": "Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
       "ans": "1. Armed struggle to liberate India from British rule. 2. Mobilising overseas Indians ('Total Mobilisation') and forming the Provisional Government of Free India.",
       "sol": "INA fought under slogans 'Delhi Chalo' and 'Jai Hind'.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9944,7 +9944,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 35] Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
+      "text": "Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
       "ans": "Founders: Jawaharlal Nehru (India), Josip Broz Tito (Yugoslavia), Gamal Abdel Nasser (Egypt). Objective: Maintain independence from Cold War military blocs.",
       "sol": "NAM promoted peaceful coexistence (Panchsheel) and anti-colonialism.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9953,7 +9953,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 36] State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
+      "text": "State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
       "ans": "1. Money Bills can only be introduced in Lok Sabha. 2. A No-Confidence Motion against the Council of Ministers can only be passed in Lok Sabha.",
       "sol": "Articles 75(3) and 110 establish Lok Sabha supremacy on confidence and money bills.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9962,7 +9962,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 36] Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
+      "text": "Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
       "ans": "1. Armed struggle to liberate India from British rule. 2. Mobilising overseas Indians ('Total Mobilisation') and forming the Provisional Government of Free India.",
       "sol": "INA fought under slogans 'Delhi Chalo' and 'Jai Hind'.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9971,7 +9971,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 36] Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
+      "text": "Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
       "ans": "Founders: Jawaharlal Nehru (India), Josip Broz Tito (Yugoslavia), Gamal Abdel Nasser (Egypt). Objective: Maintain independence from Cold War military blocs.",
       "sol": "NAM promoted peaceful coexistence (Panchsheel) and anti-colonialism.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9980,7 +9980,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 37] State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
+      "text": "State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
       "ans": "1. Money Bills can only be introduced in Lok Sabha. 2. A No-Confidence Motion against the Council of Ministers can only be passed in Lok Sabha.",
       "sol": "Articles 75(3) and 110 establish Lok Sabha supremacy on confidence and money bills.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9989,7 +9989,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 37] Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
+      "text": "Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
       "ans": "1. Armed struggle to liberate India from British rule. 2. Mobilising overseas Indians ('Total Mobilisation') and forming the Provisional Government of Free India.",
       "sol": "INA fought under slogans 'Delhi Chalo' and 'Jai Hind'.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9998,7 +9998,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 37] Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
+      "text": "Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
       "ans": "Founders: Jawaharlal Nehru (India), Josip Broz Tito (Yugoslavia), Gamal Abdel Nasser (Egypt). Objective: Maintain independence from Cold War military blocs.",
       "sol": "NAM promoted peaceful coexistence (Panchsheel) and anti-colonialism.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10007,7 +10007,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 38] State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
+      "text": "State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
       "ans": "1. Money Bills can only be introduced in Lok Sabha. 2. A No-Confidence Motion against the Council of Ministers can only be passed in Lok Sabha.",
       "sol": "Articles 75(3) and 110 establish Lok Sabha supremacy on confidence and money bills.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10016,7 +10016,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 38] Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
+      "text": "Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
       "ans": "1. Armed struggle to liberate India from British rule. 2. Mobilising overseas Indians ('Total Mobilisation') and forming the Provisional Government of Free India.",
       "sol": "INA fought under slogans 'Delhi Chalo' and 'Jai Hind'.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10025,7 +10025,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 38] Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
+      "text": "Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
       "ans": "Founders: Jawaharlal Nehru (India), Josip Broz Tito (Yugoslavia), Gamal Abdel Nasser (Egypt). Objective: Maintain independence from Cold War military blocs.",
       "sol": "NAM promoted peaceful coexistence (Panchsheel) and anti-colonialism.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10034,7 +10034,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 39] State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
+      "text": "State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
       "ans": "1. Money Bills can only be introduced in Lok Sabha. 2. A No-Confidence Motion against the Council of Ministers can only be passed in Lok Sabha.",
       "sol": "Articles 75(3) and 110 establish Lok Sabha supremacy on confidence and money bills.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10043,7 +10043,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 39] Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
+      "text": "Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
       "ans": "1. Armed struggle to liberate India from British rule. 2. Mobilising overseas Indians ('Total Mobilisation') and forming the Provisional Government of Free India.",
       "sol": "INA fought under slogans 'Delhi Chalo' and 'Jai Hind'.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10052,7 +10052,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 39] Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
+      "text": "Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
       "ans": "Founders: Jawaharlal Nehru (India), Josip Broz Tito (Yugoslavia), Gamal Abdel Nasser (Egypt). Objective: Maintain independence from Cold War military blocs.",
       "sol": "NAM promoted peaceful coexistence (Panchsheel) and anti-colonialism.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10061,7 +10061,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 40] State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
+      "text": "State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
       "ans": "1. Money Bills can only be introduced in Lok Sabha. 2. A No-Confidence Motion against the Council of Ministers can only be passed in Lok Sabha.",
       "sol": "Articles 75(3) and 110 establish Lok Sabha supremacy on confidence and money bills.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10070,7 +10070,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 40] Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
+      "text": "Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
       "ans": "1. Armed struggle to liberate India from British rule. 2. Mobilising overseas Indians ('Total Mobilisation') and forming the Provisional Government of Free India.",
       "sol": "INA fought under slogans 'Delhi Chalo' and 'Jai Hind'.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10079,7 +10079,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 40] Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
+      "text": "Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
       "ans": "Founders: Jawaharlal Nehru (India), Josip Broz Tito (Yugoslavia), Gamal Abdel Nasser (Egypt). Objective: Maintain independence from Cold War military blocs.",
       "sol": "NAM promoted peaceful coexistence (Panchsheel) and anti-colonialism.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10090,7 +10090,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 1] State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
+      "text": "State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
       "ans": "1. Money Bills can only be introduced in Lok Sabha. 2. A No-Confidence Motion against the Council of Ministers can only be passed in Lok Sabha.",
       "sol": "Articles 75(3) and 110 establish Lok Sabha supremacy on confidence and money bills.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10099,7 +10099,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 1] Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
+      "text": "Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
       "ans": "1. Armed struggle to liberate India from British rule. 2. Mobilising overseas Indians ('Total Mobilisation') and forming the Provisional Government of Free India.",
       "sol": "INA fought under slogans 'Delhi Chalo' and 'Jai Hind'.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10108,7 +10108,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
+      "text": "Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
       "ans": "Founders: Jawaharlal Nehru (India), Josip Broz Tito (Yugoslavia), Gamal Abdel Nasser (Egypt). Objective: Maintain independence from Cold War military blocs.",
       "sol": "NAM promoted peaceful coexistence (Panchsheel) and anti-colonialism.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10117,7 +10117,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 2] State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
+      "text": "State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
       "ans": "1. Money Bills can only be introduced in Lok Sabha. 2. A No-Confidence Motion against the Council of Ministers can only be passed in Lok Sabha.",
       "sol": "Articles 75(3) and 110 establish Lok Sabha supremacy on confidence and money bills.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10126,7 +10126,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 2] Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
+      "text": "Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
       "ans": "1. Armed struggle to liberate India from British rule. 2. Mobilising overseas Indians ('Total Mobilisation') and forming the Provisional Government of Free India.",
       "sol": "INA fought under slogans 'Delhi Chalo' and 'Jai Hind'.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10135,7 +10135,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
+      "text": "Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
       "ans": "Founders: Jawaharlal Nehru (India), Josip Broz Tito (Yugoslavia), Gamal Abdel Nasser (Egypt). Objective: Maintain independence from Cold War military blocs.",
       "sol": "NAM promoted peaceful coexistence (Panchsheel) and anti-colonialism.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10144,7 +10144,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 3] State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
+      "text": "State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
       "ans": "1. Money Bills can only be introduced in Lok Sabha. 2. A No-Confidence Motion against the Council of Ministers can only be passed in Lok Sabha.",
       "sol": "Articles 75(3) and 110 establish Lok Sabha supremacy on confidence and money bills.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10153,7 +10153,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 3] Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
+      "text": "Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
       "ans": "1. Armed struggle to liberate India from British rule. 2. Mobilising overseas Indians ('Total Mobilisation') and forming the Provisional Government of Free India.",
       "sol": "INA fought under slogans 'Delhi Chalo' and 'Jai Hind'.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10162,7 +10162,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
+      "text": "Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
       "ans": "Founders: Jawaharlal Nehru (India), Josip Broz Tito (Yugoslavia), Gamal Abdel Nasser (Egypt). Objective: Maintain independence from Cold War military blocs.",
       "sol": "NAM promoted peaceful coexistence (Panchsheel) and anti-colonialism.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10171,7 +10171,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 4] State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
+      "text": "State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
       "ans": "1. Money Bills can only be introduced in Lok Sabha. 2. A No-Confidence Motion against the Council of Ministers can only be passed in Lok Sabha.",
       "sol": "Articles 75(3) and 110 establish Lok Sabha supremacy on confidence and money bills.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10180,7 +10180,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 4] Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
+      "text": "Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
       "ans": "1. Armed struggle to liberate India from British rule. 2. Mobilising overseas Indians ('Total Mobilisation') and forming the Provisional Government of Free India.",
       "sol": "INA fought under slogans 'Delhi Chalo' and 'Jai Hind'.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10189,7 +10189,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
+      "text": "Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
       "ans": "Founders: Jawaharlal Nehru (India), Josip Broz Tito (Yugoslavia), Gamal Abdel Nasser (Egypt). Objective: Maintain independence from Cold War military blocs.",
       "sol": "NAM promoted peaceful coexistence (Panchsheel) and anti-colonialism.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10198,7 +10198,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 5] State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
+      "text": "State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
       "ans": "1. Money Bills can only be introduced in Lok Sabha. 2. A No-Confidence Motion against the Council of Ministers can only be passed in Lok Sabha.",
       "sol": "Articles 75(3) and 110 establish Lok Sabha supremacy on confidence and money bills.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10207,7 +10207,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 5] Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
+      "text": "Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
       "ans": "1. Armed struggle to liberate India from British rule. 2. Mobilising overseas Indians ('Total Mobilisation') and forming the Provisional Government of Free India.",
       "sol": "INA fought under slogans 'Delhi Chalo' and 'Jai Hind'.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10216,7 +10216,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
+      "text": "Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
       "ans": "Founders: Jawaharlal Nehru (India), Josip Broz Tito (Yugoslavia), Gamal Abdel Nasser (Egypt). Objective: Maintain independence from Cold War military blocs.",
       "sol": "NAM promoted peaceful coexistence (Panchsheel) and anti-colonialism.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10225,7 +10225,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 6] State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
+      "text": "State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
       "ans": "1. Money Bills can only be introduced in Lok Sabha. 2. A No-Confidence Motion against the Council of Ministers can only be passed in Lok Sabha.",
       "sol": "Articles 75(3) and 110 establish Lok Sabha supremacy on confidence and money bills.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10234,7 +10234,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 6] Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
+      "text": "Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
       "ans": "1. Armed struggle to liberate India from British rule. 2. Mobilising overseas Indians ('Total Mobilisation') and forming the Provisional Government of Free India.",
       "sol": "INA fought under slogans 'Delhi Chalo' and 'Jai Hind'.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10243,7 +10243,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
+      "text": "Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
       "ans": "Founders: Jawaharlal Nehru (India), Josip Broz Tito (Yugoslavia), Gamal Abdel Nasser (Egypt). Objective: Maintain independence from Cold War military blocs.",
       "sol": "NAM promoted peaceful coexistence (Panchsheel) and anti-colonialism.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10252,7 +10252,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 7] State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
+      "text": "State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
       "ans": "1. Money Bills can only be introduced in Lok Sabha. 2. A No-Confidence Motion against the Council of Ministers can only be passed in Lok Sabha.",
       "sol": "Articles 75(3) and 110 establish Lok Sabha supremacy on confidence and money bills.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10261,7 +10261,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 7] Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
+      "text": "Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
       "ans": "1. Armed struggle to liberate India from British rule. 2. Mobilising overseas Indians ('Total Mobilisation') and forming the Provisional Government of Free India.",
       "sol": "INA fought under slogans 'Delhi Chalo' and 'Jai Hind'.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10270,7 +10270,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
+      "text": "Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
       "ans": "Founders: Jawaharlal Nehru (India), Josip Broz Tito (Yugoslavia), Gamal Abdel Nasser (Egypt). Objective: Maintain independence from Cold War military blocs.",
       "sol": "NAM promoted peaceful coexistence (Panchsheel) and anti-colonialism.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10279,7 +10279,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 8] State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
+      "text": "State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
       "ans": "1. Money Bills can only be introduced in Lok Sabha. 2. A No-Confidence Motion against the Council of Ministers can only be passed in Lok Sabha.",
       "sol": "Articles 75(3) and 110 establish Lok Sabha supremacy on confidence and money bills.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10288,7 +10288,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 8] Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
+      "text": "Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
       "ans": "1. Armed struggle to liberate India from British rule. 2. Mobilising overseas Indians ('Total Mobilisation') and forming the Provisional Government of Free India.",
       "sol": "INA fought under slogans 'Delhi Chalo' and 'Jai Hind'.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10297,7 +10297,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
+      "text": "Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
       "ans": "Founders: Jawaharlal Nehru (India), Josip Broz Tito (Yugoslavia), Gamal Abdel Nasser (Egypt). Objective: Maintain independence from Cold War military blocs.",
       "sol": "NAM promoted peaceful coexistence (Panchsheel) and anti-colonialism.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10306,7 +10306,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 9] State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
+      "text": "State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
       "ans": "1. Money Bills can only be introduced in Lok Sabha. 2. A No-Confidence Motion against the Council of Ministers can only be passed in Lok Sabha.",
       "sol": "Articles 75(3) and 110 establish Lok Sabha supremacy on confidence and money bills.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10315,7 +10315,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 9] Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
+      "text": "Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
       "ans": "1. Armed struggle to liberate India from British rule. 2. Mobilising overseas Indians ('Total Mobilisation') and forming the Provisional Government of Free India.",
       "sol": "INA fought under slogans 'Delhi Chalo' and 'Jai Hind'.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10324,7 +10324,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
+      "text": "Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
       "ans": "Founders: Jawaharlal Nehru (India), Josip Broz Tito (Yugoslavia), Gamal Abdel Nasser (Egypt). Objective: Maintain independence from Cold War military blocs.",
       "sol": "NAM promoted peaceful coexistence (Panchsheel) and anti-colonialism.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10333,7 +10333,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 10] State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
+      "text": "State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
       "ans": "1. Money Bills can only be introduced in Lok Sabha. 2. A No-Confidence Motion against the Council of Ministers can only be passed in Lok Sabha.",
       "sol": "Articles 75(3) and 110 establish Lok Sabha supremacy on confidence and money bills.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10342,7 +10342,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 10] Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
+      "text": "Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
       "ans": "1. Armed struggle to liberate India from British rule. 2. Mobilising overseas Indians ('Total Mobilisation') and forming the Provisional Government of Free India.",
       "sol": "INA fought under slogans 'Delhi Chalo' and 'Jai Hind'.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10351,7 +10351,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
+      "text": "Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
       "ans": "Founders: Jawaharlal Nehru (India), Josip Broz Tito (Yugoslavia), Gamal Abdel Nasser (Egypt). Objective: Maintain independence from Cold War military blocs.",
       "sol": "NAM promoted peaceful coexistence (Panchsheel) and anti-colonialism.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10360,7 +10360,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 11] State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
+      "text": "State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
       "ans": "1. Money Bills can only be introduced in Lok Sabha. 2. A No-Confidence Motion against the Council of Ministers can only be passed in Lok Sabha.",
       "sol": "Articles 75(3) and 110 establish Lok Sabha supremacy on confidence and money bills.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10369,7 +10369,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 11] Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
+      "text": "Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
       "ans": "1. Armed struggle to liberate India from British rule. 2. Mobilising overseas Indians ('Total Mobilisation') and forming the Provisional Government of Free India.",
       "sol": "INA fought under slogans 'Delhi Chalo' and 'Jai Hind'.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10378,7 +10378,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
+      "text": "Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
       "ans": "Founders: Jawaharlal Nehru (India), Josip Broz Tito (Yugoslavia), Gamal Abdel Nasser (Egypt). Objective: Maintain independence from Cold War military blocs.",
       "sol": "NAM promoted peaceful coexistence (Panchsheel) and anti-colonialism.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10387,7 +10387,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 12] State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
+      "text": "State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
       "ans": "1. Money Bills can only be introduced in Lok Sabha. 2. A No-Confidence Motion against the Council of Ministers can only be passed in Lok Sabha.",
       "sol": "Articles 75(3) and 110 establish Lok Sabha supremacy on confidence and money bills.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10396,7 +10396,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 12] Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
+      "text": "Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
       "ans": "1. Armed struggle to liberate India from British rule. 2. Mobilising overseas Indians ('Total Mobilisation') and forming the Provisional Government of Free India.",
       "sol": "INA fought under slogans 'Delhi Chalo' and 'Jai Hind'.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10405,7 +10405,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
+      "text": "Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
       "ans": "Founders: Jawaharlal Nehru (India), Josip Broz Tito (Yugoslavia), Gamal Abdel Nasser (Egypt). Objective: Maintain independence from Cold War military blocs.",
       "sol": "NAM promoted peaceful coexistence (Panchsheel) and anti-colonialism.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10414,7 +10414,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 13] State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
+      "text": "State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
       "ans": "1. Money Bills can only be introduced in Lok Sabha. 2. A No-Confidence Motion against the Council of Ministers can only be passed in Lok Sabha.",
       "sol": "Articles 75(3) and 110 establish Lok Sabha supremacy on confidence and money bills.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10423,7 +10423,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "topic": "Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence",
       "difficulty": "Moderate",
-      "text": "[Set 13] Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
+      "text": "Mention any two objectives of the Indian National Army (INA) under Netaji Subhas Chandra Bose.",
       "ans": "1. Armed struggle to liberate India from British rule. 2. Mobilising overseas Indians ('Total Mobilisation') and forming the Provisional Government of Free India.",
       "sol": "INA fought under slogans 'Delhi Chalo' and 'Jai Hind'.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10432,7 +10432,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "topic": "United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
+      "text": "Name any two founding architects of the Non-Aligned Movement (NAM) and state one objective.",
       "ans": "Founders: Jawaharlal Nehru (India), Josip Broz Tito (Yugoslavia), Gamal Abdel Nasser (Egypt). Objective: Maintain independence from Cold War military blocs.",
       "sol": "NAM promoted peaceful coexistence (Panchsheel) and anti-colonialism.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10441,7 +10441,7 @@ export const ICSE_10_HCG1_BANK = {
       "chapter": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "topic": "The Union Legislature (Lok Sabha & Rajya Sabha)",
       "difficulty": "Moderate",
-      "text": "[Set 14] State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
+      "text": "State two exclusive powers of the Lok Sabha that the Rajya Sabha does not enjoy.",
       "ans": "1. Money Bills can only be introduced in Lok Sabha. 2. A No-Confidence Motion against the Council of Ministers can only be passed in Lok Sabha.",
       "sol": "Articles 75(3) and 110 establish Lok Sabha supremacy on confidence and money bills.",
       "rubric": "2 marks for accurate explanation / working."

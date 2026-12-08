@@ -5,7 +5,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Which factor of production is completely immobile geographically and fixed in total supply?",
+      "text": "Which factor of production is completely immobile geographically and fixed in total supply?",
       "options": [
         "Land",
         "Labour",
@@ -20,7 +20,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Who bears the non-insurable risks and uncertainties in a business enterprise?",
+      "text": "Who bears the non-insurable risks and uncertainties in a business enterprise?",
       "options": [
         "Entrepreneur",
         "Landlord",
@@ -35,7 +35,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 1] When price rises from ₹10 to ₹12, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
+      "text": "When price rises from ₹10 to ₹12, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
       "options": [
         "1.0",
         "1.5",
@@ -50,7 +50,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 1] Goods whose demand falls when consumer income rises are called:",
+      "text": "Goods whose demand falls when consumer income rises are called:",
       "options": [
         "Inferior goods",
         "Normal goods",
@@ -65,7 +65,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 1] Tea and Coffee are classic examples of:",
+      "text": "Tea and Coffee are classic examples of:",
       "options": [
         "Substitute goods",
         "Complementary goods",
@@ -80,7 +80,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 1] Which market form has a single seller with no close substitutes and high barriers to entry?",
+      "text": "Which market form has a single seller with no close substitutes and high barriers to entry?",
       "options": [
         "Monopoly",
         "Perfect Competition",
@@ -95,7 +95,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 1] In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
+      "text": "In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
       "options": [
         "Horizontal (perfectly elastic)",
         "Vertical (perfectly inelastic)",
@@ -110,7 +110,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 1] Which primary function of money eliminates the 'double coincidence of wants' of barter?",
+      "text": "Which primary function of money eliminates the 'double coincidence of wants' of barter?",
       "options": [
         "Medium of exchange",
         "Store of value",
@@ -125,7 +125,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 1] 'Demand-pull inflation' occurs primarily when:",
+      "text": "'Demand-pull inflation' occurs primarily when:",
       "options": [
         "Aggregate demand exceeds aggregate supply at full employment",
         "Cost of raw materials falls",
@@ -140,7 +140,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
+      "text": "Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
       "options": [
         "Cash Reserve Ratio (CRR)",
         "Repo Rate",
@@ -155,7 +155,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
+      "text": "Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
       "options": [
         "Reserve Bank of India (RBI)",
         "State Bank of India",
@@ -170,7 +170,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Which of the following is an example of a Direct Tax in India?",
+      "text": "Which of the following is an example of a Direct Tax in India?",
       "options": [
         "Income Tax",
         "Goods and Services Tax (GST)",
@@ -185,7 +185,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 1] A tax where the rate increases as the tax base (income) increases is called:",
+      "text": "A tax where the rate increases as the tax base (income) increases is called:",
       "options": [
         "Progressive tax",
         "Regressive tax",
@@ -200,7 +200,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 1] Which certification mark guarantees purity and quality of agricultural products in India?",
+      "text": "Which certification mark guarantees purity and quality of agricultural products in India?",
       "options": [
         "AGMARK",
         "ISI",
@@ -215,7 +215,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 1] Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
+      "text": "Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
       "options": [
         "Right to Seek Redressal",
         "Right to Safety",
@@ -230,7 +230,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Which factor of production is completely immobile geographically and fixed in total supply?",
+      "text": "Which factor of production is completely immobile geographically and fixed in total supply?",
       "options": [
         "Land",
         "Labour",
@@ -245,7 +245,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Who bears the non-insurable risks and uncertainties in a business enterprise?",
+      "text": "Who bears the non-insurable risks and uncertainties in a business enterprise?",
       "options": [
         "Entrepreneur",
         "Landlord",
@@ -260,7 +260,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 2] When price rises from ₹11 to ₹13, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
+      "text": "When price rises from ₹11 to ₹13, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
       "options": [
         "1.1",
         "1.6",
@@ -275,7 +275,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 2] Goods whose demand falls when consumer income rises are called:",
+      "text": "Goods whose demand falls when consumer income rises are called:",
       "options": [
         "Inferior goods",
         "Normal goods",
@@ -290,7 +290,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 2] Tea and Coffee are classic examples of:",
+      "text": "Tea and Coffee are classic examples of:",
       "options": [
         "Substitute goods",
         "Complementary goods",
@@ -305,7 +305,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 2] Which market form has a single seller with no close substitutes and high barriers to entry?",
+      "text": "Which market form has a single seller with no close substitutes and high barriers to entry?",
       "options": [
         "Monopoly",
         "Perfect Competition",
@@ -320,7 +320,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 2] In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
+      "text": "In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
       "options": [
         "Horizontal (perfectly elastic)",
         "Vertical (perfectly inelastic)",
@@ -335,7 +335,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 2] Which primary function of money eliminates the 'double coincidence of wants' of barter?",
+      "text": "Which primary function of money eliminates the 'double coincidence of wants' of barter?",
       "options": [
         "Medium of exchange",
         "Store of value",
@@ -350,7 +350,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 2] 'Demand-pull inflation' occurs primarily when:",
+      "text": "'Demand-pull inflation' occurs primarily when:",
       "options": [
         "Aggregate demand exceeds aggregate supply at full employment",
         "Cost of raw materials falls",
@@ -365,7 +365,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
+      "text": "Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
       "options": [
         "Cash Reserve Ratio (CRR)",
         "Repo Rate",
@@ -380,7 +380,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
+      "text": "Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
       "options": [
         "Reserve Bank of India (RBI)",
         "State Bank of India",
@@ -395,7 +395,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Which of the following is an example of a Direct Tax in India?",
+      "text": "Which of the following is an example of a Direct Tax in India?",
       "options": [
         "Income Tax",
         "Goods and Services Tax (GST)",
@@ -410,7 +410,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 2] A tax where the rate increases as the tax base (income) increases is called:",
+      "text": "A tax where the rate increases as the tax base (income) increases is called:",
       "options": [
         "Progressive tax",
         "Regressive tax",
@@ -425,7 +425,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 2] Which certification mark guarantees purity and quality of agricultural products in India?",
+      "text": "Which certification mark guarantees purity and quality of agricultural products in India?",
       "options": [
         "AGMARK",
         "ISI",
@@ -440,7 +440,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 2] Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
+      "text": "Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
       "options": [
         "Right to Seek Redressal",
         "Right to Safety",
@@ -455,7 +455,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Which factor of production is completely immobile geographically and fixed in total supply?",
+      "text": "Which factor of production is completely immobile geographically and fixed in total supply?",
       "options": [
         "Land",
         "Labour",
@@ -470,7 +470,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Who bears the non-insurable risks and uncertainties in a business enterprise?",
+      "text": "Who bears the non-insurable risks and uncertainties in a business enterprise?",
       "options": [
         "Entrepreneur",
         "Landlord",
@@ -485,7 +485,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 3] When price rises from ₹12 to ₹14, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
+      "text": "When price rises from ₹12 to ₹14, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
       "options": [
         "1.2",
         "1.7",
@@ -500,7 +500,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 3] Goods whose demand falls when consumer income rises are called:",
+      "text": "Goods whose demand falls when consumer income rises are called:",
       "options": [
         "Inferior goods",
         "Normal goods",
@@ -515,7 +515,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 3] Tea and Coffee are classic examples of:",
+      "text": "Tea and Coffee are classic examples of:",
       "options": [
         "Substitute goods",
         "Complementary goods",
@@ -530,7 +530,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 3] Which market form has a single seller with no close substitutes and high barriers to entry?",
+      "text": "Which market form has a single seller with no close substitutes and high barriers to entry?",
       "options": [
         "Monopoly",
         "Perfect Competition",
@@ -545,7 +545,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 3] In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
+      "text": "In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
       "options": [
         "Horizontal (perfectly elastic)",
         "Vertical (perfectly inelastic)",
@@ -560,7 +560,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 3] Which primary function of money eliminates the 'double coincidence of wants' of barter?",
+      "text": "Which primary function of money eliminates the 'double coincidence of wants' of barter?",
       "options": [
         "Medium of exchange",
         "Store of value",
@@ -575,7 +575,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 3] 'Demand-pull inflation' occurs primarily when:",
+      "text": "'Demand-pull inflation' occurs primarily when:",
       "options": [
         "Aggregate demand exceeds aggregate supply at full employment",
         "Cost of raw materials falls",
@@ -590,7 +590,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
+      "text": "Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
       "options": [
         "Cash Reserve Ratio (CRR)",
         "Repo Rate",
@@ -605,7 +605,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
+      "text": "Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
       "options": [
         "Reserve Bank of India (RBI)",
         "State Bank of India",
@@ -620,7 +620,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Which of the following is an example of a Direct Tax in India?",
+      "text": "Which of the following is an example of a Direct Tax in India?",
       "options": [
         "Income Tax",
         "Goods and Services Tax (GST)",
@@ -635,7 +635,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 3] A tax where the rate increases as the tax base (income) increases is called:",
+      "text": "A tax where the rate increases as the tax base (income) increases is called:",
       "options": [
         "Progressive tax",
         "Regressive tax",
@@ -650,7 +650,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 3] Which certification mark guarantees purity and quality of agricultural products in India?",
+      "text": "Which certification mark guarantees purity and quality of agricultural products in India?",
       "options": [
         "AGMARK",
         "ISI",
@@ -665,7 +665,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 3] Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
+      "text": "Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
       "options": [
         "Right to Seek Redressal",
         "Right to Safety",
@@ -680,7 +680,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Which factor of production is completely immobile geographically and fixed in total supply?",
+      "text": "Which factor of production is completely immobile geographically and fixed in total supply?",
       "options": [
         "Land",
         "Labour",
@@ -695,7 +695,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Who bears the non-insurable risks and uncertainties in a business enterprise?",
+      "text": "Who bears the non-insurable risks and uncertainties in a business enterprise?",
       "options": [
         "Entrepreneur",
         "Landlord",
@@ -710,7 +710,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 4] When price rises from ₹13 to ₹15, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
+      "text": "When price rises from ₹13 to ₹15, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
       "options": [
         "1.3",
         "1.8",
@@ -725,7 +725,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 4] Goods whose demand falls when consumer income rises are called:",
+      "text": "Goods whose demand falls when consumer income rises are called:",
       "options": [
         "Inferior goods",
         "Normal goods",
@@ -740,7 +740,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 4] Tea and Coffee are classic examples of:",
+      "text": "Tea and Coffee are classic examples of:",
       "options": [
         "Substitute goods",
         "Complementary goods",
@@ -755,7 +755,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 4] Which market form has a single seller with no close substitutes and high barriers to entry?",
+      "text": "Which market form has a single seller with no close substitutes and high barriers to entry?",
       "options": [
         "Monopoly",
         "Perfect Competition",
@@ -770,7 +770,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 4] In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
+      "text": "In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
       "options": [
         "Horizontal (perfectly elastic)",
         "Vertical (perfectly inelastic)",
@@ -785,7 +785,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 4] Which primary function of money eliminates the 'double coincidence of wants' of barter?",
+      "text": "Which primary function of money eliminates the 'double coincidence of wants' of barter?",
       "options": [
         "Medium of exchange",
         "Store of value",
@@ -800,7 +800,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 4] 'Demand-pull inflation' occurs primarily when:",
+      "text": "'Demand-pull inflation' occurs primarily when:",
       "options": [
         "Aggregate demand exceeds aggregate supply at full employment",
         "Cost of raw materials falls",
@@ -815,7 +815,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
+      "text": "Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
       "options": [
         "Cash Reserve Ratio (CRR)",
         "Repo Rate",
@@ -830,7 +830,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
+      "text": "Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
       "options": [
         "Reserve Bank of India (RBI)",
         "State Bank of India",
@@ -845,7 +845,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Which of the following is an example of a Direct Tax in India?",
+      "text": "Which of the following is an example of a Direct Tax in India?",
       "options": [
         "Income Tax",
         "Goods and Services Tax (GST)",
@@ -860,7 +860,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 4] A tax where the rate increases as the tax base (income) increases is called:",
+      "text": "A tax where the rate increases as the tax base (income) increases is called:",
       "options": [
         "Progressive tax",
         "Regressive tax",
@@ -875,7 +875,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 4] Which certification mark guarantees purity and quality of agricultural products in India?",
+      "text": "Which certification mark guarantees purity and quality of agricultural products in India?",
       "options": [
         "AGMARK",
         "ISI",
@@ -890,7 +890,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 4] Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
+      "text": "Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
       "options": [
         "Right to Seek Redressal",
         "Right to Safety",
@@ -905,7 +905,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Which factor of production is completely immobile geographically and fixed in total supply?",
+      "text": "Which factor of production is completely immobile geographically and fixed in total supply?",
       "options": [
         "Land",
         "Labour",
@@ -920,7 +920,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Who bears the non-insurable risks and uncertainties in a business enterprise?",
+      "text": "Who bears the non-insurable risks and uncertainties in a business enterprise?",
       "options": [
         "Entrepreneur",
         "Landlord",
@@ -935,7 +935,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 5] When price rises from ₹14 to ₹16, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
+      "text": "When price rises from ₹14 to ₹16, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
       "options": [
         "1.4",
         "1.9",
@@ -950,7 +950,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 5] Goods whose demand falls when consumer income rises are called:",
+      "text": "Goods whose demand falls when consumer income rises are called:",
       "options": [
         "Inferior goods",
         "Normal goods",
@@ -965,7 +965,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 5] Tea and Coffee are classic examples of:",
+      "text": "Tea and Coffee are classic examples of:",
       "options": [
         "Substitute goods",
         "Complementary goods",
@@ -980,7 +980,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 5] Which market form has a single seller with no close substitutes and high barriers to entry?",
+      "text": "Which market form has a single seller with no close substitutes and high barriers to entry?",
       "options": [
         "Monopoly",
         "Perfect Competition",
@@ -995,7 +995,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 5] In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
+      "text": "In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
       "options": [
         "Horizontal (perfectly elastic)",
         "Vertical (perfectly inelastic)",
@@ -1010,7 +1010,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 5] Which primary function of money eliminates the 'double coincidence of wants' of barter?",
+      "text": "Which primary function of money eliminates the 'double coincidence of wants' of barter?",
       "options": [
         "Medium of exchange",
         "Store of value",
@@ -1025,7 +1025,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 5] 'Demand-pull inflation' occurs primarily when:",
+      "text": "'Demand-pull inflation' occurs primarily when:",
       "options": [
         "Aggregate demand exceeds aggregate supply at full employment",
         "Cost of raw materials falls",
@@ -1040,7 +1040,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
+      "text": "Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
       "options": [
         "Cash Reserve Ratio (CRR)",
         "Repo Rate",
@@ -1055,7 +1055,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
+      "text": "Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
       "options": [
         "Reserve Bank of India (RBI)",
         "State Bank of India",
@@ -1070,7 +1070,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Which of the following is an example of a Direct Tax in India?",
+      "text": "Which of the following is an example of a Direct Tax in India?",
       "options": [
         "Income Tax",
         "Goods and Services Tax (GST)",
@@ -1085,7 +1085,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 5] A tax where the rate increases as the tax base (income) increases is called:",
+      "text": "A tax where the rate increases as the tax base (income) increases is called:",
       "options": [
         "Progressive tax",
         "Regressive tax",
@@ -1100,7 +1100,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 5] Which certification mark guarantees purity and quality of agricultural products in India?",
+      "text": "Which certification mark guarantees purity and quality of agricultural products in India?",
       "options": [
         "AGMARK",
         "ISI",
@@ -1115,7 +1115,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 5] Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
+      "text": "Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
       "options": [
         "Right to Seek Redressal",
         "Right to Safety",
@@ -1130,7 +1130,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Which factor of production is completely immobile geographically and fixed in total supply?",
+      "text": "Which factor of production is completely immobile geographically and fixed in total supply?",
       "options": [
         "Land",
         "Labour",
@@ -1145,7 +1145,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Who bears the non-insurable risks and uncertainties in a business enterprise?",
+      "text": "Who bears the non-insurable risks and uncertainties in a business enterprise?",
       "options": [
         "Entrepreneur",
         "Landlord",
@@ -1160,7 +1160,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 6] When price rises from ₹15 to ₹17, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
+      "text": "When price rises from ₹15 to ₹17, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
       "options": [
         "1.5",
         "2.0",
@@ -1175,7 +1175,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 6] Goods whose demand falls when consumer income rises are called:",
+      "text": "Goods whose demand falls when consumer income rises are called:",
       "options": [
         "Inferior goods",
         "Normal goods",
@@ -1190,7 +1190,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 6] Tea and Coffee are classic examples of:",
+      "text": "Tea and Coffee are classic examples of:",
       "options": [
         "Substitute goods",
         "Complementary goods",
@@ -1205,7 +1205,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 6] Which market form has a single seller with no close substitutes and high barriers to entry?",
+      "text": "Which market form has a single seller with no close substitutes and high barriers to entry?",
       "options": [
         "Monopoly",
         "Perfect Competition",
@@ -1220,7 +1220,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 6] In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
+      "text": "In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
       "options": [
         "Horizontal (perfectly elastic)",
         "Vertical (perfectly inelastic)",
@@ -1235,7 +1235,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 6] Which primary function of money eliminates the 'double coincidence of wants' of barter?",
+      "text": "Which primary function of money eliminates the 'double coincidence of wants' of barter?",
       "options": [
         "Medium of exchange",
         "Store of value",
@@ -1250,7 +1250,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 6] 'Demand-pull inflation' occurs primarily when:",
+      "text": "'Demand-pull inflation' occurs primarily when:",
       "options": [
         "Aggregate demand exceeds aggregate supply at full employment",
         "Cost of raw materials falls",
@@ -1265,7 +1265,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
+      "text": "Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
       "options": [
         "Cash Reserve Ratio (CRR)",
         "Repo Rate",
@@ -1280,7 +1280,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
+      "text": "Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
       "options": [
         "Reserve Bank of India (RBI)",
         "State Bank of India",
@@ -1295,7 +1295,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Which of the following is an example of a Direct Tax in India?",
+      "text": "Which of the following is an example of a Direct Tax in India?",
       "options": [
         "Income Tax",
         "Goods and Services Tax (GST)",
@@ -1310,7 +1310,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 6] A tax where the rate increases as the tax base (income) increases is called:",
+      "text": "A tax where the rate increases as the tax base (income) increases is called:",
       "options": [
         "Progressive tax",
         "Regressive tax",
@@ -1325,7 +1325,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 6] Which certification mark guarantees purity and quality of agricultural products in India?",
+      "text": "Which certification mark guarantees purity and quality of agricultural products in India?",
       "options": [
         "AGMARK",
         "ISI",
@@ -1340,7 +1340,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 6] Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
+      "text": "Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
       "options": [
         "Right to Seek Redressal",
         "Right to Safety",
@@ -1355,7 +1355,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Which factor of production is completely immobile geographically and fixed in total supply?",
+      "text": "Which factor of production is completely immobile geographically and fixed in total supply?",
       "options": [
         "Land",
         "Labour",
@@ -1370,7 +1370,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Who bears the non-insurable risks and uncertainties in a business enterprise?",
+      "text": "Who bears the non-insurable risks and uncertainties in a business enterprise?",
       "options": [
         "Entrepreneur",
         "Landlord",
@@ -1385,7 +1385,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 7] When price rises from ₹16 to ₹18, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
+      "text": "When price rises from ₹16 to ₹18, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
       "options": [
         "1.6",
         "2.1",
@@ -1400,7 +1400,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 7] Goods whose demand falls when consumer income rises are called:",
+      "text": "Goods whose demand falls when consumer income rises are called:",
       "options": [
         "Inferior goods",
         "Normal goods",
@@ -1415,7 +1415,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 7] Tea and Coffee are classic examples of:",
+      "text": "Tea and Coffee are classic examples of:",
       "options": [
         "Substitute goods",
         "Complementary goods",
@@ -1430,7 +1430,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 7] Which market form has a single seller with no close substitutes and high barriers to entry?",
+      "text": "Which market form has a single seller with no close substitutes and high barriers to entry?",
       "options": [
         "Monopoly",
         "Perfect Competition",
@@ -1445,7 +1445,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 7] In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
+      "text": "In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
       "options": [
         "Horizontal (perfectly elastic)",
         "Vertical (perfectly inelastic)",
@@ -1460,7 +1460,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 7] Which primary function of money eliminates the 'double coincidence of wants' of barter?",
+      "text": "Which primary function of money eliminates the 'double coincidence of wants' of barter?",
       "options": [
         "Medium of exchange",
         "Store of value",
@@ -1475,7 +1475,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 7] 'Demand-pull inflation' occurs primarily when:",
+      "text": "'Demand-pull inflation' occurs primarily when:",
       "options": [
         "Aggregate demand exceeds aggregate supply at full employment",
         "Cost of raw materials falls",
@@ -1490,7 +1490,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
+      "text": "Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
       "options": [
         "Cash Reserve Ratio (CRR)",
         "Repo Rate",
@@ -1505,7 +1505,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
+      "text": "Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
       "options": [
         "Reserve Bank of India (RBI)",
         "State Bank of India",
@@ -1520,7 +1520,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Which of the following is an example of a Direct Tax in India?",
+      "text": "Which of the following is an example of a Direct Tax in India?",
       "options": [
         "Income Tax",
         "Goods and Services Tax (GST)",
@@ -1535,7 +1535,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 7] A tax where the rate increases as the tax base (income) increases is called:",
+      "text": "A tax where the rate increases as the tax base (income) increases is called:",
       "options": [
         "Progressive tax",
         "Regressive tax",
@@ -1550,7 +1550,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 7] Which certification mark guarantees purity and quality of agricultural products in India?",
+      "text": "Which certification mark guarantees purity and quality of agricultural products in India?",
       "options": [
         "AGMARK",
         "ISI",
@@ -1565,7 +1565,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 7] Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
+      "text": "Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
       "options": [
         "Right to Seek Redressal",
         "Right to Safety",
@@ -1580,7 +1580,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Which factor of production is completely immobile geographically and fixed in total supply?",
+      "text": "Which factor of production is completely immobile geographically and fixed in total supply?",
       "options": [
         "Land",
         "Labour",
@@ -1595,7 +1595,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Who bears the non-insurable risks and uncertainties in a business enterprise?",
+      "text": "Who bears the non-insurable risks and uncertainties in a business enterprise?",
       "options": [
         "Entrepreneur",
         "Landlord",
@@ -1610,7 +1610,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 8] When price rises from ₹17 to ₹19, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
+      "text": "When price rises from ₹17 to ₹19, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
       "options": [
         "1.7",
         "2.2",
@@ -1625,7 +1625,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 8] Goods whose demand falls when consumer income rises are called:",
+      "text": "Goods whose demand falls when consumer income rises are called:",
       "options": [
         "Inferior goods",
         "Normal goods",
@@ -1640,7 +1640,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 8] Tea and Coffee are classic examples of:",
+      "text": "Tea and Coffee are classic examples of:",
       "options": [
         "Substitute goods",
         "Complementary goods",
@@ -1655,7 +1655,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 8] Which market form has a single seller with no close substitutes and high barriers to entry?",
+      "text": "Which market form has a single seller with no close substitutes and high barriers to entry?",
       "options": [
         "Monopoly",
         "Perfect Competition",
@@ -1670,7 +1670,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 8] In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
+      "text": "In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
       "options": [
         "Horizontal (perfectly elastic)",
         "Vertical (perfectly inelastic)",
@@ -1685,7 +1685,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 8] Which primary function of money eliminates the 'double coincidence of wants' of barter?",
+      "text": "Which primary function of money eliminates the 'double coincidence of wants' of barter?",
       "options": [
         "Medium of exchange",
         "Store of value",
@@ -1700,7 +1700,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 8] 'Demand-pull inflation' occurs primarily when:",
+      "text": "'Demand-pull inflation' occurs primarily when:",
       "options": [
         "Aggregate demand exceeds aggregate supply at full employment",
         "Cost of raw materials falls",
@@ -1715,7 +1715,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
+      "text": "Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
       "options": [
         "Cash Reserve Ratio (CRR)",
         "Repo Rate",
@@ -1730,7 +1730,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
+      "text": "Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
       "options": [
         "Reserve Bank of India (RBI)",
         "State Bank of India",
@@ -1745,7 +1745,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Which of the following is an example of a Direct Tax in India?",
+      "text": "Which of the following is an example of a Direct Tax in India?",
       "options": [
         "Income Tax",
         "Goods and Services Tax (GST)",
@@ -1760,7 +1760,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 8] A tax where the rate increases as the tax base (income) increases is called:",
+      "text": "A tax where the rate increases as the tax base (income) increases is called:",
       "options": [
         "Progressive tax",
         "Regressive tax",
@@ -1775,7 +1775,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 8] Which certification mark guarantees purity and quality of agricultural products in India?",
+      "text": "Which certification mark guarantees purity and quality of agricultural products in India?",
       "options": [
         "AGMARK",
         "ISI",
@@ -1790,7 +1790,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 8] Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
+      "text": "Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
       "options": [
         "Right to Seek Redressal",
         "Right to Safety",
@@ -1805,7 +1805,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Which factor of production is completely immobile geographically and fixed in total supply?",
+      "text": "Which factor of production is completely immobile geographically and fixed in total supply?",
       "options": [
         "Land",
         "Labour",
@@ -1820,7 +1820,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Who bears the non-insurable risks and uncertainties in a business enterprise?",
+      "text": "Who bears the non-insurable risks and uncertainties in a business enterprise?",
       "options": [
         "Entrepreneur",
         "Landlord",
@@ -1835,7 +1835,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 9] When price rises from ₹18 to ₹20, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
+      "text": "When price rises from ₹18 to ₹20, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
       "options": [
         "1.8",
         "2.3",
@@ -1850,7 +1850,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 9] Goods whose demand falls when consumer income rises are called:",
+      "text": "Goods whose demand falls when consumer income rises are called:",
       "options": [
         "Inferior goods",
         "Normal goods",
@@ -1865,7 +1865,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 9] Tea and Coffee are classic examples of:",
+      "text": "Tea and Coffee are classic examples of:",
       "options": [
         "Substitute goods",
         "Complementary goods",
@@ -1880,7 +1880,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 9] Which market form has a single seller with no close substitutes and high barriers to entry?",
+      "text": "Which market form has a single seller with no close substitutes and high barriers to entry?",
       "options": [
         "Monopoly",
         "Perfect Competition",
@@ -1895,7 +1895,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 9] In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
+      "text": "In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
       "options": [
         "Horizontal (perfectly elastic)",
         "Vertical (perfectly inelastic)",
@@ -1910,7 +1910,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 9] Which primary function of money eliminates the 'double coincidence of wants' of barter?",
+      "text": "Which primary function of money eliminates the 'double coincidence of wants' of barter?",
       "options": [
         "Medium of exchange",
         "Store of value",
@@ -1925,7 +1925,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 9] 'Demand-pull inflation' occurs primarily when:",
+      "text": "'Demand-pull inflation' occurs primarily when:",
       "options": [
         "Aggregate demand exceeds aggregate supply at full employment",
         "Cost of raw materials falls",
@@ -1940,7 +1940,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
+      "text": "Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
       "options": [
         "Cash Reserve Ratio (CRR)",
         "Repo Rate",
@@ -1955,7 +1955,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
+      "text": "Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
       "options": [
         "Reserve Bank of India (RBI)",
         "State Bank of India",
@@ -1970,7 +1970,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Which of the following is an example of a Direct Tax in India?",
+      "text": "Which of the following is an example of a Direct Tax in India?",
       "options": [
         "Income Tax",
         "Goods and Services Tax (GST)",
@@ -1985,7 +1985,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 9] A tax where the rate increases as the tax base (income) increases is called:",
+      "text": "A tax where the rate increases as the tax base (income) increases is called:",
       "options": [
         "Progressive tax",
         "Regressive tax",
@@ -2000,7 +2000,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 9] Which certification mark guarantees purity and quality of agricultural products in India?",
+      "text": "Which certification mark guarantees purity and quality of agricultural products in India?",
       "options": [
         "AGMARK",
         "ISI",
@@ -2015,7 +2015,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 9] Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
+      "text": "Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
       "options": [
         "Right to Seek Redressal",
         "Right to Safety",
@@ -2030,7 +2030,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Which factor of production is completely immobile geographically and fixed in total supply?",
+      "text": "Which factor of production is completely immobile geographically and fixed in total supply?",
       "options": [
         "Land",
         "Labour",
@@ -2045,7 +2045,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Who bears the non-insurable risks and uncertainties in a business enterprise?",
+      "text": "Who bears the non-insurable risks and uncertainties in a business enterprise?",
       "options": [
         "Entrepreneur",
         "Landlord",
@@ -2060,7 +2060,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 10] When price rises from ₹19 to ₹21, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
+      "text": "When price rises from ₹19 to ₹21, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
       "options": [
         "1.9",
         "2.4",
@@ -2075,7 +2075,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 10] Goods whose demand falls when consumer income rises are called:",
+      "text": "Goods whose demand falls when consumer income rises are called:",
       "options": [
         "Inferior goods",
         "Normal goods",
@@ -2090,7 +2090,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 10] Tea and Coffee are classic examples of:",
+      "text": "Tea and Coffee are classic examples of:",
       "options": [
         "Substitute goods",
         "Complementary goods",
@@ -2105,7 +2105,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 10] Which market form has a single seller with no close substitutes and high barriers to entry?",
+      "text": "Which market form has a single seller with no close substitutes and high barriers to entry?",
       "options": [
         "Monopoly",
         "Perfect Competition",
@@ -2120,7 +2120,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 10] In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
+      "text": "In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
       "options": [
         "Horizontal (perfectly elastic)",
         "Vertical (perfectly inelastic)",
@@ -2135,7 +2135,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 10] Which primary function of money eliminates the 'double coincidence of wants' of barter?",
+      "text": "Which primary function of money eliminates the 'double coincidence of wants' of barter?",
       "options": [
         "Medium of exchange",
         "Store of value",
@@ -2150,7 +2150,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 10] 'Demand-pull inflation' occurs primarily when:",
+      "text": "'Demand-pull inflation' occurs primarily when:",
       "options": [
         "Aggregate demand exceeds aggregate supply at full employment",
         "Cost of raw materials falls",
@@ -2165,7 +2165,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
+      "text": "Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
       "options": [
         "Cash Reserve Ratio (CRR)",
         "Repo Rate",
@@ -2180,7 +2180,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
+      "text": "Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
       "options": [
         "Reserve Bank of India (RBI)",
         "State Bank of India",
@@ -2195,7 +2195,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Which of the following is an example of a Direct Tax in India?",
+      "text": "Which of the following is an example of a Direct Tax in India?",
       "options": [
         "Income Tax",
         "Goods and Services Tax (GST)",
@@ -2210,7 +2210,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 10] A tax where the rate increases as the tax base (income) increases is called:",
+      "text": "A tax where the rate increases as the tax base (income) increases is called:",
       "options": [
         "Progressive tax",
         "Regressive tax",
@@ -2225,7 +2225,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 10] Which certification mark guarantees purity and quality of agricultural products in India?",
+      "text": "Which certification mark guarantees purity and quality of agricultural products in India?",
       "options": [
         "AGMARK",
         "ISI",
@@ -2240,7 +2240,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 10] Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
+      "text": "Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
       "options": [
         "Right to Seek Redressal",
         "Right to Safety",
@@ -2255,7 +2255,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Which factor of production is completely immobile geographically and fixed in total supply?",
+      "text": "Which factor of production is completely immobile geographically and fixed in total supply?",
       "options": [
         "Land",
         "Labour",
@@ -2270,7 +2270,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Who bears the non-insurable risks and uncertainties in a business enterprise?",
+      "text": "Who bears the non-insurable risks and uncertainties in a business enterprise?",
       "options": [
         "Entrepreneur",
         "Landlord",
@@ -2285,7 +2285,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 11] When price rises from ₹20 to ₹22, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
+      "text": "When price rises from ₹20 to ₹22, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
       "options": [
         "2.0",
         "2.5",
@@ -2300,7 +2300,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 11] Goods whose demand falls when consumer income rises are called:",
+      "text": "Goods whose demand falls when consumer income rises are called:",
       "options": [
         "Inferior goods",
         "Normal goods",
@@ -2315,7 +2315,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 11] Tea and Coffee are classic examples of:",
+      "text": "Tea and Coffee are classic examples of:",
       "options": [
         "Substitute goods",
         "Complementary goods",
@@ -2330,7 +2330,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 11] Which market form has a single seller with no close substitutes and high barriers to entry?",
+      "text": "Which market form has a single seller with no close substitutes and high barriers to entry?",
       "options": [
         "Monopoly",
         "Perfect Competition",
@@ -2345,7 +2345,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 11] In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
+      "text": "In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
       "options": [
         "Horizontal (perfectly elastic)",
         "Vertical (perfectly inelastic)",
@@ -2360,7 +2360,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 11] Which primary function of money eliminates the 'double coincidence of wants' of barter?",
+      "text": "Which primary function of money eliminates the 'double coincidence of wants' of barter?",
       "options": [
         "Medium of exchange",
         "Store of value",
@@ -2375,7 +2375,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 11] 'Demand-pull inflation' occurs primarily when:",
+      "text": "'Demand-pull inflation' occurs primarily when:",
       "options": [
         "Aggregate demand exceeds aggregate supply at full employment",
         "Cost of raw materials falls",
@@ -2390,7 +2390,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
+      "text": "Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
       "options": [
         "Cash Reserve Ratio (CRR)",
         "Repo Rate",
@@ -2405,7 +2405,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
+      "text": "Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
       "options": [
         "Reserve Bank of India (RBI)",
         "State Bank of India",
@@ -2420,7 +2420,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Which of the following is an example of a Direct Tax in India?",
+      "text": "Which of the following is an example of a Direct Tax in India?",
       "options": [
         "Income Tax",
         "Goods and Services Tax (GST)",
@@ -2435,7 +2435,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 11] A tax where the rate increases as the tax base (income) increases is called:",
+      "text": "A tax where the rate increases as the tax base (income) increases is called:",
       "options": [
         "Progressive tax",
         "Regressive tax",
@@ -2450,7 +2450,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 11] Which certification mark guarantees purity and quality of agricultural products in India?",
+      "text": "Which certification mark guarantees purity and quality of agricultural products in India?",
       "options": [
         "AGMARK",
         "ISI",
@@ -2465,7 +2465,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 11] Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
+      "text": "Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
       "options": [
         "Right to Seek Redressal",
         "Right to Safety",
@@ -2480,7 +2480,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Which factor of production is completely immobile geographically and fixed in total supply?",
+      "text": "Which factor of production is completely immobile geographically and fixed in total supply?",
       "options": [
         "Land",
         "Labour",
@@ -2495,7 +2495,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Who bears the non-insurable risks and uncertainties in a business enterprise?",
+      "text": "Who bears the non-insurable risks and uncertainties in a business enterprise?",
       "options": [
         "Entrepreneur",
         "Landlord",
@@ -2510,7 +2510,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 12] When price rises from ₹21 to ₹23, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
+      "text": "When price rises from ₹21 to ₹23, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
       "options": [
         "2.1",
         "2.6",
@@ -2525,7 +2525,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 12] Goods whose demand falls when consumer income rises are called:",
+      "text": "Goods whose demand falls when consumer income rises are called:",
       "options": [
         "Inferior goods",
         "Normal goods",
@@ -2540,7 +2540,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 12] Tea and Coffee are classic examples of:",
+      "text": "Tea and Coffee are classic examples of:",
       "options": [
         "Substitute goods",
         "Complementary goods",
@@ -2555,7 +2555,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 12] Which market form has a single seller with no close substitutes and high barriers to entry?",
+      "text": "Which market form has a single seller with no close substitutes and high barriers to entry?",
       "options": [
         "Monopoly",
         "Perfect Competition",
@@ -2570,7 +2570,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 12] In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
+      "text": "In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
       "options": [
         "Horizontal (perfectly elastic)",
         "Vertical (perfectly inelastic)",
@@ -2585,7 +2585,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 12] Which primary function of money eliminates the 'double coincidence of wants' of barter?",
+      "text": "Which primary function of money eliminates the 'double coincidence of wants' of barter?",
       "options": [
         "Medium of exchange",
         "Store of value",
@@ -2600,7 +2600,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 12] 'Demand-pull inflation' occurs primarily when:",
+      "text": "'Demand-pull inflation' occurs primarily when:",
       "options": [
         "Aggregate demand exceeds aggregate supply at full employment",
         "Cost of raw materials falls",
@@ -2615,7 +2615,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
+      "text": "Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
       "options": [
         "Cash Reserve Ratio (CRR)",
         "Repo Rate",
@@ -2630,7 +2630,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
+      "text": "Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
       "options": [
         "Reserve Bank of India (RBI)",
         "State Bank of India",
@@ -2645,7 +2645,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Which of the following is an example of a Direct Tax in India?",
+      "text": "Which of the following is an example of a Direct Tax in India?",
       "options": [
         "Income Tax",
         "Goods and Services Tax (GST)",
@@ -2660,7 +2660,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 12] A tax where the rate increases as the tax base (income) increases is called:",
+      "text": "A tax where the rate increases as the tax base (income) increases is called:",
       "options": [
         "Progressive tax",
         "Regressive tax",
@@ -2675,7 +2675,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 12] Which certification mark guarantees purity and quality of agricultural products in India?",
+      "text": "Which certification mark guarantees purity and quality of agricultural products in India?",
       "options": [
         "AGMARK",
         "ISI",
@@ -2690,7 +2690,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 12] Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
+      "text": "Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
       "options": [
         "Right to Seek Redressal",
         "Right to Safety",
@@ -2705,7 +2705,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Which factor of production is completely immobile geographically and fixed in total supply?",
+      "text": "Which factor of production is completely immobile geographically and fixed in total supply?",
       "options": [
         "Land",
         "Labour",
@@ -2720,7 +2720,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Who bears the non-insurable risks and uncertainties in a business enterprise?",
+      "text": "Who bears the non-insurable risks and uncertainties in a business enterprise?",
       "options": [
         "Entrepreneur",
         "Landlord",
@@ -2735,7 +2735,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 13] When price rises from ₹22 to ₹24, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
+      "text": "When price rises from ₹22 to ₹24, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
       "options": [
         "2.2",
         "2.7",
@@ -2750,7 +2750,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 13] Goods whose demand falls when consumer income rises are called:",
+      "text": "Goods whose demand falls when consumer income rises are called:",
       "options": [
         "Inferior goods",
         "Normal goods",
@@ -2765,7 +2765,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 13] Tea and Coffee are classic examples of:",
+      "text": "Tea and Coffee are classic examples of:",
       "options": [
         "Substitute goods",
         "Complementary goods",
@@ -2780,7 +2780,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 13] Which market form has a single seller with no close substitutes and high barriers to entry?",
+      "text": "Which market form has a single seller with no close substitutes and high barriers to entry?",
       "options": [
         "Monopoly",
         "Perfect Competition",
@@ -2795,7 +2795,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 13] In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
+      "text": "In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
       "options": [
         "Horizontal (perfectly elastic)",
         "Vertical (perfectly inelastic)",
@@ -2810,7 +2810,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 13] Which primary function of money eliminates the 'double coincidence of wants' of barter?",
+      "text": "Which primary function of money eliminates the 'double coincidence of wants' of barter?",
       "options": [
         "Medium of exchange",
         "Store of value",
@@ -2825,7 +2825,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 13] 'Demand-pull inflation' occurs primarily when:",
+      "text": "'Demand-pull inflation' occurs primarily when:",
       "options": [
         "Aggregate demand exceeds aggregate supply at full employment",
         "Cost of raw materials falls",
@@ -2840,7 +2840,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
+      "text": "Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
       "options": [
         "Cash Reserve Ratio (CRR)",
         "Repo Rate",
@@ -2855,7 +2855,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
+      "text": "Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
       "options": [
         "Reserve Bank of India (RBI)",
         "State Bank of India",
@@ -2870,7 +2870,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Which of the following is an example of a Direct Tax in India?",
+      "text": "Which of the following is an example of a Direct Tax in India?",
       "options": [
         "Income Tax",
         "Goods and Services Tax (GST)",
@@ -2885,7 +2885,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 13] A tax where the rate increases as the tax base (income) increases is called:",
+      "text": "A tax where the rate increases as the tax base (income) increases is called:",
       "options": [
         "Progressive tax",
         "Regressive tax",
@@ -2900,7 +2900,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 13] Which certification mark guarantees purity and quality of agricultural products in India?",
+      "text": "Which certification mark guarantees purity and quality of agricultural products in India?",
       "options": [
         "AGMARK",
         "ISI",
@@ -2915,7 +2915,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 13] Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
+      "text": "Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
       "options": [
         "Right to Seek Redressal",
         "Right to Safety",
@@ -2930,7 +2930,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Which factor of production is completely immobile geographically and fixed in total supply?",
+      "text": "Which factor of production is completely immobile geographically and fixed in total supply?",
       "options": [
         "Land",
         "Labour",
@@ -2945,7 +2945,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Who bears the non-insurable risks and uncertainties in a business enterprise?",
+      "text": "Who bears the non-insurable risks and uncertainties in a business enterprise?",
       "options": [
         "Entrepreneur",
         "Landlord",
@@ -2960,7 +2960,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 14] When price rises from ₹23 to ₹25, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
+      "text": "When price rises from ₹23 to ₹25, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
       "options": [
         "2.3",
         "2.8",
@@ -2975,7 +2975,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 14] Goods whose demand falls when consumer income rises are called:",
+      "text": "Goods whose demand falls when consumer income rises are called:",
       "options": [
         "Inferior goods",
         "Normal goods",
@@ -2990,7 +2990,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 14] Tea and Coffee are classic examples of:",
+      "text": "Tea and Coffee are classic examples of:",
       "options": [
         "Substitute goods",
         "Complementary goods",
@@ -3005,7 +3005,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 14] Which market form has a single seller with no close substitutes and high barriers to entry?",
+      "text": "Which market form has a single seller with no close substitutes and high barriers to entry?",
       "options": [
         "Monopoly",
         "Perfect Competition",
@@ -3020,7 +3020,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 14] In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
+      "text": "In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
       "options": [
         "Horizontal (perfectly elastic)",
         "Vertical (perfectly inelastic)",
@@ -3035,7 +3035,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 14] Which primary function of money eliminates the 'double coincidence of wants' of barter?",
+      "text": "Which primary function of money eliminates the 'double coincidence of wants' of barter?",
       "options": [
         "Medium of exchange",
         "Store of value",
@@ -3050,7 +3050,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 14] 'Demand-pull inflation' occurs primarily when:",
+      "text": "'Demand-pull inflation' occurs primarily when:",
       "options": [
         "Aggregate demand exceeds aggregate supply at full employment",
         "Cost of raw materials falls",
@@ -3065,7 +3065,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
+      "text": "Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
       "options": [
         "Cash Reserve Ratio (CRR)",
         "Repo Rate",
@@ -3080,7 +3080,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
+      "text": "Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
       "options": [
         "Reserve Bank of India (RBI)",
         "State Bank of India",
@@ -3095,7 +3095,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Which of the following is an example of a Direct Tax in India?",
+      "text": "Which of the following is an example of a Direct Tax in India?",
       "options": [
         "Income Tax",
         "Goods and Services Tax (GST)",
@@ -3110,7 +3110,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 14] A tax where the rate increases as the tax base (income) increases is called:",
+      "text": "A tax where the rate increases as the tax base (income) increases is called:",
       "options": [
         "Progressive tax",
         "Regressive tax",
@@ -3125,7 +3125,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 14] Which certification mark guarantees purity and quality of agricultural products in India?",
+      "text": "Which certification mark guarantees purity and quality of agricultural products in India?",
       "options": [
         "AGMARK",
         "ISI",
@@ -3140,7 +3140,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 14] Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
+      "text": "Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
       "options": [
         "Right to Seek Redressal",
         "Right to Safety",
@@ -3155,7 +3155,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 15] Which factor of production is completely immobile geographically and fixed in total supply?",
+      "text": "Which factor of production is completely immobile geographically and fixed in total supply?",
       "options": [
         "Land",
         "Labour",
@@ -3170,7 +3170,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 15] Who bears the non-insurable risks and uncertainties in a business enterprise?",
+      "text": "Who bears the non-insurable risks and uncertainties in a business enterprise?",
       "options": [
         "Entrepreneur",
         "Landlord",
@@ -3185,7 +3185,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 15] When price rises from ₹24 to ₹26, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
+      "text": "When price rises from ₹24 to ₹26, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
       "options": [
         "2.4",
         "2.9",
@@ -3200,7 +3200,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 15] Goods whose demand falls when consumer income rises are called:",
+      "text": "Goods whose demand falls when consumer income rises are called:",
       "options": [
         "Inferior goods",
         "Normal goods",
@@ -3215,7 +3215,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 15] Tea and Coffee are classic examples of:",
+      "text": "Tea and Coffee are classic examples of:",
       "options": [
         "Substitute goods",
         "Complementary goods",
@@ -3230,7 +3230,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 15] Which market form has a single seller with no close substitutes and high barriers to entry?",
+      "text": "Which market form has a single seller with no close substitutes and high barriers to entry?",
       "options": [
         "Monopoly",
         "Perfect Competition",
@@ -3245,7 +3245,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 15] In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
+      "text": "In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
       "options": [
         "Horizontal (perfectly elastic)",
         "Vertical (perfectly inelastic)",
@@ -3260,7 +3260,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 15] Which primary function of money eliminates the 'double coincidence of wants' of barter?",
+      "text": "Which primary function of money eliminates the 'double coincidence of wants' of barter?",
       "options": [
         "Medium of exchange",
         "Store of value",
@@ -3275,7 +3275,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 15] 'Demand-pull inflation' occurs primarily when:",
+      "text": "'Demand-pull inflation' occurs primarily when:",
       "options": [
         "Aggregate demand exceeds aggregate supply at full employment",
         "Cost of raw materials falls",
@@ -3290,7 +3290,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 15] Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
+      "text": "Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
       "options": [
         "Cash Reserve Ratio (CRR)",
         "Repo Rate",
@@ -3305,7 +3305,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 15] Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
+      "text": "Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
       "options": [
         "Reserve Bank of India (RBI)",
         "State Bank of India",
@@ -3320,7 +3320,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 15] Which of the following is an example of a Direct Tax in India?",
+      "text": "Which of the following is an example of a Direct Tax in India?",
       "options": [
         "Income Tax",
         "Goods and Services Tax (GST)",
@@ -3335,7 +3335,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 15] A tax where the rate increases as the tax base (income) increases is called:",
+      "text": "A tax where the rate increases as the tax base (income) increases is called:",
       "options": [
         "Progressive tax",
         "Regressive tax",
@@ -3350,7 +3350,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 15] Which certification mark guarantees purity and quality of agricultural products in India?",
+      "text": "Which certification mark guarantees purity and quality of agricultural products in India?",
       "options": [
         "AGMARK",
         "ISI",
@@ -3365,7 +3365,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 15] Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
+      "text": "Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
       "options": [
         "Right to Seek Redressal",
         "Right to Safety",
@@ -3380,7 +3380,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 16] Which factor of production is completely immobile geographically and fixed in total supply?",
+      "text": "Which factor of production is completely immobile geographically and fixed in total supply?",
       "options": [
         "Land",
         "Labour",
@@ -3395,7 +3395,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 16] Who bears the non-insurable risks and uncertainties in a business enterprise?",
+      "text": "Who bears the non-insurable risks and uncertainties in a business enterprise?",
       "options": [
         "Entrepreneur",
         "Landlord",
@@ -3410,7 +3410,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 16] When price rises from ₹25 to ₹27, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
+      "text": "When price rises from ₹25 to ₹27, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
       "options": [
         "2.5",
         "3.0",
@@ -3425,7 +3425,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 16] Goods whose demand falls when consumer income rises are called:",
+      "text": "Goods whose demand falls when consumer income rises are called:",
       "options": [
         "Inferior goods",
         "Normal goods",
@@ -3440,7 +3440,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 16] Tea and Coffee are classic examples of:",
+      "text": "Tea and Coffee are classic examples of:",
       "options": [
         "Substitute goods",
         "Complementary goods",
@@ -3455,7 +3455,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 16] Which market form has a single seller with no close substitutes and high barriers to entry?",
+      "text": "Which market form has a single seller with no close substitutes and high barriers to entry?",
       "options": [
         "Monopoly",
         "Perfect Competition",
@@ -3470,7 +3470,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 16] In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
+      "text": "In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
       "options": [
         "Horizontal (perfectly elastic)",
         "Vertical (perfectly inelastic)",
@@ -3485,7 +3485,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 16] Which primary function of money eliminates the 'double coincidence of wants' of barter?",
+      "text": "Which primary function of money eliminates the 'double coincidence of wants' of barter?",
       "options": [
         "Medium of exchange",
         "Store of value",
@@ -3500,7 +3500,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 16] 'Demand-pull inflation' occurs primarily when:",
+      "text": "'Demand-pull inflation' occurs primarily when:",
       "options": [
         "Aggregate demand exceeds aggregate supply at full employment",
         "Cost of raw materials falls",
@@ -3515,7 +3515,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 16] Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
+      "text": "Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
       "options": [
         "Cash Reserve Ratio (CRR)",
         "Repo Rate",
@@ -3530,7 +3530,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 16] Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
+      "text": "Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
       "options": [
         "Reserve Bank of India (RBI)",
         "State Bank of India",
@@ -3545,7 +3545,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 16] Which of the following is an example of a Direct Tax in India?",
+      "text": "Which of the following is an example of a Direct Tax in India?",
       "options": [
         "Income Tax",
         "Goods and Services Tax (GST)",
@@ -3560,7 +3560,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 16] A tax where the rate increases as the tax base (income) increases is called:",
+      "text": "A tax where the rate increases as the tax base (income) increases is called:",
       "options": [
         "Progressive tax",
         "Regressive tax",
@@ -3575,7 +3575,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 16] Which certification mark guarantees purity and quality of agricultural products in India?",
+      "text": "Which certification mark guarantees purity and quality of agricultural products in India?",
       "options": [
         "AGMARK",
         "ISI",
@@ -3590,7 +3590,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 16] Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
+      "text": "Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
       "options": [
         "Right to Seek Redressal",
         "Right to Safety",
@@ -3605,7 +3605,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 17] Which factor of production is completely immobile geographically and fixed in total supply?",
+      "text": "Which factor of production is completely immobile geographically and fixed in total supply?",
       "options": [
         "Land",
         "Labour",
@@ -3620,7 +3620,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 17] Who bears the non-insurable risks and uncertainties in a business enterprise?",
+      "text": "Who bears the non-insurable risks and uncertainties in a business enterprise?",
       "options": [
         "Entrepreneur",
         "Landlord",
@@ -3635,7 +3635,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 17] When price rises from ₹26 to ₹28, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
+      "text": "When price rises from ₹26 to ₹28, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
       "options": [
         "2.6",
         "3.1",
@@ -3650,7 +3650,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 17] Goods whose demand falls when consumer income rises are called:",
+      "text": "Goods whose demand falls when consumer income rises are called:",
       "options": [
         "Inferior goods",
         "Normal goods",
@@ -3665,7 +3665,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 17] Tea and Coffee are classic examples of:",
+      "text": "Tea and Coffee are classic examples of:",
       "options": [
         "Substitute goods",
         "Complementary goods",
@@ -3680,7 +3680,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 17] Which market form has a single seller with no close substitutes and high barriers to entry?",
+      "text": "Which market form has a single seller with no close substitutes and high barriers to entry?",
       "options": [
         "Monopoly",
         "Perfect Competition",
@@ -3695,7 +3695,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 17] In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
+      "text": "In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
       "options": [
         "Horizontal (perfectly elastic)",
         "Vertical (perfectly inelastic)",
@@ -3710,7 +3710,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 17] Which primary function of money eliminates the 'double coincidence of wants' of barter?",
+      "text": "Which primary function of money eliminates the 'double coincidence of wants' of barter?",
       "options": [
         "Medium of exchange",
         "Store of value",
@@ -3725,7 +3725,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 17] 'Demand-pull inflation' occurs primarily when:",
+      "text": "'Demand-pull inflation' occurs primarily when:",
       "options": [
         "Aggregate demand exceeds aggregate supply at full employment",
         "Cost of raw materials falls",
@@ -3740,7 +3740,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 17] Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
+      "text": "Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
       "options": [
         "Cash Reserve Ratio (CRR)",
         "Repo Rate",
@@ -3755,7 +3755,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 17] Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
+      "text": "Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
       "options": [
         "Reserve Bank of India (RBI)",
         "State Bank of India",
@@ -3770,7 +3770,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 17] Which of the following is an example of a Direct Tax in India?",
+      "text": "Which of the following is an example of a Direct Tax in India?",
       "options": [
         "Income Tax",
         "Goods and Services Tax (GST)",
@@ -3785,7 +3785,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 17] A tax where the rate increases as the tax base (income) increases is called:",
+      "text": "A tax where the rate increases as the tax base (income) increases is called:",
       "options": [
         "Progressive tax",
         "Regressive tax",
@@ -3800,7 +3800,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 17] Which certification mark guarantees purity and quality of agricultural products in India?",
+      "text": "Which certification mark guarantees purity and quality of agricultural products in India?",
       "options": [
         "AGMARK",
         "ISI",
@@ -3815,7 +3815,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 17] Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
+      "text": "Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
       "options": [
         "Right to Seek Redressal",
         "Right to Safety",
@@ -3830,7 +3830,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 18] Which factor of production is completely immobile geographically and fixed in total supply?",
+      "text": "Which factor of production is completely immobile geographically and fixed in total supply?",
       "options": [
         "Land",
         "Labour",
@@ -3845,7 +3845,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 18] Who bears the non-insurable risks and uncertainties in a business enterprise?",
+      "text": "Who bears the non-insurable risks and uncertainties in a business enterprise?",
       "options": [
         "Entrepreneur",
         "Landlord",
@@ -3860,7 +3860,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 18] When price rises from ₹27 to ₹29, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
+      "text": "When price rises from ₹27 to ₹29, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
       "options": [
         "2.7",
         "3.2",
@@ -3875,7 +3875,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 18] Goods whose demand falls when consumer income rises are called:",
+      "text": "Goods whose demand falls when consumer income rises are called:",
       "options": [
         "Inferior goods",
         "Normal goods",
@@ -3890,7 +3890,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 18] Tea and Coffee are classic examples of:",
+      "text": "Tea and Coffee are classic examples of:",
       "options": [
         "Substitute goods",
         "Complementary goods",
@@ -3905,7 +3905,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 18] Which market form has a single seller with no close substitutes and high barriers to entry?",
+      "text": "Which market form has a single seller with no close substitutes and high barriers to entry?",
       "options": [
         "Monopoly",
         "Perfect Competition",
@@ -3920,7 +3920,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 18] In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
+      "text": "In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
       "options": [
         "Horizontal (perfectly elastic)",
         "Vertical (perfectly inelastic)",
@@ -3935,7 +3935,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 18] Which primary function of money eliminates the 'double coincidence of wants' of barter?",
+      "text": "Which primary function of money eliminates the 'double coincidence of wants' of barter?",
       "options": [
         "Medium of exchange",
         "Store of value",
@@ -3950,7 +3950,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 18] 'Demand-pull inflation' occurs primarily when:",
+      "text": "'Demand-pull inflation' occurs primarily when:",
       "options": [
         "Aggregate demand exceeds aggregate supply at full employment",
         "Cost of raw materials falls",
@@ -3965,7 +3965,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 18] Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
+      "text": "Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
       "options": [
         "Cash Reserve Ratio (CRR)",
         "Repo Rate",
@@ -3980,7 +3980,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 18] Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
+      "text": "Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
       "options": [
         "Reserve Bank of India (RBI)",
         "State Bank of India",
@@ -3995,7 +3995,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 18] Which of the following is an example of a Direct Tax in India?",
+      "text": "Which of the following is an example of a Direct Tax in India?",
       "options": [
         "Income Tax",
         "Goods and Services Tax (GST)",
@@ -4010,7 +4010,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 18] A tax where the rate increases as the tax base (income) increases is called:",
+      "text": "A tax where the rate increases as the tax base (income) increases is called:",
       "options": [
         "Progressive tax",
         "Regressive tax",
@@ -4025,7 +4025,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 18] Which certification mark guarantees purity and quality of agricultural products in India?",
+      "text": "Which certification mark guarantees purity and quality of agricultural products in India?",
       "options": [
         "AGMARK",
         "ISI",
@@ -4040,7 +4040,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 18] Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
+      "text": "Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
       "options": [
         "Right to Seek Redressal",
         "Right to Safety",
@@ -4055,7 +4055,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 19] Which factor of production is completely immobile geographically and fixed in total supply?",
+      "text": "Which factor of production is completely immobile geographically and fixed in total supply?",
       "options": [
         "Land",
         "Labour",
@@ -4070,7 +4070,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 19] Who bears the non-insurable risks and uncertainties in a business enterprise?",
+      "text": "Who bears the non-insurable risks and uncertainties in a business enterprise?",
       "options": [
         "Entrepreneur",
         "Landlord",
@@ -4085,7 +4085,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 19] When price rises from ₹28 to ₹30, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
+      "text": "When price rises from ₹28 to ₹30, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
       "options": [
         "2.8",
         "3.3",
@@ -4100,7 +4100,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 19] Goods whose demand falls when consumer income rises are called:",
+      "text": "Goods whose demand falls when consumer income rises are called:",
       "options": [
         "Inferior goods",
         "Normal goods",
@@ -4115,7 +4115,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 19] Tea and Coffee are classic examples of:",
+      "text": "Tea and Coffee are classic examples of:",
       "options": [
         "Substitute goods",
         "Complementary goods",
@@ -4130,7 +4130,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 19] Which market form has a single seller with no close substitutes and high barriers to entry?",
+      "text": "Which market form has a single seller with no close substitutes and high barriers to entry?",
       "options": [
         "Monopoly",
         "Perfect Competition",
@@ -4145,7 +4145,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 19] In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
+      "text": "In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
       "options": [
         "Horizontal (perfectly elastic)",
         "Vertical (perfectly inelastic)",
@@ -4160,7 +4160,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 19] Which primary function of money eliminates the 'double coincidence of wants' of barter?",
+      "text": "Which primary function of money eliminates the 'double coincidence of wants' of barter?",
       "options": [
         "Medium of exchange",
         "Store of value",
@@ -4175,7 +4175,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 19] 'Demand-pull inflation' occurs primarily when:",
+      "text": "'Demand-pull inflation' occurs primarily when:",
       "options": [
         "Aggregate demand exceeds aggregate supply at full employment",
         "Cost of raw materials falls",
@@ -4190,7 +4190,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 19] Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
+      "text": "Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
       "options": [
         "Cash Reserve Ratio (CRR)",
         "Repo Rate",
@@ -4205,7 +4205,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 19] Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
+      "text": "Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
       "options": [
         "Reserve Bank of India (RBI)",
         "State Bank of India",
@@ -4220,7 +4220,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 19] Which of the following is an example of a Direct Tax in India?",
+      "text": "Which of the following is an example of a Direct Tax in India?",
       "options": [
         "Income Tax",
         "Goods and Services Tax (GST)",
@@ -4235,7 +4235,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 19] A tax where the rate increases as the tax base (income) increases is called:",
+      "text": "A tax where the rate increases as the tax base (income) increases is called:",
       "options": [
         "Progressive tax",
         "Regressive tax",
@@ -4250,7 +4250,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 19] Which certification mark guarantees purity and quality of agricultural products in India?",
+      "text": "Which certification mark guarantees purity and quality of agricultural products in India?",
       "options": [
         "AGMARK",
         "ISI",
@@ -4265,7 +4265,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 19] Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
+      "text": "Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
       "options": [
         "Right to Seek Redressal",
         "Right to Safety",
@@ -4280,7 +4280,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 20] Which factor of production is completely immobile geographically and fixed in total supply?",
+      "text": "Which factor of production is completely immobile geographically and fixed in total supply?",
       "options": [
         "Land",
         "Labour",
@@ -4295,7 +4295,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 20] Who bears the non-insurable risks and uncertainties in a business enterprise?",
+      "text": "Who bears the non-insurable risks and uncertainties in a business enterprise?",
       "options": [
         "Entrepreneur",
         "Landlord",
@@ -4310,7 +4310,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 20] When price rises from ₹29 to ₹31, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
+      "text": "When price rises from ₹29 to ₹31, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
       "options": [
         "2.9",
         "3.4",
@@ -4325,7 +4325,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 20] Goods whose demand falls when consumer income rises are called:",
+      "text": "Goods whose demand falls when consumer income rises are called:",
       "options": [
         "Inferior goods",
         "Normal goods",
@@ -4340,7 +4340,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 20] Tea and Coffee are classic examples of:",
+      "text": "Tea and Coffee are classic examples of:",
       "options": [
         "Substitute goods",
         "Complementary goods",
@@ -4355,7 +4355,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 20] Which market form has a single seller with no close substitutes and high barriers to entry?",
+      "text": "Which market form has a single seller with no close substitutes and high barriers to entry?",
       "options": [
         "Monopoly",
         "Perfect Competition",
@@ -4370,7 +4370,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 20] In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
+      "text": "In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
       "options": [
         "Horizontal (perfectly elastic)",
         "Vertical (perfectly inelastic)",
@@ -4385,7 +4385,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 20] Which primary function of money eliminates the 'double coincidence of wants' of barter?",
+      "text": "Which primary function of money eliminates the 'double coincidence of wants' of barter?",
       "options": [
         "Medium of exchange",
         "Store of value",
@@ -4400,7 +4400,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 20] 'Demand-pull inflation' occurs primarily when:",
+      "text": "'Demand-pull inflation' occurs primarily when:",
       "options": [
         "Aggregate demand exceeds aggregate supply at full employment",
         "Cost of raw materials falls",
@@ -4415,7 +4415,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 20] Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
+      "text": "Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
       "options": [
         "Cash Reserve Ratio (CRR)",
         "Repo Rate",
@@ -4430,7 +4430,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 20] Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
+      "text": "Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
       "options": [
         "Reserve Bank of India (RBI)",
         "State Bank of India",
@@ -4445,7 +4445,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 20] Which of the following is an example of a Direct Tax in India?",
+      "text": "Which of the following is an example of a Direct Tax in India?",
       "options": [
         "Income Tax",
         "Goods and Services Tax (GST)",
@@ -4460,7 +4460,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 20] A tax where the rate increases as the tax base (income) increases is called:",
+      "text": "A tax where the rate increases as the tax base (income) increases is called:",
       "options": [
         "Progressive tax",
         "Regressive tax",
@@ -4475,7 +4475,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 20] Which certification mark guarantees purity and quality of agricultural products in India?",
+      "text": "Which certification mark guarantees purity and quality of agricultural products in India?",
       "options": [
         "AGMARK",
         "ISI",
@@ -4490,7 +4490,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 20] Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
+      "text": "Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
       "options": [
         "Right to Seek Redressal",
         "Right to Safety",
@@ -4505,7 +4505,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 21] Which factor of production is completely immobile geographically and fixed in total supply?",
+      "text": "Which factor of production is completely immobile geographically and fixed in total supply?",
       "options": [
         "Land",
         "Labour",
@@ -4520,7 +4520,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 21] Who bears the non-insurable risks and uncertainties in a business enterprise?",
+      "text": "Who bears the non-insurable risks and uncertainties in a business enterprise?",
       "options": [
         "Entrepreneur",
         "Landlord",
@@ -4535,7 +4535,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 21] When price rises from ₹30 to ₹32, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
+      "text": "When price rises from ₹30 to ₹32, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
       "options": [
         "3.0",
         "3.5",
@@ -4550,7 +4550,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 21] Goods whose demand falls when consumer income rises are called:",
+      "text": "Goods whose demand falls when consumer income rises are called:",
       "options": [
         "Inferior goods",
         "Normal goods",
@@ -4565,7 +4565,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 21] Tea and Coffee are classic examples of:",
+      "text": "Tea and Coffee are classic examples of:",
       "options": [
         "Substitute goods",
         "Complementary goods",
@@ -4580,7 +4580,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 21] Which market form has a single seller with no close substitutes and high barriers to entry?",
+      "text": "Which market form has a single seller with no close substitutes and high barriers to entry?",
       "options": [
         "Monopoly",
         "Perfect Competition",
@@ -4595,7 +4595,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 21] In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
+      "text": "In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
       "options": [
         "Horizontal (perfectly elastic)",
         "Vertical (perfectly inelastic)",
@@ -4610,7 +4610,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 21] Which primary function of money eliminates the 'double coincidence of wants' of barter?",
+      "text": "Which primary function of money eliminates the 'double coincidence of wants' of barter?",
       "options": [
         "Medium of exchange",
         "Store of value",
@@ -4625,7 +4625,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 21] 'Demand-pull inflation' occurs primarily when:",
+      "text": "'Demand-pull inflation' occurs primarily when:",
       "options": [
         "Aggregate demand exceeds aggregate supply at full employment",
         "Cost of raw materials falls",
@@ -4640,7 +4640,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 21] Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
+      "text": "Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
       "options": [
         "Cash Reserve Ratio (CRR)",
         "Repo Rate",
@@ -4655,7 +4655,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 21] Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
+      "text": "Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
       "options": [
         "Reserve Bank of India (RBI)",
         "State Bank of India",
@@ -4670,7 +4670,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 21] Which of the following is an example of a Direct Tax in India?",
+      "text": "Which of the following is an example of a Direct Tax in India?",
       "options": [
         "Income Tax",
         "Goods and Services Tax (GST)",
@@ -4685,7 +4685,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 21] A tax where the rate increases as the tax base (income) increases is called:",
+      "text": "A tax where the rate increases as the tax base (income) increases is called:",
       "options": [
         "Progressive tax",
         "Regressive tax",
@@ -4700,7 +4700,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 21] Which certification mark guarantees purity and quality of agricultural products in India?",
+      "text": "Which certification mark guarantees purity and quality of agricultural products in India?",
       "options": [
         "AGMARK",
         "ISI",
@@ -4715,7 +4715,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 21] Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
+      "text": "Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
       "options": [
         "Right to Seek Redressal",
         "Right to Safety",
@@ -4730,7 +4730,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 22] Which factor of production is completely immobile geographically and fixed in total supply?",
+      "text": "Which factor of production is completely immobile geographically and fixed in total supply?",
       "options": [
         "Land",
         "Labour",
@@ -4745,7 +4745,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 22] Who bears the non-insurable risks and uncertainties in a business enterprise?",
+      "text": "Who bears the non-insurable risks and uncertainties in a business enterprise?",
       "options": [
         "Entrepreneur",
         "Landlord",
@@ -4760,7 +4760,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 22] When price rises from ₹31 to ₹33, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
+      "text": "When price rises from ₹31 to ₹33, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
       "options": [
         "3.1",
         "3.6",
@@ -4775,7 +4775,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 22] Goods whose demand falls when consumer income rises are called:",
+      "text": "Goods whose demand falls when consumer income rises are called:",
       "options": [
         "Inferior goods",
         "Normal goods",
@@ -4790,7 +4790,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 22] Tea and Coffee are classic examples of:",
+      "text": "Tea and Coffee are classic examples of:",
       "options": [
         "Substitute goods",
         "Complementary goods",
@@ -4805,7 +4805,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 22] Which market form has a single seller with no close substitutes and high barriers to entry?",
+      "text": "Which market form has a single seller with no close substitutes and high barriers to entry?",
       "options": [
         "Monopoly",
         "Perfect Competition",
@@ -4820,7 +4820,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 22] In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
+      "text": "In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
       "options": [
         "Horizontal (perfectly elastic)",
         "Vertical (perfectly inelastic)",
@@ -4835,7 +4835,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 22] Which primary function of money eliminates the 'double coincidence of wants' of barter?",
+      "text": "Which primary function of money eliminates the 'double coincidence of wants' of barter?",
       "options": [
         "Medium of exchange",
         "Store of value",
@@ -4850,7 +4850,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 22] 'Demand-pull inflation' occurs primarily when:",
+      "text": "'Demand-pull inflation' occurs primarily when:",
       "options": [
         "Aggregate demand exceeds aggregate supply at full employment",
         "Cost of raw materials falls",
@@ -4865,7 +4865,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 22] Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
+      "text": "Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
       "options": [
         "Cash Reserve Ratio (CRR)",
         "Repo Rate",
@@ -4880,7 +4880,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 22] Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
+      "text": "Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
       "options": [
         "Reserve Bank of India (RBI)",
         "State Bank of India",
@@ -4895,7 +4895,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 22] Which of the following is an example of a Direct Tax in India?",
+      "text": "Which of the following is an example of a Direct Tax in India?",
       "options": [
         "Income Tax",
         "Goods and Services Tax (GST)",
@@ -4910,7 +4910,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 22] A tax where the rate increases as the tax base (income) increases is called:",
+      "text": "A tax where the rate increases as the tax base (income) increases is called:",
       "options": [
         "Progressive tax",
         "Regressive tax",
@@ -4925,7 +4925,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 22] Which certification mark guarantees purity and quality of agricultural products in India?",
+      "text": "Which certification mark guarantees purity and quality of agricultural products in India?",
       "options": [
         "AGMARK",
         "ISI",
@@ -4940,7 +4940,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 22] Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
+      "text": "Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
       "options": [
         "Right to Seek Redressal",
         "Right to Safety",
@@ -4955,7 +4955,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 23] Which factor of production is completely immobile geographically and fixed in total supply?",
+      "text": "Which factor of production is completely immobile geographically and fixed in total supply?",
       "options": [
         "Land",
         "Labour",
@@ -4970,7 +4970,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 23] Who bears the non-insurable risks and uncertainties in a business enterprise?",
+      "text": "Who bears the non-insurable risks and uncertainties in a business enterprise?",
       "options": [
         "Entrepreneur",
         "Landlord",
@@ -4985,7 +4985,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 23] When price rises from ₹32 to ₹34, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
+      "text": "When price rises from ₹32 to ₹34, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
       "options": [
         "3.2",
         "3.7",
@@ -5000,7 +5000,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 23] Goods whose demand falls when consumer income rises are called:",
+      "text": "Goods whose demand falls when consumer income rises are called:",
       "options": [
         "Inferior goods",
         "Normal goods",
@@ -5015,7 +5015,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 23] Tea and Coffee are classic examples of:",
+      "text": "Tea and Coffee are classic examples of:",
       "options": [
         "Substitute goods",
         "Complementary goods",
@@ -5030,7 +5030,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 23] Which market form has a single seller with no close substitutes and high barriers to entry?",
+      "text": "Which market form has a single seller with no close substitutes and high barriers to entry?",
       "options": [
         "Monopoly",
         "Perfect Competition",
@@ -5045,7 +5045,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 23] In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
+      "text": "In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
       "options": [
         "Horizontal (perfectly elastic)",
         "Vertical (perfectly inelastic)",
@@ -5060,7 +5060,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 23] Which primary function of money eliminates the 'double coincidence of wants' of barter?",
+      "text": "Which primary function of money eliminates the 'double coincidence of wants' of barter?",
       "options": [
         "Medium of exchange",
         "Store of value",
@@ -5075,7 +5075,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 23] 'Demand-pull inflation' occurs primarily when:",
+      "text": "'Demand-pull inflation' occurs primarily when:",
       "options": [
         "Aggregate demand exceeds aggregate supply at full employment",
         "Cost of raw materials falls",
@@ -5090,7 +5090,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 23] Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
+      "text": "Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
       "options": [
         "Cash Reserve Ratio (CRR)",
         "Repo Rate",
@@ -5105,7 +5105,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 23] Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
+      "text": "Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
       "options": [
         "Reserve Bank of India (RBI)",
         "State Bank of India",
@@ -5120,7 +5120,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 23] Which of the following is an example of a Direct Tax in India?",
+      "text": "Which of the following is an example of a Direct Tax in India?",
       "options": [
         "Income Tax",
         "Goods and Services Tax (GST)",
@@ -5135,7 +5135,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 23] A tax where the rate increases as the tax base (income) increases is called:",
+      "text": "A tax where the rate increases as the tax base (income) increases is called:",
       "options": [
         "Progressive tax",
         "Regressive tax",
@@ -5150,7 +5150,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 23] Which certification mark guarantees purity and quality of agricultural products in India?",
+      "text": "Which certification mark guarantees purity and quality of agricultural products in India?",
       "options": [
         "AGMARK",
         "ISI",
@@ -5165,7 +5165,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 23] Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
+      "text": "Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
       "options": [
         "Right to Seek Redressal",
         "Right to Safety",
@@ -5180,7 +5180,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 24] Which factor of production is completely immobile geographically and fixed in total supply?",
+      "text": "Which factor of production is completely immobile geographically and fixed in total supply?",
       "options": [
         "Land",
         "Labour",
@@ -5195,7 +5195,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 24] Who bears the non-insurable risks and uncertainties in a business enterprise?",
+      "text": "Who bears the non-insurable risks and uncertainties in a business enterprise?",
       "options": [
         "Entrepreneur",
         "Landlord",
@@ -5210,7 +5210,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 24] When price rises from ₹33 to ₹35, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
+      "text": "When price rises from ₹33 to ₹35, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
       "options": [
         "3.3",
         "3.8",
@@ -5225,7 +5225,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 24] Goods whose demand falls when consumer income rises are called:",
+      "text": "Goods whose demand falls when consumer income rises are called:",
       "options": [
         "Inferior goods",
         "Normal goods",
@@ -5240,7 +5240,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 24] Tea and Coffee are classic examples of:",
+      "text": "Tea and Coffee are classic examples of:",
       "options": [
         "Substitute goods",
         "Complementary goods",
@@ -5255,7 +5255,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 24] Which market form has a single seller with no close substitutes and high barriers to entry?",
+      "text": "Which market form has a single seller with no close substitutes and high barriers to entry?",
       "options": [
         "Monopoly",
         "Perfect Competition",
@@ -5270,7 +5270,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 24] In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
+      "text": "In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
       "options": [
         "Horizontal (perfectly elastic)",
         "Vertical (perfectly inelastic)",
@@ -5285,7 +5285,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 24] Which primary function of money eliminates the 'double coincidence of wants' of barter?",
+      "text": "Which primary function of money eliminates the 'double coincidence of wants' of barter?",
       "options": [
         "Medium of exchange",
         "Store of value",
@@ -5300,7 +5300,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 24] 'Demand-pull inflation' occurs primarily when:",
+      "text": "'Demand-pull inflation' occurs primarily when:",
       "options": [
         "Aggregate demand exceeds aggregate supply at full employment",
         "Cost of raw materials falls",
@@ -5315,7 +5315,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 24] Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
+      "text": "Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
       "options": [
         "Cash Reserve Ratio (CRR)",
         "Repo Rate",
@@ -5330,7 +5330,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 24] Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
+      "text": "Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
       "options": [
         "Reserve Bank of India (RBI)",
         "State Bank of India",
@@ -5345,7 +5345,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 24] Which of the following is an example of a Direct Tax in India?",
+      "text": "Which of the following is an example of a Direct Tax in India?",
       "options": [
         "Income Tax",
         "Goods and Services Tax (GST)",
@@ -5360,7 +5360,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 24] A tax where the rate increases as the tax base (income) increases is called:",
+      "text": "A tax where the rate increases as the tax base (income) increases is called:",
       "options": [
         "Progressive tax",
         "Regressive tax",
@@ -5375,7 +5375,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 24] Which certification mark guarantees purity and quality of agricultural products in India?",
+      "text": "Which certification mark guarantees purity and quality of agricultural products in India?",
       "options": [
         "AGMARK",
         "ISI",
@@ -5390,7 +5390,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 24] Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
+      "text": "Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
       "options": [
         "Right to Seek Redressal",
         "Right to Safety",
@@ -5405,7 +5405,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 25] Which factor of production is completely immobile geographically and fixed in total supply?",
+      "text": "Which factor of production is completely immobile geographically and fixed in total supply?",
       "options": [
         "Land",
         "Labour",
@@ -5420,7 +5420,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 25] Who bears the non-insurable risks and uncertainties in a business enterprise?",
+      "text": "Who bears the non-insurable risks and uncertainties in a business enterprise?",
       "options": [
         "Entrepreneur",
         "Landlord",
@@ -5435,7 +5435,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 25] When price rises from ₹34 to ₹36, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
+      "text": "When price rises from ₹34 to ₹36, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
       "options": [
         "3.4",
         "3.9",
@@ -5450,7 +5450,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 25] Goods whose demand falls when consumer income rises are called:",
+      "text": "Goods whose demand falls when consumer income rises are called:",
       "options": [
         "Inferior goods",
         "Normal goods",
@@ -5465,7 +5465,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 25] Tea and Coffee are classic examples of:",
+      "text": "Tea and Coffee are classic examples of:",
       "options": [
         "Substitute goods",
         "Complementary goods",
@@ -5480,7 +5480,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 25] Which market form has a single seller with no close substitutes and high barriers to entry?",
+      "text": "Which market form has a single seller with no close substitutes and high barriers to entry?",
       "options": [
         "Monopoly",
         "Perfect Competition",
@@ -5495,7 +5495,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 25] In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
+      "text": "In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
       "options": [
         "Horizontal (perfectly elastic)",
         "Vertical (perfectly inelastic)",
@@ -5510,7 +5510,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 25] Which primary function of money eliminates the 'double coincidence of wants' of barter?",
+      "text": "Which primary function of money eliminates the 'double coincidence of wants' of barter?",
       "options": [
         "Medium of exchange",
         "Store of value",
@@ -5525,7 +5525,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 25] 'Demand-pull inflation' occurs primarily when:",
+      "text": "'Demand-pull inflation' occurs primarily when:",
       "options": [
         "Aggregate demand exceeds aggregate supply at full employment",
         "Cost of raw materials falls",
@@ -5540,7 +5540,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 25] Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
+      "text": "Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
       "options": [
         "Cash Reserve Ratio (CRR)",
         "Repo Rate",
@@ -5555,7 +5555,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 25] Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
+      "text": "Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
       "options": [
         "Reserve Bank of India (RBI)",
         "State Bank of India",
@@ -5570,7 +5570,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 25] Which of the following is an example of a Direct Tax in India?",
+      "text": "Which of the following is an example of a Direct Tax in India?",
       "options": [
         "Income Tax",
         "Goods and Services Tax (GST)",
@@ -5585,7 +5585,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 25] A tax where the rate increases as the tax base (income) increases is called:",
+      "text": "A tax where the rate increases as the tax base (income) increases is called:",
       "options": [
         "Progressive tax",
         "Regressive tax",
@@ -5600,7 +5600,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 25] Which certification mark guarantees purity and quality of agricultural products in India?",
+      "text": "Which certification mark guarantees purity and quality of agricultural products in India?",
       "options": [
         "AGMARK",
         "ISI",
@@ -5615,7 +5615,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 25] Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
+      "text": "Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
       "options": [
         "Right to Seek Redressal",
         "Right to Safety",
@@ -5630,7 +5630,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 26] Which factor of production is completely immobile geographically and fixed in total supply?",
+      "text": "Which factor of production is completely immobile geographically and fixed in total supply?",
       "options": [
         "Land",
         "Labour",
@@ -5645,7 +5645,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 26] Who bears the non-insurable risks and uncertainties in a business enterprise?",
+      "text": "Who bears the non-insurable risks and uncertainties in a business enterprise?",
       "options": [
         "Entrepreneur",
         "Landlord",
@@ -5660,7 +5660,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 26] When price rises from ₹35 to ₹37, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
+      "text": "When price rises from ₹35 to ₹37, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
       "options": [
         "3.5",
         "4.0",
@@ -5675,7 +5675,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 26] Goods whose demand falls when consumer income rises are called:",
+      "text": "Goods whose demand falls when consumer income rises are called:",
       "options": [
         "Inferior goods",
         "Normal goods",
@@ -5690,7 +5690,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 26] Tea and Coffee are classic examples of:",
+      "text": "Tea and Coffee are classic examples of:",
       "options": [
         "Substitute goods",
         "Complementary goods",
@@ -5705,7 +5705,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 26] Which market form has a single seller with no close substitutes and high barriers to entry?",
+      "text": "Which market form has a single seller with no close substitutes and high barriers to entry?",
       "options": [
         "Monopoly",
         "Perfect Competition",
@@ -5720,7 +5720,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 26] In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
+      "text": "In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
       "options": [
         "Horizontal (perfectly elastic)",
         "Vertical (perfectly inelastic)",
@@ -5735,7 +5735,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 26] Which primary function of money eliminates the 'double coincidence of wants' of barter?",
+      "text": "Which primary function of money eliminates the 'double coincidence of wants' of barter?",
       "options": [
         "Medium of exchange",
         "Store of value",
@@ -5750,7 +5750,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 26] 'Demand-pull inflation' occurs primarily when:",
+      "text": "'Demand-pull inflation' occurs primarily when:",
       "options": [
         "Aggregate demand exceeds aggregate supply at full employment",
         "Cost of raw materials falls",
@@ -5765,7 +5765,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 26] Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
+      "text": "Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
       "options": [
         "Cash Reserve Ratio (CRR)",
         "Repo Rate",
@@ -5780,7 +5780,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 26] Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
+      "text": "Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
       "options": [
         "Reserve Bank of India (RBI)",
         "State Bank of India",
@@ -5795,7 +5795,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 26] Which of the following is an example of a Direct Tax in India?",
+      "text": "Which of the following is an example of a Direct Tax in India?",
       "options": [
         "Income Tax",
         "Goods and Services Tax (GST)",
@@ -5810,7 +5810,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 26] A tax where the rate increases as the tax base (income) increases is called:",
+      "text": "A tax where the rate increases as the tax base (income) increases is called:",
       "options": [
         "Progressive tax",
         "Regressive tax",
@@ -5825,7 +5825,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 26] Which certification mark guarantees purity and quality of agricultural products in India?",
+      "text": "Which certification mark guarantees purity and quality of agricultural products in India?",
       "options": [
         "AGMARK",
         "ISI",
@@ -5840,7 +5840,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 26] Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
+      "text": "Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
       "options": [
         "Right to Seek Redressal",
         "Right to Safety",
@@ -5855,7 +5855,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 27] Which factor of production is completely immobile geographically and fixed in total supply?",
+      "text": "Which factor of production is completely immobile geographically and fixed in total supply?",
       "options": [
         "Land",
         "Labour",
@@ -5870,7 +5870,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 27] Who bears the non-insurable risks and uncertainties in a business enterprise?",
+      "text": "Who bears the non-insurable risks and uncertainties in a business enterprise?",
       "options": [
         "Entrepreneur",
         "Landlord",
@@ -5885,7 +5885,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 27] When price rises from ₹36 to ₹38, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
+      "text": "When price rises from ₹36 to ₹38, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
       "options": [
         "3.6",
         "4.1",
@@ -5900,7 +5900,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 27] Goods whose demand falls when consumer income rises are called:",
+      "text": "Goods whose demand falls when consumer income rises are called:",
       "options": [
         "Inferior goods",
         "Normal goods",
@@ -5915,7 +5915,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 27] Tea and Coffee are classic examples of:",
+      "text": "Tea and Coffee are classic examples of:",
       "options": [
         "Substitute goods",
         "Complementary goods",
@@ -5930,7 +5930,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 27] Which market form has a single seller with no close substitutes and high barriers to entry?",
+      "text": "Which market form has a single seller with no close substitutes and high barriers to entry?",
       "options": [
         "Monopoly",
         "Perfect Competition",
@@ -5945,7 +5945,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 27] In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
+      "text": "In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
       "options": [
         "Horizontal (perfectly elastic)",
         "Vertical (perfectly inelastic)",
@@ -5960,7 +5960,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 27] Which primary function of money eliminates the 'double coincidence of wants' of barter?",
+      "text": "Which primary function of money eliminates the 'double coincidence of wants' of barter?",
       "options": [
         "Medium of exchange",
         "Store of value",
@@ -5975,7 +5975,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 27] 'Demand-pull inflation' occurs primarily when:",
+      "text": "'Demand-pull inflation' occurs primarily when:",
       "options": [
         "Aggregate demand exceeds aggregate supply at full employment",
         "Cost of raw materials falls",
@@ -5990,7 +5990,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 27] Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
+      "text": "Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
       "options": [
         "Cash Reserve Ratio (CRR)",
         "Repo Rate",
@@ -6005,7 +6005,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 27] Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
+      "text": "Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
       "options": [
         "Reserve Bank of India (RBI)",
         "State Bank of India",
@@ -6020,7 +6020,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 27] Which of the following is an example of a Direct Tax in India?",
+      "text": "Which of the following is an example of a Direct Tax in India?",
       "options": [
         "Income Tax",
         "Goods and Services Tax (GST)",
@@ -6035,7 +6035,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 27] A tax where the rate increases as the tax base (income) increases is called:",
+      "text": "A tax where the rate increases as the tax base (income) increases is called:",
       "options": [
         "Progressive tax",
         "Regressive tax",
@@ -6050,7 +6050,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 27] Which certification mark guarantees purity and quality of agricultural products in India?",
+      "text": "Which certification mark guarantees purity and quality of agricultural products in India?",
       "options": [
         "AGMARK",
         "ISI",
@@ -6065,7 +6065,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 27] Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
+      "text": "Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
       "options": [
         "Right to Seek Redressal",
         "Right to Safety",
@@ -6080,7 +6080,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 28] Which factor of production is completely immobile geographically and fixed in total supply?",
+      "text": "Which factor of production is completely immobile geographically and fixed in total supply?",
       "options": [
         "Land",
         "Labour",
@@ -6095,7 +6095,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 28] Who bears the non-insurable risks and uncertainties in a business enterprise?",
+      "text": "Who bears the non-insurable risks and uncertainties in a business enterprise?",
       "options": [
         "Entrepreneur",
         "Landlord",
@@ -6110,7 +6110,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 28] When price rises from ₹37 to ₹39, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
+      "text": "When price rises from ₹37 to ₹39, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
       "options": [
         "3.7",
         "4.2",
@@ -6125,7 +6125,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 28] Goods whose demand falls when consumer income rises are called:",
+      "text": "Goods whose demand falls when consumer income rises are called:",
       "options": [
         "Inferior goods",
         "Normal goods",
@@ -6140,7 +6140,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 28] Tea and Coffee are classic examples of:",
+      "text": "Tea and Coffee are classic examples of:",
       "options": [
         "Substitute goods",
         "Complementary goods",
@@ -6155,7 +6155,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 28] Which market form has a single seller with no close substitutes and high barriers to entry?",
+      "text": "Which market form has a single seller with no close substitutes and high barriers to entry?",
       "options": [
         "Monopoly",
         "Perfect Competition",
@@ -6170,7 +6170,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 28] In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
+      "text": "In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
       "options": [
         "Horizontal (perfectly elastic)",
         "Vertical (perfectly inelastic)",
@@ -6185,7 +6185,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 28] Which primary function of money eliminates the 'double coincidence of wants' of barter?",
+      "text": "Which primary function of money eliminates the 'double coincidence of wants' of barter?",
       "options": [
         "Medium of exchange",
         "Store of value",
@@ -6200,7 +6200,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 28] 'Demand-pull inflation' occurs primarily when:",
+      "text": "'Demand-pull inflation' occurs primarily when:",
       "options": [
         "Aggregate demand exceeds aggregate supply at full employment",
         "Cost of raw materials falls",
@@ -6215,7 +6215,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 28] Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
+      "text": "Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
       "options": [
         "Cash Reserve Ratio (CRR)",
         "Repo Rate",
@@ -6230,7 +6230,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 28] Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
+      "text": "Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
       "options": [
         "Reserve Bank of India (RBI)",
         "State Bank of India",
@@ -6245,7 +6245,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 28] Which of the following is an example of a Direct Tax in India?",
+      "text": "Which of the following is an example of a Direct Tax in India?",
       "options": [
         "Income Tax",
         "Goods and Services Tax (GST)",
@@ -6260,7 +6260,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 28] A tax where the rate increases as the tax base (income) increases is called:",
+      "text": "A tax where the rate increases as the tax base (income) increases is called:",
       "options": [
         "Progressive tax",
         "Regressive tax",
@@ -6275,7 +6275,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 28] Which certification mark guarantees purity and quality of agricultural products in India?",
+      "text": "Which certification mark guarantees purity and quality of agricultural products in India?",
       "options": [
         "AGMARK",
         "ISI",
@@ -6290,7 +6290,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 28] Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
+      "text": "Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
       "options": [
         "Right to Seek Redressal",
         "Right to Safety",
@@ -6305,7 +6305,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 29] Which factor of production is completely immobile geographically and fixed in total supply?",
+      "text": "Which factor of production is completely immobile geographically and fixed in total supply?",
       "options": [
         "Land",
         "Labour",
@@ -6320,7 +6320,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 29] Who bears the non-insurable risks and uncertainties in a business enterprise?",
+      "text": "Who bears the non-insurable risks and uncertainties in a business enterprise?",
       "options": [
         "Entrepreneur",
         "Landlord",
@@ -6335,7 +6335,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 29] When price rises from ₹38 to ₹40, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
+      "text": "When price rises from ₹38 to ₹40, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
       "options": [
         "3.8",
         "4.3",
@@ -6350,7 +6350,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 29] Goods whose demand falls when consumer income rises are called:",
+      "text": "Goods whose demand falls when consumer income rises are called:",
       "options": [
         "Inferior goods",
         "Normal goods",
@@ -6365,7 +6365,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 29] Tea and Coffee are classic examples of:",
+      "text": "Tea and Coffee are classic examples of:",
       "options": [
         "Substitute goods",
         "Complementary goods",
@@ -6380,7 +6380,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 29] Which market form has a single seller with no close substitutes and high barriers to entry?",
+      "text": "Which market form has a single seller with no close substitutes and high barriers to entry?",
       "options": [
         "Monopoly",
         "Perfect Competition",
@@ -6395,7 +6395,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 29] In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
+      "text": "In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
       "options": [
         "Horizontal (perfectly elastic)",
         "Vertical (perfectly inelastic)",
@@ -6410,7 +6410,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 29] Which primary function of money eliminates the 'double coincidence of wants' of barter?",
+      "text": "Which primary function of money eliminates the 'double coincidence of wants' of barter?",
       "options": [
         "Medium of exchange",
         "Store of value",
@@ -6425,7 +6425,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 29] 'Demand-pull inflation' occurs primarily when:",
+      "text": "'Demand-pull inflation' occurs primarily when:",
       "options": [
         "Aggregate demand exceeds aggregate supply at full employment",
         "Cost of raw materials falls",
@@ -6440,7 +6440,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 29] Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
+      "text": "Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
       "options": [
         "Cash Reserve Ratio (CRR)",
         "Repo Rate",
@@ -6455,7 +6455,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 29] Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
+      "text": "Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
       "options": [
         "Reserve Bank of India (RBI)",
         "State Bank of India",
@@ -6470,7 +6470,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 29] Which of the following is an example of a Direct Tax in India?",
+      "text": "Which of the following is an example of a Direct Tax in India?",
       "options": [
         "Income Tax",
         "Goods and Services Tax (GST)",
@@ -6485,7 +6485,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 29] A tax where the rate increases as the tax base (income) increases is called:",
+      "text": "A tax where the rate increases as the tax base (income) increases is called:",
       "options": [
         "Progressive tax",
         "Regressive tax",
@@ -6500,7 +6500,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 29] Which certification mark guarantees purity and quality of agricultural products in India?",
+      "text": "Which certification mark guarantees purity and quality of agricultural products in India?",
       "options": [
         "AGMARK",
         "ISI",
@@ -6515,7 +6515,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 29] Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
+      "text": "Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
       "options": [
         "Right to Seek Redressal",
         "Right to Safety",
@@ -6530,7 +6530,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 30] Which factor of production is completely immobile geographically and fixed in total supply?",
+      "text": "Which factor of production is completely immobile geographically and fixed in total supply?",
       "options": [
         "Land",
         "Labour",
@@ -6545,7 +6545,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 30] Who bears the non-insurable risks and uncertainties in a business enterprise?",
+      "text": "Who bears the non-insurable risks and uncertainties in a business enterprise?",
       "options": [
         "Entrepreneur",
         "Landlord",
@@ -6560,7 +6560,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 30] When price rises from ₹39 to ₹41, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
+      "text": "When price rises from ₹39 to ₹41, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
       "options": [
         "3.9",
         "4.4",
@@ -6575,7 +6575,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 30] Goods whose demand falls when consumer income rises are called:",
+      "text": "Goods whose demand falls when consumer income rises are called:",
       "options": [
         "Inferior goods",
         "Normal goods",
@@ -6590,7 +6590,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 30] Tea and Coffee are classic examples of:",
+      "text": "Tea and Coffee are classic examples of:",
       "options": [
         "Substitute goods",
         "Complementary goods",
@@ -6605,7 +6605,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 30] Which market form has a single seller with no close substitutes and high barriers to entry?",
+      "text": "Which market form has a single seller with no close substitutes and high barriers to entry?",
       "options": [
         "Monopoly",
         "Perfect Competition",
@@ -6620,7 +6620,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 30] In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
+      "text": "In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
       "options": [
         "Horizontal (perfectly elastic)",
         "Vertical (perfectly inelastic)",
@@ -6635,7 +6635,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 30] Which primary function of money eliminates the 'double coincidence of wants' of barter?",
+      "text": "Which primary function of money eliminates the 'double coincidence of wants' of barter?",
       "options": [
         "Medium of exchange",
         "Store of value",
@@ -6650,7 +6650,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 30] 'Demand-pull inflation' occurs primarily when:",
+      "text": "'Demand-pull inflation' occurs primarily when:",
       "options": [
         "Aggregate demand exceeds aggregate supply at full employment",
         "Cost of raw materials falls",
@@ -6665,7 +6665,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 30] Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
+      "text": "Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
       "options": [
         "Cash Reserve Ratio (CRR)",
         "Repo Rate",
@@ -6680,7 +6680,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 30] Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
+      "text": "Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
       "options": [
         "Reserve Bank of India (RBI)",
         "State Bank of India",
@@ -6695,7 +6695,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 30] Which of the following is an example of a Direct Tax in India?",
+      "text": "Which of the following is an example of a Direct Tax in India?",
       "options": [
         "Income Tax",
         "Goods and Services Tax (GST)",
@@ -6710,7 +6710,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 30] A tax where the rate increases as the tax base (income) increases is called:",
+      "text": "A tax where the rate increases as the tax base (income) increases is called:",
       "options": [
         "Progressive tax",
         "Regressive tax",
@@ -6725,7 +6725,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 30] Which certification mark guarantees purity and quality of agricultural products in India?",
+      "text": "Which certification mark guarantees purity and quality of agricultural products in India?",
       "options": [
         "AGMARK",
         "ISI",
@@ -6740,7 +6740,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 30] Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
+      "text": "Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
       "options": [
         "Right to Seek Redressal",
         "Right to Safety",
@@ -6755,7 +6755,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 31] Which factor of production is completely immobile geographically and fixed in total supply?",
+      "text": "Which factor of production is completely immobile geographically and fixed in total supply?",
       "options": [
         "Land",
         "Labour",
@@ -6770,7 +6770,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 31] Who bears the non-insurable risks and uncertainties in a business enterprise?",
+      "text": "Who bears the non-insurable risks and uncertainties in a business enterprise?",
       "options": [
         "Entrepreneur",
         "Landlord",
@@ -6785,7 +6785,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 31] When price rises from ₹40 to ₹42, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
+      "text": "When price rises from ₹40 to ₹42, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
       "options": [
         "4.0",
         "4.5",
@@ -6800,7 +6800,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 31] Goods whose demand falls when consumer income rises are called:",
+      "text": "Goods whose demand falls when consumer income rises are called:",
       "options": [
         "Inferior goods",
         "Normal goods",
@@ -6815,7 +6815,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 31] Tea and Coffee are classic examples of:",
+      "text": "Tea and Coffee are classic examples of:",
       "options": [
         "Substitute goods",
         "Complementary goods",
@@ -6830,7 +6830,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 31] Which market form has a single seller with no close substitutes and high barriers to entry?",
+      "text": "Which market form has a single seller with no close substitutes and high barriers to entry?",
       "options": [
         "Monopoly",
         "Perfect Competition",
@@ -6845,7 +6845,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 31] In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
+      "text": "In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
       "options": [
         "Horizontal (perfectly elastic)",
         "Vertical (perfectly inelastic)",
@@ -6860,7 +6860,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 31] Which primary function of money eliminates the 'double coincidence of wants' of barter?",
+      "text": "Which primary function of money eliminates the 'double coincidence of wants' of barter?",
       "options": [
         "Medium of exchange",
         "Store of value",
@@ -6875,7 +6875,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 31] 'Demand-pull inflation' occurs primarily when:",
+      "text": "'Demand-pull inflation' occurs primarily when:",
       "options": [
         "Aggregate demand exceeds aggregate supply at full employment",
         "Cost of raw materials falls",
@@ -6890,7 +6890,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 31] Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
+      "text": "Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
       "options": [
         "Cash Reserve Ratio (CRR)",
         "Repo Rate",
@@ -6905,7 +6905,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 31] Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
+      "text": "Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
       "options": [
         "Reserve Bank of India (RBI)",
         "State Bank of India",
@@ -6920,7 +6920,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 31] Which of the following is an example of a Direct Tax in India?",
+      "text": "Which of the following is an example of a Direct Tax in India?",
       "options": [
         "Income Tax",
         "Goods and Services Tax (GST)",
@@ -6935,7 +6935,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 31] A tax where the rate increases as the tax base (income) increases is called:",
+      "text": "A tax where the rate increases as the tax base (income) increases is called:",
       "options": [
         "Progressive tax",
         "Regressive tax",
@@ -6950,7 +6950,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 31] Which certification mark guarantees purity and quality of agricultural products in India?",
+      "text": "Which certification mark guarantees purity and quality of agricultural products in India?",
       "options": [
         "AGMARK",
         "ISI",
@@ -6965,7 +6965,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 31] Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
+      "text": "Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
       "options": [
         "Right to Seek Redressal",
         "Right to Safety",
@@ -6980,7 +6980,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 32] Which factor of production is completely immobile geographically and fixed in total supply?",
+      "text": "Which factor of production is completely immobile geographically and fixed in total supply?",
       "options": [
         "Land",
         "Labour",
@@ -6995,7 +6995,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 32] Who bears the non-insurable risks and uncertainties in a business enterprise?",
+      "text": "Who bears the non-insurable risks and uncertainties in a business enterprise?",
       "options": [
         "Entrepreneur",
         "Landlord",
@@ -7010,7 +7010,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 32] When price rises from ₹41 to ₹43, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
+      "text": "When price rises from ₹41 to ₹43, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
       "options": [
         "4.1",
         "4.6",
@@ -7025,7 +7025,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 32] Goods whose demand falls when consumer income rises are called:",
+      "text": "Goods whose demand falls when consumer income rises are called:",
       "options": [
         "Inferior goods",
         "Normal goods",
@@ -7040,7 +7040,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 32] Tea and Coffee are classic examples of:",
+      "text": "Tea and Coffee are classic examples of:",
       "options": [
         "Substitute goods",
         "Complementary goods",
@@ -7055,7 +7055,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 32] Which market form has a single seller with no close substitutes and high barriers to entry?",
+      "text": "Which market form has a single seller with no close substitutes and high barriers to entry?",
       "options": [
         "Monopoly",
         "Perfect Competition",
@@ -7070,7 +7070,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 32] In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
+      "text": "In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
       "options": [
         "Horizontal (perfectly elastic)",
         "Vertical (perfectly inelastic)",
@@ -7085,7 +7085,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 32] Which primary function of money eliminates the 'double coincidence of wants' of barter?",
+      "text": "Which primary function of money eliminates the 'double coincidence of wants' of barter?",
       "options": [
         "Medium of exchange",
         "Store of value",
@@ -7100,7 +7100,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 32] 'Demand-pull inflation' occurs primarily when:",
+      "text": "'Demand-pull inflation' occurs primarily when:",
       "options": [
         "Aggregate demand exceeds aggregate supply at full employment",
         "Cost of raw materials falls",
@@ -7115,7 +7115,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 32] Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
+      "text": "Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
       "options": [
         "Cash Reserve Ratio (CRR)",
         "Repo Rate",
@@ -7130,7 +7130,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 32] Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
+      "text": "Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
       "options": [
         "Reserve Bank of India (RBI)",
         "State Bank of India",
@@ -7145,7 +7145,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 32] Which of the following is an example of a Direct Tax in India?",
+      "text": "Which of the following is an example of a Direct Tax in India?",
       "options": [
         "Income Tax",
         "Goods and Services Tax (GST)",
@@ -7160,7 +7160,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 32] A tax where the rate increases as the tax base (income) increases is called:",
+      "text": "A tax where the rate increases as the tax base (income) increases is called:",
       "options": [
         "Progressive tax",
         "Regressive tax",
@@ -7175,7 +7175,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 32] Which certification mark guarantees purity and quality of agricultural products in India?",
+      "text": "Which certification mark guarantees purity and quality of agricultural products in India?",
       "options": [
         "AGMARK",
         "ISI",
@@ -7190,7 +7190,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 32] Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
+      "text": "Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
       "options": [
         "Right to Seek Redressal",
         "Right to Safety",
@@ -7205,7 +7205,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 33] Which factor of production is completely immobile geographically and fixed in total supply?",
+      "text": "Which factor of production is completely immobile geographically and fixed in total supply?",
       "options": [
         "Land",
         "Labour",
@@ -7220,7 +7220,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 33] Who bears the non-insurable risks and uncertainties in a business enterprise?",
+      "text": "Who bears the non-insurable risks and uncertainties in a business enterprise?",
       "options": [
         "Entrepreneur",
         "Landlord",
@@ -7235,7 +7235,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 33] When price rises from ₹42 to ₹44, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
+      "text": "When price rises from ₹42 to ₹44, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
       "options": [
         "4.2",
         "4.7",
@@ -7250,7 +7250,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 33] Goods whose demand falls when consumer income rises are called:",
+      "text": "Goods whose demand falls when consumer income rises are called:",
       "options": [
         "Inferior goods",
         "Normal goods",
@@ -7265,7 +7265,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 33] Tea and Coffee are classic examples of:",
+      "text": "Tea and Coffee are classic examples of:",
       "options": [
         "Substitute goods",
         "Complementary goods",
@@ -7280,7 +7280,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 33] Which market form has a single seller with no close substitutes and high barriers to entry?",
+      "text": "Which market form has a single seller with no close substitutes and high barriers to entry?",
       "options": [
         "Monopoly",
         "Perfect Competition",
@@ -7295,7 +7295,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 33] In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
+      "text": "In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
       "options": [
         "Horizontal (perfectly elastic)",
         "Vertical (perfectly inelastic)",
@@ -7310,7 +7310,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 33] Which primary function of money eliminates the 'double coincidence of wants' of barter?",
+      "text": "Which primary function of money eliminates the 'double coincidence of wants' of barter?",
       "options": [
         "Medium of exchange",
         "Store of value",
@@ -7325,7 +7325,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 33] 'Demand-pull inflation' occurs primarily when:",
+      "text": "'Demand-pull inflation' occurs primarily when:",
       "options": [
         "Aggregate demand exceeds aggregate supply at full employment",
         "Cost of raw materials falls",
@@ -7340,7 +7340,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 33] Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
+      "text": "Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
       "options": [
         "Cash Reserve Ratio (CRR)",
         "Repo Rate",
@@ -7355,7 +7355,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 33] Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
+      "text": "Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
       "options": [
         "Reserve Bank of India (RBI)",
         "State Bank of India",
@@ -7370,7 +7370,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 33] Which of the following is an example of a Direct Tax in India?",
+      "text": "Which of the following is an example of a Direct Tax in India?",
       "options": [
         "Income Tax",
         "Goods and Services Tax (GST)",
@@ -7385,7 +7385,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 33] A tax where the rate increases as the tax base (income) increases is called:",
+      "text": "A tax where the rate increases as the tax base (income) increases is called:",
       "options": [
         "Progressive tax",
         "Regressive tax",
@@ -7400,7 +7400,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 33] Which certification mark guarantees purity and quality of agricultural products in India?",
+      "text": "Which certification mark guarantees purity and quality of agricultural products in India?",
       "options": [
         "AGMARK",
         "ISI",
@@ -7415,7 +7415,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 33] Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
+      "text": "Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
       "options": [
         "Right to Seek Redressal",
         "Right to Safety",
@@ -7430,7 +7430,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 34] Which factor of production is completely immobile geographically and fixed in total supply?",
+      "text": "Which factor of production is completely immobile geographically and fixed in total supply?",
       "options": [
         "Land",
         "Labour",
@@ -7445,7 +7445,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 34] Who bears the non-insurable risks and uncertainties in a business enterprise?",
+      "text": "Who bears the non-insurable risks and uncertainties in a business enterprise?",
       "options": [
         "Entrepreneur",
         "Landlord",
@@ -7460,7 +7460,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 34] When price rises from ₹43 to ₹45, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
+      "text": "When price rises from ₹43 to ₹45, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
       "options": [
         "4.3",
         "4.8",
@@ -7475,7 +7475,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 34] Goods whose demand falls when consumer income rises are called:",
+      "text": "Goods whose demand falls when consumer income rises are called:",
       "options": [
         "Inferior goods",
         "Normal goods",
@@ -7490,7 +7490,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 34] Tea and Coffee are classic examples of:",
+      "text": "Tea and Coffee are classic examples of:",
       "options": [
         "Substitute goods",
         "Complementary goods",
@@ -7505,7 +7505,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 34] Which market form has a single seller with no close substitutes and high barriers to entry?",
+      "text": "Which market form has a single seller with no close substitutes and high barriers to entry?",
       "options": [
         "Monopoly",
         "Perfect Competition",
@@ -7520,7 +7520,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 34] In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
+      "text": "In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
       "options": [
         "Horizontal (perfectly elastic)",
         "Vertical (perfectly inelastic)",
@@ -7535,7 +7535,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 34] Which primary function of money eliminates the 'double coincidence of wants' of barter?",
+      "text": "Which primary function of money eliminates the 'double coincidence of wants' of barter?",
       "options": [
         "Medium of exchange",
         "Store of value",
@@ -7550,7 +7550,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 34] 'Demand-pull inflation' occurs primarily when:",
+      "text": "'Demand-pull inflation' occurs primarily when:",
       "options": [
         "Aggregate demand exceeds aggregate supply at full employment",
         "Cost of raw materials falls",
@@ -7565,7 +7565,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 34] Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
+      "text": "Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
       "options": [
         "Cash Reserve Ratio (CRR)",
         "Repo Rate",
@@ -7580,7 +7580,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 34] Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
+      "text": "Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
       "options": [
         "Reserve Bank of India (RBI)",
         "State Bank of India",
@@ -7595,7 +7595,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 34] Which of the following is an example of a Direct Tax in India?",
+      "text": "Which of the following is an example of a Direct Tax in India?",
       "options": [
         "Income Tax",
         "Goods and Services Tax (GST)",
@@ -7610,7 +7610,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 34] A tax where the rate increases as the tax base (income) increases is called:",
+      "text": "A tax where the rate increases as the tax base (income) increases is called:",
       "options": [
         "Progressive tax",
         "Regressive tax",
@@ -7625,7 +7625,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 34] Which certification mark guarantees purity and quality of agricultural products in India?",
+      "text": "Which certification mark guarantees purity and quality of agricultural products in India?",
       "options": [
         "AGMARK",
         "ISI",
@@ -7640,7 +7640,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 34] Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
+      "text": "Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
       "options": [
         "Right to Seek Redressal",
         "Right to Safety",
@@ -7655,7 +7655,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 35] Which factor of production is completely immobile geographically and fixed in total supply?",
+      "text": "Which factor of production is completely immobile geographically and fixed in total supply?",
       "options": [
         "Land",
         "Labour",
@@ -7670,7 +7670,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 35] Who bears the non-insurable risks and uncertainties in a business enterprise?",
+      "text": "Who bears the non-insurable risks and uncertainties in a business enterprise?",
       "options": [
         "Entrepreneur",
         "Landlord",
@@ -7685,7 +7685,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 35] When price rises from ₹44 to ₹46, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
+      "text": "When price rises from ₹44 to ₹46, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
       "options": [
         "4.4",
         "4.9",
@@ -7700,7 +7700,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 35] Goods whose demand falls when consumer income rises are called:",
+      "text": "Goods whose demand falls when consumer income rises are called:",
       "options": [
         "Inferior goods",
         "Normal goods",
@@ -7715,7 +7715,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 35] Tea and Coffee are classic examples of:",
+      "text": "Tea and Coffee are classic examples of:",
       "options": [
         "Substitute goods",
         "Complementary goods",
@@ -7730,7 +7730,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 35] Which market form has a single seller with no close substitutes and high barriers to entry?",
+      "text": "Which market form has a single seller with no close substitutes and high barriers to entry?",
       "options": [
         "Monopoly",
         "Perfect Competition",
@@ -7745,7 +7745,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 35] In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
+      "text": "In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
       "options": [
         "Horizontal (perfectly elastic)",
         "Vertical (perfectly inelastic)",
@@ -7760,7 +7760,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 35] Which primary function of money eliminates the 'double coincidence of wants' of barter?",
+      "text": "Which primary function of money eliminates the 'double coincidence of wants' of barter?",
       "options": [
         "Medium of exchange",
         "Store of value",
@@ -7775,7 +7775,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 35] 'Demand-pull inflation' occurs primarily when:",
+      "text": "'Demand-pull inflation' occurs primarily when:",
       "options": [
         "Aggregate demand exceeds aggregate supply at full employment",
         "Cost of raw materials falls",
@@ -7790,7 +7790,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 35] Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
+      "text": "Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
       "options": [
         "Cash Reserve Ratio (CRR)",
         "Repo Rate",
@@ -7805,7 +7805,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 35] Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
+      "text": "Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
       "options": [
         "Reserve Bank of India (RBI)",
         "State Bank of India",
@@ -7820,7 +7820,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 35] Which of the following is an example of a Direct Tax in India?",
+      "text": "Which of the following is an example of a Direct Tax in India?",
       "options": [
         "Income Tax",
         "Goods and Services Tax (GST)",
@@ -7835,7 +7835,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 35] A tax where the rate increases as the tax base (income) increases is called:",
+      "text": "A tax where the rate increases as the tax base (income) increases is called:",
       "options": [
         "Progressive tax",
         "Regressive tax",
@@ -7850,7 +7850,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 35] Which certification mark guarantees purity and quality of agricultural products in India?",
+      "text": "Which certification mark guarantees purity and quality of agricultural products in India?",
       "options": [
         "AGMARK",
         "ISI",
@@ -7865,7 +7865,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 35] Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
+      "text": "Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
       "options": [
         "Right to Seek Redressal",
         "Right to Safety",
@@ -7880,7 +7880,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 36] Which factor of production is completely immobile geographically and fixed in total supply?",
+      "text": "Which factor of production is completely immobile geographically and fixed in total supply?",
       "options": [
         "Land",
         "Labour",
@@ -7895,7 +7895,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 36] Who bears the non-insurable risks and uncertainties in a business enterprise?",
+      "text": "Who bears the non-insurable risks and uncertainties in a business enterprise?",
       "options": [
         "Entrepreneur",
         "Landlord",
@@ -7910,7 +7910,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 36] When price rises from ₹45 to ₹47, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
+      "text": "When price rises from ₹45 to ₹47, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
       "options": [
         "4.5",
         "5.0",
@@ -7925,7 +7925,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 36] Goods whose demand falls when consumer income rises are called:",
+      "text": "Goods whose demand falls when consumer income rises are called:",
       "options": [
         "Inferior goods",
         "Normal goods",
@@ -7940,7 +7940,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 36] Tea and Coffee are classic examples of:",
+      "text": "Tea and Coffee are classic examples of:",
       "options": [
         "Substitute goods",
         "Complementary goods",
@@ -7955,7 +7955,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 36] Which market form has a single seller with no close substitutes and high barriers to entry?",
+      "text": "Which market form has a single seller with no close substitutes and high barriers to entry?",
       "options": [
         "Monopoly",
         "Perfect Competition",
@@ -7970,7 +7970,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 36] In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
+      "text": "In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
       "options": [
         "Horizontal (perfectly elastic)",
         "Vertical (perfectly inelastic)",
@@ -7985,7 +7985,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 36] Which primary function of money eliminates the 'double coincidence of wants' of barter?",
+      "text": "Which primary function of money eliminates the 'double coincidence of wants' of barter?",
       "options": [
         "Medium of exchange",
         "Store of value",
@@ -8000,7 +8000,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 36] 'Demand-pull inflation' occurs primarily when:",
+      "text": "'Demand-pull inflation' occurs primarily when:",
       "options": [
         "Aggregate demand exceeds aggregate supply at full employment",
         "Cost of raw materials falls",
@@ -8015,7 +8015,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 36] Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
+      "text": "Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
       "options": [
         "Cash Reserve Ratio (CRR)",
         "Repo Rate",
@@ -8030,7 +8030,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 36] Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
+      "text": "Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
       "options": [
         "Reserve Bank of India (RBI)",
         "State Bank of India",
@@ -8045,7 +8045,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 36] Which of the following is an example of a Direct Tax in India?",
+      "text": "Which of the following is an example of a Direct Tax in India?",
       "options": [
         "Income Tax",
         "Goods and Services Tax (GST)",
@@ -8060,7 +8060,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 36] A tax where the rate increases as the tax base (income) increases is called:",
+      "text": "A tax where the rate increases as the tax base (income) increases is called:",
       "options": [
         "Progressive tax",
         "Regressive tax",
@@ -8075,7 +8075,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 36] Which certification mark guarantees purity and quality of agricultural products in India?",
+      "text": "Which certification mark guarantees purity and quality of agricultural products in India?",
       "options": [
         "AGMARK",
         "ISI",
@@ -8090,7 +8090,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 36] Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
+      "text": "Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
       "options": [
         "Right to Seek Redressal",
         "Right to Safety",
@@ -8105,7 +8105,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 37] Which factor of production is completely immobile geographically and fixed in total supply?",
+      "text": "Which factor of production is completely immobile geographically and fixed in total supply?",
       "options": [
         "Land",
         "Labour",
@@ -8120,7 +8120,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 37] Who bears the non-insurable risks and uncertainties in a business enterprise?",
+      "text": "Who bears the non-insurable risks and uncertainties in a business enterprise?",
       "options": [
         "Entrepreneur",
         "Landlord",
@@ -8135,7 +8135,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 37] When price rises from ₹46 to ₹48, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
+      "text": "When price rises from ₹46 to ₹48, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
       "options": [
         "4.6",
         "5.1",
@@ -8150,7 +8150,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 37] Goods whose demand falls when consumer income rises are called:",
+      "text": "Goods whose demand falls when consumer income rises are called:",
       "options": [
         "Inferior goods",
         "Normal goods",
@@ -8165,7 +8165,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 37] Tea and Coffee are classic examples of:",
+      "text": "Tea and Coffee are classic examples of:",
       "options": [
         "Substitute goods",
         "Complementary goods",
@@ -8180,7 +8180,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 37] Which market form has a single seller with no close substitutes and high barriers to entry?",
+      "text": "Which market form has a single seller with no close substitutes and high barriers to entry?",
       "options": [
         "Monopoly",
         "Perfect Competition",
@@ -8195,7 +8195,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 37] In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
+      "text": "In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
       "options": [
         "Horizontal (perfectly elastic)",
         "Vertical (perfectly inelastic)",
@@ -8210,7 +8210,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 37] Which primary function of money eliminates the 'double coincidence of wants' of barter?",
+      "text": "Which primary function of money eliminates the 'double coincidence of wants' of barter?",
       "options": [
         "Medium of exchange",
         "Store of value",
@@ -8225,7 +8225,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 37] 'Demand-pull inflation' occurs primarily when:",
+      "text": "'Demand-pull inflation' occurs primarily when:",
       "options": [
         "Aggregate demand exceeds aggregate supply at full employment",
         "Cost of raw materials falls",
@@ -8240,7 +8240,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 37] Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
+      "text": "Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
       "options": [
         "Cash Reserve Ratio (CRR)",
         "Repo Rate",
@@ -8255,7 +8255,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 37] Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
+      "text": "Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
       "options": [
         "Reserve Bank of India (RBI)",
         "State Bank of India",
@@ -8270,7 +8270,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 37] Which of the following is an example of a Direct Tax in India?",
+      "text": "Which of the following is an example of a Direct Tax in India?",
       "options": [
         "Income Tax",
         "Goods and Services Tax (GST)",
@@ -8285,7 +8285,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 37] A tax where the rate increases as the tax base (income) increases is called:",
+      "text": "A tax where the rate increases as the tax base (income) increases is called:",
       "options": [
         "Progressive tax",
         "Regressive tax",
@@ -8300,7 +8300,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 37] Which certification mark guarantees purity and quality of agricultural products in India?",
+      "text": "Which certification mark guarantees purity and quality of agricultural products in India?",
       "options": [
         "AGMARK",
         "ISI",
@@ -8315,7 +8315,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 37] Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
+      "text": "Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
       "options": [
         "Right to Seek Redressal",
         "Right to Safety",
@@ -8330,7 +8330,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 38] Which factor of production is completely immobile geographically and fixed in total supply?",
+      "text": "Which factor of production is completely immobile geographically and fixed in total supply?",
       "options": [
         "Land",
         "Labour",
@@ -8345,7 +8345,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 38] Who bears the non-insurable risks and uncertainties in a business enterprise?",
+      "text": "Who bears the non-insurable risks and uncertainties in a business enterprise?",
       "options": [
         "Entrepreneur",
         "Landlord",
@@ -8360,7 +8360,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 38] When price rises from ₹47 to ₹49, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
+      "text": "When price rises from ₹47 to ₹49, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
       "options": [
         "4.7",
         "5.2",
@@ -8375,7 +8375,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 38] Goods whose demand falls when consumer income rises are called:",
+      "text": "Goods whose demand falls when consumer income rises are called:",
       "options": [
         "Inferior goods",
         "Normal goods",
@@ -8390,7 +8390,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 38] Tea and Coffee are classic examples of:",
+      "text": "Tea and Coffee are classic examples of:",
       "options": [
         "Substitute goods",
         "Complementary goods",
@@ -8405,7 +8405,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 38] Which market form has a single seller with no close substitutes and high barriers to entry?",
+      "text": "Which market form has a single seller with no close substitutes and high barriers to entry?",
       "options": [
         "Monopoly",
         "Perfect Competition",
@@ -8420,7 +8420,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 38] In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
+      "text": "In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
       "options": [
         "Horizontal (perfectly elastic)",
         "Vertical (perfectly inelastic)",
@@ -8435,7 +8435,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 38] Which primary function of money eliminates the 'double coincidence of wants' of barter?",
+      "text": "Which primary function of money eliminates the 'double coincidence of wants' of barter?",
       "options": [
         "Medium of exchange",
         "Store of value",
@@ -8450,7 +8450,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 38] 'Demand-pull inflation' occurs primarily when:",
+      "text": "'Demand-pull inflation' occurs primarily when:",
       "options": [
         "Aggregate demand exceeds aggregate supply at full employment",
         "Cost of raw materials falls",
@@ -8465,7 +8465,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 38] Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
+      "text": "Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
       "options": [
         "Cash Reserve Ratio (CRR)",
         "Repo Rate",
@@ -8480,7 +8480,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 38] Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
+      "text": "Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
       "options": [
         "Reserve Bank of India (RBI)",
         "State Bank of India",
@@ -8495,7 +8495,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 38] Which of the following is an example of a Direct Tax in India?",
+      "text": "Which of the following is an example of a Direct Tax in India?",
       "options": [
         "Income Tax",
         "Goods and Services Tax (GST)",
@@ -8510,7 +8510,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 38] A tax where the rate increases as the tax base (income) increases is called:",
+      "text": "A tax where the rate increases as the tax base (income) increases is called:",
       "options": [
         "Progressive tax",
         "Regressive tax",
@@ -8525,7 +8525,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 38] Which certification mark guarantees purity and quality of agricultural products in India?",
+      "text": "Which certification mark guarantees purity and quality of agricultural products in India?",
       "options": [
         "AGMARK",
         "ISI",
@@ -8540,7 +8540,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 38] Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
+      "text": "Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
       "options": [
         "Right to Seek Redressal",
         "Right to Safety",
@@ -8555,7 +8555,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 39] Which factor of production is completely immobile geographically and fixed in total supply?",
+      "text": "Which factor of production is completely immobile geographically and fixed in total supply?",
       "options": [
         "Land",
         "Labour",
@@ -8570,7 +8570,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 39] Who bears the non-insurable risks and uncertainties in a business enterprise?",
+      "text": "Who bears the non-insurable risks and uncertainties in a business enterprise?",
       "options": [
         "Entrepreneur",
         "Landlord",
@@ -8585,7 +8585,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 39] When price rises from ₹48 to ₹50, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
+      "text": "When price rises from ₹48 to ₹50, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
       "options": [
         "4.8",
         "5.3",
@@ -8600,7 +8600,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 39] Goods whose demand falls when consumer income rises are called:",
+      "text": "Goods whose demand falls when consumer income rises are called:",
       "options": [
         "Inferior goods",
         "Normal goods",
@@ -8615,7 +8615,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 39] Tea and Coffee are classic examples of:",
+      "text": "Tea and Coffee are classic examples of:",
       "options": [
         "Substitute goods",
         "Complementary goods",
@@ -8630,7 +8630,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 39] Which market form has a single seller with no close substitutes and high barriers to entry?",
+      "text": "Which market form has a single seller with no close substitutes and high barriers to entry?",
       "options": [
         "Monopoly",
         "Perfect Competition",
@@ -8645,7 +8645,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 39] In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
+      "text": "In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
       "options": [
         "Horizontal (perfectly elastic)",
         "Vertical (perfectly inelastic)",
@@ -8660,7 +8660,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 39] Which primary function of money eliminates the 'double coincidence of wants' of barter?",
+      "text": "Which primary function of money eliminates the 'double coincidence of wants' of barter?",
       "options": [
         "Medium of exchange",
         "Store of value",
@@ -8675,7 +8675,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 39] 'Demand-pull inflation' occurs primarily when:",
+      "text": "'Demand-pull inflation' occurs primarily when:",
       "options": [
         "Aggregate demand exceeds aggregate supply at full employment",
         "Cost of raw materials falls",
@@ -8690,7 +8690,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 39] Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
+      "text": "Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
       "options": [
         "Cash Reserve Ratio (CRR)",
         "Repo Rate",
@@ -8705,7 +8705,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 39] Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
+      "text": "Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
       "options": [
         "Reserve Bank of India (RBI)",
         "State Bank of India",
@@ -8720,7 +8720,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 39] Which of the following is an example of a Direct Tax in India?",
+      "text": "Which of the following is an example of a Direct Tax in India?",
       "options": [
         "Income Tax",
         "Goods and Services Tax (GST)",
@@ -8735,7 +8735,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 39] A tax where the rate increases as the tax base (income) increases is called:",
+      "text": "A tax where the rate increases as the tax base (income) increases is called:",
       "options": [
         "Progressive tax",
         "Regressive tax",
@@ -8750,7 +8750,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 39] Which certification mark guarantees purity and quality of agricultural products in India?",
+      "text": "Which certification mark guarantees purity and quality of agricultural products in India?",
       "options": [
         "AGMARK",
         "ISI",
@@ -8765,7 +8765,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 39] Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
+      "text": "Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
       "options": [
         "Right to Seek Redressal",
         "Right to Safety",
@@ -8780,7 +8780,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 40] Which factor of production is completely immobile geographically and fixed in total supply?",
+      "text": "Which factor of production is completely immobile geographically and fixed in total supply?",
       "options": [
         "Land",
         "Labour",
@@ -8795,7 +8795,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 40] Who bears the non-insurable risks and uncertainties in a business enterprise?",
+      "text": "Who bears the non-insurable risks and uncertainties in a business enterprise?",
       "options": [
         "Entrepreneur",
         "Landlord",
@@ -8810,7 +8810,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 40] When price rises from ₹49 to ₹51, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
+      "text": "When price rises from ₹49 to ₹51, quantity demanded falls from 100 to 80 units. Price Elasticity of Demand (magnitude) is:",
       "options": [
         "4.9",
         "5.4",
@@ -8825,7 +8825,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 40] Goods whose demand falls when consumer income rises are called:",
+      "text": "Goods whose demand falls when consumer income rises are called:",
       "options": [
         "Inferior goods",
         "Normal goods",
@@ -8840,7 +8840,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Demand and Elasticity of Demand",
       "topic": "Theory of Demand and Elasticity of Demand",
       "difficulty": "Moderate",
-      "text": "[Set 40] Tea and Coffee are classic examples of:",
+      "text": "Tea and Coffee are classic examples of:",
       "options": [
         "Substitute goods",
         "Complementary goods",
@@ -8855,7 +8855,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 40] Which market form has a single seller with no close substitutes and high barriers to entry?",
+      "text": "Which market form has a single seller with no close substitutes and high barriers to entry?",
       "options": [
         "Monopoly",
         "Perfect Competition",
@@ -8870,7 +8870,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Theory of Supply and Market Structures",
       "topic": "Theory of Supply and Market Structures",
       "difficulty": "Moderate",
-      "text": "[Set 40] In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
+      "text": "In Perfect Competition, what is the shape of the demand curve facing an individual firm?",
       "options": [
         "Horizontal (perfectly elastic)",
         "Vertical (perfectly inelastic)",
@@ -8885,7 +8885,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 40] Which primary function of money eliminates the 'double coincidence of wants' of barter?",
+      "text": "Which primary function of money eliminates the 'double coincidence of wants' of barter?",
       "options": [
         "Medium of exchange",
         "Store of value",
@@ -8900,7 +8900,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 40] 'Demand-pull inflation' occurs primarily when:",
+      "text": "'Demand-pull inflation' occurs primarily when:",
       "options": [
         "Aggregate demand exceeds aggregate supply at full employment",
         "Cost of raw materials falls",
@@ -8915,7 +8915,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 40] Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
+      "text": "Which quantitative credit control tool requires commercial banks to keep a fraction of NDTL as cash with RBI?",
       "options": [
         "Cash Reserve Ratio (CRR)",
         "Repo Rate",
@@ -8930,7 +8930,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Commercial Banks and Central Bank (RBI)",
       "topic": "Commercial Banks and Central Bank (RBI)",
       "difficulty": "Moderate",
-      "text": "[Set 40] Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
+      "text": "Which institution acts as the 'Lender of Last Resort' to commercial banks in India?",
       "options": [
         "Reserve Bank of India (RBI)",
         "State Bank of India",
@@ -8945,7 +8945,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 40] Which of the following is an example of a Direct Tax in India?",
+      "text": "Which of the following is an example of a Direct Tax in India?",
       "options": [
         "Income Tax",
         "Goods and Services Tax (GST)",
@@ -8960,7 +8960,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 40] A tax where the rate increases as the tax base (income) increases is called:",
+      "text": "A tax where the rate increases as the tax base (income) increases is called:",
       "options": [
         "Progressive tax",
         "Regressive tax",
@@ -8975,7 +8975,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 40] Which certification mark guarantees purity and quality of agricultural products in India?",
+      "text": "Which certification mark guarantees purity and quality of agricultural products in India?",
       "options": [
         "AGMARK",
         "ISI",
@@ -8990,7 +8990,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Consumer Awareness and Rights",
       "topic": "Consumer Awareness and Rights",
       "difficulty": "Moderate",
-      "text": "[Set 40] Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
+      "text": "Under the Consumer Protection Act, which right empowers consumers to seek redressal against unfair trade practices?",
       "options": [
         "Right to Seek Redressal",
         "Right to Safety",
@@ -9008,7 +9008,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
+      "text": "Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
       "ans": "Fixed capital (e.g. machinery) is used repeatedly over years; Circulating capital (e.g. raw cotton, coal) is consumed in a single production cycle.",
       "sol": "Both are forms of physical capital.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9017,7 +9017,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 1] State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
+      "text": "State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
       "ans": "1. Erodes real purchasing power of fixed salaries/pensions. 2. Discourages voluntary household savings as real returns fall.",
       "sol": "Creditors also lose while debtors gain.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9026,7 +9026,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Distinguish between Impact and Incidence of a tax.",
+      "text": "Distinguish between Impact and Incidence of a tax.",
       "ans": "Impact is the initial point of tax payment to government; Incidence is the final money burden after shifting.",
       "sol": "For direct taxes, impact and incidence fall on the same person.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9035,7 +9035,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
+      "text": "Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
       "ans": "Fixed capital (e.g. machinery) is used repeatedly over years; Circulating capital (e.g. raw cotton, coal) is consumed in a single production cycle.",
       "sol": "Both are forms of physical capital.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9044,7 +9044,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 2] State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
+      "text": "State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
       "ans": "1. Erodes real purchasing power of fixed salaries/pensions. 2. Discourages voluntary household savings as real returns fall.",
       "sol": "Creditors also lose while debtors gain.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9053,7 +9053,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Distinguish between Impact and Incidence of a tax.",
+      "text": "Distinguish between Impact and Incidence of a tax.",
       "ans": "Impact is the initial point of tax payment to government; Incidence is the final money burden after shifting.",
       "sol": "For direct taxes, impact and incidence fall on the same person.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9062,7 +9062,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
+      "text": "Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
       "ans": "Fixed capital (e.g. machinery) is used repeatedly over years; Circulating capital (e.g. raw cotton, coal) is consumed in a single production cycle.",
       "sol": "Both are forms of physical capital.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9071,7 +9071,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 3] State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
+      "text": "State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
       "ans": "1. Erodes real purchasing power of fixed salaries/pensions. 2. Discourages voluntary household savings as real returns fall.",
       "sol": "Creditors also lose while debtors gain.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9080,7 +9080,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Distinguish between Impact and Incidence of a tax.",
+      "text": "Distinguish between Impact and Incidence of a tax.",
       "ans": "Impact is the initial point of tax payment to government; Incidence is the final money burden after shifting.",
       "sol": "For direct taxes, impact and incidence fall on the same person.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9089,7 +9089,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
+      "text": "Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
       "ans": "Fixed capital (e.g. machinery) is used repeatedly over years; Circulating capital (e.g. raw cotton, coal) is consumed in a single production cycle.",
       "sol": "Both are forms of physical capital.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9098,7 +9098,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 4] State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
+      "text": "State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
       "ans": "1. Erodes real purchasing power of fixed salaries/pensions. 2. Discourages voluntary household savings as real returns fall.",
       "sol": "Creditors also lose while debtors gain.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9107,7 +9107,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Distinguish between Impact and Incidence of a tax.",
+      "text": "Distinguish between Impact and Incidence of a tax.",
       "ans": "Impact is the initial point of tax payment to government; Incidence is the final money burden after shifting.",
       "sol": "For direct taxes, impact and incidence fall on the same person.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9116,7 +9116,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
+      "text": "Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
       "ans": "Fixed capital (e.g. machinery) is used repeatedly over years; Circulating capital (e.g. raw cotton, coal) is consumed in a single production cycle.",
       "sol": "Both are forms of physical capital.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9125,7 +9125,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 5] State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
+      "text": "State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
       "ans": "1. Erodes real purchasing power of fixed salaries/pensions. 2. Discourages voluntary household savings as real returns fall.",
       "sol": "Creditors also lose while debtors gain.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9134,7 +9134,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Distinguish between Impact and Incidence of a tax.",
+      "text": "Distinguish between Impact and Incidence of a tax.",
       "ans": "Impact is the initial point of tax payment to government; Incidence is the final money burden after shifting.",
       "sol": "For direct taxes, impact and incidence fall on the same person.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9143,7 +9143,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
+      "text": "Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
       "ans": "Fixed capital (e.g. machinery) is used repeatedly over years; Circulating capital (e.g. raw cotton, coal) is consumed in a single production cycle.",
       "sol": "Both are forms of physical capital.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9152,7 +9152,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 6] State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
+      "text": "State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
       "ans": "1. Erodes real purchasing power of fixed salaries/pensions. 2. Discourages voluntary household savings as real returns fall.",
       "sol": "Creditors also lose while debtors gain.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9161,7 +9161,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Distinguish between Impact and Incidence of a tax.",
+      "text": "Distinguish between Impact and Incidence of a tax.",
       "ans": "Impact is the initial point of tax payment to government; Incidence is the final money burden after shifting.",
       "sol": "For direct taxes, impact and incidence fall on the same person.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9170,7 +9170,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
+      "text": "Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
       "ans": "Fixed capital (e.g. machinery) is used repeatedly over years; Circulating capital (e.g. raw cotton, coal) is consumed in a single production cycle.",
       "sol": "Both are forms of physical capital.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9179,7 +9179,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 7] State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
+      "text": "State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
       "ans": "1. Erodes real purchasing power of fixed salaries/pensions. 2. Discourages voluntary household savings as real returns fall.",
       "sol": "Creditors also lose while debtors gain.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9188,7 +9188,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Distinguish between Impact and Incidence of a tax.",
+      "text": "Distinguish between Impact and Incidence of a tax.",
       "ans": "Impact is the initial point of tax payment to government; Incidence is the final money burden after shifting.",
       "sol": "For direct taxes, impact and incidence fall on the same person.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9197,7 +9197,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
+      "text": "Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
       "ans": "Fixed capital (e.g. machinery) is used repeatedly over years; Circulating capital (e.g. raw cotton, coal) is consumed in a single production cycle.",
       "sol": "Both are forms of physical capital.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9206,7 +9206,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 8] State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
+      "text": "State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
       "ans": "1. Erodes real purchasing power of fixed salaries/pensions. 2. Discourages voluntary household savings as real returns fall.",
       "sol": "Creditors also lose while debtors gain.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9215,7 +9215,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Distinguish between Impact and Incidence of a tax.",
+      "text": "Distinguish between Impact and Incidence of a tax.",
       "ans": "Impact is the initial point of tax payment to government; Incidence is the final money burden after shifting.",
       "sol": "For direct taxes, impact and incidence fall on the same person.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9224,7 +9224,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
+      "text": "Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
       "ans": "Fixed capital (e.g. machinery) is used repeatedly over years; Circulating capital (e.g. raw cotton, coal) is consumed in a single production cycle.",
       "sol": "Both are forms of physical capital.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9233,7 +9233,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 9] State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
+      "text": "State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
       "ans": "1. Erodes real purchasing power of fixed salaries/pensions. 2. Discourages voluntary household savings as real returns fall.",
       "sol": "Creditors also lose while debtors gain.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9242,7 +9242,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Distinguish between Impact and Incidence of a tax.",
+      "text": "Distinguish between Impact and Incidence of a tax.",
       "ans": "Impact is the initial point of tax payment to government; Incidence is the final money burden after shifting.",
       "sol": "For direct taxes, impact and incidence fall on the same person.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9251,7 +9251,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
+      "text": "Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
       "ans": "Fixed capital (e.g. machinery) is used repeatedly over years; Circulating capital (e.g. raw cotton, coal) is consumed in a single production cycle.",
       "sol": "Both are forms of physical capital.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9260,7 +9260,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 10] State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
+      "text": "State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
       "ans": "1. Erodes real purchasing power of fixed salaries/pensions. 2. Discourages voluntary household savings as real returns fall.",
       "sol": "Creditors also lose while debtors gain.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9269,7 +9269,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Distinguish between Impact and Incidence of a tax.",
+      "text": "Distinguish between Impact and Incidence of a tax.",
       "ans": "Impact is the initial point of tax payment to government; Incidence is the final money burden after shifting.",
       "sol": "For direct taxes, impact and incidence fall on the same person.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9278,7 +9278,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
+      "text": "Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
       "ans": "Fixed capital (e.g. machinery) is used repeatedly over years; Circulating capital (e.g. raw cotton, coal) is consumed in a single production cycle.",
       "sol": "Both are forms of physical capital.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9287,7 +9287,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 11] State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
+      "text": "State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
       "ans": "1. Erodes real purchasing power of fixed salaries/pensions. 2. Discourages voluntary household savings as real returns fall.",
       "sol": "Creditors also lose while debtors gain.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9296,7 +9296,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Distinguish between Impact and Incidence of a tax.",
+      "text": "Distinguish between Impact and Incidence of a tax.",
       "ans": "Impact is the initial point of tax payment to government; Incidence is the final money burden after shifting.",
       "sol": "For direct taxes, impact and incidence fall on the same person.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9305,7 +9305,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
+      "text": "Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
       "ans": "Fixed capital (e.g. machinery) is used repeatedly over years; Circulating capital (e.g. raw cotton, coal) is consumed in a single production cycle.",
       "sol": "Both are forms of physical capital.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9314,7 +9314,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 12] State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
+      "text": "State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
       "ans": "1. Erodes real purchasing power of fixed salaries/pensions. 2. Discourages voluntary household savings as real returns fall.",
       "sol": "Creditors also lose while debtors gain.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9323,7 +9323,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Distinguish between Impact and Incidence of a tax.",
+      "text": "Distinguish between Impact and Incidence of a tax.",
       "ans": "Impact is the initial point of tax payment to government; Incidence is the final money burden after shifting.",
       "sol": "For direct taxes, impact and incidence fall on the same person.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9332,7 +9332,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
+      "text": "Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
       "ans": "Fixed capital (e.g. machinery) is used repeatedly over years; Circulating capital (e.g. raw cotton, coal) is consumed in a single production cycle.",
       "sol": "Both are forms of physical capital.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9341,7 +9341,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 13] State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
+      "text": "State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
       "ans": "1. Erodes real purchasing power of fixed salaries/pensions. 2. Discourages voluntary household savings as real returns fall.",
       "sol": "Creditors also lose while debtors gain.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9350,7 +9350,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Distinguish between Impact and Incidence of a tax.",
+      "text": "Distinguish between Impact and Incidence of a tax.",
       "ans": "Impact is the initial point of tax payment to government; Incidence is the final money burden after shifting.",
       "sol": "For direct taxes, impact and incidence fall on the same person.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9359,7 +9359,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
+      "text": "Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
       "ans": "Fixed capital (e.g. machinery) is used repeatedly over years; Circulating capital (e.g. raw cotton, coal) is consumed in a single production cycle.",
       "sol": "Both are forms of physical capital.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9368,7 +9368,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 14] State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
+      "text": "State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
       "ans": "1. Erodes real purchasing power of fixed salaries/pensions. 2. Discourages voluntary household savings as real returns fall.",
       "sol": "Creditors also lose while debtors gain.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9377,7 +9377,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Distinguish between Impact and Incidence of a tax.",
+      "text": "Distinguish between Impact and Incidence of a tax.",
       "ans": "Impact is the initial point of tax payment to government; Incidence is the final money burden after shifting.",
       "sol": "For direct taxes, impact and incidence fall on the same person.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9386,7 +9386,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 15] Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
+      "text": "Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
       "ans": "Fixed capital (e.g. machinery) is used repeatedly over years; Circulating capital (e.g. raw cotton, coal) is consumed in a single production cycle.",
       "sol": "Both are forms of physical capital.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9395,7 +9395,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 15] State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
+      "text": "State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
       "ans": "1. Erodes real purchasing power of fixed salaries/pensions. 2. Discourages voluntary household savings as real returns fall.",
       "sol": "Creditors also lose while debtors gain.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9404,7 +9404,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 15] Distinguish between Impact and Incidence of a tax.",
+      "text": "Distinguish between Impact and Incidence of a tax.",
       "ans": "Impact is the initial point of tax payment to government; Incidence is the final money burden after shifting.",
       "sol": "For direct taxes, impact and incidence fall on the same person.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9413,7 +9413,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 16] Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
+      "text": "Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
       "ans": "Fixed capital (e.g. machinery) is used repeatedly over years; Circulating capital (e.g. raw cotton, coal) is consumed in a single production cycle.",
       "sol": "Both are forms of physical capital.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9422,7 +9422,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 16] State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
+      "text": "State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
       "ans": "1. Erodes real purchasing power of fixed salaries/pensions. 2. Discourages voluntary household savings as real returns fall.",
       "sol": "Creditors also lose while debtors gain.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9431,7 +9431,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 16] Distinguish between Impact and Incidence of a tax.",
+      "text": "Distinguish between Impact and Incidence of a tax.",
       "ans": "Impact is the initial point of tax payment to government; Incidence is the final money burden after shifting.",
       "sol": "For direct taxes, impact and incidence fall on the same person.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9440,7 +9440,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 17] Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
+      "text": "Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
       "ans": "Fixed capital (e.g. machinery) is used repeatedly over years; Circulating capital (e.g. raw cotton, coal) is consumed in a single production cycle.",
       "sol": "Both are forms of physical capital.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9449,7 +9449,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 17] State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
+      "text": "State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
       "ans": "1. Erodes real purchasing power of fixed salaries/pensions. 2. Discourages voluntary household savings as real returns fall.",
       "sol": "Creditors also lose while debtors gain.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9458,7 +9458,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 17] Distinguish between Impact and Incidence of a tax.",
+      "text": "Distinguish between Impact and Incidence of a tax.",
       "ans": "Impact is the initial point of tax payment to government; Incidence is the final money burden after shifting.",
       "sol": "For direct taxes, impact and incidence fall on the same person.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9467,7 +9467,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 18] Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
+      "text": "Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
       "ans": "Fixed capital (e.g. machinery) is used repeatedly over years; Circulating capital (e.g. raw cotton, coal) is consumed in a single production cycle.",
       "sol": "Both are forms of physical capital.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9476,7 +9476,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 18] State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
+      "text": "State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
       "ans": "1. Erodes real purchasing power of fixed salaries/pensions. 2. Discourages voluntary household savings as real returns fall.",
       "sol": "Creditors also lose while debtors gain.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9485,7 +9485,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 18] Distinguish between Impact and Incidence of a tax.",
+      "text": "Distinguish between Impact and Incidence of a tax.",
       "ans": "Impact is the initial point of tax payment to government; Incidence is the final money burden after shifting.",
       "sol": "For direct taxes, impact and incidence fall on the same person.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9494,7 +9494,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 19] Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
+      "text": "Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
       "ans": "Fixed capital (e.g. machinery) is used repeatedly over years; Circulating capital (e.g. raw cotton, coal) is consumed in a single production cycle.",
       "sol": "Both are forms of physical capital.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9503,7 +9503,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 19] State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
+      "text": "State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
       "ans": "1. Erodes real purchasing power of fixed salaries/pensions. 2. Discourages voluntary household savings as real returns fall.",
       "sol": "Creditors also lose while debtors gain.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9512,7 +9512,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 19] Distinguish between Impact and Incidence of a tax.",
+      "text": "Distinguish between Impact and Incidence of a tax.",
       "ans": "Impact is the initial point of tax payment to government; Incidence is the final money burden after shifting.",
       "sol": "For direct taxes, impact and incidence fall on the same person.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9521,7 +9521,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 20] Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
+      "text": "Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
       "ans": "Fixed capital (e.g. machinery) is used repeatedly over years; Circulating capital (e.g. raw cotton, coal) is consumed in a single production cycle.",
       "sol": "Both are forms of physical capital.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9530,7 +9530,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 20] State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
+      "text": "State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
       "ans": "1. Erodes real purchasing power of fixed salaries/pensions. 2. Discourages voluntary household savings as real returns fall.",
       "sol": "Creditors also lose while debtors gain.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9539,7 +9539,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 20] Distinguish between Impact and Incidence of a tax.",
+      "text": "Distinguish between Impact and Incidence of a tax.",
       "ans": "Impact is the initial point of tax payment to government; Incidence is the final money burden after shifting.",
       "sol": "For direct taxes, impact and incidence fall on the same person.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9548,7 +9548,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 21] Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
+      "text": "Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
       "ans": "Fixed capital (e.g. machinery) is used repeatedly over years; Circulating capital (e.g. raw cotton, coal) is consumed in a single production cycle.",
       "sol": "Both are forms of physical capital.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9557,7 +9557,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 21] State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
+      "text": "State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
       "ans": "1. Erodes real purchasing power of fixed salaries/pensions. 2. Discourages voluntary household savings as real returns fall.",
       "sol": "Creditors also lose while debtors gain.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9566,7 +9566,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 21] Distinguish between Impact and Incidence of a tax.",
+      "text": "Distinguish between Impact and Incidence of a tax.",
       "ans": "Impact is the initial point of tax payment to government; Incidence is the final money burden after shifting.",
       "sol": "For direct taxes, impact and incidence fall on the same person.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9575,7 +9575,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 22] Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
+      "text": "Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
       "ans": "Fixed capital (e.g. machinery) is used repeatedly over years; Circulating capital (e.g. raw cotton, coal) is consumed in a single production cycle.",
       "sol": "Both are forms of physical capital.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9584,7 +9584,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 22] State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
+      "text": "State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
       "ans": "1. Erodes real purchasing power of fixed salaries/pensions. 2. Discourages voluntary household savings as real returns fall.",
       "sol": "Creditors also lose while debtors gain.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9593,7 +9593,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 22] Distinguish between Impact and Incidence of a tax.",
+      "text": "Distinguish between Impact and Incidence of a tax.",
       "ans": "Impact is the initial point of tax payment to government; Incidence is the final money burden after shifting.",
       "sol": "For direct taxes, impact and incidence fall on the same person.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9602,7 +9602,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 23] Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
+      "text": "Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
       "ans": "Fixed capital (e.g. machinery) is used repeatedly over years; Circulating capital (e.g. raw cotton, coal) is consumed in a single production cycle.",
       "sol": "Both are forms of physical capital.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9611,7 +9611,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 23] State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
+      "text": "State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
       "ans": "1. Erodes real purchasing power of fixed salaries/pensions. 2. Discourages voluntary household savings as real returns fall.",
       "sol": "Creditors also lose while debtors gain.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9620,7 +9620,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 23] Distinguish between Impact and Incidence of a tax.",
+      "text": "Distinguish between Impact and Incidence of a tax.",
       "ans": "Impact is the initial point of tax payment to government; Incidence is the final money burden after shifting.",
       "sol": "For direct taxes, impact and incidence fall on the same person.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9629,7 +9629,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 24] Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
+      "text": "Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
       "ans": "Fixed capital (e.g. machinery) is used repeatedly over years; Circulating capital (e.g. raw cotton, coal) is consumed in a single production cycle.",
       "sol": "Both are forms of physical capital.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9638,7 +9638,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 24] State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
+      "text": "State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
       "ans": "1. Erodes real purchasing power of fixed salaries/pensions. 2. Discourages voluntary household savings as real returns fall.",
       "sol": "Creditors also lose while debtors gain.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9647,7 +9647,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 24] Distinguish between Impact and Incidence of a tax.",
+      "text": "Distinguish between Impact and Incidence of a tax.",
       "ans": "Impact is the initial point of tax payment to government; Incidence is the final money burden after shifting.",
       "sol": "For direct taxes, impact and incidence fall on the same person.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9656,7 +9656,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 25] Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
+      "text": "Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
       "ans": "Fixed capital (e.g. machinery) is used repeatedly over years; Circulating capital (e.g. raw cotton, coal) is consumed in a single production cycle.",
       "sol": "Both are forms of physical capital.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9665,7 +9665,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 25] State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
+      "text": "State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
       "ans": "1. Erodes real purchasing power of fixed salaries/pensions. 2. Discourages voluntary household savings as real returns fall.",
       "sol": "Creditors also lose while debtors gain.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9674,7 +9674,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 25] Distinguish between Impact and Incidence of a tax.",
+      "text": "Distinguish between Impact and Incidence of a tax.",
       "ans": "Impact is the initial point of tax payment to government; Incidence is the final money burden after shifting.",
       "sol": "For direct taxes, impact and incidence fall on the same person.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9683,7 +9683,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 26] Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
+      "text": "Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
       "ans": "Fixed capital (e.g. machinery) is used repeatedly over years; Circulating capital (e.g. raw cotton, coal) is consumed in a single production cycle.",
       "sol": "Both are forms of physical capital.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9692,7 +9692,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 26] State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
+      "text": "State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
       "ans": "1. Erodes real purchasing power of fixed salaries/pensions. 2. Discourages voluntary household savings as real returns fall.",
       "sol": "Creditors also lose while debtors gain.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9701,7 +9701,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 26] Distinguish between Impact and Incidence of a tax.",
+      "text": "Distinguish between Impact and Incidence of a tax.",
       "ans": "Impact is the initial point of tax payment to government; Incidence is the final money burden after shifting.",
       "sol": "For direct taxes, impact and incidence fall on the same person.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9710,7 +9710,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 27] Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
+      "text": "Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
       "ans": "Fixed capital (e.g. machinery) is used repeatedly over years; Circulating capital (e.g. raw cotton, coal) is consumed in a single production cycle.",
       "sol": "Both are forms of physical capital.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9719,7 +9719,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 27] State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
+      "text": "State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
       "ans": "1. Erodes real purchasing power of fixed salaries/pensions. 2. Discourages voluntary household savings as real returns fall.",
       "sol": "Creditors also lose while debtors gain.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9728,7 +9728,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 27] Distinguish between Impact and Incidence of a tax.",
+      "text": "Distinguish between Impact and Incidence of a tax.",
       "ans": "Impact is the initial point of tax payment to government; Incidence is the final money burden after shifting.",
       "sol": "For direct taxes, impact and incidence fall on the same person.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9737,7 +9737,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 28] Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
+      "text": "Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
       "ans": "Fixed capital (e.g. machinery) is used repeatedly over years; Circulating capital (e.g. raw cotton, coal) is consumed in a single production cycle.",
       "sol": "Both are forms of physical capital.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9746,7 +9746,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 28] State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
+      "text": "State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
       "ans": "1. Erodes real purchasing power of fixed salaries/pensions. 2. Discourages voluntary household savings as real returns fall.",
       "sol": "Creditors also lose while debtors gain.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9755,7 +9755,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 28] Distinguish between Impact and Incidence of a tax.",
+      "text": "Distinguish between Impact and Incidence of a tax.",
       "ans": "Impact is the initial point of tax payment to government; Incidence is the final money burden after shifting.",
       "sol": "For direct taxes, impact and incidence fall on the same person.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9764,7 +9764,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 29] Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
+      "text": "Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
       "ans": "Fixed capital (e.g. machinery) is used repeatedly over years; Circulating capital (e.g. raw cotton, coal) is consumed in a single production cycle.",
       "sol": "Both are forms of physical capital.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9773,7 +9773,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 29] State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
+      "text": "State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
       "ans": "1. Erodes real purchasing power of fixed salaries/pensions. 2. Discourages voluntary household savings as real returns fall.",
       "sol": "Creditors also lose while debtors gain.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9782,7 +9782,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 29] Distinguish between Impact and Incidence of a tax.",
+      "text": "Distinguish between Impact and Incidence of a tax.",
       "ans": "Impact is the initial point of tax payment to government; Incidence is the final money burden after shifting.",
       "sol": "For direct taxes, impact and incidence fall on the same person.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9791,7 +9791,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 30] Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
+      "text": "Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
       "ans": "Fixed capital (e.g. machinery) is used repeatedly over years; Circulating capital (e.g. raw cotton, coal) is consumed in a single production cycle.",
       "sol": "Both are forms of physical capital.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9800,7 +9800,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 30] State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
+      "text": "State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
       "ans": "1. Erodes real purchasing power of fixed salaries/pensions. 2. Discourages voluntary household savings as real returns fall.",
       "sol": "Creditors also lose while debtors gain.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9809,7 +9809,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 30] Distinguish between Impact and Incidence of a tax.",
+      "text": "Distinguish between Impact and Incidence of a tax.",
       "ans": "Impact is the initial point of tax payment to government; Incidence is the final money burden after shifting.",
       "sol": "For direct taxes, impact and incidence fall on the same person.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9818,7 +9818,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 31] Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
+      "text": "Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
       "ans": "Fixed capital (e.g. machinery) is used repeatedly over years; Circulating capital (e.g. raw cotton, coal) is consumed in a single production cycle.",
       "sol": "Both are forms of physical capital.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9827,7 +9827,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 31] State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
+      "text": "State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
       "ans": "1. Erodes real purchasing power of fixed salaries/pensions. 2. Discourages voluntary household savings as real returns fall.",
       "sol": "Creditors also lose while debtors gain.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9836,7 +9836,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 31] Distinguish between Impact and Incidence of a tax.",
+      "text": "Distinguish between Impact and Incidence of a tax.",
       "ans": "Impact is the initial point of tax payment to government; Incidence is the final money burden after shifting.",
       "sol": "For direct taxes, impact and incidence fall on the same person.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9845,7 +9845,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 32] Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
+      "text": "Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
       "ans": "Fixed capital (e.g. machinery) is used repeatedly over years; Circulating capital (e.g. raw cotton, coal) is consumed in a single production cycle.",
       "sol": "Both are forms of physical capital.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9854,7 +9854,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 32] State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
+      "text": "State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
       "ans": "1. Erodes real purchasing power of fixed salaries/pensions. 2. Discourages voluntary household savings as real returns fall.",
       "sol": "Creditors also lose while debtors gain.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9863,7 +9863,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 32] Distinguish between Impact and Incidence of a tax.",
+      "text": "Distinguish between Impact and Incidence of a tax.",
       "ans": "Impact is the initial point of tax payment to government; Incidence is the final money burden after shifting.",
       "sol": "For direct taxes, impact and incidence fall on the same person.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9872,7 +9872,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 33] Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
+      "text": "Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
       "ans": "Fixed capital (e.g. machinery) is used repeatedly over years; Circulating capital (e.g. raw cotton, coal) is consumed in a single production cycle.",
       "sol": "Both are forms of physical capital.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9881,7 +9881,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 33] State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
+      "text": "State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
       "ans": "1. Erodes real purchasing power of fixed salaries/pensions. 2. Discourages voluntary household savings as real returns fall.",
       "sol": "Creditors also lose while debtors gain.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9890,7 +9890,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 33] Distinguish between Impact and Incidence of a tax.",
+      "text": "Distinguish between Impact and Incidence of a tax.",
       "ans": "Impact is the initial point of tax payment to government; Incidence is the final money burden after shifting.",
       "sol": "For direct taxes, impact and incidence fall on the same person.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9899,7 +9899,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 34] Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
+      "text": "Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
       "ans": "Fixed capital (e.g. machinery) is used repeatedly over years; Circulating capital (e.g. raw cotton, coal) is consumed in a single production cycle.",
       "sol": "Both are forms of physical capital.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9908,7 +9908,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 34] State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
+      "text": "State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
       "ans": "1. Erodes real purchasing power of fixed salaries/pensions. 2. Discourages voluntary household savings as real returns fall.",
       "sol": "Creditors also lose while debtors gain.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9917,7 +9917,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 34] Distinguish between Impact and Incidence of a tax.",
+      "text": "Distinguish between Impact and Incidence of a tax.",
       "ans": "Impact is the initial point of tax payment to government; Incidence is the final money burden after shifting.",
       "sol": "For direct taxes, impact and incidence fall on the same person.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9926,7 +9926,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 35] Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
+      "text": "Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
       "ans": "Fixed capital (e.g. machinery) is used repeatedly over years; Circulating capital (e.g. raw cotton, coal) is consumed in a single production cycle.",
       "sol": "Both are forms of physical capital.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9935,7 +9935,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 35] State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
+      "text": "State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
       "ans": "1. Erodes real purchasing power of fixed salaries/pensions. 2. Discourages voluntary household savings as real returns fall.",
       "sol": "Creditors also lose while debtors gain.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9944,7 +9944,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 35] Distinguish between Impact and Incidence of a tax.",
+      "text": "Distinguish between Impact and Incidence of a tax.",
       "ans": "Impact is the initial point of tax payment to government; Incidence is the final money burden after shifting.",
       "sol": "For direct taxes, impact and incidence fall on the same person.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9953,7 +9953,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 36] Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
+      "text": "Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
       "ans": "Fixed capital (e.g. machinery) is used repeatedly over years; Circulating capital (e.g. raw cotton, coal) is consumed in a single production cycle.",
       "sol": "Both are forms of physical capital.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9962,7 +9962,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 36] State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
+      "text": "State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
       "ans": "1. Erodes real purchasing power of fixed salaries/pensions. 2. Discourages voluntary household savings as real returns fall.",
       "sol": "Creditors also lose while debtors gain.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9971,7 +9971,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 36] Distinguish between Impact and Incidence of a tax.",
+      "text": "Distinguish between Impact and Incidence of a tax.",
       "ans": "Impact is the initial point of tax payment to government; Incidence is the final money burden after shifting.",
       "sol": "For direct taxes, impact and incidence fall on the same person.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9980,7 +9980,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 37] Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
+      "text": "Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
       "ans": "Fixed capital (e.g. machinery) is used repeatedly over years; Circulating capital (e.g. raw cotton, coal) is consumed in a single production cycle.",
       "sol": "Both are forms of physical capital.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9989,7 +9989,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 37] State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
+      "text": "State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
       "ans": "1. Erodes real purchasing power of fixed salaries/pensions. 2. Discourages voluntary household savings as real returns fall.",
       "sol": "Creditors also lose while debtors gain.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9998,7 +9998,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 37] Distinguish between Impact and Incidence of a tax.",
+      "text": "Distinguish between Impact and Incidence of a tax.",
       "ans": "Impact is the initial point of tax payment to government; Incidence is the final money burden after shifting.",
       "sol": "For direct taxes, impact and incidence fall on the same person.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10007,7 +10007,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 38] Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
+      "text": "Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
       "ans": "Fixed capital (e.g. machinery) is used repeatedly over years; Circulating capital (e.g. raw cotton, coal) is consumed in a single production cycle.",
       "sol": "Both are forms of physical capital.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10016,7 +10016,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 38] State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
+      "text": "State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
       "ans": "1. Erodes real purchasing power of fixed salaries/pensions. 2. Discourages voluntary household savings as real returns fall.",
       "sol": "Creditors also lose while debtors gain.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10025,7 +10025,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 38] Distinguish between Impact and Incidence of a tax.",
+      "text": "Distinguish between Impact and Incidence of a tax.",
       "ans": "Impact is the initial point of tax payment to government; Incidence is the final money burden after shifting.",
       "sol": "For direct taxes, impact and incidence fall on the same person.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10034,7 +10034,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 39] Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
+      "text": "Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
       "ans": "Fixed capital (e.g. machinery) is used repeatedly over years; Circulating capital (e.g. raw cotton, coal) is consumed in a single production cycle.",
       "sol": "Both are forms of physical capital.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10043,7 +10043,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 39] State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
+      "text": "State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
       "ans": "1. Erodes real purchasing power of fixed salaries/pensions. 2. Discourages voluntary household savings as real returns fall.",
       "sol": "Creditors also lose while debtors gain.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10052,7 +10052,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 39] Distinguish between Impact and Incidence of a tax.",
+      "text": "Distinguish between Impact and Incidence of a tax.",
       "ans": "Impact is the initial point of tax payment to government; Incidence is the final money burden after shifting.",
       "sol": "For direct taxes, impact and incidence fall on the same person.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10061,7 +10061,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 40] Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
+      "text": "Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
       "ans": "Fixed capital (e.g. machinery) is used repeatedly over years; Circulating capital (e.g. raw cotton, coal) is consumed in a single production cycle.",
       "sol": "Both are forms of physical capital.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10070,7 +10070,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 40] State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
+      "text": "State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
       "ans": "1. Erodes real purchasing power of fixed salaries/pensions. 2. Discourages voluntary household savings as real returns fall.",
       "sol": "Creditors also lose while debtors gain.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10079,7 +10079,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 40] Distinguish between Impact and Incidence of a tax.",
+      "text": "Distinguish between Impact and Incidence of a tax.",
       "ans": "Impact is the initial point of tax payment to government; Incidence is the final money burden after shifting.",
       "sol": "For direct taxes, impact and incidence fall on the same person.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10090,7 +10090,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
+      "text": "Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
       "ans": "Fixed capital (e.g. machinery) is used repeatedly over years; Circulating capital (e.g. raw cotton, coal) is consumed in a single production cycle.",
       "sol": "Both are forms of physical capital.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10099,7 +10099,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 1] State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
+      "text": "State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
       "ans": "1. Erodes real purchasing power of fixed salaries/pensions. 2. Discourages voluntary household savings as real returns fall.",
       "sol": "Creditors also lose while debtors gain.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10108,7 +10108,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Distinguish between Impact and Incidence of a tax.",
+      "text": "Distinguish between Impact and Incidence of a tax.",
       "ans": "Impact is the initial point of tax payment to government; Incidence is the final money burden after shifting.",
       "sol": "For direct taxes, impact and incidence fall on the same person.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10117,7 +10117,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
+      "text": "Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
       "ans": "Fixed capital (e.g. machinery) is used repeatedly over years; Circulating capital (e.g. raw cotton, coal) is consumed in a single production cycle.",
       "sol": "Both are forms of physical capital.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10126,7 +10126,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 2] State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
+      "text": "State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
       "ans": "1. Erodes real purchasing power of fixed salaries/pensions. 2. Discourages voluntary household savings as real returns fall.",
       "sol": "Creditors also lose while debtors gain.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10135,7 +10135,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Distinguish between Impact and Incidence of a tax.",
+      "text": "Distinguish between Impact and Incidence of a tax.",
       "ans": "Impact is the initial point of tax payment to government; Incidence is the final money burden after shifting.",
       "sol": "For direct taxes, impact and incidence fall on the same person.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10144,7 +10144,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
+      "text": "Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
       "ans": "Fixed capital (e.g. machinery) is used repeatedly over years; Circulating capital (e.g. raw cotton, coal) is consumed in a single production cycle.",
       "sol": "Both are forms of physical capital.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10153,7 +10153,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 3] State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
+      "text": "State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
       "ans": "1. Erodes real purchasing power of fixed salaries/pensions. 2. Discourages voluntary household savings as real returns fall.",
       "sol": "Creditors also lose while debtors gain.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10162,7 +10162,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Distinguish between Impact and Incidence of a tax.",
+      "text": "Distinguish between Impact and Incidence of a tax.",
       "ans": "Impact is the initial point of tax payment to government; Incidence is the final money burden after shifting.",
       "sol": "For direct taxes, impact and incidence fall on the same person.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10171,7 +10171,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
+      "text": "Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
       "ans": "Fixed capital (e.g. machinery) is used repeatedly over years; Circulating capital (e.g. raw cotton, coal) is consumed in a single production cycle.",
       "sol": "Both are forms of physical capital.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10180,7 +10180,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 4] State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
+      "text": "State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
       "ans": "1. Erodes real purchasing power of fixed salaries/pensions. 2. Discourages voluntary household savings as real returns fall.",
       "sol": "Creditors also lose while debtors gain.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10189,7 +10189,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Distinguish between Impact and Incidence of a tax.",
+      "text": "Distinguish between Impact and Incidence of a tax.",
       "ans": "Impact is the initial point of tax payment to government; Incidence is the final money burden after shifting.",
       "sol": "For direct taxes, impact and incidence fall on the same person.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10198,7 +10198,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
+      "text": "Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
       "ans": "Fixed capital (e.g. machinery) is used repeatedly over years; Circulating capital (e.g. raw cotton, coal) is consumed in a single production cycle.",
       "sol": "Both are forms of physical capital.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10207,7 +10207,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 5] State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
+      "text": "State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
       "ans": "1. Erodes real purchasing power of fixed salaries/pensions. 2. Discourages voluntary household savings as real returns fall.",
       "sol": "Creditors also lose while debtors gain.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10216,7 +10216,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Distinguish between Impact and Incidence of a tax.",
+      "text": "Distinguish between Impact and Incidence of a tax.",
       "ans": "Impact is the initial point of tax payment to government; Incidence is the final money burden after shifting.",
       "sol": "For direct taxes, impact and incidence fall on the same person.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10225,7 +10225,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
+      "text": "Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
       "ans": "Fixed capital (e.g. machinery) is used repeatedly over years; Circulating capital (e.g. raw cotton, coal) is consumed in a single production cycle.",
       "sol": "Both are forms of physical capital.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10234,7 +10234,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 6] State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
+      "text": "State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
       "ans": "1. Erodes real purchasing power of fixed salaries/pensions. 2. Discourages voluntary household savings as real returns fall.",
       "sol": "Creditors also lose while debtors gain.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10243,7 +10243,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Distinguish between Impact and Incidence of a tax.",
+      "text": "Distinguish between Impact and Incidence of a tax.",
       "ans": "Impact is the initial point of tax payment to government; Incidence is the final money burden after shifting.",
       "sol": "For direct taxes, impact and incidence fall on the same person.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10252,7 +10252,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
+      "text": "Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
       "ans": "Fixed capital (e.g. machinery) is used repeatedly over years; Circulating capital (e.g. raw cotton, coal) is consumed in a single production cycle.",
       "sol": "Both are forms of physical capital.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10261,7 +10261,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 7] State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
+      "text": "State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
       "ans": "1. Erodes real purchasing power of fixed salaries/pensions. 2. Discourages voluntary household savings as real returns fall.",
       "sol": "Creditors also lose while debtors gain.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10270,7 +10270,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Distinguish between Impact and Incidence of a tax.",
+      "text": "Distinguish between Impact and Incidence of a tax.",
       "ans": "Impact is the initial point of tax payment to government; Incidence is the final money burden after shifting.",
       "sol": "For direct taxes, impact and incidence fall on the same person.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10279,7 +10279,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
+      "text": "Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
       "ans": "Fixed capital (e.g. machinery) is used repeatedly over years; Circulating capital (e.g. raw cotton, coal) is consumed in a single production cycle.",
       "sol": "Both are forms of physical capital.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10288,7 +10288,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 8] State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
+      "text": "State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
       "ans": "1. Erodes real purchasing power of fixed salaries/pensions. 2. Discourages voluntary household savings as real returns fall.",
       "sol": "Creditors also lose while debtors gain.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10297,7 +10297,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Distinguish between Impact and Incidence of a tax.",
+      "text": "Distinguish between Impact and Incidence of a tax.",
       "ans": "Impact is the initial point of tax payment to government; Incidence is the final money burden after shifting.",
       "sol": "For direct taxes, impact and incidence fall on the same person.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10306,7 +10306,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
+      "text": "Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
       "ans": "Fixed capital (e.g. machinery) is used repeatedly over years; Circulating capital (e.g. raw cotton, coal) is consumed in a single production cycle.",
       "sol": "Both are forms of physical capital.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10315,7 +10315,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 9] State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
+      "text": "State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
       "ans": "1. Erodes real purchasing power of fixed salaries/pensions. 2. Discourages voluntary household savings as real returns fall.",
       "sol": "Creditors also lose while debtors gain.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10324,7 +10324,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Distinguish between Impact and Incidence of a tax.",
+      "text": "Distinguish between Impact and Incidence of a tax.",
       "ans": "Impact is the initial point of tax payment to government; Incidence is the final money burden after shifting.",
       "sol": "For direct taxes, impact and incidence fall on the same person.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10333,7 +10333,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
+      "text": "Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
       "ans": "Fixed capital (e.g. machinery) is used repeatedly over years; Circulating capital (e.g. raw cotton, coal) is consumed in a single production cycle.",
       "sol": "Both are forms of physical capital.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10342,7 +10342,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 10] State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
+      "text": "State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
       "ans": "1. Erodes real purchasing power of fixed salaries/pensions. 2. Discourages voluntary household savings as real returns fall.",
       "sol": "Creditors also lose while debtors gain.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10351,7 +10351,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Distinguish between Impact and Incidence of a tax.",
+      "text": "Distinguish between Impact and Incidence of a tax.",
       "ans": "Impact is the initial point of tax payment to government; Incidence is the final money burden after shifting.",
       "sol": "For direct taxes, impact and incidence fall on the same person.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10360,7 +10360,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
+      "text": "Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
       "ans": "Fixed capital (e.g. machinery) is used repeatedly over years; Circulating capital (e.g. raw cotton, coal) is consumed in a single production cycle.",
       "sol": "Both are forms of physical capital.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10369,7 +10369,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 11] State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
+      "text": "State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
       "ans": "1. Erodes real purchasing power of fixed salaries/pensions. 2. Discourages voluntary household savings as real returns fall.",
       "sol": "Creditors also lose while debtors gain.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10378,7 +10378,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Distinguish between Impact and Incidence of a tax.",
+      "text": "Distinguish between Impact and Incidence of a tax.",
       "ans": "Impact is the initial point of tax payment to government; Incidence is the final money burden after shifting.",
       "sol": "For direct taxes, impact and incidence fall on the same person.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10387,7 +10387,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
+      "text": "Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
       "ans": "Fixed capital (e.g. machinery) is used repeatedly over years; Circulating capital (e.g. raw cotton, coal) is consumed in a single production cycle.",
       "sol": "Both are forms of physical capital.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10396,7 +10396,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 12] State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
+      "text": "State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
       "ans": "1. Erodes real purchasing power of fixed salaries/pensions. 2. Discourages voluntary household savings as real returns fall.",
       "sol": "Creditors also lose while debtors gain.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10405,7 +10405,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Distinguish between Impact and Incidence of a tax.",
+      "text": "Distinguish between Impact and Incidence of a tax.",
       "ans": "Impact is the initial point of tax payment to government; Incidence is the final money burden after shifting.",
       "sol": "For direct taxes, impact and incidence fall on the same person.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10414,7 +10414,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
+      "text": "Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
       "ans": "Fixed capital (e.g. machinery) is used repeatedly over years; Circulating capital (e.g. raw cotton, coal) is consumed in a single production cycle.",
       "sol": "Both are forms of physical capital.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10423,7 +10423,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Meaning and Functions of Money & Inflation",
       "topic": "Meaning and Functions of Money & Inflation",
       "difficulty": "Moderate",
-      "text": "[Set 13] State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
+      "text": "State two harmful effects of mild-to-high Creeping/Running Inflation on fixed-income earners.",
       "ans": "1. Erodes real purchasing power of fixed salaries/pensions. 2. Discourages voluntary household savings as real returns fall.",
       "sol": "Creditors also lose while debtors gain.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10432,7 +10432,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "topic": "Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Distinguish between Impact and Incidence of a tax.",
+      "text": "Distinguish between Impact and Incidence of a tax.",
       "ans": "Impact is the initial point of tax payment to government; Incidence is the final money burden after shifting.",
       "sol": "For direct taxes, impact and incidence fall on the same person.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10441,7 +10441,7 @@ export const ICSE_10_ECONOMICS_BANK = {
       "chapter": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "topic": "The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
+      "text": "Distinguish between Fixed Capital and Circulating (Working) Capital with one example each.",
       "ans": "Fixed capital (e.g. machinery) is used repeatedly over years; Circulating capital (e.g. raw cotton, coal) is consumed in a single production cycle.",
       "sol": "Both are forms of physical capital.",
       "rubric": "2 marks for accurate explanation / working."

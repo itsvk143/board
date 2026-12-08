@@ -5,7 +5,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 1] During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
+      "text": "During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
       "options": [
         "Anaphase",
         "Metaphase",
@@ -20,7 +20,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 1] What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
+      "text": "What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
       "options": [
         "3 : 1",
         "1 : 2 : 1",
@@ -35,7 +35,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 1] Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
+      "text": "Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
       "options": [
         "Meiosis (Prophase I)",
         "Mitosis (Metaphase)",
@@ -50,7 +50,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 1] Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
+      "text": "Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
       "options": [
         "Ganong's Potometer",
         "Barometer",
@@ -65,7 +65,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 1] In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
+      "text": "In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
       "options": [
         "Thylakoids / Grana of chloroplast",
         "Stroma of chloroplast",
@@ -80,7 +80,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 1] Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
+      "text": "Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
       "options": [
         "Guttation",
         "Transpiration",
@@ -95,7 +95,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Chemical Coordination in Plants (Plant Hormones)",
       "topic": "Chemical Coordination in Plants (Plant Hormones)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Which gaseous plant hormone promotes fruit ripening and senescence?",
+      "text": "Which gaseous plant hormone promotes fruit ripening and senescence?",
       "options": [
         "Ethylene",
         "Auxin",
@@ -110,7 +110,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 1] Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
+      "text": "Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
       "options": [
         "Pulmonary vein",
         "Pulmonary artery",
@@ -125,7 +125,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 1] Where does Ultrafiltration take place inside a nephron?",
+      "text": "Where does Ultrafiltration take place inside a nephron?",
       "options": [
         "Malpighian capsule (Glomerulus + Bowman's capsule)",
         "Loop of Henle",
@@ -140,7 +140,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 1] Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
+      "text": "Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
       "options": [
         "Adrenaline",
         "Insulin",
@@ -155,7 +155,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 1] Which eye defect is corrected using a concave (diverging) lens?",
+      "text": "Which eye defect is corrected using a concave (diverging) lens?",
       "options": [
         "Myopia (short-sightedness)",
         "Hypermetropia",
@@ -170,7 +170,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 1] Which part of the human ear maintains dynamic balance during rotation?",
+      "text": "Which part of the human ear maintains dynamic balance during rotation?",
       "options": [
         "Semicircular canals",
         "Cochlea",
@@ -185,7 +185,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Reproductive System",
       "topic": "Human Reproductive System",
       "difficulty": "Moderate",
-      "text": "[Set 1] Which cells in the testes secrete testosterone?",
+      "text": "Which cells in the testes secrete testosterone?",
       "options": [
         "Leydig cells (Interstitial cells)",
         "Sertoli cells",
@@ -200,7 +200,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 1] Which chemical pollutants are primarily responsible for ozone layer depletion?",
+      "text": "Which chemical pollutants are primarily responsible for ozone layer depletion?",
       "options": [
         "Chlorofluorocarbons (CFCs)",
         "Carbon monoxide",
@@ -215,7 +215,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 1] In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
+      "text": "In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
       "options": [
         "Charles Darwin",
         "Jean-Baptiste Lamarck",
@@ -230,7 +230,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 2] During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
+      "text": "During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
       "options": [
         "Anaphase",
         "Metaphase",
@@ -245,7 +245,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 2] What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
+      "text": "What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
       "options": [
         "3 : 1",
         "1 : 2 : 1",
@@ -260,7 +260,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 2] Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
+      "text": "Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
       "options": [
         "Meiosis (Prophase I)",
         "Mitosis (Metaphase)",
@@ -275,7 +275,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 2] Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
+      "text": "Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
       "options": [
         "Ganong's Potometer",
         "Barometer",
@@ -290,7 +290,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 2] In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
+      "text": "In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
       "options": [
         "Thylakoids / Grana of chloroplast",
         "Stroma of chloroplast",
@@ -305,7 +305,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 2] Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
+      "text": "Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
       "options": [
         "Guttation",
         "Transpiration",
@@ -320,7 +320,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Chemical Coordination in Plants (Plant Hormones)",
       "topic": "Chemical Coordination in Plants (Plant Hormones)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Which gaseous plant hormone promotes fruit ripening and senescence?",
+      "text": "Which gaseous plant hormone promotes fruit ripening and senescence?",
       "options": [
         "Ethylene",
         "Auxin",
@@ -335,7 +335,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 2] Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
+      "text": "Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
       "options": [
         "Pulmonary vein",
         "Pulmonary artery",
@@ -350,7 +350,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 2] Where does Ultrafiltration take place inside a nephron?",
+      "text": "Where does Ultrafiltration take place inside a nephron?",
       "options": [
         "Malpighian capsule (Glomerulus + Bowman's capsule)",
         "Loop of Henle",
@@ -365,7 +365,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 2] Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
+      "text": "Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
       "options": [
         "Adrenaline",
         "Insulin",
@@ -380,7 +380,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 2] Which eye defect is corrected using a concave (diverging) lens?",
+      "text": "Which eye defect is corrected using a concave (diverging) lens?",
       "options": [
         "Myopia (short-sightedness)",
         "Hypermetropia",
@@ -395,7 +395,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 2] Which part of the human ear maintains dynamic balance during rotation?",
+      "text": "Which part of the human ear maintains dynamic balance during rotation?",
       "options": [
         "Semicircular canals",
         "Cochlea",
@@ -410,7 +410,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Reproductive System",
       "topic": "Human Reproductive System",
       "difficulty": "Moderate",
-      "text": "[Set 2] Which cells in the testes secrete testosterone?",
+      "text": "Which cells in the testes secrete testosterone?",
       "options": [
         "Leydig cells (Interstitial cells)",
         "Sertoli cells",
@@ -425,7 +425,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 2] Which chemical pollutants are primarily responsible for ozone layer depletion?",
+      "text": "Which chemical pollutants are primarily responsible for ozone layer depletion?",
       "options": [
         "Chlorofluorocarbons (CFCs)",
         "Carbon monoxide",
@@ -440,7 +440,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 2] In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
+      "text": "In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
       "options": [
         "Charles Darwin",
         "Jean-Baptiste Lamarck",
@@ -455,7 +455,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 3] During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
+      "text": "During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
       "options": [
         "Anaphase",
         "Metaphase",
@@ -470,7 +470,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 3] What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
+      "text": "What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
       "options": [
         "3 : 1",
         "1 : 2 : 1",
@@ -485,7 +485,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 3] Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
+      "text": "Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
       "options": [
         "Meiosis (Prophase I)",
         "Mitosis (Metaphase)",
@@ -500,7 +500,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 3] Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
+      "text": "Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
       "options": [
         "Ganong's Potometer",
         "Barometer",
@@ -515,7 +515,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 3] In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
+      "text": "In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
       "options": [
         "Thylakoids / Grana of chloroplast",
         "Stroma of chloroplast",
@@ -530,7 +530,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 3] Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
+      "text": "Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
       "options": [
         "Guttation",
         "Transpiration",
@@ -545,7 +545,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Chemical Coordination in Plants (Plant Hormones)",
       "topic": "Chemical Coordination in Plants (Plant Hormones)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Which gaseous plant hormone promotes fruit ripening and senescence?",
+      "text": "Which gaseous plant hormone promotes fruit ripening and senescence?",
       "options": [
         "Ethylene",
         "Auxin",
@@ -560,7 +560,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 3] Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
+      "text": "Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
       "options": [
         "Pulmonary vein",
         "Pulmonary artery",
@@ -575,7 +575,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 3] Where does Ultrafiltration take place inside a nephron?",
+      "text": "Where does Ultrafiltration take place inside a nephron?",
       "options": [
         "Malpighian capsule (Glomerulus + Bowman's capsule)",
         "Loop of Henle",
@@ -590,7 +590,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 3] Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
+      "text": "Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
       "options": [
         "Adrenaline",
         "Insulin",
@@ -605,7 +605,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 3] Which eye defect is corrected using a concave (diverging) lens?",
+      "text": "Which eye defect is corrected using a concave (diverging) lens?",
       "options": [
         "Myopia (short-sightedness)",
         "Hypermetropia",
@@ -620,7 +620,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 3] Which part of the human ear maintains dynamic balance during rotation?",
+      "text": "Which part of the human ear maintains dynamic balance during rotation?",
       "options": [
         "Semicircular canals",
         "Cochlea",
@@ -635,7 +635,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Reproductive System",
       "topic": "Human Reproductive System",
       "difficulty": "Moderate",
-      "text": "[Set 3] Which cells in the testes secrete testosterone?",
+      "text": "Which cells in the testes secrete testosterone?",
       "options": [
         "Leydig cells (Interstitial cells)",
         "Sertoli cells",
@@ -650,7 +650,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 3] Which chemical pollutants are primarily responsible for ozone layer depletion?",
+      "text": "Which chemical pollutants are primarily responsible for ozone layer depletion?",
       "options": [
         "Chlorofluorocarbons (CFCs)",
         "Carbon monoxide",
@@ -665,7 +665,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 3] In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
+      "text": "In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
       "options": [
         "Charles Darwin",
         "Jean-Baptiste Lamarck",
@@ -680,7 +680,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 4] During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
+      "text": "During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
       "options": [
         "Anaphase",
         "Metaphase",
@@ -695,7 +695,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 4] What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
+      "text": "What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
       "options": [
         "3 : 1",
         "1 : 2 : 1",
@@ -710,7 +710,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 4] Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
+      "text": "Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
       "options": [
         "Meiosis (Prophase I)",
         "Mitosis (Metaphase)",
@@ -725,7 +725,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 4] Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
+      "text": "Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
       "options": [
         "Ganong's Potometer",
         "Barometer",
@@ -740,7 +740,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 4] In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
+      "text": "In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
       "options": [
         "Thylakoids / Grana of chloroplast",
         "Stroma of chloroplast",
@@ -755,7 +755,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 4] Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
+      "text": "Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
       "options": [
         "Guttation",
         "Transpiration",
@@ -770,7 +770,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Chemical Coordination in Plants (Plant Hormones)",
       "topic": "Chemical Coordination in Plants (Plant Hormones)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Which gaseous plant hormone promotes fruit ripening and senescence?",
+      "text": "Which gaseous plant hormone promotes fruit ripening and senescence?",
       "options": [
         "Ethylene",
         "Auxin",
@@ -785,7 +785,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 4] Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
+      "text": "Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
       "options": [
         "Pulmonary vein",
         "Pulmonary artery",
@@ -800,7 +800,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 4] Where does Ultrafiltration take place inside a nephron?",
+      "text": "Where does Ultrafiltration take place inside a nephron?",
       "options": [
         "Malpighian capsule (Glomerulus + Bowman's capsule)",
         "Loop of Henle",
@@ -815,7 +815,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 4] Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
+      "text": "Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
       "options": [
         "Adrenaline",
         "Insulin",
@@ -830,7 +830,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 4] Which eye defect is corrected using a concave (diverging) lens?",
+      "text": "Which eye defect is corrected using a concave (diverging) lens?",
       "options": [
         "Myopia (short-sightedness)",
         "Hypermetropia",
@@ -845,7 +845,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 4] Which part of the human ear maintains dynamic balance during rotation?",
+      "text": "Which part of the human ear maintains dynamic balance during rotation?",
       "options": [
         "Semicircular canals",
         "Cochlea",
@@ -860,7 +860,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Reproductive System",
       "topic": "Human Reproductive System",
       "difficulty": "Moderate",
-      "text": "[Set 4] Which cells in the testes secrete testosterone?",
+      "text": "Which cells in the testes secrete testosterone?",
       "options": [
         "Leydig cells (Interstitial cells)",
         "Sertoli cells",
@@ -875,7 +875,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 4] Which chemical pollutants are primarily responsible for ozone layer depletion?",
+      "text": "Which chemical pollutants are primarily responsible for ozone layer depletion?",
       "options": [
         "Chlorofluorocarbons (CFCs)",
         "Carbon monoxide",
@@ -890,7 +890,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 4] In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
+      "text": "In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
       "options": [
         "Charles Darwin",
         "Jean-Baptiste Lamarck",
@@ -905,7 +905,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 5] During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
+      "text": "During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
       "options": [
         "Anaphase",
         "Metaphase",
@@ -920,7 +920,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 5] What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
+      "text": "What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
       "options": [
         "3 : 1",
         "1 : 2 : 1",
@@ -935,7 +935,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 5] Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
+      "text": "Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
       "options": [
         "Meiosis (Prophase I)",
         "Mitosis (Metaphase)",
@@ -950,7 +950,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 5] Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
+      "text": "Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
       "options": [
         "Ganong's Potometer",
         "Barometer",
@@ -965,7 +965,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 5] In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
+      "text": "In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
       "options": [
         "Thylakoids / Grana of chloroplast",
         "Stroma of chloroplast",
@@ -980,7 +980,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 5] Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
+      "text": "Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
       "options": [
         "Guttation",
         "Transpiration",
@@ -995,7 +995,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Chemical Coordination in Plants (Plant Hormones)",
       "topic": "Chemical Coordination in Plants (Plant Hormones)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Which gaseous plant hormone promotes fruit ripening and senescence?",
+      "text": "Which gaseous plant hormone promotes fruit ripening and senescence?",
       "options": [
         "Ethylene",
         "Auxin",
@@ -1010,7 +1010,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 5] Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
+      "text": "Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
       "options": [
         "Pulmonary vein",
         "Pulmonary artery",
@@ -1025,7 +1025,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 5] Where does Ultrafiltration take place inside a nephron?",
+      "text": "Where does Ultrafiltration take place inside a nephron?",
       "options": [
         "Malpighian capsule (Glomerulus + Bowman's capsule)",
         "Loop of Henle",
@@ -1040,7 +1040,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 5] Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
+      "text": "Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
       "options": [
         "Adrenaline",
         "Insulin",
@@ -1055,7 +1055,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 5] Which eye defect is corrected using a concave (diverging) lens?",
+      "text": "Which eye defect is corrected using a concave (diverging) lens?",
       "options": [
         "Myopia (short-sightedness)",
         "Hypermetropia",
@@ -1070,7 +1070,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 5] Which part of the human ear maintains dynamic balance during rotation?",
+      "text": "Which part of the human ear maintains dynamic balance during rotation?",
       "options": [
         "Semicircular canals",
         "Cochlea",
@@ -1085,7 +1085,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Reproductive System",
       "topic": "Human Reproductive System",
       "difficulty": "Moderate",
-      "text": "[Set 5] Which cells in the testes secrete testosterone?",
+      "text": "Which cells in the testes secrete testosterone?",
       "options": [
         "Leydig cells (Interstitial cells)",
         "Sertoli cells",
@@ -1100,7 +1100,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 5] Which chemical pollutants are primarily responsible for ozone layer depletion?",
+      "text": "Which chemical pollutants are primarily responsible for ozone layer depletion?",
       "options": [
         "Chlorofluorocarbons (CFCs)",
         "Carbon monoxide",
@@ -1115,7 +1115,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 5] In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
+      "text": "In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
       "options": [
         "Charles Darwin",
         "Jean-Baptiste Lamarck",
@@ -1130,7 +1130,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 6] During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
+      "text": "During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
       "options": [
         "Anaphase",
         "Metaphase",
@@ -1145,7 +1145,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 6] What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
+      "text": "What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
       "options": [
         "3 : 1",
         "1 : 2 : 1",
@@ -1160,7 +1160,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 6] Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
+      "text": "Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
       "options": [
         "Meiosis (Prophase I)",
         "Mitosis (Metaphase)",
@@ -1175,7 +1175,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 6] Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
+      "text": "Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
       "options": [
         "Ganong's Potometer",
         "Barometer",
@@ -1190,7 +1190,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 6] In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
+      "text": "In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
       "options": [
         "Thylakoids / Grana of chloroplast",
         "Stroma of chloroplast",
@@ -1205,7 +1205,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 6] Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
+      "text": "Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
       "options": [
         "Guttation",
         "Transpiration",
@@ -1220,7 +1220,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Chemical Coordination in Plants (Plant Hormones)",
       "topic": "Chemical Coordination in Plants (Plant Hormones)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Which gaseous plant hormone promotes fruit ripening and senescence?",
+      "text": "Which gaseous plant hormone promotes fruit ripening and senescence?",
       "options": [
         "Ethylene",
         "Auxin",
@@ -1235,7 +1235,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 6] Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
+      "text": "Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
       "options": [
         "Pulmonary vein",
         "Pulmonary artery",
@@ -1250,7 +1250,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 6] Where does Ultrafiltration take place inside a nephron?",
+      "text": "Where does Ultrafiltration take place inside a nephron?",
       "options": [
         "Malpighian capsule (Glomerulus + Bowman's capsule)",
         "Loop of Henle",
@@ -1265,7 +1265,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 6] Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
+      "text": "Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
       "options": [
         "Adrenaline",
         "Insulin",
@@ -1280,7 +1280,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 6] Which eye defect is corrected using a concave (diverging) lens?",
+      "text": "Which eye defect is corrected using a concave (diverging) lens?",
       "options": [
         "Myopia (short-sightedness)",
         "Hypermetropia",
@@ -1295,7 +1295,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 6] Which part of the human ear maintains dynamic balance during rotation?",
+      "text": "Which part of the human ear maintains dynamic balance during rotation?",
       "options": [
         "Semicircular canals",
         "Cochlea",
@@ -1310,7 +1310,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Reproductive System",
       "topic": "Human Reproductive System",
       "difficulty": "Moderate",
-      "text": "[Set 6] Which cells in the testes secrete testosterone?",
+      "text": "Which cells in the testes secrete testosterone?",
       "options": [
         "Leydig cells (Interstitial cells)",
         "Sertoli cells",
@@ -1325,7 +1325,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 6] Which chemical pollutants are primarily responsible for ozone layer depletion?",
+      "text": "Which chemical pollutants are primarily responsible for ozone layer depletion?",
       "options": [
         "Chlorofluorocarbons (CFCs)",
         "Carbon monoxide",
@@ -1340,7 +1340,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 6] In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
+      "text": "In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
       "options": [
         "Charles Darwin",
         "Jean-Baptiste Lamarck",
@@ -1355,7 +1355,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 7] During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
+      "text": "During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
       "options": [
         "Anaphase",
         "Metaphase",
@@ -1370,7 +1370,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 7] What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
+      "text": "What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
       "options": [
         "3 : 1",
         "1 : 2 : 1",
@@ -1385,7 +1385,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 7] Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
+      "text": "Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
       "options": [
         "Meiosis (Prophase I)",
         "Mitosis (Metaphase)",
@@ -1400,7 +1400,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 7] Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
+      "text": "Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
       "options": [
         "Ganong's Potometer",
         "Barometer",
@@ -1415,7 +1415,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 7] In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
+      "text": "In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
       "options": [
         "Thylakoids / Grana of chloroplast",
         "Stroma of chloroplast",
@@ -1430,7 +1430,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 7] Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
+      "text": "Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
       "options": [
         "Guttation",
         "Transpiration",
@@ -1445,7 +1445,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Chemical Coordination in Plants (Plant Hormones)",
       "topic": "Chemical Coordination in Plants (Plant Hormones)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Which gaseous plant hormone promotes fruit ripening and senescence?",
+      "text": "Which gaseous plant hormone promotes fruit ripening and senescence?",
       "options": [
         "Ethylene",
         "Auxin",
@@ -1460,7 +1460,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 7] Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
+      "text": "Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
       "options": [
         "Pulmonary vein",
         "Pulmonary artery",
@@ -1475,7 +1475,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 7] Where does Ultrafiltration take place inside a nephron?",
+      "text": "Where does Ultrafiltration take place inside a nephron?",
       "options": [
         "Malpighian capsule (Glomerulus + Bowman's capsule)",
         "Loop of Henle",
@@ -1490,7 +1490,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 7] Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
+      "text": "Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
       "options": [
         "Adrenaline",
         "Insulin",
@@ -1505,7 +1505,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 7] Which eye defect is corrected using a concave (diverging) lens?",
+      "text": "Which eye defect is corrected using a concave (diverging) lens?",
       "options": [
         "Myopia (short-sightedness)",
         "Hypermetropia",
@@ -1520,7 +1520,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 7] Which part of the human ear maintains dynamic balance during rotation?",
+      "text": "Which part of the human ear maintains dynamic balance during rotation?",
       "options": [
         "Semicircular canals",
         "Cochlea",
@@ -1535,7 +1535,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Reproductive System",
       "topic": "Human Reproductive System",
       "difficulty": "Moderate",
-      "text": "[Set 7] Which cells in the testes secrete testosterone?",
+      "text": "Which cells in the testes secrete testosterone?",
       "options": [
         "Leydig cells (Interstitial cells)",
         "Sertoli cells",
@@ -1550,7 +1550,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 7] Which chemical pollutants are primarily responsible for ozone layer depletion?",
+      "text": "Which chemical pollutants are primarily responsible for ozone layer depletion?",
       "options": [
         "Chlorofluorocarbons (CFCs)",
         "Carbon monoxide",
@@ -1565,7 +1565,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 7] In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
+      "text": "In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
       "options": [
         "Charles Darwin",
         "Jean-Baptiste Lamarck",
@@ -1580,7 +1580,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 8] During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
+      "text": "During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
       "options": [
         "Anaphase",
         "Metaphase",
@@ -1595,7 +1595,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 8] What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
+      "text": "What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
       "options": [
         "3 : 1",
         "1 : 2 : 1",
@@ -1610,7 +1610,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 8] Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
+      "text": "Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
       "options": [
         "Meiosis (Prophase I)",
         "Mitosis (Metaphase)",
@@ -1625,7 +1625,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 8] Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
+      "text": "Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
       "options": [
         "Ganong's Potometer",
         "Barometer",
@@ -1640,7 +1640,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 8] In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
+      "text": "In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
       "options": [
         "Thylakoids / Grana of chloroplast",
         "Stroma of chloroplast",
@@ -1655,7 +1655,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 8] Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
+      "text": "Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
       "options": [
         "Guttation",
         "Transpiration",
@@ -1670,7 +1670,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Chemical Coordination in Plants (Plant Hormones)",
       "topic": "Chemical Coordination in Plants (Plant Hormones)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Which gaseous plant hormone promotes fruit ripening and senescence?",
+      "text": "Which gaseous plant hormone promotes fruit ripening and senescence?",
       "options": [
         "Ethylene",
         "Auxin",
@@ -1685,7 +1685,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 8] Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
+      "text": "Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
       "options": [
         "Pulmonary vein",
         "Pulmonary artery",
@@ -1700,7 +1700,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 8] Where does Ultrafiltration take place inside a nephron?",
+      "text": "Where does Ultrafiltration take place inside a nephron?",
       "options": [
         "Malpighian capsule (Glomerulus + Bowman's capsule)",
         "Loop of Henle",
@@ -1715,7 +1715,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 8] Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
+      "text": "Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
       "options": [
         "Adrenaline",
         "Insulin",
@@ -1730,7 +1730,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 8] Which eye defect is corrected using a concave (diverging) lens?",
+      "text": "Which eye defect is corrected using a concave (diverging) lens?",
       "options": [
         "Myopia (short-sightedness)",
         "Hypermetropia",
@@ -1745,7 +1745,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 8] Which part of the human ear maintains dynamic balance during rotation?",
+      "text": "Which part of the human ear maintains dynamic balance during rotation?",
       "options": [
         "Semicircular canals",
         "Cochlea",
@@ -1760,7 +1760,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Reproductive System",
       "topic": "Human Reproductive System",
       "difficulty": "Moderate",
-      "text": "[Set 8] Which cells in the testes secrete testosterone?",
+      "text": "Which cells in the testes secrete testosterone?",
       "options": [
         "Leydig cells (Interstitial cells)",
         "Sertoli cells",
@@ -1775,7 +1775,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 8] Which chemical pollutants are primarily responsible for ozone layer depletion?",
+      "text": "Which chemical pollutants are primarily responsible for ozone layer depletion?",
       "options": [
         "Chlorofluorocarbons (CFCs)",
         "Carbon monoxide",
@@ -1790,7 +1790,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 8] In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
+      "text": "In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
       "options": [
         "Charles Darwin",
         "Jean-Baptiste Lamarck",
@@ -1805,7 +1805,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 9] During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
+      "text": "During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
       "options": [
         "Anaphase",
         "Metaphase",
@@ -1820,7 +1820,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 9] What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
+      "text": "What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
       "options": [
         "3 : 1",
         "1 : 2 : 1",
@@ -1835,7 +1835,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 9] Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
+      "text": "Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
       "options": [
         "Meiosis (Prophase I)",
         "Mitosis (Metaphase)",
@@ -1850,7 +1850,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 9] Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
+      "text": "Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
       "options": [
         "Ganong's Potometer",
         "Barometer",
@@ -1865,7 +1865,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 9] In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
+      "text": "In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
       "options": [
         "Thylakoids / Grana of chloroplast",
         "Stroma of chloroplast",
@@ -1880,7 +1880,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 9] Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
+      "text": "Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
       "options": [
         "Guttation",
         "Transpiration",
@@ -1895,7 +1895,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Chemical Coordination in Plants (Plant Hormones)",
       "topic": "Chemical Coordination in Plants (Plant Hormones)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Which gaseous plant hormone promotes fruit ripening and senescence?",
+      "text": "Which gaseous plant hormone promotes fruit ripening and senescence?",
       "options": [
         "Ethylene",
         "Auxin",
@@ -1910,7 +1910,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 9] Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
+      "text": "Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
       "options": [
         "Pulmonary vein",
         "Pulmonary artery",
@@ -1925,7 +1925,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 9] Where does Ultrafiltration take place inside a nephron?",
+      "text": "Where does Ultrafiltration take place inside a nephron?",
       "options": [
         "Malpighian capsule (Glomerulus + Bowman's capsule)",
         "Loop of Henle",
@@ -1940,7 +1940,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 9] Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
+      "text": "Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
       "options": [
         "Adrenaline",
         "Insulin",
@@ -1955,7 +1955,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 9] Which eye defect is corrected using a concave (diverging) lens?",
+      "text": "Which eye defect is corrected using a concave (diverging) lens?",
       "options": [
         "Myopia (short-sightedness)",
         "Hypermetropia",
@@ -1970,7 +1970,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 9] Which part of the human ear maintains dynamic balance during rotation?",
+      "text": "Which part of the human ear maintains dynamic balance during rotation?",
       "options": [
         "Semicircular canals",
         "Cochlea",
@@ -1985,7 +1985,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Reproductive System",
       "topic": "Human Reproductive System",
       "difficulty": "Moderate",
-      "text": "[Set 9] Which cells in the testes secrete testosterone?",
+      "text": "Which cells in the testes secrete testosterone?",
       "options": [
         "Leydig cells (Interstitial cells)",
         "Sertoli cells",
@@ -2000,7 +2000,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 9] Which chemical pollutants are primarily responsible for ozone layer depletion?",
+      "text": "Which chemical pollutants are primarily responsible for ozone layer depletion?",
       "options": [
         "Chlorofluorocarbons (CFCs)",
         "Carbon monoxide",
@@ -2015,7 +2015,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 9] In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
+      "text": "In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
       "options": [
         "Charles Darwin",
         "Jean-Baptiste Lamarck",
@@ -2030,7 +2030,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 10] During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
+      "text": "During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
       "options": [
         "Anaphase",
         "Metaphase",
@@ -2045,7 +2045,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 10] What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
+      "text": "What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
       "options": [
         "3 : 1",
         "1 : 2 : 1",
@@ -2060,7 +2060,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 10] Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
+      "text": "Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
       "options": [
         "Meiosis (Prophase I)",
         "Mitosis (Metaphase)",
@@ -2075,7 +2075,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 10] Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
+      "text": "Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
       "options": [
         "Ganong's Potometer",
         "Barometer",
@@ -2090,7 +2090,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 10] In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
+      "text": "In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
       "options": [
         "Thylakoids / Grana of chloroplast",
         "Stroma of chloroplast",
@@ -2105,7 +2105,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 10] Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
+      "text": "Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
       "options": [
         "Guttation",
         "Transpiration",
@@ -2120,7 +2120,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Chemical Coordination in Plants (Plant Hormones)",
       "topic": "Chemical Coordination in Plants (Plant Hormones)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Which gaseous plant hormone promotes fruit ripening and senescence?",
+      "text": "Which gaseous plant hormone promotes fruit ripening and senescence?",
       "options": [
         "Ethylene",
         "Auxin",
@@ -2135,7 +2135,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 10] Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
+      "text": "Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
       "options": [
         "Pulmonary vein",
         "Pulmonary artery",
@@ -2150,7 +2150,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 10] Where does Ultrafiltration take place inside a nephron?",
+      "text": "Where does Ultrafiltration take place inside a nephron?",
       "options": [
         "Malpighian capsule (Glomerulus + Bowman's capsule)",
         "Loop of Henle",
@@ -2165,7 +2165,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 10] Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
+      "text": "Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
       "options": [
         "Adrenaline",
         "Insulin",
@@ -2180,7 +2180,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 10] Which eye defect is corrected using a concave (diverging) lens?",
+      "text": "Which eye defect is corrected using a concave (diverging) lens?",
       "options": [
         "Myopia (short-sightedness)",
         "Hypermetropia",
@@ -2195,7 +2195,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 10] Which part of the human ear maintains dynamic balance during rotation?",
+      "text": "Which part of the human ear maintains dynamic balance during rotation?",
       "options": [
         "Semicircular canals",
         "Cochlea",
@@ -2210,7 +2210,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Reproductive System",
       "topic": "Human Reproductive System",
       "difficulty": "Moderate",
-      "text": "[Set 10] Which cells in the testes secrete testosterone?",
+      "text": "Which cells in the testes secrete testosterone?",
       "options": [
         "Leydig cells (Interstitial cells)",
         "Sertoli cells",
@@ -2225,7 +2225,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 10] Which chemical pollutants are primarily responsible for ozone layer depletion?",
+      "text": "Which chemical pollutants are primarily responsible for ozone layer depletion?",
       "options": [
         "Chlorofluorocarbons (CFCs)",
         "Carbon monoxide",
@@ -2240,7 +2240,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 10] In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
+      "text": "In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
       "options": [
         "Charles Darwin",
         "Jean-Baptiste Lamarck",
@@ -2255,7 +2255,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 11] During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
+      "text": "During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
       "options": [
         "Anaphase",
         "Metaphase",
@@ -2270,7 +2270,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 11] What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
+      "text": "What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
       "options": [
         "3 : 1",
         "1 : 2 : 1",
@@ -2285,7 +2285,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 11] Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
+      "text": "Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
       "options": [
         "Meiosis (Prophase I)",
         "Mitosis (Metaphase)",
@@ -2300,7 +2300,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 11] Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
+      "text": "Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
       "options": [
         "Ganong's Potometer",
         "Barometer",
@@ -2315,7 +2315,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 11] In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
+      "text": "In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
       "options": [
         "Thylakoids / Grana of chloroplast",
         "Stroma of chloroplast",
@@ -2330,7 +2330,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 11] Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
+      "text": "Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
       "options": [
         "Guttation",
         "Transpiration",
@@ -2345,7 +2345,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Chemical Coordination in Plants (Plant Hormones)",
       "topic": "Chemical Coordination in Plants (Plant Hormones)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Which gaseous plant hormone promotes fruit ripening and senescence?",
+      "text": "Which gaseous plant hormone promotes fruit ripening and senescence?",
       "options": [
         "Ethylene",
         "Auxin",
@@ -2360,7 +2360,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 11] Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
+      "text": "Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
       "options": [
         "Pulmonary vein",
         "Pulmonary artery",
@@ -2375,7 +2375,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 11] Where does Ultrafiltration take place inside a nephron?",
+      "text": "Where does Ultrafiltration take place inside a nephron?",
       "options": [
         "Malpighian capsule (Glomerulus + Bowman's capsule)",
         "Loop of Henle",
@@ -2390,7 +2390,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 11] Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
+      "text": "Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
       "options": [
         "Adrenaline",
         "Insulin",
@@ -2405,7 +2405,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 11] Which eye defect is corrected using a concave (diverging) lens?",
+      "text": "Which eye defect is corrected using a concave (diverging) lens?",
       "options": [
         "Myopia (short-sightedness)",
         "Hypermetropia",
@@ -2420,7 +2420,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 11] Which part of the human ear maintains dynamic balance during rotation?",
+      "text": "Which part of the human ear maintains dynamic balance during rotation?",
       "options": [
         "Semicircular canals",
         "Cochlea",
@@ -2435,7 +2435,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Reproductive System",
       "topic": "Human Reproductive System",
       "difficulty": "Moderate",
-      "text": "[Set 11] Which cells in the testes secrete testosterone?",
+      "text": "Which cells in the testes secrete testosterone?",
       "options": [
         "Leydig cells (Interstitial cells)",
         "Sertoli cells",
@@ -2450,7 +2450,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 11] Which chemical pollutants are primarily responsible for ozone layer depletion?",
+      "text": "Which chemical pollutants are primarily responsible for ozone layer depletion?",
       "options": [
         "Chlorofluorocarbons (CFCs)",
         "Carbon monoxide",
@@ -2465,7 +2465,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 11] In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
+      "text": "In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
       "options": [
         "Charles Darwin",
         "Jean-Baptiste Lamarck",
@@ -2480,7 +2480,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 12] During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
+      "text": "During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
       "options": [
         "Anaphase",
         "Metaphase",
@@ -2495,7 +2495,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 12] What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
+      "text": "What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
       "options": [
         "3 : 1",
         "1 : 2 : 1",
@@ -2510,7 +2510,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 12] Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
+      "text": "Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
       "options": [
         "Meiosis (Prophase I)",
         "Mitosis (Metaphase)",
@@ -2525,7 +2525,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 12] Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
+      "text": "Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
       "options": [
         "Ganong's Potometer",
         "Barometer",
@@ -2540,7 +2540,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 12] In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
+      "text": "In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
       "options": [
         "Thylakoids / Grana of chloroplast",
         "Stroma of chloroplast",
@@ -2555,7 +2555,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 12] Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
+      "text": "Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
       "options": [
         "Guttation",
         "Transpiration",
@@ -2570,7 +2570,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Chemical Coordination in Plants (Plant Hormones)",
       "topic": "Chemical Coordination in Plants (Plant Hormones)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Which gaseous plant hormone promotes fruit ripening and senescence?",
+      "text": "Which gaseous plant hormone promotes fruit ripening and senescence?",
       "options": [
         "Ethylene",
         "Auxin",
@@ -2585,7 +2585,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 12] Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
+      "text": "Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
       "options": [
         "Pulmonary vein",
         "Pulmonary artery",
@@ -2600,7 +2600,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 12] Where does Ultrafiltration take place inside a nephron?",
+      "text": "Where does Ultrafiltration take place inside a nephron?",
       "options": [
         "Malpighian capsule (Glomerulus + Bowman's capsule)",
         "Loop of Henle",
@@ -2615,7 +2615,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 12] Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
+      "text": "Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
       "options": [
         "Adrenaline",
         "Insulin",
@@ -2630,7 +2630,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 12] Which eye defect is corrected using a concave (diverging) lens?",
+      "text": "Which eye defect is corrected using a concave (diverging) lens?",
       "options": [
         "Myopia (short-sightedness)",
         "Hypermetropia",
@@ -2645,7 +2645,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 12] Which part of the human ear maintains dynamic balance during rotation?",
+      "text": "Which part of the human ear maintains dynamic balance during rotation?",
       "options": [
         "Semicircular canals",
         "Cochlea",
@@ -2660,7 +2660,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Reproductive System",
       "topic": "Human Reproductive System",
       "difficulty": "Moderate",
-      "text": "[Set 12] Which cells in the testes secrete testosterone?",
+      "text": "Which cells in the testes secrete testosterone?",
       "options": [
         "Leydig cells (Interstitial cells)",
         "Sertoli cells",
@@ -2675,7 +2675,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 12] Which chemical pollutants are primarily responsible for ozone layer depletion?",
+      "text": "Which chemical pollutants are primarily responsible for ozone layer depletion?",
       "options": [
         "Chlorofluorocarbons (CFCs)",
         "Carbon monoxide",
@@ -2690,7 +2690,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 12] In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
+      "text": "In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
       "options": [
         "Charles Darwin",
         "Jean-Baptiste Lamarck",
@@ -2705,7 +2705,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 13] During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
+      "text": "During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
       "options": [
         "Anaphase",
         "Metaphase",
@@ -2720,7 +2720,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 13] What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
+      "text": "What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
       "options": [
         "3 : 1",
         "1 : 2 : 1",
@@ -2735,7 +2735,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 13] Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
+      "text": "Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
       "options": [
         "Meiosis (Prophase I)",
         "Mitosis (Metaphase)",
@@ -2750,7 +2750,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 13] Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
+      "text": "Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
       "options": [
         "Ganong's Potometer",
         "Barometer",
@@ -2765,7 +2765,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 13] In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
+      "text": "In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
       "options": [
         "Thylakoids / Grana of chloroplast",
         "Stroma of chloroplast",
@@ -2780,7 +2780,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 13] Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
+      "text": "Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
       "options": [
         "Guttation",
         "Transpiration",
@@ -2795,7 +2795,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Chemical Coordination in Plants (Plant Hormones)",
       "topic": "Chemical Coordination in Plants (Plant Hormones)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Which gaseous plant hormone promotes fruit ripening and senescence?",
+      "text": "Which gaseous plant hormone promotes fruit ripening and senescence?",
       "options": [
         "Ethylene",
         "Auxin",
@@ -2810,7 +2810,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 13] Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
+      "text": "Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
       "options": [
         "Pulmonary vein",
         "Pulmonary artery",
@@ -2825,7 +2825,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 13] Where does Ultrafiltration take place inside a nephron?",
+      "text": "Where does Ultrafiltration take place inside a nephron?",
       "options": [
         "Malpighian capsule (Glomerulus + Bowman's capsule)",
         "Loop of Henle",
@@ -2840,7 +2840,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 13] Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
+      "text": "Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
       "options": [
         "Adrenaline",
         "Insulin",
@@ -2855,7 +2855,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 13] Which eye defect is corrected using a concave (diverging) lens?",
+      "text": "Which eye defect is corrected using a concave (diverging) lens?",
       "options": [
         "Myopia (short-sightedness)",
         "Hypermetropia",
@@ -2870,7 +2870,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 13] Which part of the human ear maintains dynamic balance during rotation?",
+      "text": "Which part of the human ear maintains dynamic balance during rotation?",
       "options": [
         "Semicircular canals",
         "Cochlea",
@@ -2885,7 +2885,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Reproductive System",
       "topic": "Human Reproductive System",
       "difficulty": "Moderate",
-      "text": "[Set 13] Which cells in the testes secrete testosterone?",
+      "text": "Which cells in the testes secrete testosterone?",
       "options": [
         "Leydig cells (Interstitial cells)",
         "Sertoli cells",
@@ -2900,7 +2900,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 13] Which chemical pollutants are primarily responsible for ozone layer depletion?",
+      "text": "Which chemical pollutants are primarily responsible for ozone layer depletion?",
       "options": [
         "Chlorofluorocarbons (CFCs)",
         "Carbon monoxide",
@@ -2915,7 +2915,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 13] In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
+      "text": "In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
       "options": [
         "Charles Darwin",
         "Jean-Baptiste Lamarck",
@@ -2930,7 +2930,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 14] During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
+      "text": "During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
       "options": [
         "Anaphase",
         "Metaphase",
@@ -2945,7 +2945,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 14] What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
+      "text": "What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
       "options": [
         "3 : 1",
         "1 : 2 : 1",
@@ -2960,7 +2960,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 14] Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
+      "text": "Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
       "options": [
         "Meiosis (Prophase I)",
         "Mitosis (Metaphase)",
@@ -2975,7 +2975,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 14] Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
+      "text": "Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
       "options": [
         "Ganong's Potometer",
         "Barometer",
@@ -2990,7 +2990,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 14] In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
+      "text": "In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
       "options": [
         "Thylakoids / Grana of chloroplast",
         "Stroma of chloroplast",
@@ -3005,7 +3005,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 14] Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
+      "text": "Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
       "options": [
         "Guttation",
         "Transpiration",
@@ -3020,7 +3020,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Chemical Coordination in Plants (Plant Hormones)",
       "topic": "Chemical Coordination in Plants (Plant Hormones)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Which gaseous plant hormone promotes fruit ripening and senescence?",
+      "text": "Which gaseous plant hormone promotes fruit ripening and senescence?",
       "options": [
         "Ethylene",
         "Auxin",
@@ -3035,7 +3035,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 14] Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
+      "text": "Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
       "options": [
         "Pulmonary vein",
         "Pulmonary artery",
@@ -3050,7 +3050,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 14] Where does Ultrafiltration take place inside a nephron?",
+      "text": "Where does Ultrafiltration take place inside a nephron?",
       "options": [
         "Malpighian capsule (Glomerulus + Bowman's capsule)",
         "Loop of Henle",
@@ -3065,7 +3065,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 14] Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
+      "text": "Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
       "options": [
         "Adrenaline",
         "Insulin",
@@ -3080,7 +3080,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 14] Which eye defect is corrected using a concave (diverging) lens?",
+      "text": "Which eye defect is corrected using a concave (diverging) lens?",
       "options": [
         "Myopia (short-sightedness)",
         "Hypermetropia",
@@ -3095,7 +3095,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 14] Which part of the human ear maintains dynamic balance during rotation?",
+      "text": "Which part of the human ear maintains dynamic balance during rotation?",
       "options": [
         "Semicircular canals",
         "Cochlea",
@@ -3110,7 +3110,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Reproductive System",
       "topic": "Human Reproductive System",
       "difficulty": "Moderate",
-      "text": "[Set 14] Which cells in the testes secrete testosterone?",
+      "text": "Which cells in the testes secrete testosterone?",
       "options": [
         "Leydig cells (Interstitial cells)",
         "Sertoli cells",
@@ -3125,7 +3125,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 14] Which chemical pollutants are primarily responsible for ozone layer depletion?",
+      "text": "Which chemical pollutants are primarily responsible for ozone layer depletion?",
       "options": [
         "Chlorofluorocarbons (CFCs)",
         "Carbon monoxide",
@@ -3140,7 +3140,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 14] In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
+      "text": "In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
       "options": [
         "Charles Darwin",
         "Jean-Baptiste Lamarck",
@@ -3155,7 +3155,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 15] During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
+      "text": "During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
       "options": [
         "Anaphase",
         "Metaphase",
@@ -3170,7 +3170,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 15] What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
+      "text": "What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
       "options": [
         "3 : 1",
         "1 : 2 : 1",
@@ -3185,7 +3185,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 15] Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
+      "text": "Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
       "options": [
         "Meiosis (Prophase I)",
         "Mitosis (Metaphase)",
@@ -3200,7 +3200,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 15] Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
+      "text": "Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
       "options": [
         "Ganong's Potometer",
         "Barometer",
@@ -3215,7 +3215,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 15] In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
+      "text": "In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
       "options": [
         "Thylakoids / Grana of chloroplast",
         "Stroma of chloroplast",
@@ -3230,7 +3230,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 15] Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
+      "text": "Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
       "options": [
         "Guttation",
         "Transpiration",
@@ -3245,7 +3245,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Chemical Coordination in Plants (Plant Hormones)",
       "topic": "Chemical Coordination in Plants (Plant Hormones)",
       "difficulty": "Moderate",
-      "text": "[Set 15] Which gaseous plant hormone promotes fruit ripening and senescence?",
+      "text": "Which gaseous plant hormone promotes fruit ripening and senescence?",
       "options": [
         "Ethylene",
         "Auxin",
@@ -3260,7 +3260,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 15] Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
+      "text": "Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
       "options": [
         "Pulmonary vein",
         "Pulmonary artery",
@@ -3275,7 +3275,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 15] Where does Ultrafiltration take place inside a nephron?",
+      "text": "Where does Ultrafiltration take place inside a nephron?",
       "options": [
         "Malpighian capsule (Glomerulus + Bowman's capsule)",
         "Loop of Henle",
@@ -3290,7 +3290,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 15] Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
+      "text": "Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
       "options": [
         "Adrenaline",
         "Insulin",
@@ -3305,7 +3305,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 15] Which eye defect is corrected using a concave (diverging) lens?",
+      "text": "Which eye defect is corrected using a concave (diverging) lens?",
       "options": [
         "Myopia (short-sightedness)",
         "Hypermetropia",
@@ -3320,7 +3320,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 15] Which part of the human ear maintains dynamic balance during rotation?",
+      "text": "Which part of the human ear maintains dynamic balance during rotation?",
       "options": [
         "Semicircular canals",
         "Cochlea",
@@ -3335,7 +3335,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Reproductive System",
       "topic": "Human Reproductive System",
       "difficulty": "Moderate",
-      "text": "[Set 15] Which cells in the testes secrete testosterone?",
+      "text": "Which cells in the testes secrete testosterone?",
       "options": [
         "Leydig cells (Interstitial cells)",
         "Sertoli cells",
@@ -3350,7 +3350,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 15] Which chemical pollutants are primarily responsible for ozone layer depletion?",
+      "text": "Which chemical pollutants are primarily responsible for ozone layer depletion?",
       "options": [
         "Chlorofluorocarbons (CFCs)",
         "Carbon monoxide",
@@ -3365,7 +3365,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 15] In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
+      "text": "In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
       "options": [
         "Charles Darwin",
         "Jean-Baptiste Lamarck",
@@ -3380,7 +3380,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 16] During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
+      "text": "During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
       "options": [
         "Anaphase",
         "Metaphase",
@@ -3395,7 +3395,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 16] What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
+      "text": "What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
       "options": [
         "3 : 1",
         "1 : 2 : 1",
@@ -3410,7 +3410,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 16] Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
+      "text": "Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
       "options": [
         "Meiosis (Prophase I)",
         "Mitosis (Metaphase)",
@@ -3425,7 +3425,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 16] Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
+      "text": "Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
       "options": [
         "Ganong's Potometer",
         "Barometer",
@@ -3440,7 +3440,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 16] In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
+      "text": "In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
       "options": [
         "Thylakoids / Grana of chloroplast",
         "Stroma of chloroplast",
@@ -3455,7 +3455,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 16] Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
+      "text": "Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
       "options": [
         "Guttation",
         "Transpiration",
@@ -3470,7 +3470,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Chemical Coordination in Plants (Plant Hormones)",
       "topic": "Chemical Coordination in Plants (Plant Hormones)",
       "difficulty": "Moderate",
-      "text": "[Set 16] Which gaseous plant hormone promotes fruit ripening and senescence?",
+      "text": "Which gaseous plant hormone promotes fruit ripening and senescence?",
       "options": [
         "Ethylene",
         "Auxin",
@@ -3485,7 +3485,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 16] Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
+      "text": "Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
       "options": [
         "Pulmonary vein",
         "Pulmonary artery",
@@ -3500,7 +3500,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 16] Where does Ultrafiltration take place inside a nephron?",
+      "text": "Where does Ultrafiltration take place inside a nephron?",
       "options": [
         "Malpighian capsule (Glomerulus + Bowman's capsule)",
         "Loop of Henle",
@@ -3515,7 +3515,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 16] Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
+      "text": "Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
       "options": [
         "Adrenaline",
         "Insulin",
@@ -3530,7 +3530,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 16] Which eye defect is corrected using a concave (diverging) lens?",
+      "text": "Which eye defect is corrected using a concave (diverging) lens?",
       "options": [
         "Myopia (short-sightedness)",
         "Hypermetropia",
@@ -3545,7 +3545,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 16] Which part of the human ear maintains dynamic balance during rotation?",
+      "text": "Which part of the human ear maintains dynamic balance during rotation?",
       "options": [
         "Semicircular canals",
         "Cochlea",
@@ -3560,7 +3560,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Reproductive System",
       "topic": "Human Reproductive System",
       "difficulty": "Moderate",
-      "text": "[Set 16] Which cells in the testes secrete testosterone?",
+      "text": "Which cells in the testes secrete testosterone?",
       "options": [
         "Leydig cells (Interstitial cells)",
         "Sertoli cells",
@@ -3575,7 +3575,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 16] Which chemical pollutants are primarily responsible for ozone layer depletion?",
+      "text": "Which chemical pollutants are primarily responsible for ozone layer depletion?",
       "options": [
         "Chlorofluorocarbons (CFCs)",
         "Carbon monoxide",
@@ -3590,7 +3590,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 16] In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
+      "text": "In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
       "options": [
         "Charles Darwin",
         "Jean-Baptiste Lamarck",
@@ -3605,7 +3605,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 17] During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
+      "text": "During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
       "options": [
         "Anaphase",
         "Metaphase",
@@ -3620,7 +3620,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 17] What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
+      "text": "What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
       "options": [
         "3 : 1",
         "1 : 2 : 1",
@@ -3635,7 +3635,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 17] Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
+      "text": "Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
       "options": [
         "Meiosis (Prophase I)",
         "Mitosis (Metaphase)",
@@ -3650,7 +3650,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 17] Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
+      "text": "Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
       "options": [
         "Ganong's Potometer",
         "Barometer",
@@ -3665,7 +3665,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 17] In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
+      "text": "In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
       "options": [
         "Thylakoids / Grana of chloroplast",
         "Stroma of chloroplast",
@@ -3680,7 +3680,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 17] Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
+      "text": "Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
       "options": [
         "Guttation",
         "Transpiration",
@@ -3695,7 +3695,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Chemical Coordination in Plants (Plant Hormones)",
       "topic": "Chemical Coordination in Plants (Plant Hormones)",
       "difficulty": "Moderate",
-      "text": "[Set 17] Which gaseous plant hormone promotes fruit ripening and senescence?",
+      "text": "Which gaseous plant hormone promotes fruit ripening and senescence?",
       "options": [
         "Ethylene",
         "Auxin",
@@ -3710,7 +3710,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 17] Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
+      "text": "Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
       "options": [
         "Pulmonary vein",
         "Pulmonary artery",
@@ -3725,7 +3725,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 17] Where does Ultrafiltration take place inside a nephron?",
+      "text": "Where does Ultrafiltration take place inside a nephron?",
       "options": [
         "Malpighian capsule (Glomerulus + Bowman's capsule)",
         "Loop of Henle",
@@ -3740,7 +3740,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 17] Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
+      "text": "Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
       "options": [
         "Adrenaline",
         "Insulin",
@@ -3755,7 +3755,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 17] Which eye defect is corrected using a concave (diverging) lens?",
+      "text": "Which eye defect is corrected using a concave (diverging) lens?",
       "options": [
         "Myopia (short-sightedness)",
         "Hypermetropia",
@@ -3770,7 +3770,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 17] Which part of the human ear maintains dynamic balance during rotation?",
+      "text": "Which part of the human ear maintains dynamic balance during rotation?",
       "options": [
         "Semicircular canals",
         "Cochlea",
@@ -3785,7 +3785,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Reproductive System",
       "topic": "Human Reproductive System",
       "difficulty": "Moderate",
-      "text": "[Set 17] Which cells in the testes secrete testosterone?",
+      "text": "Which cells in the testes secrete testosterone?",
       "options": [
         "Leydig cells (Interstitial cells)",
         "Sertoli cells",
@@ -3800,7 +3800,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 17] Which chemical pollutants are primarily responsible for ozone layer depletion?",
+      "text": "Which chemical pollutants are primarily responsible for ozone layer depletion?",
       "options": [
         "Chlorofluorocarbons (CFCs)",
         "Carbon monoxide",
@@ -3815,7 +3815,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 17] In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
+      "text": "In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
       "options": [
         "Charles Darwin",
         "Jean-Baptiste Lamarck",
@@ -3830,7 +3830,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 18] During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
+      "text": "During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
       "options": [
         "Anaphase",
         "Metaphase",
@@ -3845,7 +3845,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 18] What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
+      "text": "What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
       "options": [
         "3 : 1",
         "1 : 2 : 1",
@@ -3860,7 +3860,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 18] Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
+      "text": "Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
       "options": [
         "Meiosis (Prophase I)",
         "Mitosis (Metaphase)",
@@ -3875,7 +3875,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 18] Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
+      "text": "Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
       "options": [
         "Ganong's Potometer",
         "Barometer",
@@ -3890,7 +3890,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 18] In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
+      "text": "In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
       "options": [
         "Thylakoids / Grana of chloroplast",
         "Stroma of chloroplast",
@@ -3905,7 +3905,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 18] Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
+      "text": "Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
       "options": [
         "Guttation",
         "Transpiration",
@@ -3920,7 +3920,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Chemical Coordination in Plants (Plant Hormones)",
       "topic": "Chemical Coordination in Plants (Plant Hormones)",
       "difficulty": "Moderate",
-      "text": "[Set 18] Which gaseous plant hormone promotes fruit ripening and senescence?",
+      "text": "Which gaseous plant hormone promotes fruit ripening and senescence?",
       "options": [
         "Ethylene",
         "Auxin",
@@ -3935,7 +3935,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 18] Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
+      "text": "Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
       "options": [
         "Pulmonary vein",
         "Pulmonary artery",
@@ -3950,7 +3950,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 18] Where does Ultrafiltration take place inside a nephron?",
+      "text": "Where does Ultrafiltration take place inside a nephron?",
       "options": [
         "Malpighian capsule (Glomerulus + Bowman's capsule)",
         "Loop of Henle",
@@ -3965,7 +3965,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 18] Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
+      "text": "Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
       "options": [
         "Adrenaline",
         "Insulin",
@@ -3980,7 +3980,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 18] Which eye defect is corrected using a concave (diverging) lens?",
+      "text": "Which eye defect is corrected using a concave (diverging) lens?",
       "options": [
         "Myopia (short-sightedness)",
         "Hypermetropia",
@@ -3995,7 +3995,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 18] Which part of the human ear maintains dynamic balance during rotation?",
+      "text": "Which part of the human ear maintains dynamic balance during rotation?",
       "options": [
         "Semicircular canals",
         "Cochlea",
@@ -4010,7 +4010,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Reproductive System",
       "topic": "Human Reproductive System",
       "difficulty": "Moderate",
-      "text": "[Set 18] Which cells in the testes secrete testosterone?",
+      "text": "Which cells in the testes secrete testosterone?",
       "options": [
         "Leydig cells (Interstitial cells)",
         "Sertoli cells",
@@ -4025,7 +4025,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 18] Which chemical pollutants are primarily responsible for ozone layer depletion?",
+      "text": "Which chemical pollutants are primarily responsible for ozone layer depletion?",
       "options": [
         "Chlorofluorocarbons (CFCs)",
         "Carbon monoxide",
@@ -4040,7 +4040,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 18] In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
+      "text": "In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
       "options": [
         "Charles Darwin",
         "Jean-Baptiste Lamarck",
@@ -4055,7 +4055,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 19] During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
+      "text": "During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
       "options": [
         "Anaphase",
         "Metaphase",
@@ -4070,7 +4070,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 19] What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
+      "text": "What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
       "options": [
         "3 : 1",
         "1 : 2 : 1",
@@ -4085,7 +4085,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 19] Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
+      "text": "Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
       "options": [
         "Meiosis (Prophase I)",
         "Mitosis (Metaphase)",
@@ -4100,7 +4100,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 19] Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
+      "text": "Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
       "options": [
         "Ganong's Potometer",
         "Barometer",
@@ -4115,7 +4115,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 19] In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
+      "text": "In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
       "options": [
         "Thylakoids / Grana of chloroplast",
         "Stroma of chloroplast",
@@ -4130,7 +4130,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 19] Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
+      "text": "Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
       "options": [
         "Guttation",
         "Transpiration",
@@ -4145,7 +4145,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Chemical Coordination in Plants (Plant Hormones)",
       "topic": "Chemical Coordination in Plants (Plant Hormones)",
       "difficulty": "Moderate",
-      "text": "[Set 19] Which gaseous plant hormone promotes fruit ripening and senescence?",
+      "text": "Which gaseous plant hormone promotes fruit ripening and senescence?",
       "options": [
         "Ethylene",
         "Auxin",
@@ -4160,7 +4160,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 19] Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
+      "text": "Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
       "options": [
         "Pulmonary vein",
         "Pulmonary artery",
@@ -4175,7 +4175,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 19] Where does Ultrafiltration take place inside a nephron?",
+      "text": "Where does Ultrafiltration take place inside a nephron?",
       "options": [
         "Malpighian capsule (Glomerulus + Bowman's capsule)",
         "Loop of Henle",
@@ -4190,7 +4190,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 19] Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
+      "text": "Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
       "options": [
         "Adrenaline",
         "Insulin",
@@ -4205,7 +4205,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 19] Which eye defect is corrected using a concave (diverging) lens?",
+      "text": "Which eye defect is corrected using a concave (diverging) lens?",
       "options": [
         "Myopia (short-sightedness)",
         "Hypermetropia",
@@ -4220,7 +4220,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 19] Which part of the human ear maintains dynamic balance during rotation?",
+      "text": "Which part of the human ear maintains dynamic balance during rotation?",
       "options": [
         "Semicircular canals",
         "Cochlea",
@@ -4235,7 +4235,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Reproductive System",
       "topic": "Human Reproductive System",
       "difficulty": "Moderate",
-      "text": "[Set 19] Which cells in the testes secrete testosterone?",
+      "text": "Which cells in the testes secrete testosterone?",
       "options": [
         "Leydig cells (Interstitial cells)",
         "Sertoli cells",
@@ -4250,7 +4250,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 19] Which chemical pollutants are primarily responsible for ozone layer depletion?",
+      "text": "Which chemical pollutants are primarily responsible for ozone layer depletion?",
       "options": [
         "Chlorofluorocarbons (CFCs)",
         "Carbon monoxide",
@@ -4265,7 +4265,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 19] In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
+      "text": "In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
       "options": [
         "Charles Darwin",
         "Jean-Baptiste Lamarck",
@@ -4280,7 +4280,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 20] During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
+      "text": "During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
       "options": [
         "Anaphase",
         "Metaphase",
@@ -4295,7 +4295,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 20] What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
+      "text": "What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
       "options": [
         "3 : 1",
         "1 : 2 : 1",
@@ -4310,7 +4310,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 20] Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
+      "text": "Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
       "options": [
         "Meiosis (Prophase I)",
         "Mitosis (Metaphase)",
@@ -4325,7 +4325,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 20] Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
+      "text": "Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
       "options": [
         "Ganong's Potometer",
         "Barometer",
@@ -4340,7 +4340,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 20] In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
+      "text": "In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
       "options": [
         "Thylakoids / Grana of chloroplast",
         "Stroma of chloroplast",
@@ -4355,7 +4355,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 20] Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
+      "text": "Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
       "options": [
         "Guttation",
         "Transpiration",
@@ -4370,7 +4370,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Chemical Coordination in Plants (Plant Hormones)",
       "topic": "Chemical Coordination in Plants (Plant Hormones)",
       "difficulty": "Moderate",
-      "text": "[Set 20] Which gaseous plant hormone promotes fruit ripening and senescence?",
+      "text": "Which gaseous plant hormone promotes fruit ripening and senescence?",
       "options": [
         "Ethylene",
         "Auxin",
@@ -4385,7 +4385,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 20] Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
+      "text": "Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
       "options": [
         "Pulmonary vein",
         "Pulmonary artery",
@@ -4400,7 +4400,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 20] Where does Ultrafiltration take place inside a nephron?",
+      "text": "Where does Ultrafiltration take place inside a nephron?",
       "options": [
         "Malpighian capsule (Glomerulus + Bowman's capsule)",
         "Loop of Henle",
@@ -4415,7 +4415,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 20] Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
+      "text": "Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
       "options": [
         "Adrenaline",
         "Insulin",
@@ -4430,7 +4430,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 20] Which eye defect is corrected using a concave (diverging) lens?",
+      "text": "Which eye defect is corrected using a concave (diverging) lens?",
       "options": [
         "Myopia (short-sightedness)",
         "Hypermetropia",
@@ -4445,7 +4445,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 20] Which part of the human ear maintains dynamic balance during rotation?",
+      "text": "Which part of the human ear maintains dynamic balance during rotation?",
       "options": [
         "Semicircular canals",
         "Cochlea",
@@ -4460,7 +4460,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Reproductive System",
       "topic": "Human Reproductive System",
       "difficulty": "Moderate",
-      "text": "[Set 20] Which cells in the testes secrete testosterone?",
+      "text": "Which cells in the testes secrete testosterone?",
       "options": [
         "Leydig cells (Interstitial cells)",
         "Sertoli cells",
@@ -4475,7 +4475,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 20] Which chemical pollutants are primarily responsible for ozone layer depletion?",
+      "text": "Which chemical pollutants are primarily responsible for ozone layer depletion?",
       "options": [
         "Chlorofluorocarbons (CFCs)",
         "Carbon monoxide",
@@ -4490,7 +4490,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 20] In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
+      "text": "In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
       "options": [
         "Charles Darwin",
         "Jean-Baptiste Lamarck",
@@ -4505,7 +4505,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 21] During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
+      "text": "During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
       "options": [
         "Anaphase",
         "Metaphase",
@@ -4520,7 +4520,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 21] What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
+      "text": "What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
       "options": [
         "3 : 1",
         "1 : 2 : 1",
@@ -4535,7 +4535,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 21] Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
+      "text": "Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
       "options": [
         "Meiosis (Prophase I)",
         "Mitosis (Metaphase)",
@@ -4550,7 +4550,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 21] Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
+      "text": "Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
       "options": [
         "Ganong's Potometer",
         "Barometer",
@@ -4565,7 +4565,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 21] In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
+      "text": "In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
       "options": [
         "Thylakoids / Grana of chloroplast",
         "Stroma of chloroplast",
@@ -4580,7 +4580,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 21] Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
+      "text": "Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
       "options": [
         "Guttation",
         "Transpiration",
@@ -4595,7 +4595,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Chemical Coordination in Plants (Plant Hormones)",
       "topic": "Chemical Coordination in Plants (Plant Hormones)",
       "difficulty": "Moderate",
-      "text": "[Set 21] Which gaseous plant hormone promotes fruit ripening and senescence?",
+      "text": "Which gaseous plant hormone promotes fruit ripening and senescence?",
       "options": [
         "Ethylene",
         "Auxin",
@@ -4610,7 +4610,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 21] Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
+      "text": "Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
       "options": [
         "Pulmonary vein",
         "Pulmonary artery",
@@ -4625,7 +4625,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 21] Where does Ultrafiltration take place inside a nephron?",
+      "text": "Where does Ultrafiltration take place inside a nephron?",
       "options": [
         "Malpighian capsule (Glomerulus + Bowman's capsule)",
         "Loop of Henle",
@@ -4640,7 +4640,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 21] Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
+      "text": "Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
       "options": [
         "Adrenaline",
         "Insulin",
@@ -4655,7 +4655,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 21] Which eye defect is corrected using a concave (diverging) lens?",
+      "text": "Which eye defect is corrected using a concave (diverging) lens?",
       "options": [
         "Myopia (short-sightedness)",
         "Hypermetropia",
@@ -4670,7 +4670,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 21] Which part of the human ear maintains dynamic balance during rotation?",
+      "text": "Which part of the human ear maintains dynamic balance during rotation?",
       "options": [
         "Semicircular canals",
         "Cochlea",
@@ -4685,7 +4685,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Reproductive System",
       "topic": "Human Reproductive System",
       "difficulty": "Moderate",
-      "text": "[Set 21] Which cells in the testes secrete testosterone?",
+      "text": "Which cells in the testes secrete testosterone?",
       "options": [
         "Leydig cells (Interstitial cells)",
         "Sertoli cells",
@@ -4700,7 +4700,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 21] Which chemical pollutants are primarily responsible for ozone layer depletion?",
+      "text": "Which chemical pollutants are primarily responsible for ozone layer depletion?",
       "options": [
         "Chlorofluorocarbons (CFCs)",
         "Carbon monoxide",
@@ -4715,7 +4715,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 21] In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
+      "text": "In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
       "options": [
         "Charles Darwin",
         "Jean-Baptiste Lamarck",
@@ -4730,7 +4730,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 22] During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
+      "text": "During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
       "options": [
         "Anaphase",
         "Metaphase",
@@ -4745,7 +4745,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 22] What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
+      "text": "What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
       "options": [
         "3 : 1",
         "1 : 2 : 1",
@@ -4760,7 +4760,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 22] Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
+      "text": "Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
       "options": [
         "Meiosis (Prophase I)",
         "Mitosis (Metaphase)",
@@ -4775,7 +4775,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 22] Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
+      "text": "Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
       "options": [
         "Ganong's Potometer",
         "Barometer",
@@ -4790,7 +4790,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 22] In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
+      "text": "In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
       "options": [
         "Thylakoids / Grana of chloroplast",
         "Stroma of chloroplast",
@@ -4805,7 +4805,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 22] Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
+      "text": "Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
       "options": [
         "Guttation",
         "Transpiration",
@@ -4820,7 +4820,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Chemical Coordination in Plants (Plant Hormones)",
       "topic": "Chemical Coordination in Plants (Plant Hormones)",
       "difficulty": "Moderate",
-      "text": "[Set 22] Which gaseous plant hormone promotes fruit ripening and senescence?",
+      "text": "Which gaseous plant hormone promotes fruit ripening and senescence?",
       "options": [
         "Ethylene",
         "Auxin",
@@ -4835,7 +4835,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 22] Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
+      "text": "Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
       "options": [
         "Pulmonary vein",
         "Pulmonary artery",
@@ -4850,7 +4850,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 22] Where does Ultrafiltration take place inside a nephron?",
+      "text": "Where does Ultrafiltration take place inside a nephron?",
       "options": [
         "Malpighian capsule (Glomerulus + Bowman's capsule)",
         "Loop of Henle",
@@ -4865,7 +4865,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 22] Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
+      "text": "Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
       "options": [
         "Adrenaline",
         "Insulin",
@@ -4880,7 +4880,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 22] Which eye defect is corrected using a concave (diverging) lens?",
+      "text": "Which eye defect is corrected using a concave (diverging) lens?",
       "options": [
         "Myopia (short-sightedness)",
         "Hypermetropia",
@@ -4895,7 +4895,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 22] Which part of the human ear maintains dynamic balance during rotation?",
+      "text": "Which part of the human ear maintains dynamic balance during rotation?",
       "options": [
         "Semicircular canals",
         "Cochlea",
@@ -4910,7 +4910,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Reproductive System",
       "topic": "Human Reproductive System",
       "difficulty": "Moderate",
-      "text": "[Set 22] Which cells in the testes secrete testosterone?",
+      "text": "Which cells in the testes secrete testosterone?",
       "options": [
         "Leydig cells (Interstitial cells)",
         "Sertoli cells",
@@ -4925,7 +4925,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 22] Which chemical pollutants are primarily responsible for ozone layer depletion?",
+      "text": "Which chemical pollutants are primarily responsible for ozone layer depletion?",
       "options": [
         "Chlorofluorocarbons (CFCs)",
         "Carbon monoxide",
@@ -4940,7 +4940,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 22] In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
+      "text": "In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
       "options": [
         "Charles Darwin",
         "Jean-Baptiste Lamarck",
@@ -4955,7 +4955,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 23] During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
+      "text": "During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
       "options": [
         "Anaphase",
         "Metaphase",
@@ -4970,7 +4970,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 23] What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
+      "text": "What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
       "options": [
         "3 : 1",
         "1 : 2 : 1",
@@ -4985,7 +4985,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 23] Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
+      "text": "Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
       "options": [
         "Meiosis (Prophase I)",
         "Mitosis (Metaphase)",
@@ -5000,7 +5000,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 23] Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
+      "text": "Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
       "options": [
         "Ganong's Potometer",
         "Barometer",
@@ -5015,7 +5015,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 23] In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
+      "text": "In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
       "options": [
         "Thylakoids / Grana of chloroplast",
         "Stroma of chloroplast",
@@ -5030,7 +5030,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 23] Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
+      "text": "Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
       "options": [
         "Guttation",
         "Transpiration",
@@ -5045,7 +5045,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Chemical Coordination in Plants (Plant Hormones)",
       "topic": "Chemical Coordination in Plants (Plant Hormones)",
       "difficulty": "Moderate",
-      "text": "[Set 23] Which gaseous plant hormone promotes fruit ripening and senescence?",
+      "text": "Which gaseous plant hormone promotes fruit ripening and senescence?",
       "options": [
         "Ethylene",
         "Auxin",
@@ -5060,7 +5060,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 23] Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
+      "text": "Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
       "options": [
         "Pulmonary vein",
         "Pulmonary artery",
@@ -5075,7 +5075,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 23] Where does Ultrafiltration take place inside a nephron?",
+      "text": "Where does Ultrafiltration take place inside a nephron?",
       "options": [
         "Malpighian capsule (Glomerulus + Bowman's capsule)",
         "Loop of Henle",
@@ -5090,7 +5090,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 23] Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
+      "text": "Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
       "options": [
         "Adrenaline",
         "Insulin",
@@ -5105,7 +5105,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 23] Which eye defect is corrected using a concave (diverging) lens?",
+      "text": "Which eye defect is corrected using a concave (diverging) lens?",
       "options": [
         "Myopia (short-sightedness)",
         "Hypermetropia",
@@ -5120,7 +5120,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 23] Which part of the human ear maintains dynamic balance during rotation?",
+      "text": "Which part of the human ear maintains dynamic balance during rotation?",
       "options": [
         "Semicircular canals",
         "Cochlea",
@@ -5135,7 +5135,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Reproductive System",
       "topic": "Human Reproductive System",
       "difficulty": "Moderate",
-      "text": "[Set 23] Which cells in the testes secrete testosterone?",
+      "text": "Which cells in the testes secrete testosterone?",
       "options": [
         "Leydig cells (Interstitial cells)",
         "Sertoli cells",
@@ -5150,7 +5150,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 23] Which chemical pollutants are primarily responsible for ozone layer depletion?",
+      "text": "Which chemical pollutants are primarily responsible for ozone layer depletion?",
       "options": [
         "Chlorofluorocarbons (CFCs)",
         "Carbon monoxide",
@@ -5165,7 +5165,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 23] In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
+      "text": "In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
       "options": [
         "Charles Darwin",
         "Jean-Baptiste Lamarck",
@@ -5180,7 +5180,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 24] During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
+      "text": "During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
       "options": [
         "Anaphase",
         "Metaphase",
@@ -5195,7 +5195,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 24] What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
+      "text": "What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
       "options": [
         "3 : 1",
         "1 : 2 : 1",
@@ -5210,7 +5210,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 24] Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
+      "text": "Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
       "options": [
         "Meiosis (Prophase I)",
         "Mitosis (Metaphase)",
@@ -5225,7 +5225,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 24] Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
+      "text": "Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
       "options": [
         "Ganong's Potometer",
         "Barometer",
@@ -5240,7 +5240,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 24] In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
+      "text": "In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
       "options": [
         "Thylakoids / Grana of chloroplast",
         "Stroma of chloroplast",
@@ -5255,7 +5255,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 24] Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
+      "text": "Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
       "options": [
         "Guttation",
         "Transpiration",
@@ -5270,7 +5270,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Chemical Coordination in Plants (Plant Hormones)",
       "topic": "Chemical Coordination in Plants (Plant Hormones)",
       "difficulty": "Moderate",
-      "text": "[Set 24] Which gaseous plant hormone promotes fruit ripening and senescence?",
+      "text": "Which gaseous plant hormone promotes fruit ripening and senescence?",
       "options": [
         "Ethylene",
         "Auxin",
@@ -5285,7 +5285,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 24] Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
+      "text": "Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
       "options": [
         "Pulmonary vein",
         "Pulmonary artery",
@@ -5300,7 +5300,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 24] Where does Ultrafiltration take place inside a nephron?",
+      "text": "Where does Ultrafiltration take place inside a nephron?",
       "options": [
         "Malpighian capsule (Glomerulus + Bowman's capsule)",
         "Loop of Henle",
@@ -5315,7 +5315,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 24] Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
+      "text": "Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
       "options": [
         "Adrenaline",
         "Insulin",
@@ -5330,7 +5330,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 24] Which eye defect is corrected using a concave (diverging) lens?",
+      "text": "Which eye defect is corrected using a concave (diverging) lens?",
       "options": [
         "Myopia (short-sightedness)",
         "Hypermetropia",
@@ -5345,7 +5345,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 24] Which part of the human ear maintains dynamic balance during rotation?",
+      "text": "Which part of the human ear maintains dynamic balance during rotation?",
       "options": [
         "Semicircular canals",
         "Cochlea",
@@ -5360,7 +5360,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Reproductive System",
       "topic": "Human Reproductive System",
       "difficulty": "Moderate",
-      "text": "[Set 24] Which cells in the testes secrete testosterone?",
+      "text": "Which cells in the testes secrete testosterone?",
       "options": [
         "Leydig cells (Interstitial cells)",
         "Sertoli cells",
@@ -5375,7 +5375,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 24] Which chemical pollutants are primarily responsible for ozone layer depletion?",
+      "text": "Which chemical pollutants are primarily responsible for ozone layer depletion?",
       "options": [
         "Chlorofluorocarbons (CFCs)",
         "Carbon monoxide",
@@ -5390,7 +5390,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 24] In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
+      "text": "In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
       "options": [
         "Charles Darwin",
         "Jean-Baptiste Lamarck",
@@ -5405,7 +5405,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 25] During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
+      "text": "During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
       "options": [
         "Anaphase",
         "Metaphase",
@@ -5420,7 +5420,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 25] What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
+      "text": "What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
       "options": [
         "3 : 1",
         "1 : 2 : 1",
@@ -5435,7 +5435,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 25] Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
+      "text": "Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
       "options": [
         "Meiosis (Prophase I)",
         "Mitosis (Metaphase)",
@@ -5450,7 +5450,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 25] Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
+      "text": "Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
       "options": [
         "Ganong's Potometer",
         "Barometer",
@@ -5465,7 +5465,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 25] In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
+      "text": "In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
       "options": [
         "Thylakoids / Grana of chloroplast",
         "Stroma of chloroplast",
@@ -5480,7 +5480,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 25] Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
+      "text": "Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
       "options": [
         "Guttation",
         "Transpiration",
@@ -5495,7 +5495,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Chemical Coordination in Plants (Plant Hormones)",
       "topic": "Chemical Coordination in Plants (Plant Hormones)",
       "difficulty": "Moderate",
-      "text": "[Set 25] Which gaseous plant hormone promotes fruit ripening and senescence?",
+      "text": "Which gaseous plant hormone promotes fruit ripening and senescence?",
       "options": [
         "Ethylene",
         "Auxin",
@@ -5510,7 +5510,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 25] Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
+      "text": "Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
       "options": [
         "Pulmonary vein",
         "Pulmonary artery",
@@ -5525,7 +5525,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 25] Where does Ultrafiltration take place inside a nephron?",
+      "text": "Where does Ultrafiltration take place inside a nephron?",
       "options": [
         "Malpighian capsule (Glomerulus + Bowman's capsule)",
         "Loop of Henle",
@@ -5540,7 +5540,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 25] Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
+      "text": "Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
       "options": [
         "Adrenaline",
         "Insulin",
@@ -5555,7 +5555,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 25] Which eye defect is corrected using a concave (diverging) lens?",
+      "text": "Which eye defect is corrected using a concave (diverging) lens?",
       "options": [
         "Myopia (short-sightedness)",
         "Hypermetropia",
@@ -5570,7 +5570,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 25] Which part of the human ear maintains dynamic balance during rotation?",
+      "text": "Which part of the human ear maintains dynamic balance during rotation?",
       "options": [
         "Semicircular canals",
         "Cochlea",
@@ -5585,7 +5585,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Reproductive System",
       "topic": "Human Reproductive System",
       "difficulty": "Moderate",
-      "text": "[Set 25] Which cells in the testes secrete testosterone?",
+      "text": "Which cells in the testes secrete testosterone?",
       "options": [
         "Leydig cells (Interstitial cells)",
         "Sertoli cells",
@@ -5600,7 +5600,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 25] Which chemical pollutants are primarily responsible for ozone layer depletion?",
+      "text": "Which chemical pollutants are primarily responsible for ozone layer depletion?",
       "options": [
         "Chlorofluorocarbons (CFCs)",
         "Carbon monoxide",
@@ -5615,7 +5615,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 25] In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
+      "text": "In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
       "options": [
         "Charles Darwin",
         "Jean-Baptiste Lamarck",
@@ -5630,7 +5630,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 26] During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
+      "text": "During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
       "options": [
         "Anaphase",
         "Metaphase",
@@ -5645,7 +5645,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 26] What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
+      "text": "What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
       "options": [
         "3 : 1",
         "1 : 2 : 1",
@@ -5660,7 +5660,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 26] Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
+      "text": "Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
       "options": [
         "Meiosis (Prophase I)",
         "Mitosis (Metaphase)",
@@ -5675,7 +5675,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 26] Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
+      "text": "Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
       "options": [
         "Ganong's Potometer",
         "Barometer",
@@ -5690,7 +5690,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 26] In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
+      "text": "In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
       "options": [
         "Thylakoids / Grana of chloroplast",
         "Stroma of chloroplast",
@@ -5705,7 +5705,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 26] Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
+      "text": "Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
       "options": [
         "Guttation",
         "Transpiration",
@@ -5720,7 +5720,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Chemical Coordination in Plants (Plant Hormones)",
       "topic": "Chemical Coordination in Plants (Plant Hormones)",
       "difficulty": "Moderate",
-      "text": "[Set 26] Which gaseous plant hormone promotes fruit ripening and senescence?",
+      "text": "Which gaseous plant hormone promotes fruit ripening and senescence?",
       "options": [
         "Ethylene",
         "Auxin",
@@ -5735,7 +5735,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 26] Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
+      "text": "Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
       "options": [
         "Pulmonary vein",
         "Pulmonary artery",
@@ -5750,7 +5750,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 26] Where does Ultrafiltration take place inside a nephron?",
+      "text": "Where does Ultrafiltration take place inside a nephron?",
       "options": [
         "Malpighian capsule (Glomerulus + Bowman's capsule)",
         "Loop of Henle",
@@ -5765,7 +5765,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 26] Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
+      "text": "Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
       "options": [
         "Adrenaline",
         "Insulin",
@@ -5780,7 +5780,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 26] Which eye defect is corrected using a concave (diverging) lens?",
+      "text": "Which eye defect is corrected using a concave (diverging) lens?",
       "options": [
         "Myopia (short-sightedness)",
         "Hypermetropia",
@@ -5795,7 +5795,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 26] Which part of the human ear maintains dynamic balance during rotation?",
+      "text": "Which part of the human ear maintains dynamic balance during rotation?",
       "options": [
         "Semicircular canals",
         "Cochlea",
@@ -5810,7 +5810,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Reproductive System",
       "topic": "Human Reproductive System",
       "difficulty": "Moderate",
-      "text": "[Set 26] Which cells in the testes secrete testosterone?",
+      "text": "Which cells in the testes secrete testosterone?",
       "options": [
         "Leydig cells (Interstitial cells)",
         "Sertoli cells",
@@ -5825,7 +5825,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 26] Which chemical pollutants are primarily responsible for ozone layer depletion?",
+      "text": "Which chemical pollutants are primarily responsible for ozone layer depletion?",
       "options": [
         "Chlorofluorocarbons (CFCs)",
         "Carbon monoxide",
@@ -5840,7 +5840,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 26] In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
+      "text": "In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
       "options": [
         "Charles Darwin",
         "Jean-Baptiste Lamarck",
@@ -5855,7 +5855,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 27] During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
+      "text": "During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
       "options": [
         "Anaphase",
         "Metaphase",
@@ -5870,7 +5870,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 27] What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
+      "text": "What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
       "options": [
         "3 : 1",
         "1 : 2 : 1",
@@ -5885,7 +5885,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 27] Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
+      "text": "Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
       "options": [
         "Meiosis (Prophase I)",
         "Mitosis (Metaphase)",
@@ -5900,7 +5900,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 27] Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
+      "text": "Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
       "options": [
         "Ganong's Potometer",
         "Barometer",
@@ -5915,7 +5915,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 27] In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
+      "text": "In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
       "options": [
         "Thylakoids / Grana of chloroplast",
         "Stroma of chloroplast",
@@ -5930,7 +5930,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 27] Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
+      "text": "Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
       "options": [
         "Guttation",
         "Transpiration",
@@ -5945,7 +5945,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Chemical Coordination in Plants (Plant Hormones)",
       "topic": "Chemical Coordination in Plants (Plant Hormones)",
       "difficulty": "Moderate",
-      "text": "[Set 27] Which gaseous plant hormone promotes fruit ripening and senescence?",
+      "text": "Which gaseous plant hormone promotes fruit ripening and senescence?",
       "options": [
         "Ethylene",
         "Auxin",
@@ -5960,7 +5960,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 27] Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
+      "text": "Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
       "options": [
         "Pulmonary vein",
         "Pulmonary artery",
@@ -5975,7 +5975,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 27] Where does Ultrafiltration take place inside a nephron?",
+      "text": "Where does Ultrafiltration take place inside a nephron?",
       "options": [
         "Malpighian capsule (Glomerulus + Bowman's capsule)",
         "Loop of Henle",
@@ -5990,7 +5990,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 27] Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
+      "text": "Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
       "options": [
         "Adrenaline",
         "Insulin",
@@ -6005,7 +6005,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 27] Which eye defect is corrected using a concave (diverging) lens?",
+      "text": "Which eye defect is corrected using a concave (diverging) lens?",
       "options": [
         "Myopia (short-sightedness)",
         "Hypermetropia",
@@ -6020,7 +6020,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 27] Which part of the human ear maintains dynamic balance during rotation?",
+      "text": "Which part of the human ear maintains dynamic balance during rotation?",
       "options": [
         "Semicircular canals",
         "Cochlea",
@@ -6035,7 +6035,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Reproductive System",
       "topic": "Human Reproductive System",
       "difficulty": "Moderate",
-      "text": "[Set 27] Which cells in the testes secrete testosterone?",
+      "text": "Which cells in the testes secrete testosterone?",
       "options": [
         "Leydig cells (Interstitial cells)",
         "Sertoli cells",
@@ -6050,7 +6050,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 27] Which chemical pollutants are primarily responsible for ozone layer depletion?",
+      "text": "Which chemical pollutants are primarily responsible for ozone layer depletion?",
       "options": [
         "Chlorofluorocarbons (CFCs)",
         "Carbon monoxide",
@@ -6065,7 +6065,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 27] In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
+      "text": "In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
       "options": [
         "Charles Darwin",
         "Jean-Baptiste Lamarck",
@@ -6080,7 +6080,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 28] During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
+      "text": "During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
       "options": [
         "Anaphase",
         "Metaphase",
@@ -6095,7 +6095,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 28] What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
+      "text": "What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
       "options": [
         "3 : 1",
         "1 : 2 : 1",
@@ -6110,7 +6110,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 28] Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
+      "text": "Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
       "options": [
         "Meiosis (Prophase I)",
         "Mitosis (Metaphase)",
@@ -6125,7 +6125,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 28] Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
+      "text": "Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
       "options": [
         "Ganong's Potometer",
         "Barometer",
@@ -6140,7 +6140,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 28] In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
+      "text": "In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
       "options": [
         "Thylakoids / Grana of chloroplast",
         "Stroma of chloroplast",
@@ -6155,7 +6155,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 28] Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
+      "text": "Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
       "options": [
         "Guttation",
         "Transpiration",
@@ -6170,7 +6170,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Chemical Coordination in Plants (Plant Hormones)",
       "topic": "Chemical Coordination in Plants (Plant Hormones)",
       "difficulty": "Moderate",
-      "text": "[Set 28] Which gaseous plant hormone promotes fruit ripening and senescence?",
+      "text": "Which gaseous plant hormone promotes fruit ripening and senescence?",
       "options": [
         "Ethylene",
         "Auxin",
@@ -6185,7 +6185,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 28] Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
+      "text": "Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
       "options": [
         "Pulmonary vein",
         "Pulmonary artery",
@@ -6200,7 +6200,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 28] Where does Ultrafiltration take place inside a nephron?",
+      "text": "Where does Ultrafiltration take place inside a nephron?",
       "options": [
         "Malpighian capsule (Glomerulus + Bowman's capsule)",
         "Loop of Henle",
@@ -6215,7 +6215,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 28] Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
+      "text": "Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
       "options": [
         "Adrenaline",
         "Insulin",
@@ -6230,7 +6230,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 28] Which eye defect is corrected using a concave (diverging) lens?",
+      "text": "Which eye defect is corrected using a concave (diverging) lens?",
       "options": [
         "Myopia (short-sightedness)",
         "Hypermetropia",
@@ -6245,7 +6245,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 28] Which part of the human ear maintains dynamic balance during rotation?",
+      "text": "Which part of the human ear maintains dynamic balance during rotation?",
       "options": [
         "Semicircular canals",
         "Cochlea",
@@ -6260,7 +6260,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Reproductive System",
       "topic": "Human Reproductive System",
       "difficulty": "Moderate",
-      "text": "[Set 28] Which cells in the testes secrete testosterone?",
+      "text": "Which cells in the testes secrete testosterone?",
       "options": [
         "Leydig cells (Interstitial cells)",
         "Sertoli cells",
@@ -6275,7 +6275,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 28] Which chemical pollutants are primarily responsible for ozone layer depletion?",
+      "text": "Which chemical pollutants are primarily responsible for ozone layer depletion?",
       "options": [
         "Chlorofluorocarbons (CFCs)",
         "Carbon monoxide",
@@ -6290,7 +6290,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 28] In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
+      "text": "In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
       "options": [
         "Charles Darwin",
         "Jean-Baptiste Lamarck",
@@ -6305,7 +6305,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 29] During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
+      "text": "During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
       "options": [
         "Anaphase",
         "Metaphase",
@@ -6320,7 +6320,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 29] What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
+      "text": "What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
       "options": [
         "3 : 1",
         "1 : 2 : 1",
@@ -6335,7 +6335,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 29] Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
+      "text": "Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
       "options": [
         "Meiosis (Prophase I)",
         "Mitosis (Metaphase)",
@@ -6350,7 +6350,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 29] Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
+      "text": "Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
       "options": [
         "Ganong's Potometer",
         "Barometer",
@@ -6365,7 +6365,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 29] In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
+      "text": "In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
       "options": [
         "Thylakoids / Grana of chloroplast",
         "Stroma of chloroplast",
@@ -6380,7 +6380,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 29] Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
+      "text": "Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
       "options": [
         "Guttation",
         "Transpiration",
@@ -6395,7 +6395,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Chemical Coordination in Plants (Plant Hormones)",
       "topic": "Chemical Coordination in Plants (Plant Hormones)",
       "difficulty": "Moderate",
-      "text": "[Set 29] Which gaseous plant hormone promotes fruit ripening and senescence?",
+      "text": "Which gaseous plant hormone promotes fruit ripening and senescence?",
       "options": [
         "Ethylene",
         "Auxin",
@@ -6410,7 +6410,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 29] Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
+      "text": "Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
       "options": [
         "Pulmonary vein",
         "Pulmonary artery",
@@ -6425,7 +6425,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 29] Where does Ultrafiltration take place inside a nephron?",
+      "text": "Where does Ultrafiltration take place inside a nephron?",
       "options": [
         "Malpighian capsule (Glomerulus + Bowman's capsule)",
         "Loop of Henle",
@@ -6440,7 +6440,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 29] Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
+      "text": "Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
       "options": [
         "Adrenaline",
         "Insulin",
@@ -6455,7 +6455,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 29] Which eye defect is corrected using a concave (diverging) lens?",
+      "text": "Which eye defect is corrected using a concave (diverging) lens?",
       "options": [
         "Myopia (short-sightedness)",
         "Hypermetropia",
@@ -6470,7 +6470,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 29] Which part of the human ear maintains dynamic balance during rotation?",
+      "text": "Which part of the human ear maintains dynamic balance during rotation?",
       "options": [
         "Semicircular canals",
         "Cochlea",
@@ -6485,7 +6485,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Reproductive System",
       "topic": "Human Reproductive System",
       "difficulty": "Moderate",
-      "text": "[Set 29] Which cells in the testes secrete testosterone?",
+      "text": "Which cells in the testes secrete testosterone?",
       "options": [
         "Leydig cells (Interstitial cells)",
         "Sertoli cells",
@@ -6500,7 +6500,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 29] Which chemical pollutants are primarily responsible for ozone layer depletion?",
+      "text": "Which chemical pollutants are primarily responsible for ozone layer depletion?",
       "options": [
         "Chlorofluorocarbons (CFCs)",
         "Carbon monoxide",
@@ -6515,7 +6515,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 29] In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
+      "text": "In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
       "options": [
         "Charles Darwin",
         "Jean-Baptiste Lamarck",
@@ -6530,7 +6530,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 30] During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
+      "text": "During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
       "options": [
         "Anaphase",
         "Metaphase",
@@ -6545,7 +6545,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 30] What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
+      "text": "What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
       "options": [
         "3 : 1",
         "1 : 2 : 1",
@@ -6560,7 +6560,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 30] Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
+      "text": "Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
       "options": [
         "Meiosis (Prophase I)",
         "Mitosis (Metaphase)",
@@ -6575,7 +6575,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 30] Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
+      "text": "Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
       "options": [
         "Ganong's Potometer",
         "Barometer",
@@ -6590,7 +6590,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 30] In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
+      "text": "In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
       "options": [
         "Thylakoids / Grana of chloroplast",
         "Stroma of chloroplast",
@@ -6605,7 +6605,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 30] Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
+      "text": "Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
       "options": [
         "Guttation",
         "Transpiration",
@@ -6620,7 +6620,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Chemical Coordination in Plants (Plant Hormones)",
       "topic": "Chemical Coordination in Plants (Plant Hormones)",
       "difficulty": "Moderate",
-      "text": "[Set 30] Which gaseous plant hormone promotes fruit ripening and senescence?",
+      "text": "Which gaseous plant hormone promotes fruit ripening and senescence?",
       "options": [
         "Ethylene",
         "Auxin",
@@ -6635,7 +6635,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 30] Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
+      "text": "Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
       "options": [
         "Pulmonary vein",
         "Pulmonary artery",
@@ -6650,7 +6650,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 30] Where does Ultrafiltration take place inside a nephron?",
+      "text": "Where does Ultrafiltration take place inside a nephron?",
       "options": [
         "Malpighian capsule (Glomerulus + Bowman's capsule)",
         "Loop of Henle",
@@ -6665,7 +6665,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 30] Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
+      "text": "Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
       "options": [
         "Adrenaline",
         "Insulin",
@@ -6680,7 +6680,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 30] Which eye defect is corrected using a concave (diverging) lens?",
+      "text": "Which eye defect is corrected using a concave (diverging) lens?",
       "options": [
         "Myopia (short-sightedness)",
         "Hypermetropia",
@@ -6695,7 +6695,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 30] Which part of the human ear maintains dynamic balance during rotation?",
+      "text": "Which part of the human ear maintains dynamic balance during rotation?",
       "options": [
         "Semicircular canals",
         "Cochlea",
@@ -6710,7 +6710,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Reproductive System",
       "topic": "Human Reproductive System",
       "difficulty": "Moderate",
-      "text": "[Set 30] Which cells in the testes secrete testosterone?",
+      "text": "Which cells in the testes secrete testosterone?",
       "options": [
         "Leydig cells (Interstitial cells)",
         "Sertoli cells",
@@ -6725,7 +6725,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 30] Which chemical pollutants are primarily responsible for ozone layer depletion?",
+      "text": "Which chemical pollutants are primarily responsible for ozone layer depletion?",
       "options": [
         "Chlorofluorocarbons (CFCs)",
         "Carbon monoxide",
@@ -6740,7 +6740,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 30] In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
+      "text": "In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
       "options": [
         "Charles Darwin",
         "Jean-Baptiste Lamarck",
@@ -6755,7 +6755,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 31] During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
+      "text": "During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
       "options": [
         "Anaphase",
         "Metaphase",
@@ -6770,7 +6770,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 31] What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
+      "text": "What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
       "options": [
         "3 : 1",
         "1 : 2 : 1",
@@ -6785,7 +6785,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 31] Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
+      "text": "Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
       "options": [
         "Meiosis (Prophase I)",
         "Mitosis (Metaphase)",
@@ -6800,7 +6800,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 31] Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
+      "text": "Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
       "options": [
         "Ganong's Potometer",
         "Barometer",
@@ -6815,7 +6815,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 31] In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
+      "text": "In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
       "options": [
         "Thylakoids / Grana of chloroplast",
         "Stroma of chloroplast",
@@ -6830,7 +6830,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 31] Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
+      "text": "Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
       "options": [
         "Guttation",
         "Transpiration",
@@ -6845,7 +6845,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Chemical Coordination in Plants (Plant Hormones)",
       "topic": "Chemical Coordination in Plants (Plant Hormones)",
       "difficulty": "Moderate",
-      "text": "[Set 31] Which gaseous plant hormone promotes fruit ripening and senescence?",
+      "text": "Which gaseous plant hormone promotes fruit ripening and senescence?",
       "options": [
         "Ethylene",
         "Auxin",
@@ -6860,7 +6860,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 31] Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
+      "text": "Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
       "options": [
         "Pulmonary vein",
         "Pulmonary artery",
@@ -6875,7 +6875,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 31] Where does Ultrafiltration take place inside a nephron?",
+      "text": "Where does Ultrafiltration take place inside a nephron?",
       "options": [
         "Malpighian capsule (Glomerulus + Bowman's capsule)",
         "Loop of Henle",
@@ -6890,7 +6890,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 31] Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
+      "text": "Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
       "options": [
         "Adrenaline",
         "Insulin",
@@ -6905,7 +6905,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 31] Which eye defect is corrected using a concave (diverging) lens?",
+      "text": "Which eye defect is corrected using a concave (diverging) lens?",
       "options": [
         "Myopia (short-sightedness)",
         "Hypermetropia",
@@ -6920,7 +6920,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 31] Which part of the human ear maintains dynamic balance during rotation?",
+      "text": "Which part of the human ear maintains dynamic balance during rotation?",
       "options": [
         "Semicircular canals",
         "Cochlea",
@@ -6935,7 +6935,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Reproductive System",
       "topic": "Human Reproductive System",
       "difficulty": "Moderate",
-      "text": "[Set 31] Which cells in the testes secrete testosterone?",
+      "text": "Which cells in the testes secrete testosterone?",
       "options": [
         "Leydig cells (Interstitial cells)",
         "Sertoli cells",
@@ -6950,7 +6950,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 31] Which chemical pollutants are primarily responsible for ozone layer depletion?",
+      "text": "Which chemical pollutants are primarily responsible for ozone layer depletion?",
       "options": [
         "Chlorofluorocarbons (CFCs)",
         "Carbon monoxide",
@@ -6965,7 +6965,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 31] In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
+      "text": "In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
       "options": [
         "Charles Darwin",
         "Jean-Baptiste Lamarck",
@@ -6980,7 +6980,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 32] During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
+      "text": "During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
       "options": [
         "Anaphase",
         "Metaphase",
@@ -6995,7 +6995,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 32] What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
+      "text": "What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
       "options": [
         "3 : 1",
         "1 : 2 : 1",
@@ -7010,7 +7010,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 32] Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
+      "text": "Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
       "options": [
         "Meiosis (Prophase I)",
         "Mitosis (Metaphase)",
@@ -7025,7 +7025,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 32] Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
+      "text": "Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
       "options": [
         "Ganong's Potometer",
         "Barometer",
@@ -7040,7 +7040,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 32] In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
+      "text": "In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
       "options": [
         "Thylakoids / Grana of chloroplast",
         "Stroma of chloroplast",
@@ -7055,7 +7055,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 32] Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
+      "text": "Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
       "options": [
         "Guttation",
         "Transpiration",
@@ -7070,7 +7070,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Chemical Coordination in Plants (Plant Hormones)",
       "topic": "Chemical Coordination in Plants (Plant Hormones)",
       "difficulty": "Moderate",
-      "text": "[Set 32] Which gaseous plant hormone promotes fruit ripening and senescence?",
+      "text": "Which gaseous plant hormone promotes fruit ripening and senescence?",
       "options": [
         "Ethylene",
         "Auxin",
@@ -7085,7 +7085,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 32] Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
+      "text": "Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
       "options": [
         "Pulmonary vein",
         "Pulmonary artery",
@@ -7100,7 +7100,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 32] Where does Ultrafiltration take place inside a nephron?",
+      "text": "Where does Ultrafiltration take place inside a nephron?",
       "options": [
         "Malpighian capsule (Glomerulus + Bowman's capsule)",
         "Loop of Henle",
@@ -7115,7 +7115,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 32] Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
+      "text": "Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
       "options": [
         "Adrenaline",
         "Insulin",
@@ -7130,7 +7130,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 32] Which eye defect is corrected using a concave (diverging) lens?",
+      "text": "Which eye defect is corrected using a concave (diverging) lens?",
       "options": [
         "Myopia (short-sightedness)",
         "Hypermetropia",
@@ -7145,7 +7145,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 32] Which part of the human ear maintains dynamic balance during rotation?",
+      "text": "Which part of the human ear maintains dynamic balance during rotation?",
       "options": [
         "Semicircular canals",
         "Cochlea",
@@ -7160,7 +7160,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Reproductive System",
       "topic": "Human Reproductive System",
       "difficulty": "Moderate",
-      "text": "[Set 32] Which cells in the testes secrete testosterone?",
+      "text": "Which cells in the testes secrete testosterone?",
       "options": [
         "Leydig cells (Interstitial cells)",
         "Sertoli cells",
@@ -7175,7 +7175,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 32] Which chemical pollutants are primarily responsible for ozone layer depletion?",
+      "text": "Which chemical pollutants are primarily responsible for ozone layer depletion?",
       "options": [
         "Chlorofluorocarbons (CFCs)",
         "Carbon monoxide",
@@ -7190,7 +7190,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 32] In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
+      "text": "In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
       "options": [
         "Charles Darwin",
         "Jean-Baptiste Lamarck",
@@ -7205,7 +7205,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 33] During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
+      "text": "During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
       "options": [
         "Anaphase",
         "Metaphase",
@@ -7220,7 +7220,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 33] What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
+      "text": "What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
       "options": [
         "3 : 1",
         "1 : 2 : 1",
@@ -7235,7 +7235,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 33] Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
+      "text": "Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
       "options": [
         "Meiosis (Prophase I)",
         "Mitosis (Metaphase)",
@@ -7250,7 +7250,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 33] Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
+      "text": "Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
       "options": [
         "Ganong's Potometer",
         "Barometer",
@@ -7265,7 +7265,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 33] In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
+      "text": "In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
       "options": [
         "Thylakoids / Grana of chloroplast",
         "Stroma of chloroplast",
@@ -7280,7 +7280,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 33] Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
+      "text": "Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
       "options": [
         "Guttation",
         "Transpiration",
@@ -7295,7 +7295,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Chemical Coordination in Plants (Plant Hormones)",
       "topic": "Chemical Coordination in Plants (Plant Hormones)",
       "difficulty": "Moderate",
-      "text": "[Set 33] Which gaseous plant hormone promotes fruit ripening and senescence?",
+      "text": "Which gaseous plant hormone promotes fruit ripening and senescence?",
       "options": [
         "Ethylene",
         "Auxin",
@@ -7310,7 +7310,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 33] Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
+      "text": "Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
       "options": [
         "Pulmonary vein",
         "Pulmonary artery",
@@ -7325,7 +7325,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 33] Where does Ultrafiltration take place inside a nephron?",
+      "text": "Where does Ultrafiltration take place inside a nephron?",
       "options": [
         "Malpighian capsule (Glomerulus + Bowman's capsule)",
         "Loop of Henle",
@@ -7340,7 +7340,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 33] Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
+      "text": "Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
       "options": [
         "Adrenaline",
         "Insulin",
@@ -7355,7 +7355,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 33] Which eye defect is corrected using a concave (diverging) lens?",
+      "text": "Which eye defect is corrected using a concave (diverging) lens?",
       "options": [
         "Myopia (short-sightedness)",
         "Hypermetropia",
@@ -7370,7 +7370,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 33] Which part of the human ear maintains dynamic balance during rotation?",
+      "text": "Which part of the human ear maintains dynamic balance during rotation?",
       "options": [
         "Semicircular canals",
         "Cochlea",
@@ -7385,7 +7385,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Reproductive System",
       "topic": "Human Reproductive System",
       "difficulty": "Moderate",
-      "text": "[Set 33] Which cells in the testes secrete testosterone?",
+      "text": "Which cells in the testes secrete testosterone?",
       "options": [
         "Leydig cells (Interstitial cells)",
         "Sertoli cells",
@@ -7400,7 +7400,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 33] Which chemical pollutants are primarily responsible for ozone layer depletion?",
+      "text": "Which chemical pollutants are primarily responsible for ozone layer depletion?",
       "options": [
         "Chlorofluorocarbons (CFCs)",
         "Carbon monoxide",
@@ -7415,7 +7415,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 33] In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
+      "text": "In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
       "options": [
         "Charles Darwin",
         "Jean-Baptiste Lamarck",
@@ -7430,7 +7430,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 34] During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
+      "text": "During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
       "options": [
         "Anaphase",
         "Metaphase",
@@ -7445,7 +7445,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 34] What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
+      "text": "What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
       "options": [
         "3 : 1",
         "1 : 2 : 1",
@@ -7460,7 +7460,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 34] Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
+      "text": "Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
       "options": [
         "Meiosis (Prophase I)",
         "Mitosis (Metaphase)",
@@ -7475,7 +7475,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 34] Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
+      "text": "Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
       "options": [
         "Ganong's Potometer",
         "Barometer",
@@ -7490,7 +7490,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 34] In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
+      "text": "In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
       "options": [
         "Thylakoids / Grana of chloroplast",
         "Stroma of chloroplast",
@@ -7505,7 +7505,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 34] Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
+      "text": "Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
       "options": [
         "Guttation",
         "Transpiration",
@@ -7520,7 +7520,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Chemical Coordination in Plants (Plant Hormones)",
       "topic": "Chemical Coordination in Plants (Plant Hormones)",
       "difficulty": "Moderate",
-      "text": "[Set 34] Which gaseous plant hormone promotes fruit ripening and senescence?",
+      "text": "Which gaseous plant hormone promotes fruit ripening and senescence?",
       "options": [
         "Ethylene",
         "Auxin",
@@ -7535,7 +7535,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 34] Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
+      "text": "Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
       "options": [
         "Pulmonary vein",
         "Pulmonary artery",
@@ -7550,7 +7550,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 34] Where does Ultrafiltration take place inside a nephron?",
+      "text": "Where does Ultrafiltration take place inside a nephron?",
       "options": [
         "Malpighian capsule (Glomerulus + Bowman's capsule)",
         "Loop of Henle",
@@ -7565,7 +7565,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 34] Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
+      "text": "Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
       "options": [
         "Adrenaline",
         "Insulin",
@@ -7580,7 +7580,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 34] Which eye defect is corrected using a concave (diverging) lens?",
+      "text": "Which eye defect is corrected using a concave (diverging) lens?",
       "options": [
         "Myopia (short-sightedness)",
         "Hypermetropia",
@@ -7595,7 +7595,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 34] Which part of the human ear maintains dynamic balance during rotation?",
+      "text": "Which part of the human ear maintains dynamic balance during rotation?",
       "options": [
         "Semicircular canals",
         "Cochlea",
@@ -7610,7 +7610,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Reproductive System",
       "topic": "Human Reproductive System",
       "difficulty": "Moderate",
-      "text": "[Set 34] Which cells in the testes secrete testosterone?",
+      "text": "Which cells in the testes secrete testosterone?",
       "options": [
         "Leydig cells (Interstitial cells)",
         "Sertoli cells",
@@ -7625,7 +7625,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 34] Which chemical pollutants are primarily responsible for ozone layer depletion?",
+      "text": "Which chemical pollutants are primarily responsible for ozone layer depletion?",
       "options": [
         "Chlorofluorocarbons (CFCs)",
         "Carbon monoxide",
@@ -7640,7 +7640,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 34] In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
+      "text": "In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
       "options": [
         "Charles Darwin",
         "Jean-Baptiste Lamarck",
@@ -7655,7 +7655,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 35] During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
+      "text": "During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
       "options": [
         "Anaphase",
         "Metaphase",
@@ -7670,7 +7670,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 35] What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
+      "text": "What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
       "options": [
         "3 : 1",
         "1 : 2 : 1",
@@ -7685,7 +7685,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 35] Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
+      "text": "Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
       "options": [
         "Meiosis (Prophase I)",
         "Mitosis (Metaphase)",
@@ -7700,7 +7700,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 35] Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
+      "text": "Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
       "options": [
         "Ganong's Potometer",
         "Barometer",
@@ -7715,7 +7715,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 35] In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
+      "text": "In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
       "options": [
         "Thylakoids / Grana of chloroplast",
         "Stroma of chloroplast",
@@ -7730,7 +7730,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 35] Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
+      "text": "Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
       "options": [
         "Guttation",
         "Transpiration",
@@ -7745,7 +7745,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Chemical Coordination in Plants (Plant Hormones)",
       "topic": "Chemical Coordination in Plants (Plant Hormones)",
       "difficulty": "Moderate",
-      "text": "[Set 35] Which gaseous plant hormone promotes fruit ripening and senescence?",
+      "text": "Which gaseous plant hormone promotes fruit ripening and senescence?",
       "options": [
         "Ethylene",
         "Auxin",
@@ -7760,7 +7760,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 35] Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
+      "text": "Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
       "options": [
         "Pulmonary vein",
         "Pulmonary artery",
@@ -7775,7 +7775,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 35] Where does Ultrafiltration take place inside a nephron?",
+      "text": "Where does Ultrafiltration take place inside a nephron?",
       "options": [
         "Malpighian capsule (Glomerulus + Bowman's capsule)",
         "Loop of Henle",
@@ -7790,7 +7790,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 35] Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
+      "text": "Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
       "options": [
         "Adrenaline",
         "Insulin",
@@ -7805,7 +7805,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 35] Which eye defect is corrected using a concave (diverging) lens?",
+      "text": "Which eye defect is corrected using a concave (diverging) lens?",
       "options": [
         "Myopia (short-sightedness)",
         "Hypermetropia",
@@ -7820,7 +7820,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 35] Which part of the human ear maintains dynamic balance during rotation?",
+      "text": "Which part of the human ear maintains dynamic balance during rotation?",
       "options": [
         "Semicircular canals",
         "Cochlea",
@@ -7835,7 +7835,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Reproductive System",
       "topic": "Human Reproductive System",
       "difficulty": "Moderate",
-      "text": "[Set 35] Which cells in the testes secrete testosterone?",
+      "text": "Which cells in the testes secrete testosterone?",
       "options": [
         "Leydig cells (Interstitial cells)",
         "Sertoli cells",
@@ -7850,7 +7850,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 35] Which chemical pollutants are primarily responsible for ozone layer depletion?",
+      "text": "Which chemical pollutants are primarily responsible for ozone layer depletion?",
       "options": [
         "Chlorofluorocarbons (CFCs)",
         "Carbon monoxide",
@@ -7865,7 +7865,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 35] In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
+      "text": "In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
       "options": [
         "Charles Darwin",
         "Jean-Baptiste Lamarck",
@@ -7880,7 +7880,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 36] During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
+      "text": "During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
       "options": [
         "Anaphase",
         "Metaphase",
@@ -7895,7 +7895,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 36] What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
+      "text": "What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
       "options": [
         "3 : 1",
         "1 : 2 : 1",
@@ -7910,7 +7910,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 36] Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
+      "text": "Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
       "options": [
         "Meiosis (Prophase I)",
         "Mitosis (Metaphase)",
@@ -7925,7 +7925,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 36] Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
+      "text": "Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
       "options": [
         "Ganong's Potometer",
         "Barometer",
@@ -7940,7 +7940,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 36] In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
+      "text": "In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
       "options": [
         "Thylakoids / Grana of chloroplast",
         "Stroma of chloroplast",
@@ -7955,7 +7955,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 36] Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
+      "text": "Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
       "options": [
         "Guttation",
         "Transpiration",
@@ -7970,7 +7970,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Chemical Coordination in Plants (Plant Hormones)",
       "topic": "Chemical Coordination in Plants (Plant Hormones)",
       "difficulty": "Moderate",
-      "text": "[Set 36] Which gaseous plant hormone promotes fruit ripening and senescence?",
+      "text": "Which gaseous plant hormone promotes fruit ripening and senescence?",
       "options": [
         "Ethylene",
         "Auxin",
@@ -7985,7 +7985,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 36] Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
+      "text": "Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
       "options": [
         "Pulmonary vein",
         "Pulmonary artery",
@@ -8000,7 +8000,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 36] Where does Ultrafiltration take place inside a nephron?",
+      "text": "Where does Ultrafiltration take place inside a nephron?",
       "options": [
         "Malpighian capsule (Glomerulus + Bowman's capsule)",
         "Loop of Henle",
@@ -8015,7 +8015,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 36] Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
+      "text": "Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
       "options": [
         "Adrenaline",
         "Insulin",
@@ -8030,7 +8030,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 36] Which eye defect is corrected using a concave (diverging) lens?",
+      "text": "Which eye defect is corrected using a concave (diverging) lens?",
       "options": [
         "Myopia (short-sightedness)",
         "Hypermetropia",
@@ -8045,7 +8045,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 36] Which part of the human ear maintains dynamic balance during rotation?",
+      "text": "Which part of the human ear maintains dynamic balance during rotation?",
       "options": [
         "Semicircular canals",
         "Cochlea",
@@ -8060,7 +8060,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Reproductive System",
       "topic": "Human Reproductive System",
       "difficulty": "Moderate",
-      "text": "[Set 36] Which cells in the testes secrete testosterone?",
+      "text": "Which cells in the testes secrete testosterone?",
       "options": [
         "Leydig cells (Interstitial cells)",
         "Sertoli cells",
@@ -8075,7 +8075,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 36] Which chemical pollutants are primarily responsible for ozone layer depletion?",
+      "text": "Which chemical pollutants are primarily responsible for ozone layer depletion?",
       "options": [
         "Chlorofluorocarbons (CFCs)",
         "Carbon monoxide",
@@ -8090,7 +8090,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 36] In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
+      "text": "In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
       "options": [
         "Charles Darwin",
         "Jean-Baptiste Lamarck",
@@ -8105,7 +8105,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 37] During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
+      "text": "During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
       "options": [
         "Anaphase",
         "Metaphase",
@@ -8120,7 +8120,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 37] What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
+      "text": "What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
       "options": [
         "3 : 1",
         "1 : 2 : 1",
@@ -8135,7 +8135,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 37] Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
+      "text": "Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
       "options": [
         "Meiosis (Prophase I)",
         "Mitosis (Metaphase)",
@@ -8150,7 +8150,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 37] Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
+      "text": "Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
       "options": [
         "Ganong's Potometer",
         "Barometer",
@@ -8165,7 +8165,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 37] In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
+      "text": "In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
       "options": [
         "Thylakoids / Grana of chloroplast",
         "Stroma of chloroplast",
@@ -8180,7 +8180,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 37] Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
+      "text": "Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
       "options": [
         "Guttation",
         "Transpiration",
@@ -8195,7 +8195,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Chemical Coordination in Plants (Plant Hormones)",
       "topic": "Chemical Coordination in Plants (Plant Hormones)",
       "difficulty": "Moderate",
-      "text": "[Set 37] Which gaseous plant hormone promotes fruit ripening and senescence?",
+      "text": "Which gaseous plant hormone promotes fruit ripening and senescence?",
       "options": [
         "Ethylene",
         "Auxin",
@@ -8210,7 +8210,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 37] Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
+      "text": "Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
       "options": [
         "Pulmonary vein",
         "Pulmonary artery",
@@ -8225,7 +8225,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 37] Where does Ultrafiltration take place inside a nephron?",
+      "text": "Where does Ultrafiltration take place inside a nephron?",
       "options": [
         "Malpighian capsule (Glomerulus + Bowman's capsule)",
         "Loop of Henle",
@@ -8240,7 +8240,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 37] Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
+      "text": "Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
       "options": [
         "Adrenaline",
         "Insulin",
@@ -8255,7 +8255,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 37] Which eye defect is corrected using a concave (diverging) lens?",
+      "text": "Which eye defect is corrected using a concave (diverging) lens?",
       "options": [
         "Myopia (short-sightedness)",
         "Hypermetropia",
@@ -8270,7 +8270,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 37] Which part of the human ear maintains dynamic balance during rotation?",
+      "text": "Which part of the human ear maintains dynamic balance during rotation?",
       "options": [
         "Semicircular canals",
         "Cochlea",
@@ -8285,7 +8285,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Reproductive System",
       "topic": "Human Reproductive System",
       "difficulty": "Moderate",
-      "text": "[Set 37] Which cells in the testes secrete testosterone?",
+      "text": "Which cells in the testes secrete testosterone?",
       "options": [
         "Leydig cells (Interstitial cells)",
         "Sertoli cells",
@@ -8300,7 +8300,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 37] Which chemical pollutants are primarily responsible for ozone layer depletion?",
+      "text": "Which chemical pollutants are primarily responsible for ozone layer depletion?",
       "options": [
         "Chlorofluorocarbons (CFCs)",
         "Carbon monoxide",
@@ -8315,7 +8315,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 37] In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
+      "text": "In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
       "options": [
         "Charles Darwin",
         "Jean-Baptiste Lamarck",
@@ -8330,7 +8330,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 38] During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
+      "text": "During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
       "options": [
         "Anaphase",
         "Metaphase",
@@ -8345,7 +8345,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 38] What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
+      "text": "What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
       "options": [
         "3 : 1",
         "1 : 2 : 1",
@@ -8360,7 +8360,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 38] Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
+      "text": "Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
       "options": [
         "Meiosis (Prophase I)",
         "Mitosis (Metaphase)",
@@ -8375,7 +8375,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 38] Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
+      "text": "Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
       "options": [
         "Ganong's Potometer",
         "Barometer",
@@ -8390,7 +8390,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 38] In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
+      "text": "In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
       "options": [
         "Thylakoids / Grana of chloroplast",
         "Stroma of chloroplast",
@@ -8405,7 +8405,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 38] Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
+      "text": "Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
       "options": [
         "Guttation",
         "Transpiration",
@@ -8420,7 +8420,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Chemical Coordination in Plants (Plant Hormones)",
       "topic": "Chemical Coordination in Plants (Plant Hormones)",
       "difficulty": "Moderate",
-      "text": "[Set 38] Which gaseous plant hormone promotes fruit ripening and senescence?",
+      "text": "Which gaseous plant hormone promotes fruit ripening and senescence?",
       "options": [
         "Ethylene",
         "Auxin",
@@ -8435,7 +8435,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 38] Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
+      "text": "Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
       "options": [
         "Pulmonary vein",
         "Pulmonary artery",
@@ -8450,7 +8450,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 38] Where does Ultrafiltration take place inside a nephron?",
+      "text": "Where does Ultrafiltration take place inside a nephron?",
       "options": [
         "Malpighian capsule (Glomerulus + Bowman's capsule)",
         "Loop of Henle",
@@ -8465,7 +8465,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 38] Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
+      "text": "Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
       "options": [
         "Adrenaline",
         "Insulin",
@@ -8480,7 +8480,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 38] Which eye defect is corrected using a concave (diverging) lens?",
+      "text": "Which eye defect is corrected using a concave (diverging) lens?",
       "options": [
         "Myopia (short-sightedness)",
         "Hypermetropia",
@@ -8495,7 +8495,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 38] Which part of the human ear maintains dynamic balance during rotation?",
+      "text": "Which part of the human ear maintains dynamic balance during rotation?",
       "options": [
         "Semicircular canals",
         "Cochlea",
@@ -8510,7 +8510,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Reproductive System",
       "topic": "Human Reproductive System",
       "difficulty": "Moderate",
-      "text": "[Set 38] Which cells in the testes secrete testosterone?",
+      "text": "Which cells in the testes secrete testosterone?",
       "options": [
         "Leydig cells (Interstitial cells)",
         "Sertoli cells",
@@ -8525,7 +8525,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 38] Which chemical pollutants are primarily responsible for ozone layer depletion?",
+      "text": "Which chemical pollutants are primarily responsible for ozone layer depletion?",
       "options": [
         "Chlorofluorocarbons (CFCs)",
         "Carbon monoxide",
@@ -8540,7 +8540,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 38] In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
+      "text": "In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
       "options": [
         "Charles Darwin",
         "Jean-Baptiste Lamarck",
@@ -8555,7 +8555,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 39] During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
+      "text": "During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
       "options": [
         "Anaphase",
         "Metaphase",
@@ -8570,7 +8570,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 39] What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
+      "text": "What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
       "options": [
         "3 : 1",
         "1 : 2 : 1",
@@ -8585,7 +8585,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 39] Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
+      "text": "Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
       "options": [
         "Meiosis (Prophase I)",
         "Mitosis (Metaphase)",
@@ -8600,7 +8600,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 39] Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
+      "text": "Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
       "options": [
         "Ganong's Potometer",
         "Barometer",
@@ -8615,7 +8615,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 39] In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
+      "text": "In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
       "options": [
         "Thylakoids / Grana of chloroplast",
         "Stroma of chloroplast",
@@ -8630,7 +8630,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 39] Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
+      "text": "Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
       "options": [
         "Guttation",
         "Transpiration",
@@ -8645,7 +8645,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Chemical Coordination in Plants (Plant Hormones)",
       "topic": "Chemical Coordination in Plants (Plant Hormones)",
       "difficulty": "Moderate",
-      "text": "[Set 39] Which gaseous plant hormone promotes fruit ripening and senescence?",
+      "text": "Which gaseous plant hormone promotes fruit ripening and senescence?",
       "options": [
         "Ethylene",
         "Auxin",
@@ -8660,7 +8660,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 39] Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
+      "text": "Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
       "options": [
         "Pulmonary vein",
         "Pulmonary artery",
@@ -8675,7 +8675,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 39] Where does Ultrafiltration take place inside a nephron?",
+      "text": "Where does Ultrafiltration take place inside a nephron?",
       "options": [
         "Malpighian capsule (Glomerulus + Bowman's capsule)",
         "Loop of Henle",
@@ -8690,7 +8690,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 39] Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
+      "text": "Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
       "options": [
         "Adrenaline",
         "Insulin",
@@ -8705,7 +8705,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 39] Which eye defect is corrected using a concave (diverging) lens?",
+      "text": "Which eye defect is corrected using a concave (diverging) lens?",
       "options": [
         "Myopia (short-sightedness)",
         "Hypermetropia",
@@ -8720,7 +8720,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 39] Which part of the human ear maintains dynamic balance during rotation?",
+      "text": "Which part of the human ear maintains dynamic balance during rotation?",
       "options": [
         "Semicircular canals",
         "Cochlea",
@@ -8735,7 +8735,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Reproductive System",
       "topic": "Human Reproductive System",
       "difficulty": "Moderate",
-      "text": "[Set 39] Which cells in the testes secrete testosterone?",
+      "text": "Which cells in the testes secrete testosterone?",
       "options": [
         "Leydig cells (Interstitial cells)",
         "Sertoli cells",
@@ -8750,7 +8750,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 39] Which chemical pollutants are primarily responsible for ozone layer depletion?",
+      "text": "Which chemical pollutants are primarily responsible for ozone layer depletion?",
       "options": [
         "Chlorofluorocarbons (CFCs)",
         "Carbon monoxide",
@@ -8765,7 +8765,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 39] In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
+      "text": "In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
       "options": [
         "Charles Darwin",
         "Jean-Baptiste Lamarck",
@@ -8780,7 +8780,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 40] During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
+      "text": "During which phase of Mitosis do sister chromatids separate and move towards opposite poles?",
       "options": [
         "Anaphase",
         "Metaphase",
@@ -8795,7 +8795,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 40] What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
+      "text": "What is the phenotypic ratio in the F₂ generation of a Mendelian monohybrid cross?",
       "options": [
         "3 : 1",
         "1 : 2 : 1",
@@ -8810,7 +8810,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "topic": "Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics",
       "difficulty": "Moderate",
-      "text": "[Set 40] Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
+      "text": "Crossing over between non-sister chromatids of homologous chromosomes occurs in:",
       "options": [
         "Meiosis (Prophase I)",
         "Mitosis (Metaphase)",
@@ -8825,7 +8825,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 40] Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
+      "text": "Which apparatus is used to measure the rate of water uptake during transpiration in a cut shoot?",
       "options": [
         "Ganong's Potometer",
         "Barometer",
@@ -8840,7 +8840,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 40] In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
+      "text": "In photosynthesis, where do the light-dependent reactions (photolysis of water) occur?",
       "options": [
         "Thylakoids / Grana of chloroplast",
         "Stroma of chloroplast",
@@ -8855,7 +8855,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 40] Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
+      "text": "Exudation of xylem sap droplets from leaf margins through hydathodes is termed:",
       "options": [
         "Guttation",
         "Transpiration",
@@ -8870,7 +8870,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Chemical Coordination in Plants (Plant Hormones)",
       "topic": "Chemical Coordination in Plants (Plant Hormones)",
       "difficulty": "Moderate",
-      "text": "[Set 40] Which gaseous plant hormone promotes fruit ripening and senescence?",
+      "text": "Which gaseous plant hormone promotes fruit ripening and senescence?",
       "options": [
         "Ethylene",
         "Auxin",
@@ -8885,7 +8885,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 40] Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
+      "text": "Which blood vessel carries oxygenated blood from the lungs to the left atrium?",
       "options": [
         "Pulmonary vein",
         "Pulmonary artery",
@@ -8900,7 +8900,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 40] Where does Ultrafiltration take place inside a nephron?",
+      "text": "Where does Ultrafiltration take place inside a nephron?",
       "options": [
         "Malpighian capsule (Glomerulus + Bowman's capsule)",
         "Loop of Henle",
@@ -8915,7 +8915,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 40] Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
+      "text": "Which hormone secreted by the adrenal medulla prepares the body for 'fight or flight'?",
       "options": [
         "Adrenaline",
         "Insulin",
@@ -8930,7 +8930,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 40] Which eye defect is corrected using a concave (diverging) lens?",
+      "text": "Which eye defect is corrected using a concave (diverging) lens?",
       "options": [
         "Myopia (short-sightedness)",
         "Hypermetropia",
@@ -8945,7 +8945,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 40] Which part of the human ear maintains dynamic balance during rotation?",
+      "text": "Which part of the human ear maintains dynamic balance during rotation?",
       "options": [
         "Semicircular canals",
         "Cochlea",
@@ -8960,7 +8960,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Reproductive System",
       "topic": "Human Reproductive System",
       "difficulty": "Moderate",
-      "text": "[Set 40] Which cells in the testes secrete testosterone?",
+      "text": "Which cells in the testes secrete testosterone?",
       "options": [
         "Leydig cells (Interstitial cells)",
         "Sertoli cells",
@@ -8975,7 +8975,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 40] Which chemical pollutants are primarily responsible for ozone layer depletion?",
+      "text": "Which chemical pollutants are primarily responsible for ozone layer depletion?",
       "options": [
         "Chlorofluorocarbons (CFCs)",
         "Carbon monoxide",
@@ -8990,7 +8990,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Population Growth, Human Evolution & Pollution Control",
       "topic": "Population Growth, Human Evolution & Pollution Control",
       "difficulty": "Moderate",
-      "text": "[Set 40] In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
+      "text": "In Lamarck vs Darwin, 'Survival of the Fittest' (Natural Selection) was proposed by:",
       "options": [
         "Charles Darwin",
         "Jean-Baptiste Lamarck",
@@ -9008,7 +9008,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 1] Distinguish between Plasmolysis and Deplasmolysis.",
+      "text": "Distinguish between Plasmolysis and Deplasmolysis.",
       "ans": "Plasmolysis: shrinkage of cytoplasm away from cell wall in hypertonic solution. Deplasmolysis: recovery of turgidity in hypotonic solution.",
       "sol": "Demonstrates semi-permeability of plasma membrane.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9017,7 +9017,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 1] State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
+      "text": "State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
       "ans": "Lubb: closure of AV valves (tricuspid & bicuspid) at ventricular systole start. Dupp: closure of semilunar valves at ventricular diastole start.",
       "sol": "Recorded via stethoscope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9026,7 +9026,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 1] Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
+      "text": "Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
       "ans": "Simple reflex: unlearned, automatic (e.g. knee jerk / blinking). Conditioned reflex: acquired through practice (e.g. Pavlov's dog salivating to bell).",
       "sol": "Reflex arc: Receptor -> Sensory neuron -> Spinal cord -> Motor neuron -> Effector.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9035,7 +9035,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 2] Distinguish between Plasmolysis and Deplasmolysis.",
+      "text": "Distinguish between Plasmolysis and Deplasmolysis.",
       "ans": "Plasmolysis: shrinkage of cytoplasm away from cell wall in hypertonic solution. Deplasmolysis: recovery of turgidity in hypotonic solution.",
       "sol": "Demonstrates semi-permeability of plasma membrane.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9044,7 +9044,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 2] State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
+      "text": "State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
       "ans": "Lubb: closure of AV valves (tricuspid & bicuspid) at ventricular systole start. Dupp: closure of semilunar valves at ventricular diastole start.",
       "sol": "Recorded via stethoscope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9053,7 +9053,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 2] Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
+      "text": "Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
       "ans": "Simple reflex: unlearned, automatic (e.g. knee jerk / blinking). Conditioned reflex: acquired through practice (e.g. Pavlov's dog salivating to bell).",
       "sol": "Reflex arc: Receptor -> Sensory neuron -> Spinal cord -> Motor neuron -> Effector.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9062,7 +9062,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 3] Distinguish between Plasmolysis and Deplasmolysis.",
+      "text": "Distinguish between Plasmolysis and Deplasmolysis.",
       "ans": "Plasmolysis: shrinkage of cytoplasm away from cell wall in hypertonic solution. Deplasmolysis: recovery of turgidity in hypotonic solution.",
       "sol": "Demonstrates semi-permeability of plasma membrane.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9071,7 +9071,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 3] State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
+      "text": "State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
       "ans": "Lubb: closure of AV valves (tricuspid & bicuspid) at ventricular systole start. Dupp: closure of semilunar valves at ventricular diastole start.",
       "sol": "Recorded via stethoscope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9080,7 +9080,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 3] Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
+      "text": "Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
       "ans": "Simple reflex: unlearned, automatic (e.g. knee jerk / blinking). Conditioned reflex: acquired through practice (e.g. Pavlov's dog salivating to bell).",
       "sol": "Reflex arc: Receptor -> Sensory neuron -> Spinal cord -> Motor neuron -> Effector.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9089,7 +9089,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 4] Distinguish between Plasmolysis and Deplasmolysis.",
+      "text": "Distinguish between Plasmolysis and Deplasmolysis.",
       "ans": "Plasmolysis: shrinkage of cytoplasm away from cell wall in hypertonic solution. Deplasmolysis: recovery of turgidity in hypotonic solution.",
       "sol": "Demonstrates semi-permeability of plasma membrane.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9098,7 +9098,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 4] State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
+      "text": "State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
       "ans": "Lubb: closure of AV valves (tricuspid & bicuspid) at ventricular systole start. Dupp: closure of semilunar valves at ventricular diastole start.",
       "sol": "Recorded via stethoscope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9107,7 +9107,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 4] Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
+      "text": "Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
       "ans": "Simple reflex: unlearned, automatic (e.g. knee jerk / blinking). Conditioned reflex: acquired through practice (e.g. Pavlov's dog salivating to bell).",
       "sol": "Reflex arc: Receptor -> Sensory neuron -> Spinal cord -> Motor neuron -> Effector.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9116,7 +9116,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 5] Distinguish between Plasmolysis and Deplasmolysis.",
+      "text": "Distinguish between Plasmolysis and Deplasmolysis.",
       "ans": "Plasmolysis: shrinkage of cytoplasm away from cell wall in hypertonic solution. Deplasmolysis: recovery of turgidity in hypotonic solution.",
       "sol": "Demonstrates semi-permeability of plasma membrane.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9125,7 +9125,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 5] State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
+      "text": "State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
       "ans": "Lubb: closure of AV valves (tricuspid & bicuspid) at ventricular systole start. Dupp: closure of semilunar valves at ventricular diastole start.",
       "sol": "Recorded via stethoscope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9134,7 +9134,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 5] Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
+      "text": "Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
       "ans": "Simple reflex: unlearned, automatic (e.g. knee jerk / blinking). Conditioned reflex: acquired through practice (e.g. Pavlov's dog salivating to bell).",
       "sol": "Reflex arc: Receptor -> Sensory neuron -> Spinal cord -> Motor neuron -> Effector.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9143,7 +9143,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 6] Distinguish between Plasmolysis and Deplasmolysis.",
+      "text": "Distinguish between Plasmolysis and Deplasmolysis.",
       "ans": "Plasmolysis: shrinkage of cytoplasm away from cell wall in hypertonic solution. Deplasmolysis: recovery of turgidity in hypotonic solution.",
       "sol": "Demonstrates semi-permeability of plasma membrane.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9152,7 +9152,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 6] State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
+      "text": "State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
       "ans": "Lubb: closure of AV valves (tricuspid & bicuspid) at ventricular systole start. Dupp: closure of semilunar valves at ventricular diastole start.",
       "sol": "Recorded via stethoscope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9161,7 +9161,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 6] Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
+      "text": "Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
       "ans": "Simple reflex: unlearned, automatic (e.g. knee jerk / blinking). Conditioned reflex: acquired through practice (e.g. Pavlov's dog salivating to bell).",
       "sol": "Reflex arc: Receptor -> Sensory neuron -> Spinal cord -> Motor neuron -> Effector.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9170,7 +9170,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 7] Distinguish between Plasmolysis and Deplasmolysis.",
+      "text": "Distinguish between Plasmolysis and Deplasmolysis.",
       "ans": "Plasmolysis: shrinkage of cytoplasm away from cell wall in hypertonic solution. Deplasmolysis: recovery of turgidity in hypotonic solution.",
       "sol": "Demonstrates semi-permeability of plasma membrane.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9179,7 +9179,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 7] State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
+      "text": "State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
       "ans": "Lubb: closure of AV valves (tricuspid & bicuspid) at ventricular systole start. Dupp: closure of semilunar valves at ventricular diastole start.",
       "sol": "Recorded via stethoscope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9188,7 +9188,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 7] Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
+      "text": "Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
       "ans": "Simple reflex: unlearned, automatic (e.g. knee jerk / blinking). Conditioned reflex: acquired through practice (e.g. Pavlov's dog salivating to bell).",
       "sol": "Reflex arc: Receptor -> Sensory neuron -> Spinal cord -> Motor neuron -> Effector.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9197,7 +9197,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 8] Distinguish between Plasmolysis and Deplasmolysis.",
+      "text": "Distinguish between Plasmolysis and Deplasmolysis.",
       "ans": "Plasmolysis: shrinkage of cytoplasm away from cell wall in hypertonic solution. Deplasmolysis: recovery of turgidity in hypotonic solution.",
       "sol": "Demonstrates semi-permeability of plasma membrane.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9206,7 +9206,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 8] State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
+      "text": "State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
       "ans": "Lubb: closure of AV valves (tricuspid & bicuspid) at ventricular systole start. Dupp: closure of semilunar valves at ventricular diastole start.",
       "sol": "Recorded via stethoscope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9215,7 +9215,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 8] Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
+      "text": "Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
       "ans": "Simple reflex: unlearned, automatic (e.g. knee jerk / blinking). Conditioned reflex: acquired through practice (e.g. Pavlov's dog salivating to bell).",
       "sol": "Reflex arc: Receptor -> Sensory neuron -> Spinal cord -> Motor neuron -> Effector.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9224,7 +9224,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 9] Distinguish between Plasmolysis and Deplasmolysis.",
+      "text": "Distinguish between Plasmolysis and Deplasmolysis.",
       "ans": "Plasmolysis: shrinkage of cytoplasm away from cell wall in hypertonic solution. Deplasmolysis: recovery of turgidity in hypotonic solution.",
       "sol": "Demonstrates semi-permeability of plasma membrane.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9233,7 +9233,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 9] State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
+      "text": "State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
       "ans": "Lubb: closure of AV valves (tricuspid & bicuspid) at ventricular systole start. Dupp: closure of semilunar valves at ventricular diastole start.",
       "sol": "Recorded via stethoscope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9242,7 +9242,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 9] Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
+      "text": "Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
       "ans": "Simple reflex: unlearned, automatic (e.g. knee jerk / blinking). Conditioned reflex: acquired through practice (e.g. Pavlov's dog salivating to bell).",
       "sol": "Reflex arc: Receptor -> Sensory neuron -> Spinal cord -> Motor neuron -> Effector.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9251,7 +9251,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 10] Distinguish between Plasmolysis and Deplasmolysis.",
+      "text": "Distinguish between Plasmolysis and Deplasmolysis.",
       "ans": "Plasmolysis: shrinkage of cytoplasm away from cell wall in hypertonic solution. Deplasmolysis: recovery of turgidity in hypotonic solution.",
       "sol": "Demonstrates semi-permeability of plasma membrane.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9260,7 +9260,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 10] State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
+      "text": "State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
       "ans": "Lubb: closure of AV valves (tricuspid & bicuspid) at ventricular systole start. Dupp: closure of semilunar valves at ventricular diastole start.",
       "sol": "Recorded via stethoscope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9269,7 +9269,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 10] Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
+      "text": "Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
       "ans": "Simple reflex: unlearned, automatic (e.g. knee jerk / blinking). Conditioned reflex: acquired through practice (e.g. Pavlov's dog salivating to bell).",
       "sol": "Reflex arc: Receptor -> Sensory neuron -> Spinal cord -> Motor neuron -> Effector.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9278,7 +9278,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 11] Distinguish between Plasmolysis and Deplasmolysis.",
+      "text": "Distinguish between Plasmolysis and Deplasmolysis.",
       "ans": "Plasmolysis: shrinkage of cytoplasm away from cell wall in hypertonic solution. Deplasmolysis: recovery of turgidity in hypotonic solution.",
       "sol": "Demonstrates semi-permeability of plasma membrane.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9287,7 +9287,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 11] State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
+      "text": "State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
       "ans": "Lubb: closure of AV valves (tricuspid & bicuspid) at ventricular systole start. Dupp: closure of semilunar valves at ventricular diastole start.",
       "sol": "Recorded via stethoscope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9296,7 +9296,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 11] Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
+      "text": "Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
       "ans": "Simple reflex: unlearned, automatic (e.g. knee jerk / blinking). Conditioned reflex: acquired through practice (e.g. Pavlov's dog salivating to bell).",
       "sol": "Reflex arc: Receptor -> Sensory neuron -> Spinal cord -> Motor neuron -> Effector.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9305,7 +9305,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 12] Distinguish between Plasmolysis and Deplasmolysis.",
+      "text": "Distinguish between Plasmolysis and Deplasmolysis.",
       "ans": "Plasmolysis: shrinkage of cytoplasm away from cell wall in hypertonic solution. Deplasmolysis: recovery of turgidity in hypotonic solution.",
       "sol": "Demonstrates semi-permeability of plasma membrane.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9314,7 +9314,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 12] State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
+      "text": "State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
       "ans": "Lubb: closure of AV valves (tricuspid & bicuspid) at ventricular systole start. Dupp: closure of semilunar valves at ventricular diastole start.",
       "sol": "Recorded via stethoscope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9323,7 +9323,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 12] Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
+      "text": "Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
       "ans": "Simple reflex: unlearned, automatic (e.g. knee jerk / blinking). Conditioned reflex: acquired through practice (e.g. Pavlov's dog salivating to bell).",
       "sol": "Reflex arc: Receptor -> Sensory neuron -> Spinal cord -> Motor neuron -> Effector.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9332,7 +9332,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 13] Distinguish between Plasmolysis and Deplasmolysis.",
+      "text": "Distinguish between Plasmolysis and Deplasmolysis.",
       "ans": "Plasmolysis: shrinkage of cytoplasm away from cell wall in hypertonic solution. Deplasmolysis: recovery of turgidity in hypotonic solution.",
       "sol": "Demonstrates semi-permeability of plasma membrane.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9341,7 +9341,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 13] State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
+      "text": "State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
       "ans": "Lubb: closure of AV valves (tricuspid & bicuspid) at ventricular systole start. Dupp: closure of semilunar valves at ventricular diastole start.",
       "sol": "Recorded via stethoscope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9350,7 +9350,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 13] Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
+      "text": "Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
       "ans": "Simple reflex: unlearned, automatic (e.g. knee jerk / blinking). Conditioned reflex: acquired through practice (e.g. Pavlov's dog salivating to bell).",
       "sol": "Reflex arc: Receptor -> Sensory neuron -> Spinal cord -> Motor neuron -> Effector.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9359,7 +9359,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 14] Distinguish between Plasmolysis and Deplasmolysis.",
+      "text": "Distinguish between Plasmolysis and Deplasmolysis.",
       "ans": "Plasmolysis: shrinkage of cytoplasm away from cell wall in hypertonic solution. Deplasmolysis: recovery of turgidity in hypotonic solution.",
       "sol": "Demonstrates semi-permeability of plasma membrane.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9368,7 +9368,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 14] State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
+      "text": "State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
       "ans": "Lubb: closure of AV valves (tricuspid & bicuspid) at ventricular systole start. Dupp: closure of semilunar valves at ventricular diastole start.",
       "sol": "Recorded via stethoscope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9377,7 +9377,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 14] Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
+      "text": "Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
       "ans": "Simple reflex: unlearned, automatic (e.g. knee jerk / blinking). Conditioned reflex: acquired through practice (e.g. Pavlov's dog salivating to bell).",
       "sol": "Reflex arc: Receptor -> Sensory neuron -> Spinal cord -> Motor neuron -> Effector.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9386,7 +9386,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 15] Distinguish between Plasmolysis and Deplasmolysis.",
+      "text": "Distinguish between Plasmolysis and Deplasmolysis.",
       "ans": "Plasmolysis: shrinkage of cytoplasm away from cell wall in hypertonic solution. Deplasmolysis: recovery of turgidity in hypotonic solution.",
       "sol": "Demonstrates semi-permeability of plasma membrane.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9395,7 +9395,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 15] State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
+      "text": "State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
       "ans": "Lubb: closure of AV valves (tricuspid & bicuspid) at ventricular systole start. Dupp: closure of semilunar valves at ventricular diastole start.",
       "sol": "Recorded via stethoscope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9404,7 +9404,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 15] Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
+      "text": "Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
       "ans": "Simple reflex: unlearned, automatic (e.g. knee jerk / blinking). Conditioned reflex: acquired through practice (e.g. Pavlov's dog salivating to bell).",
       "sol": "Reflex arc: Receptor -> Sensory neuron -> Spinal cord -> Motor neuron -> Effector.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9413,7 +9413,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 16] Distinguish between Plasmolysis and Deplasmolysis.",
+      "text": "Distinguish between Plasmolysis and Deplasmolysis.",
       "ans": "Plasmolysis: shrinkage of cytoplasm away from cell wall in hypertonic solution. Deplasmolysis: recovery of turgidity in hypotonic solution.",
       "sol": "Demonstrates semi-permeability of plasma membrane.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9422,7 +9422,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 16] State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
+      "text": "State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
       "ans": "Lubb: closure of AV valves (tricuspid & bicuspid) at ventricular systole start. Dupp: closure of semilunar valves at ventricular diastole start.",
       "sol": "Recorded via stethoscope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9431,7 +9431,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 16] Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
+      "text": "Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
       "ans": "Simple reflex: unlearned, automatic (e.g. knee jerk / blinking). Conditioned reflex: acquired through practice (e.g. Pavlov's dog salivating to bell).",
       "sol": "Reflex arc: Receptor -> Sensory neuron -> Spinal cord -> Motor neuron -> Effector.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9440,7 +9440,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 17] Distinguish between Plasmolysis and Deplasmolysis.",
+      "text": "Distinguish between Plasmolysis and Deplasmolysis.",
       "ans": "Plasmolysis: shrinkage of cytoplasm away from cell wall in hypertonic solution. Deplasmolysis: recovery of turgidity in hypotonic solution.",
       "sol": "Demonstrates semi-permeability of plasma membrane.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9449,7 +9449,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 17] State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
+      "text": "State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
       "ans": "Lubb: closure of AV valves (tricuspid & bicuspid) at ventricular systole start. Dupp: closure of semilunar valves at ventricular diastole start.",
       "sol": "Recorded via stethoscope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9458,7 +9458,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 17] Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
+      "text": "Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
       "ans": "Simple reflex: unlearned, automatic (e.g. knee jerk / blinking). Conditioned reflex: acquired through practice (e.g. Pavlov's dog salivating to bell).",
       "sol": "Reflex arc: Receptor -> Sensory neuron -> Spinal cord -> Motor neuron -> Effector.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9467,7 +9467,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 18] Distinguish between Plasmolysis and Deplasmolysis.",
+      "text": "Distinguish between Plasmolysis and Deplasmolysis.",
       "ans": "Plasmolysis: shrinkage of cytoplasm away from cell wall in hypertonic solution. Deplasmolysis: recovery of turgidity in hypotonic solution.",
       "sol": "Demonstrates semi-permeability of plasma membrane.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9476,7 +9476,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 18] State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
+      "text": "State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
       "ans": "Lubb: closure of AV valves (tricuspid & bicuspid) at ventricular systole start. Dupp: closure of semilunar valves at ventricular diastole start.",
       "sol": "Recorded via stethoscope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9485,7 +9485,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 18] Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
+      "text": "Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
       "ans": "Simple reflex: unlearned, automatic (e.g. knee jerk / blinking). Conditioned reflex: acquired through practice (e.g. Pavlov's dog salivating to bell).",
       "sol": "Reflex arc: Receptor -> Sensory neuron -> Spinal cord -> Motor neuron -> Effector.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9494,7 +9494,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 19] Distinguish between Plasmolysis and Deplasmolysis.",
+      "text": "Distinguish between Plasmolysis and Deplasmolysis.",
       "ans": "Plasmolysis: shrinkage of cytoplasm away from cell wall in hypertonic solution. Deplasmolysis: recovery of turgidity in hypotonic solution.",
       "sol": "Demonstrates semi-permeability of plasma membrane.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9503,7 +9503,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 19] State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
+      "text": "State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
       "ans": "Lubb: closure of AV valves (tricuspid & bicuspid) at ventricular systole start. Dupp: closure of semilunar valves at ventricular diastole start.",
       "sol": "Recorded via stethoscope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9512,7 +9512,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 19] Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
+      "text": "Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
       "ans": "Simple reflex: unlearned, automatic (e.g. knee jerk / blinking). Conditioned reflex: acquired through practice (e.g. Pavlov's dog salivating to bell).",
       "sol": "Reflex arc: Receptor -> Sensory neuron -> Spinal cord -> Motor neuron -> Effector.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9521,7 +9521,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 20] Distinguish between Plasmolysis and Deplasmolysis.",
+      "text": "Distinguish between Plasmolysis and Deplasmolysis.",
       "ans": "Plasmolysis: shrinkage of cytoplasm away from cell wall in hypertonic solution. Deplasmolysis: recovery of turgidity in hypotonic solution.",
       "sol": "Demonstrates semi-permeability of plasma membrane.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9530,7 +9530,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 20] State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
+      "text": "State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
       "ans": "Lubb: closure of AV valves (tricuspid & bicuspid) at ventricular systole start. Dupp: closure of semilunar valves at ventricular diastole start.",
       "sol": "Recorded via stethoscope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9539,7 +9539,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 20] Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
+      "text": "Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
       "ans": "Simple reflex: unlearned, automatic (e.g. knee jerk / blinking). Conditioned reflex: acquired through practice (e.g. Pavlov's dog salivating to bell).",
       "sol": "Reflex arc: Receptor -> Sensory neuron -> Spinal cord -> Motor neuron -> Effector.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9548,7 +9548,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 21] Distinguish between Plasmolysis and Deplasmolysis.",
+      "text": "Distinguish between Plasmolysis and Deplasmolysis.",
       "ans": "Plasmolysis: shrinkage of cytoplasm away from cell wall in hypertonic solution. Deplasmolysis: recovery of turgidity in hypotonic solution.",
       "sol": "Demonstrates semi-permeability of plasma membrane.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9557,7 +9557,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 21] State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
+      "text": "State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
       "ans": "Lubb: closure of AV valves (tricuspid & bicuspid) at ventricular systole start. Dupp: closure of semilunar valves at ventricular diastole start.",
       "sol": "Recorded via stethoscope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9566,7 +9566,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 21] Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
+      "text": "Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
       "ans": "Simple reflex: unlearned, automatic (e.g. knee jerk / blinking). Conditioned reflex: acquired through practice (e.g. Pavlov's dog salivating to bell).",
       "sol": "Reflex arc: Receptor -> Sensory neuron -> Spinal cord -> Motor neuron -> Effector.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9575,7 +9575,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 22] Distinguish between Plasmolysis and Deplasmolysis.",
+      "text": "Distinguish between Plasmolysis and Deplasmolysis.",
       "ans": "Plasmolysis: shrinkage of cytoplasm away from cell wall in hypertonic solution. Deplasmolysis: recovery of turgidity in hypotonic solution.",
       "sol": "Demonstrates semi-permeability of plasma membrane.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9584,7 +9584,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 22] State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
+      "text": "State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
       "ans": "Lubb: closure of AV valves (tricuspid & bicuspid) at ventricular systole start. Dupp: closure of semilunar valves at ventricular diastole start.",
       "sol": "Recorded via stethoscope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9593,7 +9593,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 22] Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
+      "text": "Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
       "ans": "Simple reflex: unlearned, automatic (e.g. knee jerk / blinking). Conditioned reflex: acquired through practice (e.g. Pavlov's dog salivating to bell).",
       "sol": "Reflex arc: Receptor -> Sensory neuron -> Spinal cord -> Motor neuron -> Effector.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9602,7 +9602,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 23] Distinguish between Plasmolysis and Deplasmolysis.",
+      "text": "Distinguish between Plasmolysis and Deplasmolysis.",
       "ans": "Plasmolysis: shrinkage of cytoplasm away from cell wall in hypertonic solution. Deplasmolysis: recovery of turgidity in hypotonic solution.",
       "sol": "Demonstrates semi-permeability of plasma membrane.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9611,7 +9611,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 23] State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
+      "text": "State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
       "ans": "Lubb: closure of AV valves (tricuspid & bicuspid) at ventricular systole start. Dupp: closure of semilunar valves at ventricular diastole start.",
       "sol": "Recorded via stethoscope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9620,7 +9620,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 23] Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
+      "text": "Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
       "ans": "Simple reflex: unlearned, automatic (e.g. knee jerk / blinking). Conditioned reflex: acquired through practice (e.g. Pavlov's dog salivating to bell).",
       "sol": "Reflex arc: Receptor -> Sensory neuron -> Spinal cord -> Motor neuron -> Effector.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9629,7 +9629,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 24] Distinguish between Plasmolysis and Deplasmolysis.",
+      "text": "Distinguish between Plasmolysis and Deplasmolysis.",
       "ans": "Plasmolysis: shrinkage of cytoplasm away from cell wall in hypertonic solution. Deplasmolysis: recovery of turgidity in hypotonic solution.",
       "sol": "Demonstrates semi-permeability of plasma membrane.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9638,7 +9638,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 24] State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
+      "text": "State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
       "ans": "Lubb: closure of AV valves (tricuspid & bicuspid) at ventricular systole start. Dupp: closure of semilunar valves at ventricular diastole start.",
       "sol": "Recorded via stethoscope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9647,7 +9647,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 24] Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
+      "text": "Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
       "ans": "Simple reflex: unlearned, automatic (e.g. knee jerk / blinking). Conditioned reflex: acquired through practice (e.g. Pavlov's dog salivating to bell).",
       "sol": "Reflex arc: Receptor -> Sensory neuron -> Spinal cord -> Motor neuron -> Effector.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9656,7 +9656,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 25] Distinguish between Plasmolysis and Deplasmolysis.",
+      "text": "Distinguish between Plasmolysis and Deplasmolysis.",
       "ans": "Plasmolysis: shrinkage of cytoplasm away from cell wall in hypertonic solution. Deplasmolysis: recovery of turgidity in hypotonic solution.",
       "sol": "Demonstrates semi-permeability of plasma membrane.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9665,7 +9665,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 25] State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
+      "text": "State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
       "ans": "Lubb: closure of AV valves (tricuspid & bicuspid) at ventricular systole start. Dupp: closure of semilunar valves at ventricular diastole start.",
       "sol": "Recorded via stethoscope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9674,7 +9674,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 25] Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
+      "text": "Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
       "ans": "Simple reflex: unlearned, automatic (e.g. knee jerk / blinking). Conditioned reflex: acquired through practice (e.g. Pavlov's dog salivating to bell).",
       "sol": "Reflex arc: Receptor -> Sensory neuron -> Spinal cord -> Motor neuron -> Effector.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9683,7 +9683,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 26] Distinguish between Plasmolysis and Deplasmolysis.",
+      "text": "Distinguish between Plasmolysis and Deplasmolysis.",
       "ans": "Plasmolysis: shrinkage of cytoplasm away from cell wall in hypertonic solution. Deplasmolysis: recovery of turgidity in hypotonic solution.",
       "sol": "Demonstrates semi-permeability of plasma membrane.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9692,7 +9692,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 26] State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
+      "text": "State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
       "ans": "Lubb: closure of AV valves (tricuspid & bicuspid) at ventricular systole start. Dupp: closure of semilunar valves at ventricular diastole start.",
       "sol": "Recorded via stethoscope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9701,7 +9701,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 26] Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
+      "text": "Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
       "ans": "Simple reflex: unlearned, automatic (e.g. knee jerk / blinking). Conditioned reflex: acquired through practice (e.g. Pavlov's dog salivating to bell).",
       "sol": "Reflex arc: Receptor -> Sensory neuron -> Spinal cord -> Motor neuron -> Effector.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9710,7 +9710,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 27] Distinguish between Plasmolysis and Deplasmolysis.",
+      "text": "Distinguish between Plasmolysis and Deplasmolysis.",
       "ans": "Plasmolysis: shrinkage of cytoplasm away from cell wall in hypertonic solution. Deplasmolysis: recovery of turgidity in hypotonic solution.",
       "sol": "Demonstrates semi-permeability of plasma membrane.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9719,7 +9719,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 27] State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
+      "text": "State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
       "ans": "Lubb: closure of AV valves (tricuspid & bicuspid) at ventricular systole start. Dupp: closure of semilunar valves at ventricular diastole start.",
       "sol": "Recorded via stethoscope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9728,7 +9728,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 27] Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
+      "text": "Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
       "ans": "Simple reflex: unlearned, automatic (e.g. knee jerk / blinking). Conditioned reflex: acquired through practice (e.g. Pavlov's dog salivating to bell).",
       "sol": "Reflex arc: Receptor -> Sensory neuron -> Spinal cord -> Motor neuron -> Effector.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9737,7 +9737,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 28] Distinguish between Plasmolysis and Deplasmolysis.",
+      "text": "Distinguish between Plasmolysis and Deplasmolysis.",
       "ans": "Plasmolysis: shrinkage of cytoplasm away from cell wall in hypertonic solution. Deplasmolysis: recovery of turgidity in hypotonic solution.",
       "sol": "Demonstrates semi-permeability of plasma membrane.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9746,7 +9746,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 28] State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
+      "text": "State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
       "ans": "Lubb: closure of AV valves (tricuspid & bicuspid) at ventricular systole start. Dupp: closure of semilunar valves at ventricular diastole start.",
       "sol": "Recorded via stethoscope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9755,7 +9755,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 28] Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
+      "text": "Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
       "ans": "Simple reflex: unlearned, automatic (e.g. knee jerk / blinking). Conditioned reflex: acquired through practice (e.g. Pavlov's dog salivating to bell).",
       "sol": "Reflex arc: Receptor -> Sensory neuron -> Spinal cord -> Motor neuron -> Effector.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9764,7 +9764,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 29] Distinguish between Plasmolysis and Deplasmolysis.",
+      "text": "Distinguish between Plasmolysis and Deplasmolysis.",
       "ans": "Plasmolysis: shrinkage of cytoplasm away from cell wall in hypertonic solution. Deplasmolysis: recovery of turgidity in hypotonic solution.",
       "sol": "Demonstrates semi-permeability of plasma membrane.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9773,7 +9773,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 29] State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
+      "text": "State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
       "ans": "Lubb: closure of AV valves (tricuspid & bicuspid) at ventricular systole start. Dupp: closure of semilunar valves at ventricular diastole start.",
       "sol": "Recorded via stethoscope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9782,7 +9782,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 29] Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
+      "text": "Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
       "ans": "Simple reflex: unlearned, automatic (e.g. knee jerk / blinking). Conditioned reflex: acquired through practice (e.g. Pavlov's dog salivating to bell).",
       "sol": "Reflex arc: Receptor -> Sensory neuron -> Spinal cord -> Motor neuron -> Effector.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9791,7 +9791,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 30] Distinguish between Plasmolysis and Deplasmolysis.",
+      "text": "Distinguish between Plasmolysis and Deplasmolysis.",
       "ans": "Plasmolysis: shrinkage of cytoplasm away from cell wall in hypertonic solution. Deplasmolysis: recovery of turgidity in hypotonic solution.",
       "sol": "Demonstrates semi-permeability of plasma membrane.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9800,7 +9800,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 30] State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
+      "text": "State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
       "ans": "Lubb: closure of AV valves (tricuspid & bicuspid) at ventricular systole start. Dupp: closure of semilunar valves at ventricular diastole start.",
       "sol": "Recorded via stethoscope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9809,7 +9809,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 30] Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
+      "text": "Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
       "ans": "Simple reflex: unlearned, automatic (e.g. knee jerk / blinking). Conditioned reflex: acquired through practice (e.g. Pavlov's dog salivating to bell).",
       "sol": "Reflex arc: Receptor -> Sensory neuron -> Spinal cord -> Motor neuron -> Effector.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9818,7 +9818,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 31] Distinguish between Plasmolysis and Deplasmolysis.",
+      "text": "Distinguish between Plasmolysis and Deplasmolysis.",
       "ans": "Plasmolysis: shrinkage of cytoplasm away from cell wall in hypertonic solution. Deplasmolysis: recovery of turgidity in hypotonic solution.",
       "sol": "Demonstrates semi-permeability of plasma membrane.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9827,7 +9827,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 31] State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
+      "text": "State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
       "ans": "Lubb: closure of AV valves (tricuspid & bicuspid) at ventricular systole start. Dupp: closure of semilunar valves at ventricular diastole start.",
       "sol": "Recorded via stethoscope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9836,7 +9836,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 31] Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
+      "text": "Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
       "ans": "Simple reflex: unlearned, automatic (e.g. knee jerk / blinking). Conditioned reflex: acquired through practice (e.g. Pavlov's dog salivating to bell).",
       "sol": "Reflex arc: Receptor -> Sensory neuron -> Spinal cord -> Motor neuron -> Effector.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9845,7 +9845,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 32] Distinguish between Plasmolysis and Deplasmolysis.",
+      "text": "Distinguish between Plasmolysis and Deplasmolysis.",
       "ans": "Plasmolysis: shrinkage of cytoplasm away from cell wall in hypertonic solution. Deplasmolysis: recovery of turgidity in hypotonic solution.",
       "sol": "Demonstrates semi-permeability of plasma membrane.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9854,7 +9854,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 32] State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
+      "text": "State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
       "ans": "Lubb: closure of AV valves (tricuspid & bicuspid) at ventricular systole start. Dupp: closure of semilunar valves at ventricular diastole start.",
       "sol": "Recorded via stethoscope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9863,7 +9863,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 32] Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
+      "text": "Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
       "ans": "Simple reflex: unlearned, automatic (e.g. knee jerk / blinking). Conditioned reflex: acquired through practice (e.g. Pavlov's dog salivating to bell).",
       "sol": "Reflex arc: Receptor -> Sensory neuron -> Spinal cord -> Motor neuron -> Effector.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9872,7 +9872,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 33] Distinguish between Plasmolysis and Deplasmolysis.",
+      "text": "Distinguish between Plasmolysis and Deplasmolysis.",
       "ans": "Plasmolysis: shrinkage of cytoplasm away from cell wall in hypertonic solution. Deplasmolysis: recovery of turgidity in hypotonic solution.",
       "sol": "Demonstrates semi-permeability of plasma membrane.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9881,7 +9881,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 33] State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
+      "text": "State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
       "ans": "Lubb: closure of AV valves (tricuspid & bicuspid) at ventricular systole start. Dupp: closure of semilunar valves at ventricular diastole start.",
       "sol": "Recorded via stethoscope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9890,7 +9890,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 33] Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
+      "text": "Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
       "ans": "Simple reflex: unlearned, automatic (e.g. knee jerk / blinking). Conditioned reflex: acquired through practice (e.g. Pavlov's dog salivating to bell).",
       "sol": "Reflex arc: Receptor -> Sensory neuron -> Spinal cord -> Motor neuron -> Effector.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9899,7 +9899,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 34] Distinguish between Plasmolysis and Deplasmolysis.",
+      "text": "Distinguish between Plasmolysis and Deplasmolysis.",
       "ans": "Plasmolysis: shrinkage of cytoplasm away from cell wall in hypertonic solution. Deplasmolysis: recovery of turgidity in hypotonic solution.",
       "sol": "Demonstrates semi-permeability of plasma membrane.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9908,7 +9908,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 34] State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
+      "text": "State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
       "ans": "Lubb: closure of AV valves (tricuspid & bicuspid) at ventricular systole start. Dupp: closure of semilunar valves at ventricular diastole start.",
       "sol": "Recorded via stethoscope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9917,7 +9917,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 34] Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
+      "text": "Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
       "ans": "Simple reflex: unlearned, automatic (e.g. knee jerk / blinking). Conditioned reflex: acquired through practice (e.g. Pavlov's dog salivating to bell).",
       "sol": "Reflex arc: Receptor -> Sensory neuron -> Spinal cord -> Motor neuron -> Effector.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9926,7 +9926,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 35] Distinguish between Plasmolysis and Deplasmolysis.",
+      "text": "Distinguish between Plasmolysis and Deplasmolysis.",
       "ans": "Plasmolysis: shrinkage of cytoplasm away from cell wall in hypertonic solution. Deplasmolysis: recovery of turgidity in hypotonic solution.",
       "sol": "Demonstrates semi-permeability of plasma membrane.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9935,7 +9935,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 35] State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
+      "text": "State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
       "ans": "Lubb: closure of AV valves (tricuspid & bicuspid) at ventricular systole start. Dupp: closure of semilunar valves at ventricular diastole start.",
       "sol": "Recorded via stethoscope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9944,7 +9944,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 35] Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
+      "text": "Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
       "ans": "Simple reflex: unlearned, automatic (e.g. knee jerk / blinking). Conditioned reflex: acquired through practice (e.g. Pavlov's dog salivating to bell).",
       "sol": "Reflex arc: Receptor -> Sensory neuron -> Spinal cord -> Motor neuron -> Effector.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9953,7 +9953,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 36] Distinguish between Plasmolysis and Deplasmolysis.",
+      "text": "Distinguish between Plasmolysis and Deplasmolysis.",
       "ans": "Plasmolysis: shrinkage of cytoplasm away from cell wall in hypertonic solution. Deplasmolysis: recovery of turgidity in hypotonic solution.",
       "sol": "Demonstrates semi-permeability of plasma membrane.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9962,7 +9962,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 36] State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
+      "text": "State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
       "ans": "Lubb: closure of AV valves (tricuspid & bicuspid) at ventricular systole start. Dupp: closure of semilunar valves at ventricular diastole start.",
       "sol": "Recorded via stethoscope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9971,7 +9971,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 36] Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
+      "text": "Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
       "ans": "Simple reflex: unlearned, automatic (e.g. knee jerk / blinking). Conditioned reflex: acquired through practice (e.g. Pavlov's dog salivating to bell).",
       "sol": "Reflex arc: Receptor -> Sensory neuron -> Spinal cord -> Motor neuron -> Effector.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9980,7 +9980,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 37] Distinguish between Plasmolysis and Deplasmolysis.",
+      "text": "Distinguish between Plasmolysis and Deplasmolysis.",
       "ans": "Plasmolysis: shrinkage of cytoplasm away from cell wall in hypertonic solution. Deplasmolysis: recovery of turgidity in hypotonic solution.",
       "sol": "Demonstrates semi-permeability of plasma membrane.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9989,7 +9989,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 37] State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
+      "text": "State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
       "ans": "Lubb: closure of AV valves (tricuspid & bicuspid) at ventricular systole start. Dupp: closure of semilunar valves at ventricular diastole start.",
       "sol": "Recorded via stethoscope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9998,7 +9998,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 37] Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
+      "text": "Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
       "ans": "Simple reflex: unlearned, automatic (e.g. knee jerk / blinking). Conditioned reflex: acquired through practice (e.g. Pavlov's dog salivating to bell).",
       "sol": "Reflex arc: Receptor -> Sensory neuron -> Spinal cord -> Motor neuron -> Effector.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10007,7 +10007,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 38] Distinguish between Plasmolysis and Deplasmolysis.",
+      "text": "Distinguish between Plasmolysis and Deplasmolysis.",
       "ans": "Plasmolysis: shrinkage of cytoplasm away from cell wall in hypertonic solution. Deplasmolysis: recovery of turgidity in hypotonic solution.",
       "sol": "Demonstrates semi-permeability of plasma membrane.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10016,7 +10016,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 38] State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
+      "text": "State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
       "ans": "Lubb: closure of AV valves (tricuspid & bicuspid) at ventricular systole start. Dupp: closure of semilunar valves at ventricular diastole start.",
       "sol": "Recorded via stethoscope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10025,7 +10025,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 38] Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
+      "text": "Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
       "ans": "Simple reflex: unlearned, automatic (e.g. knee jerk / blinking). Conditioned reflex: acquired through practice (e.g. Pavlov's dog salivating to bell).",
       "sol": "Reflex arc: Receptor -> Sensory neuron -> Spinal cord -> Motor neuron -> Effector.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10034,7 +10034,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 39] Distinguish between Plasmolysis and Deplasmolysis.",
+      "text": "Distinguish between Plasmolysis and Deplasmolysis.",
       "ans": "Plasmolysis: shrinkage of cytoplasm away from cell wall in hypertonic solution. Deplasmolysis: recovery of turgidity in hypotonic solution.",
       "sol": "Demonstrates semi-permeability of plasma membrane.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10043,7 +10043,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 39] State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
+      "text": "State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
       "ans": "Lubb: closure of AV valves (tricuspid & bicuspid) at ventricular systole start. Dupp: closure of semilunar valves at ventricular diastole start.",
       "sol": "Recorded via stethoscope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10052,7 +10052,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 39] Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
+      "text": "Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
       "ans": "Simple reflex: unlearned, automatic (e.g. knee jerk / blinking). Conditioned reflex: acquired through practice (e.g. Pavlov's dog salivating to bell).",
       "sol": "Reflex arc: Receptor -> Sensory neuron -> Spinal cord -> Motor neuron -> Effector.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10061,7 +10061,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 40] Distinguish between Plasmolysis and Deplasmolysis.",
+      "text": "Distinguish between Plasmolysis and Deplasmolysis.",
       "ans": "Plasmolysis: shrinkage of cytoplasm away from cell wall in hypertonic solution. Deplasmolysis: recovery of turgidity in hypotonic solution.",
       "sol": "Demonstrates semi-permeability of plasma membrane.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10070,7 +10070,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 40] State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
+      "text": "State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
       "ans": "Lubb: closure of AV valves (tricuspid & bicuspid) at ventricular systole start. Dupp: closure of semilunar valves at ventricular diastole start.",
       "sol": "Recorded via stethoscope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10079,7 +10079,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 40] Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
+      "text": "Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
       "ans": "Simple reflex: unlearned, automatic (e.g. knee jerk / blinking). Conditioned reflex: acquired through practice (e.g. Pavlov's dog salivating to bell).",
       "sol": "Reflex arc: Receptor -> Sensory neuron -> Spinal cord -> Motor neuron -> Effector.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10090,7 +10090,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 1] Distinguish between Plasmolysis and Deplasmolysis.",
+      "text": "Distinguish between Plasmolysis and Deplasmolysis.",
       "ans": "Plasmolysis: shrinkage of cytoplasm away from cell wall in hypertonic solution. Deplasmolysis: recovery of turgidity in hypotonic solution.",
       "sol": "Demonstrates semi-permeability of plasma membrane.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10099,7 +10099,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 1] State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
+      "text": "State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
       "ans": "Lubb: closure of AV valves (tricuspid & bicuspid) at ventricular systole start. Dupp: closure of semilunar valves at ventricular diastole start.",
       "sol": "Recorded via stethoscope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10108,7 +10108,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 1] Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
+      "text": "Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
       "ans": "Simple reflex: unlearned, automatic (e.g. knee jerk / blinking). Conditioned reflex: acquired through practice (e.g. Pavlov's dog salivating to bell).",
       "sol": "Reflex arc: Receptor -> Sensory neuron -> Spinal cord -> Motor neuron -> Effector.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10117,7 +10117,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 2] Distinguish between Plasmolysis and Deplasmolysis.",
+      "text": "Distinguish between Plasmolysis and Deplasmolysis.",
       "ans": "Plasmolysis: shrinkage of cytoplasm away from cell wall in hypertonic solution. Deplasmolysis: recovery of turgidity in hypotonic solution.",
       "sol": "Demonstrates semi-permeability of plasma membrane.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10126,7 +10126,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 2] State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
+      "text": "State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
       "ans": "Lubb: closure of AV valves (tricuspid & bicuspid) at ventricular systole start. Dupp: closure of semilunar valves at ventricular diastole start.",
       "sol": "Recorded via stethoscope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10135,7 +10135,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 2] Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
+      "text": "Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
       "ans": "Simple reflex: unlearned, automatic (e.g. knee jerk / blinking). Conditioned reflex: acquired through practice (e.g. Pavlov's dog salivating to bell).",
       "sol": "Reflex arc: Receptor -> Sensory neuron -> Spinal cord -> Motor neuron -> Effector.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10144,7 +10144,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 3] Distinguish between Plasmolysis and Deplasmolysis.",
+      "text": "Distinguish between Plasmolysis and Deplasmolysis.",
       "ans": "Plasmolysis: shrinkage of cytoplasm away from cell wall in hypertonic solution. Deplasmolysis: recovery of turgidity in hypotonic solution.",
       "sol": "Demonstrates semi-permeability of plasma membrane.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10153,7 +10153,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 3] State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
+      "text": "State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
       "ans": "Lubb: closure of AV valves (tricuspid & bicuspid) at ventricular systole start. Dupp: closure of semilunar valves at ventricular diastole start.",
       "sol": "Recorded via stethoscope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10162,7 +10162,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 3] Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
+      "text": "Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
       "ans": "Simple reflex: unlearned, automatic (e.g. knee jerk / blinking). Conditioned reflex: acquired through practice (e.g. Pavlov's dog salivating to bell).",
       "sol": "Reflex arc: Receptor -> Sensory neuron -> Spinal cord -> Motor neuron -> Effector.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10171,7 +10171,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 4] Distinguish between Plasmolysis and Deplasmolysis.",
+      "text": "Distinguish between Plasmolysis and Deplasmolysis.",
       "ans": "Plasmolysis: shrinkage of cytoplasm away from cell wall in hypertonic solution. Deplasmolysis: recovery of turgidity in hypotonic solution.",
       "sol": "Demonstrates semi-permeability of plasma membrane.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10180,7 +10180,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 4] State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
+      "text": "State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
       "ans": "Lubb: closure of AV valves (tricuspid & bicuspid) at ventricular systole start. Dupp: closure of semilunar valves at ventricular diastole start.",
       "sol": "Recorded via stethoscope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10189,7 +10189,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 4] Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
+      "text": "Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
       "ans": "Simple reflex: unlearned, automatic (e.g. knee jerk / blinking). Conditioned reflex: acquired through practice (e.g. Pavlov's dog salivating to bell).",
       "sol": "Reflex arc: Receptor -> Sensory neuron -> Spinal cord -> Motor neuron -> Effector.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10198,7 +10198,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 5] Distinguish between Plasmolysis and Deplasmolysis.",
+      "text": "Distinguish between Plasmolysis and Deplasmolysis.",
       "ans": "Plasmolysis: shrinkage of cytoplasm away from cell wall in hypertonic solution. Deplasmolysis: recovery of turgidity in hypotonic solution.",
       "sol": "Demonstrates semi-permeability of plasma membrane.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10207,7 +10207,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 5] State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
+      "text": "State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
       "ans": "Lubb: closure of AV valves (tricuspid & bicuspid) at ventricular systole start. Dupp: closure of semilunar valves at ventricular diastole start.",
       "sol": "Recorded via stethoscope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10216,7 +10216,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 5] Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
+      "text": "Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
       "ans": "Simple reflex: unlearned, automatic (e.g. knee jerk / blinking). Conditioned reflex: acquired through practice (e.g. Pavlov's dog salivating to bell).",
       "sol": "Reflex arc: Receptor -> Sensory neuron -> Spinal cord -> Motor neuron -> Effector.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10225,7 +10225,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 6] Distinguish between Plasmolysis and Deplasmolysis.",
+      "text": "Distinguish between Plasmolysis and Deplasmolysis.",
       "ans": "Plasmolysis: shrinkage of cytoplasm away from cell wall in hypertonic solution. Deplasmolysis: recovery of turgidity in hypotonic solution.",
       "sol": "Demonstrates semi-permeability of plasma membrane.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10234,7 +10234,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 6] State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
+      "text": "State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
       "ans": "Lubb: closure of AV valves (tricuspid & bicuspid) at ventricular systole start. Dupp: closure of semilunar valves at ventricular diastole start.",
       "sol": "Recorded via stethoscope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10243,7 +10243,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 6] Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
+      "text": "Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
       "ans": "Simple reflex: unlearned, automatic (e.g. knee jerk / blinking). Conditioned reflex: acquired through practice (e.g. Pavlov's dog salivating to bell).",
       "sol": "Reflex arc: Receptor -> Sensory neuron -> Spinal cord -> Motor neuron -> Effector.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10252,7 +10252,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 7] Distinguish between Plasmolysis and Deplasmolysis.",
+      "text": "Distinguish between Plasmolysis and Deplasmolysis.",
       "ans": "Plasmolysis: shrinkage of cytoplasm away from cell wall in hypertonic solution. Deplasmolysis: recovery of turgidity in hypotonic solution.",
       "sol": "Demonstrates semi-permeability of plasma membrane.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10261,7 +10261,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 7] State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
+      "text": "State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
       "ans": "Lubb: closure of AV valves (tricuspid & bicuspid) at ventricular systole start. Dupp: closure of semilunar valves at ventricular diastole start.",
       "sol": "Recorded via stethoscope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10270,7 +10270,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 7] Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
+      "text": "Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
       "ans": "Simple reflex: unlearned, automatic (e.g. knee jerk / blinking). Conditioned reflex: acquired through practice (e.g. Pavlov's dog salivating to bell).",
       "sol": "Reflex arc: Receptor -> Sensory neuron -> Spinal cord -> Motor neuron -> Effector.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10279,7 +10279,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 8] Distinguish between Plasmolysis and Deplasmolysis.",
+      "text": "Distinguish between Plasmolysis and Deplasmolysis.",
       "ans": "Plasmolysis: shrinkage of cytoplasm away from cell wall in hypertonic solution. Deplasmolysis: recovery of turgidity in hypotonic solution.",
       "sol": "Demonstrates semi-permeability of plasma membrane.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10288,7 +10288,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 8] State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
+      "text": "State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
       "ans": "Lubb: closure of AV valves (tricuspid & bicuspid) at ventricular systole start. Dupp: closure of semilunar valves at ventricular diastole start.",
       "sol": "Recorded via stethoscope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10297,7 +10297,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 8] Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
+      "text": "Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
       "ans": "Simple reflex: unlearned, automatic (e.g. knee jerk / blinking). Conditioned reflex: acquired through practice (e.g. Pavlov's dog salivating to bell).",
       "sol": "Reflex arc: Receptor -> Sensory neuron -> Spinal cord -> Motor neuron -> Effector.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10306,7 +10306,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 9] Distinguish between Plasmolysis and Deplasmolysis.",
+      "text": "Distinguish between Plasmolysis and Deplasmolysis.",
       "ans": "Plasmolysis: shrinkage of cytoplasm away from cell wall in hypertonic solution. Deplasmolysis: recovery of turgidity in hypotonic solution.",
       "sol": "Demonstrates semi-permeability of plasma membrane.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10315,7 +10315,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 9] State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
+      "text": "State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
       "ans": "Lubb: closure of AV valves (tricuspid & bicuspid) at ventricular systole start. Dupp: closure of semilunar valves at ventricular diastole start.",
       "sol": "Recorded via stethoscope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10324,7 +10324,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 9] Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
+      "text": "Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
       "ans": "Simple reflex: unlearned, automatic (e.g. knee jerk / blinking). Conditioned reflex: acquired through practice (e.g. Pavlov's dog salivating to bell).",
       "sol": "Reflex arc: Receptor -> Sensory neuron -> Spinal cord -> Motor neuron -> Effector.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10333,7 +10333,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 10] Distinguish between Plasmolysis and Deplasmolysis.",
+      "text": "Distinguish between Plasmolysis and Deplasmolysis.",
       "ans": "Plasmolysis: shrinkage of cytoplasm away from cell wall in hypertonic solution. Deplasmolysis: recovery of turgidity in hypotonic solution.",
       "sol": "Demonstrates semi-permeability of plasma membrane.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10342,7 +10342,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 10] State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
+      "text": "State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
       "ans": "Lubb: closure of AV valves (tricuspid & bicuspid) at ventricular systole start. Dupp: closure of semilunar valves at ventricular diastole start.",
       "sol": "Recorded via stethoscope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10351,7 +10351,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 10] Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
+      "text": "Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
       "ans": "Simple reflex: unlearned, automatic (e.g. knee jerk / blinking). Conditioned reflex: acquired through practice (e.g. Pavlov's dog salivating to bell).",
       "sol": "Reflex arc: Receptor -> Sensory neuron -> Spinal cord -> Motor neuron -> Effector.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10360,7 +10360,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 11] Distinguish between Plasmolysis and Deplasmolysis.",
+      "text": "Distinguish between Plasmolysis and Deplasmolysis.",
       "ans": "Plasmolysis: shrinkage of cytoplasm away from cell wall in hypertonic solution. Deplasmolysis: recovery of turgidity in hypotonic solution.",
       "sol": "Demonstrates semi-permeability of plasma membrane.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10369,7 +10369,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 11] State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
+      "text": "State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
       "ans": "Lubb: closure of AV valves (tricuspid & bicuspid) at ventricular systole start. Dupp: closure of semilunar valves at ventricular diastole start.",
       "sol": "Recorded via stethoscope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10378,7 +10378,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 11] Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
+      "text": "Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
       "ans": "Simple reflex: unlearned, automatic (e.g. knee jerk / blinking). Conditioned reflex: acquired through practice (e.g. Pavlov's dog salivating to bell).",
       "sol": "Reflex arc: Receptor -> Sensory neuron -> Spinal cord -> Motor neuron -> Effector.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10387,7 +10387,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 12] Distinguish between Plasmolysis and Deplasmolysis.",
+      "text": "Distinguish between Plasmolysis and Deplasmolysis.",
       "ans": "Plasmolysis: shrinkage of cytoplasm away from cell wall in hypertonic solution. Deplasmolysis: recovery of turgidity in hypotonic solution.",
       "sol": "Demonstrates semi-permeability of plasma membrane.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10396,7 +10396,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 12] State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
+      "text": "State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
       "ans": "Lubb: closure of AV valves (tricuspid & bicuspid) at ventricular systole start. Dupp: closure of semilunar valves at ventricular diastole start.",
       "sol": "Recorded via stethoscope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10405,7 +10405,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 12] Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
+      "text": "Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
       "ans": "Simple reflex: unlearned, automatic (e.g. knee jerk / blinking). Conditioned reflex: acquired through practice (e.g. Pavlov's dog salivating to bell).",
       "sol": "Reflex arc: Receptor -> Sensory neuron -> Spinal cord -> Motor neuron -> Effector.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10414,7 +10414,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 13] Distinguish between Plasmolysis and Deplasmolysis.",
+      "text": "Distinguish between Plasmolysis and Deplasmolysis.",
       "ans": "Plasmolysis: shrinkage of cytoplasm away from cell wall in hypertonic solution. Deplasmolysis: recovery of turgidity in hypotonic solution.",
       "sol": "Demonstrates semi-permeability of plasma membrane.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10423,7 +10423,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Circulatory System & Excretory System",
       "topic": "Human Anatomy: Circulatory System & Excretory System",
       "difficulty": "Moderate",
-      "text": "[Set 13] State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
+      "text": "State the exact cause of 'Lubb' and 'Dupp' heart sounds.",
       "ans": "Lubb: closure of AV valves (tricuspid & bicuspid) at ventricular systole start. Dupp: closure of semilunar valves at ventricular diastole start.",
       "sol": "Recorded via stethoscope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10432,7 +10432,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "topic": "Human Anatomy: Nervous System, Sense Organs & Endocrine System",
       "difficulty": "Moderate",
-      "text": "[Set 13] Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
+      "text": "Distinguish between Simple (Inborn) Reflex and Conditioned Reflex with one example each.",
       "ans": "Simple reflex: unlearned, automatic (e.g. knee jerk / blinking). Conditioned reflex: acquired through practice (e.g. Pavlov's dog salivating to bell).",
       "sol": "Reflex arc: Receptor -> Sensory neuron -> Spinal cord -> Motor neuron -> Effector.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10441,7 +10441,7 @@ export const ICSE_10_BIOLOGY_BANK = {
       "chapter": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "topic": "Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis",
       "difficulty": "Moderate",
-      "text": "[Set 14] Distinguish between Plasmolysis and Deplasmolysis.",
+      "text": "Distinguish between Plasmolysis and Deplasmolysis.",
       "ans": "Plasmolysis: shrinkage of cytoplasm away from cell wall in hypertonic solution. Deplasmolysis: recovery of turgidity in hypotonic solution.",
       "sol": "Demonstrates semi-permeability of plasma membrane.",
       "rubric": "2 marks for accurate explanation / working."

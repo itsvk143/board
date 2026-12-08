@@ -5,7 +5,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 1] Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
+      "text": "Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
       "options": [
         "Increases",
         "Decreases",
@@ -20,7 +20,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 1] Which halogen has the highest Electron Affinity in Group 17?",
+      "text": "Which halogen has the highest Electron Affinity in Group 17?",
       "options": [
         "Chlorine (Cl)",
         "Fluorine (F)",
@@ -35,7 +35,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
+      "text": "Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
       "options": [
         "Coordinate (Dative) covalent bond",
         "Electrovalent bond only",
@@ -50,7 +50,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
+      "text": "Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
       "options": [
         "It is a non-polar covalent compound containing only molecules, no free ions.",
         "It has high melting point.",
@@ -65,7 +65,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
+      "text": "Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
       "options": [
         "Pale blue precipitate dissolves to give a deep inky blue solution",
         "Chalky white precipitate",
@@ -80,7 +80,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
+      "text": "Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
       "options": [
         "Zn(OH)₂ / Pb(OH)₂",
         "Fe(OH)₃",
@@ -95,7 +95,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 1] What is the mass of 1 mole(s) of CO₂ (C=12, O=16)?",
+      "text": "What is the mass of 1 mole(s) of CO₂ (C=12, O=16)?",
       "options": [
         "44 g",
         "22 g",
@@ -110,7 +110,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 1] In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 20 L of NH₃ at STP?",
+      "text": "In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 20 L of NH₃ at STP?",
       "options": [
         "10 L",
         "20 L",
@@ -125,7 +125,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "topic": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "difficulty": "Moderate",
-      "text": "[Set 1] During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
+      "text": "During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
       "options": [
         "Cu²⁺ ions enter solution (copper anode dissolves)",
         "Oxygen gas",
@@ -140,7 +140,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Metallurgy (Extraction of Aluminium & Alloys)",
       "topic": "Metallurgy (Extraction of Aluminium & Alloys)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
+      "text": "Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
       "options": [
         "To lower the fusion temperature from 2050°C to ~950°C and increase conductivity",
         "To oxidise aluminium",
@@ -155,7 +155,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
+      "text": "Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
       "options": [
         "Quicklime (CaO)",
         "Conc. H₂SO₄",
@@ -170,7 +170,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
+      "text": "Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
       "options": [
         "Nitric oxide (NO)",
         "Nitrogen dioxide (NO₂)",
@@ -185,7 +185,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
+      "text": "Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
       "options": [
         "Dehydrating agent",
         "Oxidising agent",
@@ -200,7 +200,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 1] What is the IUPAC name of CH₃-CH₂-COOH?",
+      "text": "What is the IUPAC name of CH₃-CH₂-COOH?",
       "options": [
         "Propanoic acid",
         "Ethanoic acid",
@@ -215,7 +215,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
+      "text": "Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
       "options": [
         "Bromine in CCl₄",
         "Limewater",
@@ -230,7 +230,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 2] Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
+      "text": "Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
       "options": [
         "Increases",
         "Decreases",
@@ -245,7 +245,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 2] Which halogen has the highest Electron Affinity in Group 17?",
+      "text": "Which halogen has the highest Electron Affinity in Group 17?",
       "options": [
         "Chlorine (Cl)",
         "Fluorine (F)",
@@ -260,7 +260,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
+      "text": "Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
       "options": [
         "Coordinate (Dative) covalent bond",
         "Electrovalent bond only",
@@ -275,7 +275,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
+      "text": "Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
       "options": [
         "It is a non-polar covalent compound containing only molecules, no free ions.",
         "It has high melting point.",
@@ -290,7 +290,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
+      "text": "Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
       "options": [
         "Pale blue precipitate dissolves to give a deep inky blue solution",
         "Chalky white precipitate",
@@ -305,7 +305,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
+      "text": "Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
       "options": [
         "Zn(OH)₂ / Pb(OH)₂",
         "Fe(OH)₃",
@@ -320,7 +320,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 2] What is the mass of 2 mole(s) of CO₂ (C=12, O=16)?",
+      "text": "What is the mass of 2 mole(s) of CO₂ (C=12, O=16)?",
       "options": [
         "88 g",
         "44 g",
@@ -335,7 +335,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 2] In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 22 L of NH₃ at STP?",
+      "text": "In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 22 L of NH₃ at STP?",
       "options": [
         "11 L",
         "22 L",
@@ -350,7 +350,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "topic": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "difficulty": "Moderate",
-      "text": "[Set 2] During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
+      "text": "During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
       "options": [
         "Cu²⁺ ions enter solution (copper anode dissolves)",
         "Oxygen gas",
@@ -365,7 +365,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Metallurgy (Extraction of Aluminium & Alloys)",
       "topic": "Metallurgy (Extraction of Aluminium & Alloys)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
+      "text": "Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
       "options": [
         "To lower the fusion temperature from 2050°C to ~950°C and increase conductivity",
         "To oxidise aluminium",
@@ -380,7 +380,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
+      "text": "Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
       "options": [
         "Quicklime (CaO)",
         "Conc. H₂SO₄",
@@ -395,7 +395,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
+      "text": "Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
       "options": [
         "Nitric oxide (NO)",
         "Nitrogen dioxide (NO₂)",
@@ -410,7 +410,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
+      "text": "Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
       "options": [
         "Dehydrating agent",
         "Oxidising agent",
@@ -425,7 +425,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 2] What is the IUPAC name of CH₃-CH₂-COOH?",
+      "text": "What is the IUPAC name of CH₃-CH₂-COOH?",
       "options": [
         "Propanoic acid",
         "Ethanoic acid",
@@ -440,7 +440,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
+      "text": "Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
       "options": [
         "Bromine in CCl₄",
         "Limewater",
@@ -455,7 +455,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 3] Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
+      "text": "Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
       "options": [
         "Increases",
         "Decreases",
@@ -470,7 +470,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 3] Which halogen has the highest Electron Affinity in Group 17?",
+      "text": "Which halogen has the highest Electron Affinity in Group 17?",
       "options": [
         "Chlorine (Cl)",
         "Fluorine (F)",
@@ -485,7 +485,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
+      "text": "Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
       "options": [
         "Coordinate (Dative) covalent bond",
         "Electrovalent bond only",
@@ -500,7 +500,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
+      "text": "Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
       "options": [
         "It is a non-polar covalent compound containing only molecules, no free ions.",
         "It has high melting point.",
@@ -515,7 +515,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
+      "text": "Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
       "options": [
         "Pale blue precipitate dissolves to give a deep inky blue solution",
         "Chalky white precipitate",
@@ -530,7 +530,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
+      "text": "Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
       "options": [
         "Zn(OH)₂ / Pb(OH)₂",
         "Fe(OH)₃",
@@ -545,7 +545,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 3] What is the mass of 3 mole(s) of CO₂ (C=12, O=16)?",
+      "text": "What is the mass of 3 mole(s) of CO₂ (C=12, O=16)?",
       "options": [
         "132 g",
         "66 g",
@@ -560,7 +560,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 3] In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 24 L of NH₃ at STP?",
+      "text": "In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 24 L of NH₃ at STP?",
       "options": [
         "12 L",
         "24 L",
@@ -575,7 +575,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "topic": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "difficulty": "Moderate",
-      "text": "[Set 3] During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
+      "text": "During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
       "options": [
         "Cu²⁺ ions enter solution (copper anode dissolves)",
         "Oxygen gas",
@@ -590,7 +590,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Metallurgy (Extraction of Aluminium & Alloys)",
       "topic": "Metallurgy (Extraction of Aluminium & Alloys)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
+      "text": "Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
       "options": [
         "To lower the fusion temperature from 2050°C to ~950°C and increase conductivity",
         "To oxidise aluminium",
@@ -605,7 +605,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
+      "text": "Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
       "options": [
         "Quicklime (CaO)",
         "Conc. H₂SO₄",
@@ -620,7 +620,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
+      "text": "Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
       "options": [
         "Nitric oxide (NO)",
         "Nitrogen dioxide (NO₂)",
@@ -635,7 +635,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
+      "text": "Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
       "options": [
         "Dehydrating agent",
         "Oxidising agent",
@@ -650,7 +650,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 3] What is the IUPAC name of CH₃-CH₂-COOH?",
+      "text": "What is the IUPAC name of CH₃-CH₂-COOH?",
       "options": [
         "Propanoic acid",
         "Ethanoic acid",
@@ -665,7 +665,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
+      "text": "Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
       "options": [
         "Bromine in CCl₄",
         "Limewater",
@@ -680,7 +680,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 4] Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
+      "text": "Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
       "options": [
         "Increases",
         "Decreases",
@@ -695,7 +695,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 4] Which halogen has the highest Electron Affinity in Group 17?",
+      "text": "Which halogen has the highest Electron Affinity in Group 17?",
       "options": [
         "Chlorine (Cl)",
         "Fluorine (F)",
@@ -710,7 +710,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
+      "text": "Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
       "options": [
         "Coordinate (Dative) covalent bond",
         "Electrovalent bond only",
@@ -725,7 +725,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
+      "text": "Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
       "options": [
         "It is a non-polar covalent compound containing only molecules, no free ions.",
         "It has high melting point.",
@@ -740,7 +740,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
+      "text": "Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
       "options": [
         "Pale blue precipitate dissolves to give a deep inky blue solution",
         "Chalky white precipitate",
@@ -755,7 +755,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
+      "text": "Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
       "options": [
         "Zn(OH)₂ / Pb(OH)₂",
         "Fe(OH)₃",
@@ -770,7 +770,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 4] What is the mass of 4 mole(s) of CO₂ (C=12, O=16)?",
+      "text": "What is the mass of 4 mole(s) of CO₂ (C=12, O=16)?",
       "options": [
         "176 g",
         "88 g",
@@ -785,7 +785,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 4] In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 26 L of NH₃ at STP?",
+      "text": "In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 26 L of NH₃ at STP?",
       "options": [
         "13 L",
         "26 L",
@@ -800,7 +800,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "topic": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "difficulty": "Moderate",
-      "text": "[Set 4] During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
+      "text": "During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
       "options": [
         "Cu²⁺ ions enter solution (copper anode dissolves)",
         "Oxygen gas",
@@ -815,7 +815,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Metallurgy (Extraction of Aluminium & Alloys)",
       "topic": "Metallurgy (Extraction of Aluminium & Alloys)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
+      "text": "Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
       "options": [
         "To lower the fusion temperature from 2050°C to ~950°C and increase conductivity",
         "To oxidise aluminium",
@@ -830,7 +830,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
+      "text": "Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
       "options": [
         "Quicklime (CaO)",
         "Conc. H₂SO₄",
@@ -845,7 +845,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
+      "text": "Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
       "options": [
         "Nitric oxide (NO)",
         "Nitrogen dioxide (NO₂)",
@@ -860,7 +860,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
+      "text": "Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
       "options": [
         "Dehydrating agent",
         "Oxidising agent",
@@ -875,7 +875,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 4] What is the IUPAC name of CH₃-CH₂-COOH?",
+      "text": "What is the IUPAC name of CH₃-CH₂-COOH?",
       "options": [
         "Propanoic acid",
         "Ethanoic acid",
@@ -890,7 +890,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
+      "text": "Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
       "options": [
         "Bromine in CCl₄",
         "Limewater",
@@ -905,7 +905,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 5] Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
+      "text": "Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
       "options": [
         "Increases",
         "Decreases",
@@ -920,7 +920,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 5] Which halogen has the highest Electron Affinity in Group 17?",
+      "text": "Which halogen has the highest Electron Affinity in Group 17?",
       "options": [
         "Chlorine (Cl)",
         "Fluorine (F)",
@@ -935,7 +935,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
+      "text": "Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
       "options": [
         "Coordinate (Dative) covalent bond",
         "Electrovalent bond only",
@@ -950,7 +950,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
+      "text": "Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
       "options": [
         "It is a non-polar covalent compound containing only molecules, no free ions.",
         "It has high melting point.",
@@ -965,7 +965,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
+      "text": "Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
       "options": [
         "Pale blue precipitate dissolves to give a deep inky blue solution",
         "Chalky white precipitate",
@@ -980,7 +980,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
+      "text": "Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
       "options": [
         "Zn(OH)₂ / Pb(OH)₂",
         "Fe(OH)₃",
@@ -995,7 +995,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 5] What is the mass of 1 mole(s) of CO₂ (C=12, O=16)?",
+      "text": "What is the mass of 1 mole(s) of CO₂ (C=12, O=16)?",
       "options": [
         "44 g",
         "22 g",
@@ -1010,7 +1010,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 5] In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 28 L of NH₃ at STP?",
+      "text": "In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 28 L of NH₃ at STP?",
       "options": [
         "14 L",
         "28 L",
@@ -1025,7 +1025,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "topic": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "difficulty": "Moderate",
-      "text": "[Set 5] During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
+      "text": "During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
       "options": [
         "Cu²⁺ ions enter solution (copper anode dissolves)",
         "Oxygen gas",
@@ -1040,7 +1040,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Metallurgy (Extraction of Aluminium & Alloys)",
       "topic": "Metallurgy (Extraction of Aluminium & Alloys)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
+      "text": "Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
       "options": [
         "To lower the fusion temperature from 2050°C to ~950°C and increase conductivity",
         "To oxidise aluminium",
@@ -1055,7 +1055,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
+      "text": "Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
       "options": [
         "Quicklime (CaO)",
         "Conc. H₂SO₄",
@@ -1070,7 +1070,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
+      "text": "Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
       "options": [
         "Nitric oxide (NO)",
         "Nitrogen dioxide (NO₂)",
@@ -1085,7 +1085,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
+      "text": "Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
       "options": [
         "Dehydrating agent",
         "Oxidising agent",
@@ -1100,7 +1100,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 5] What is the IUPAC name of CH₃-CH₂-COOH?",
+      "text": "What is the IUPAC name of CH₃-CH₂-COOH?",
       "options": [
         "Propanoic acid",
         "Ethanoic acid",
@@ -1115,7 +1115,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
+      "text": "Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
       "options": [
         "Bromine in CCl₄",
         "Limewater",
@@ -1130,7 +1130,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 6] Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
+      "text": "Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
       "options": [
         "Increases",
         "Decreases",
@@ -1145,7 +1145,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 6] Which halogen has the highest Electron Affinity in Group 17?",
+      "text": "Which halogen has the highest Electron Affinity in Group 17?",
       "options": [
         "Chlorine (Cl)",
         "Fluorine (F)",
@@ -1160,7 +1160,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
+      "text": "Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
       "options": [
         "Coordinate (Dative) covalent bond",
         "Electrovalent bond only",
@@ -1175,7 +1175,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
+      "text": "Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
       "options": [
         "It is a non-polar covalent compound containing only molecules, no free ions.",
         "It has high melting point.",
@@ -1190,7 +1190,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
+      "text": "Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
       "options": [
         "Pale blue precipitate dissolves to give a deep inky blue solution",
         "Chalky white precipitate",
@@ -1205,7 +1205,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
+      "text": "Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
       "options": [
         "Zn(OH)₂ / Pb(OH)₂",
         "Fe(OH)₃",
@@ -1220,7 +1220,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 6] What is the mass of 2 mole(s) of CO₂ (C=12, O=16)?",
+      "text": "What is the mass of 2 mole(s) of CO₂ (C=12, O=16)?",
       "options": [
         "88 g",
         "44 g",
@@ -1235,7 +1235,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 6] In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 30 L of NH₃ at STP?",
+      "text": "In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 30 L of NH₃ at STP?",
       "options": [
         "15 L",
         "30 L",
@@ -1250,7 +1250,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "topic": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "difficulty": "Moderate",
-      "text": "[Set 6] During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
+      "text": "During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
       "options": [
         "Cu²⁺ ions enter solution (copper anode dissolves)",
         "Oxygen gas",
@@ -1265,7 +1265,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Metallurgy (Extraction of Aluminium & Alloys)",
       "topic": "Metallurgy (Extraction of Aluminium & Alloys)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
+      "text": "Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
       "options": [
         "To lower the fusion temperature from 2050°C to ~950°C and increase conductivity",
         "To oxidise aluminium",
@@ -1280,7 +1280,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
+      "text": "Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
       "options": [
         "Quicklime (CaO)",
         "Conc. H₂SO₄",
@@ -1295,7 +1295,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
+      "text": "Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
       "options": [
         "Nitric oxide (NO)",
         "Nitrogen dioxide (NO₂)",
@@ -1310,7 +1310,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
+      "text": "Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
       "options": [
         "Dehydrating agent",
         "Oxidising agent",
@@ -1325,7 +1325,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 6] What is the IUPAC name of CH₃-CH₂-COOH?",
+      "text": "What is the IUPAC name of CH₃-CH₂-COOH?",
       "options": [
         "Propanoic acid",
         "Ethanoic acid",
@@ -1340,7 +1340,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
+      "text": "Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
       "options": [
         "Bromine in CCl₄",
         "Limewater",
@@ -1355,7 +1355,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 7] Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
+      "text": "Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
       "options": [
         "Increases",
         "Decreases",
@@ -1370,7 +1370,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 7] Which halogen has the highest Electron Affinity in Group 17?",
+      "text": "Which halogen has the highest Electron Affinity in Group 17?",
       "options": [
         "Chlorine (Cl)",
         "Fluorine (F)",
@@ -1385,7 +1385,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
+      "text": "Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
       "options": [
         "Coordinate (Dative) covalent bond",
         "Electrovalent bond only",
@@ -1400,7 +1400,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
+      "text": "Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
       "options": [
         "It is a non-polar covalent compound containing only molecules, no free ions.",
         "It has high melting point.",
@@ -1415,7 +1415,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
+      "text": "Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
       "options": [
         "Pale blue precipitate dissolves to give a deep inky blue solution",
         "Chalky white precipitate",
@@ -1430,7 +1430,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
+      "text": "Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
       "options": [
         "Zn(OH)₂ / Pb(OH)₂",
         "Fe(OH)₃",
@@ -1445,7 +1445,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 7] What is the mass of 3 mole(s) of CO₂ (C=12, O=16)?",
+      "text": "What is the mass of 3 mole(s) of CO₂ (C=12, O=16)?",
       "options": [
         "132 g",
         "66 g",
@@ -1460,7 +1460,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 7] In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 32 L of NH₃ at STP?",
+      "text": "In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 32 L of NH₃ at STP?",
       "options": [
         "16 L",
         "32 L",
@@ -1475,7 +1475,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "topic": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "difficulty": "Moderate",
-      "text": "[Set 7] During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
+      "text": "During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
       "options": [
         "Cu²⁺ ions enter solution (copper anode dissolves)",
         "Oxygen gas",
@@ -1490,7 +1490,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Metallurgy (Extraction of Aluminium & Alloys)",
       "topic": "Metallurgy (Extraction of Aluminium & Alloys)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
+      "text": "Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
       "options": [
         "To lower the fusion temperature from 2050°C to ~950°C and increase conductivity",
         "To oxidise aluminium",
@@ -1505,7 +1505,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
+      "text": "Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
       "options": [
         "Quicklime (CaO)",
         "Conc. H₂SO₄",
@@ -1520,7 +1520,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
+      "text": "Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
       "options": [
         "Nitric oxide (NO)",
         "Nitrogen dioxide (NO₂)",
@@ -1535,7 +1535,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
+      "text": "Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
       "options": [
         "Dehydrating agent",
         "Oxidising agent",
@@ -1550,7 +1550,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 7] What is the IUPAC name of CH₃-CH₂-COOH?",
+      "text": "What is the IUPAC name of CH₃-CH₂-COOH?",
       "options": [
         "Propanoic acid",
         "Ethanoic acid",
@@ -1565,7 +1565,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
+      "text": "Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
       "options": [
         "Bromine in CCl₄",
         "Limewater",
@@ -1580,7 +1580,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 8] Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
+      "text": "Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
       "options": [
         "Increases",
         "Decreases",
@@ -1595,7 +1595,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 8] Which halogen has the highest Electron Affinity in Group 17?",
+      "text": "Which halogen has the highest Electron Affinity in Group 17?",
       "options": [
         "Chlorine (Cl)",
         "Fluorine (F)",
@@ -1610,7 +1610,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
+      "text": "Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
       "options": [
         "Coordinate (Dative) covalent bond",
         "Electrovalent bond only",
@@ -1625,7 +1625,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
+      "text": "Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
       "options": [
         "It is a non-polar covalent compound containing only molecules, no free ions.",
         "It has high melting point.",
@@ -1640,7 +1640,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
+      "text": "Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
       "options": [
         "Pale blue precipitate dissolves to give a deep inky blue solution",
         "Chalky white precipitate",
@@ -1655,7 +1655,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
+      "text": "Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
       "options": [
         "Zn(OH)₂ / Pb(OH)₂",
         "Fe(OH)₃",
@@ -1670,7 +1670,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 8] What is the mass of 4 mole(s) of CO₂ (C=12, O=16)?",
+      "text": "What is the mass of 4 mole(s) of CO₂ (C=12, O=16)?",
       "options": [
         "176 g",
         "88 g",
@@ -1685,7 +1685,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 8] In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 34 L of NH₃ at STP?",
+      "text": "In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 34 L of NH₃ at STP?",
       "options": [
         "17 L",
         "34 L",
@@ -1700,7 +1700,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "topic": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "difficulty": "Moderate",
-      "text": "[Set 8] During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
+      "text": "During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
       "options": [
         "Cu²⁺ ions enter solution (copper anode dissolves)",
         "Oxygen gas",
@@ -1715,7 +1715,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Metallurgy (Extraction of Aluminium & Alloys)",
       "topic": "Metallurgy (Extraction of Aluminium & Alloys)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
+      "text": "Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
       "options": [
         "To lower the fusion temperature from 2050°C to ~950°C and increase conductivity",
         "To oxidise aluminium",
@@ -1730,7 +1730,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
+      "text": "Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
       "options": [
         "Quicklime (CaO)",
         "Conc. H₂SO₄",
@@ -1745,7 +1745,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
+      "text": "Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
       "options": [
         "Nitric oxide (NO)",
         "Nitrogen dioxide (NO₂)",
@@ -1760,7 +1760,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
+      "text": "Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
       "options": [
         "Dehydrating agent",
         "Oxidising agent",
@@ -1775,7 +1775,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 8] What is the IUPAC name of CH₃-CH₂-COOH?",
+      "text": "What is the IUPAC name of CH₃-CH₂-COOH?",
       "options": [
         "Propanoic acid",
         "Ethanoic acid",
@@ -1790,7 +1790,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
+      "text": "Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
       "options": [
         "Bromine in CCl₄",
         "Limewater",
@@ -1805,7 +1805,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 9] Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
+      "text": "Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
       "options": [
         "Increases",
         "Decreases",
@@ -1820,7 +1820,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 9] Which halogen has the highest Electron Affinity in Group 17?",
+      "text": "Which halogen has the highest Electron Affinity in Group 17?",
       "options": [
         "Chlorine (Cl)",
         "Fluorine (F)",
@@ -1835,7 +1835,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
+      "text": "Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
       "options": [
         "Coordinate (Dative) covalent bond",
         "Electrovalent bond only",
@@ -1850,7 +1850,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
+      "text": "Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
       "options": [
         "It is a non-polar covalent compound containing only molecules, no free ions.",
         "It has high melting point.",
@@ -1865,7 +1865,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
+      "text": "Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
       "options": [
         "Pale blue precipitate dissolves to give a deep inky blue solution",
         "Chalky white precipitate",
@@ -1880,7 +1880,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
+      "text": "Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
       "options": [
         "Zn(OH)₂ / Pb(OH)₂",
         "Fe(OH)₃",
@@ -1895,7 +1895,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 9] What is the mass of 1 mole(s) of CO₂ (C=12, O=16)?",
+      "text": "What is the mass of 1 mole(s) of CO₂ (C=12, O=16)?",
       "options": [
         "44 g",
         "22 g",
@@ -1910,7 +1910,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 9] In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 36 L of NH₃ at STP?",
+      "text": "In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 36 L of NH₃ at STP?",
       "options": [
         "18 L",
         "36 L",
@@ -1925,7 +1925,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "topic": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "difficulty": "Moderate",
-      "text": "[Set 9] During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
+      "text": "During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
       "options": [
         "Cu²⁺ ions enter solution (copper anode dissolves)",
         "Oxygen gas",
@@ -1940,7 +1940,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Metallurgy (Extraction of Aluminium & Alloys)",
       "topic": "Metallurgy (Extraction of Aluminium & Alloys)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
+      "text": "Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
       "options": [
         "To lower the fusion temperature from 2050°C to ~950°C and increase conductivity",
         "To oxidise aluminium",
@@ -1955,7 +1955,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
+      "text": "Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
       "options": [
         "Quicklime (CaO)",
         "Conc. H₂SO₄",
@@ -1970,7 +1970,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
+      "text": "Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
       "options": [
         "Nitric oxide (NO)",
         "Nitrogen dioxide (NO₂)",
@@ -1985,7 +1985,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
+      "text": "Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
       "options": [
         "Dehydrating agent",
         "Oxidising agent",
@@ -2000,7 +2000,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 9] What is the IUPAC name of CH₃-CH₂-COOH?",
+      "text": "What is the IUPAC name of CH₃-CH₂-COOH?",
       "options": [
         "Propanoic acid",
         "Ethanoic acid",
@@ -2015,7 +2015,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
+      "text": "Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
       "options": [
         "Bromine in CCl₄",
         "Limewater",
@@ -2030,7 +2030,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 10] Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
+      "text": "Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
       "options": [
         "Increases",
         "Decreases",
@@ -2045,7 +2045,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 10] Which halogen has the highest Electron Affinity in Group 17?",
+      "text": "Which halogen has the highest Electron Affinity in Group 17?",
       "options": [
         "Chlorine (Cl)",
         "Fluorine (F)",
@@ -2060,7 +2060,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
+      "text": "Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
       "options": [
         "Coordinate (Dative) covalent bond",
         "Electrovalent bond only",
@@ -2075,7 +2075,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
+      "text": "Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
       "options": [
         "It is a non-polar covalent compound containing only molecules, no free ions.",
         "It has high melting point.",
@@ -2090,7 +2090,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
+      "text": "Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
       "options": [
         "Pale blue precipitate dissolves to give a deep inky blue solution",
         "Chalky white precipitate",
@@ -2105,7 +2105,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
+      "text": "Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
       "options": [
         "Zn(OH)₂ / Pb(OH)₂",
         "Fe(OH)₃",
@@ -2120,7 +2120,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 10] What is the mass of 2 mole(s) of CO₂ (C=12, O=16)?",
+      "text": "What is the mass of 2 mole(s) of CO₂ (C=12, O=16)?",
       "options": [
         "88 g",
         "44 g",
@@ -2135,7 +2135,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 10] In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 38 L of NH₃ at STP?",
+      "text": "In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 38 L of NH₃ at STP?",
       "options": [
         "19 L",
         "38 L",
@@ -2150,7 +2150,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "topic": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "difficulty": "Moderate",
-      "text": "[Set 10] During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
+      "text": "During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
       "options": [
         "Cu²⁺ ions enter solution (copper anode dissolves)",
         "Oxygen gas",
@@ -2165,7 +2165,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Metallurgy (Extraction of Aluminium & Alloys)",
       "topic": "Metallurgy (Extraction of Aluminium & Alloys)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
+      "text": "Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
       "options": [
         "To lower the fusion temperature from 2050°C to ~950°C and increase conductivity",
         "To oxidise aluminium",
@@ -2180,7 +2180,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
+      "text": "Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
       "options": [
         "Quicklime (CaO)",
         "Conc. H₂SO₄",
@@ -2195,7 +2195,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
+      "text": "Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
       "options": [
         "Nitric oxide (NO)",
         "Nitrogen dioxide (NO₂)",
@@ -2210,7 +2210,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
+      "text": "Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
       "options": [
         "Dehydrating agent",
         "Oxidising agent",
@@ -2225,7 +2225,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 10] What is the IUPAC name of CH₃-CH₂-COOH?",
+      "text": "What is the IUPAC name of CH₃-CH₂-COOH?",
       "options": [
         "Propanoic acid",
         "Ethanoic acid",
@@ -2240,7 +2240,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
+      "text": "Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
       "options": [
         "Bromine in CCl₄",
         "Limewater",
@@ -2255,7 +2255,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 11] Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
+      "text": "Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
       "options": [
         "Increases",
         "Decreases",
@@ -2270,7 +2270,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 11] Which halogen has the highest Electron Affinity in Group 17?",
+      "text": "Which halogen has the highest Electron Affinity in Group 17?",
       "options": [
         "Chlorine (Cl)",
         "Fluorine (F)",
@@ -2285,7 +2285,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
+      "text": "Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
       "options": [
         "Coordinate (Dative) covalent bond",
         "Electrovalent bond only",
@@ -2300,7 +2300,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
+      "text": "Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
       "options": [
         "It is a non-polar covalent compound containing only molecules, no free ions.",
         "It has high melting point.",
@@ -2315,7 +2315,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
+      "text": "Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
       "options": [
         "Pale blue precipitate dissolves to give a deep inky blue solution",
         "Chalky white precipitate",
@@ -2330,7 +2330,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
+      "text": "Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
       "options": [
         "Zn(OH)₂ / Pb(OH)₂",
         "Fe(OH)₃",
@@ -2345,7 +2345,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 11] What is the mass of 3 mole(s) of CO₂ (C=12, O=16)?",
+      "text": "What is the mass of 3 mole(s) of CO₂ (C=12, O=16)?",
       "options": [
         "132 g",
         "66 g",
@@ -2360,7 +2360,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 11] In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 40 L of NH₃ at STP?",
+      "text": "In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 40 L of NH₃ at STP?",
       "options": [
         "20 L",
         "40 L",
@@ -2375,7 +2375,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "topic": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "difficulty": "Moderate",
-      "text": "[Set 11] During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
+      "text": "During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
       "options": [
         "Cu²⁺ ions enter solution (copper anode dissolves)",
         "Oxygen gas",
@@ -2390,7 +2390,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Metallurgy (Extraction of Aluminium & Alloys)",
       "topic": "Metallurgy (Extraction of Aluminium & Alloys)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
+      "text": "Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
       "options": [
         "To lower the fusion temperature from 2050°C to ~950°C and increase conductivity",
         "To oxidise aluminium",
@@ -2405,7 +2405,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
+      "text": "Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
       "options": [
         "Quicklime (CaO)",
         "Conc. H₂SO₄",
@@ -2420,7 +2420,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
+      "text": "Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
       "options": [
         "Nitric oxide (NO)",
         "Nitrogen dioxide (NO₂)",
@@ -2435,7 +2435,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
+      "text": "Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
       "options": [
         "Dehydrating agent",
         "Oxidising agent",
@@ -2450,7 +2450,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 11] What is the IUPAC name of CH₃-CH₂-COOH?",
+      "text": "What is the IUPAC name of CH₃-CH₂-COOH?",
       "options": [
         "Propanoic acid",
         "Ethanoic acid",
@@ -2465,7 +2465,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
+      "text": "Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
       "options": [
         "Bromine in CCl₄",
         "Limewater",
@@ -2480,7 +2480,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 12] Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
+      "text": "Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
       "options": [
         "Increases",
         "Decreases",
@@ -2495,7 +2495,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 12] Which halogen has the highest Electron Affinity in Group 17?",
+      "text": "Which halogen has the highest Electron Affinity in Group 17?",
       "options": [
         "Chlorine (Cl)",
         "Fluorine (F)",
@@ -2510,7 +2510,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
+      "text": "Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
       "options": [
         "Coordinate (Dative) covalent bond",
         "Electrovalent bond only",
@@ -2525,7 +2525,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
+      "text": "Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
       "options": [
         "It is a non-polar covalent compound containing only molecules, no free ions.",
         "It has high melting point.",
@@ -2540,7 +2540,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
+      "text": "Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
       "options": [
         "Pale blue precipitate dissolves to give a deep inky blue solution",
         "Chalky white precipitate",
@@ -2555,7 +2555,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
+      "text": "Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
       "options": [
         "Zn(OH)₂ / Pb(OH)₂",
         "Fe(OH)₃",
@@ -2570,7 +2570,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 12] What is the mass of 4 mole(s) of CO₂ (C=12, O=16)?",
+      "text": "What is the mass of 4 mole(s) of CO₂ (C=12, O=16)?",
       "options": [
         "176 g",
         "88 g",
@@ -2585,7 +2585,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 12] In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 42 L of NH₃ at STP?",
+      "text": "In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 42 L of NH₃ at STP?",
       "options": [
         "21 L",
         "42 L",
@@ -2600,7 +2600,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "topic": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "difficulty": "Moderate",
-      "text": "[Set 12] During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
+      "text": "During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
       "options": [
         "Cu²⁺ ions enter solution (copper anode dissolves)",
         "Oxygen gas",
@@ -2615,7 +2615,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Metallurgy (Extraction of Aluminium & Alloys)",
       "topic": "Metallurgy (Extraction of Aluminium & Alloys)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
+      "text": "Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
       "options": [
         "To lower the fusion temperature from 2050°C to ~950°C and increase conductivity",
         "To oxidise aluminium",
@@ -2630,7 +2630,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
+      "text": "Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
       "options": [
         "Quicklime (CaO)",
         "Conc. H₂SO₄",
@@ -2645,7 +2645,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
+      "text": "Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
       "options": [
         "Nitric oxide (NO)",
         "Nitrogen dioxide (NO₂)",
@@ -2660,7 +2660,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
+      "text": "Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
       "options": [
         "Dehydrating agent",
         "Oxidising agent",
@@ -2675,7 +2675,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 12] What is the IUPAC name of CH₃-CH₂-COOH?",
+      "text": "What is the IUPAC name of CH₃-CH₂-COOH?",
       "options": [
         "Propanoic acid",
         "Ethanoic acid",
@@ -2690,7 +2690,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
+      "text": "Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
       "options": [
         "Bromine in CCl₄",
         "Limewater",
@@ -2705,7 +2705,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 13] Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
+      "text": "Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
       "options": [
         "Increases",
         "Decreases",
@@ -2720,7 +2720,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 13] Which halogen has the highest Electron Affinity in Group 17?",
+      "text": "Which halogen has the highest Electron Affinity in Group 17?",
       "options": [
         "Chlorine (Cl)",
         "Fluorine (F)",
@@ -2735,7 +2735,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
+      "text": "Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
       "options": [
         "Coordinate (Dative) covalent bond",
         "Electrovalent bond only",
@@ -2750,7 +2750,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
+      "text": "Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
       "options": [
         "It is a non-polar covalent compound containing only molecules, no free ions.",
         "It has high melting point.",
@@ -2765,7 +2765,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
+      "text": "Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
       "options": [
         "Pale blue precipitate dissolves to give a deep inky blue solution",
         "Chalky white precipitate",
@@ -2780,7 +2780,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
+      "text": "Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
       "options": [
         "Zn(OH)₂ / Pb(OH)₂",
         "Fe(OH)₃",
@@ -2795,7 +2795,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 13] What is the mass of 1 mole(s) of CO₂ (C=12, O=16)?",
+      "text": "What is the mass of 1 mole(s) of CO₂ (C=12, O=16)?",
       "options": [
         "44 g",
         "22 g",
@@ -2810,7 +2810,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 13] In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 44 L of NH₃ at STP?",
+      "text": "In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 44 L of NH₃ at STP?",
       "options": [
         "22 L",
         "44 L",
@@ -2825,7 +2825,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "topic": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "difficulty": "Moderate",
-      "text": "[Set 13] During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
+      "text": "During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
       "options": [
         "Cu²⁺ ions enter solution (copper anode dissolves)",
         "Oxygen gas",
@@ -2840,7 +2840,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Metallurgy (Extraction of Aluminium & Alloys)",
       "topic": "Metallurgy (Extraction of Aluminium & Alloys)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
+      "text": "Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
       "options": [
         "To lower the fusion temperature from 2050°C to ~950°C and increase conductivity",
         "To oxidise aluminium",
@@ -2855,7 +2855,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
+      "text": "Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
       "options": [
         "Quicklime (CaO)",
         "Conc. H₂SO₄",
@@ -2870,7 +2870,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
+      "text": "Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
       "options": [
         "Nitric oxide (NO)",
         "Nitrogen dioxide (NO₂)",
@@ -2885,7 +2885,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
+      "text": "Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
       "options": [
         "Dehydrating agent",
         "Oxidising agent",
@@ -2900,7 +2900,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 13] What is the IUPAC name of CH₃-CH₂-COOH?",
+      "text": "What is the IUPAC name of CH₃-CH₂-COOH?",
       "options": [
         "Propanoic acid",
         "Ethanoic acid",
@@ -2915,7 +2915,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
+      "text": "Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
       "options": [
         "Bromine in CCl₄",
         "Limewater",
@@ -2930,7 +2930,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 14] Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
+      "text": "Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
       "options": [
         "Increases",
         "Decreases",
@@ -2945,7 +2945,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 14] Which halogen has the highest Electron Affinity in Group 17?",
+      "text": "Which halogen has the highest Electron Affinity in Group 17?",
       "options": [
         "Chlorine (Cl)",
         "Fluorine (F)",
@@ -2960,7 +2960,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
+      "text": "Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
       "options": [
         "Coordinate (Dative) covalent bond",
         "Electrovalent bond only",
@@ -2975,7 +2975,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
+      "text": "Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
       "options": [
         "It is a non-polar covalent compound containing only molecules, no free ions.",
         "It has high melting point.",
@@ -2990,7 +2990,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
+      "text": "Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
       "options": [
         "Pale blue precipitate dissolves to give a deep inky blue solution",
         "Chalky white precipitate",
@@ -3005,7 +3005,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
+      "text": "Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
       "options": [
         "Zn(OH)₂ / Pb(OH)₂",
         "Fe(OH)₃",
@@ -3020,7 +3020,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 14] What is the mass of 2 mole(s) of CO₂ (C=12, O=16)?",
+      "text": "What is the mass of 2 mole(s) of CO₂ (C=12, O=16)?",
       "options": [
         "88 g",
         "44 g",
@@ -3035,7 +3035,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 14] In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 46 L of NH₃ at STP?",
+      "text": "In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 46 L of NH₃ at STP?",
       "options": [
         "23 L",
         "46 L",
@@ -3050,7 +3050,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "topic": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "difficulty": "Moderate",
-      "text": "[Set 14] During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
+      "text": "During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
       "options": [
         "Cu²⁺ ions enter solution (copper anode dissolves)",
         "Oxygen gas",
@@ -3065,7 +3065,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Metallurgy (Extraction of Aluminium & Alloys)",
       "topic": "Metallurgy (Extraction of Aluminium & Alloys)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
+      "text": "Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
       "options": [
         "To lower the fusion temperature from 2050°C to ~950°C and increase conductivity",
         "To oxidise aluminium",
@@ -3080,7 +3080,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
+      "text": "Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
       "options": [
         "Quicklime (CaO)",
         "Conc. H₂SO₄",
@@ -3095,7 +3095,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
+      "text": "Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
       "options": [
         "Nitric oxide (NO)",
         "Nitrogen dioxide (NO₂)",
@@ -3110,7 +3110,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
+      "text": "Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
       "options": [
         "Dehydrating agent",
         "Oxidising agent",
@@ -3125,7 +3125,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 14] What is the IUPAC name of CH₃-CH₂-COOH?",
+      "text": "What is the IUPAC name of CH₃-CH₂-COOH?",
       "options": [
         "Propanoic acid",
         "Ethanoic acid",
@@ -3140,7 +3140,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
+      "text": "Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
       "options": [
         "Bromine in CCl₄",
         "Limewater",
@@ -3155,7 +3155,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 15] Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
+      "text": "Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
       "options": [
         "Increases",
         "Decreases",
@@ -3170,7 +3170,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 15] Which halogen has the highest Electron Affinity in Group 17?",
+      "text": "Which halogen has the highest Electron Affinity in Group 17?",
       "options": [
         "Chlorine (Cl)",
         "Fluorine (F)",
@@ -3185,7 +3185,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 15] Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
+      "text": "Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
       "options": [
         "Coordinate (Dative) covalent bond",
         "Electrovalent bond only",
@@ -3200,7 +3200,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 15] Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
+      "text": "Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
       "options": [
         "It is a non-polar covalent compound containing only molecules, no free ions.",
         "It has high melting point.",
@@ -3215,7 +3215,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 15] Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
+      "text": "Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
       "options": [
         "Pale blue precipitate dissolves to give a deep inky blue solution",
         "Chalky white precipitate",
@@ -3230,7 +3230,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 15] Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
+      "text": "Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
       "options": [
         "Zn(OH)₂ / Pb(OH)₂",
         "Fe(OH)₃",
@@ -3245,7 +3245,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 15] What is the mass of 3 mole(s) of CO₂ (C=12, O=16)?",
+      "text": "What is the mass of 3 mole(s) of CO₂ (C=12, O=16)?",
       "options": [
         "132 g",
         "66 g",
@@ -3260,7 +3260,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 15] In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 48 L of NH₃ at STP?",
+      "text": "In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 48 L of NH₃ at STP?",
       "options": [
         "24 L",
         "48 L",
@@ -3275,7 +3275,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "topic": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "difficulty": "Moderate",
-      "text": "[Set 15] During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
+      "text": "During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
       "options": [
         "Cu²⁺ ions enter solution (copper anode dissolves)",
         "Oxygen gas",
@@ -3290,7 +3290,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Metallurgy (Extraction of Aluminium & Alloys)",
       "topic": "Metallurgy (Extraction of Aluminium & Alloys)",
       "difficulty": "Moderate",
-      "text": "[Set 15] Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
+      "text": "Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
       "options": [
         "To lower the fusion temperature from 2050°C to ~950°C and increase conductivity",
         "To oxidise aluminium",
@@ -3305,7 +3305,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 15] Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
+      "text": "Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
       "options": [
         "Quicklime (CaO)",
         "Conc. H₂SO₄",
@@ -3320,7 +3320,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 15] Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
+      "text": "Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
       "options": [
         "Nitric oxide (NO)",
         "Nitrogen dioxide (NO₂)",
@@ -3335,7 +3335,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 15] Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
+      "text": "Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
       "options": [
         "Dehydrating agent",
         "Oxidising agent",
@@ -3350,7 +3350,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 15] What is the IUPAC name of CH₃-CH₂-COOH?",
+      "text": "What is the IUPAC name of CH₃-CH₂-COOH?",
       "options": [
         "Propanoic acid",
         "Ethanoic acid",
@@ -3365,7 +3365,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 15] Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
+      "text": "Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
       "options": [
         "Bromine in CCl₄",
         "Limewater",
@@ -3380,7 +3380,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 16] Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
+      "text": "Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
       "options": [
         "Increases",
         "Decreases",
@@ -3395,7 +3395,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 16] Which halogen has the highest Electron Affinity in Group 17?",
+      "text": "Which halogen has the highest Electron Affinity in Group 17?",
       "options": [
         "Chlorine (Cl)",
         "Fluorine (F)",
@@ -3410,7 +3410,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 16] Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
+      "text": "Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
       "options": [
         "Coordinate (Dative) covalent bond",
         "Electrovalent bond only",
@@ -3425,7 +3425,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 16] Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
+      "text": "Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
       "options": [
         "It is a non-polar covalent compound containing only molecules, no free ions.",
         "It has high melting point.",
@@ -3440,7 +3440,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 16] Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
+      "text": "Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
       "options": [
         "Pale blue precipitate dissolves to give a deep inky blue solution",
         "Chalky white precipitate",
@@ -3455,7 +3455,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 16] Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
+      "text": "Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
       "options": [
         "Zn(OH)₂ / Pb(OH)₂",
         "Fe(OH)₃",
@@ -3470,7 +3470,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 16] What is the mass of 4 mole(s) of CO₂ (C=12, O=16)?",
+      "text": "What is the mass of 4 mole(s) of CO₂ (C=12, O=16)?",
       "options": [
         "176 g",
         "88 g",
@@ -3485,7 +3485,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 16] In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 50 L of NH₃ at STP?",
+      "text": "In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 50 L of NH₃ at STP?",
       "options": [
         "25 L",
         "50 L",
@@ -3500,7 +3500,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "topic": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "difficulty": "Moderate",
-      "text": "[Set 16] During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
+      "text": "During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
       "options": [
         "Cu²⁺ ions enter solution (copper anode dissolves)",
         "Oxygen gas",
@@ -3515,7 +3515,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Metallurgy (Extraction of Aluminium & Alloys)",
       "topic": "Metallurgy (Extraction of Aluminium & Alloys)",
       "difficulty": "Moderate",
-      "text": "[Set 16] Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
+      "text": "Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
       "options": [
         "To lower the fusion temperature from 2050°C to ~950°C and increase conductivity",
         "To oxidise aluminium",
@@ -3530,7 +3530,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 16] Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
+      "text": "Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
       "options": [
         "Quicklime (CaO)",
         "Conc. H₂SO₄",
@@ -3545,7 +3545,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 16] Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
+      "text": "Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
       "options": [
         "Nitric oxide (NO)",
         "Nitrogen dioxide (NO₂)",
@@ -3560,7 +3560,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 16] Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
+      "text": "Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
       "options": [
         "Dehydrating agent",
         "Oxidising agent",
@@ -3575,7 +3575,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 16] What is the IUPAC name of CH₃-CH₂-COOH?",
+      "text": "What is the IUPAC name of CH₃-CH₂-COOH?",
       "options": [
         "Propanoic acid",
         "Ethanoic acid",
@@ -3590,7 +3590,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 16] Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
+      "text": "Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
       "options": [
         "Bromine in CCl₄",
         "Limewater",
@@ -3605,7 +3605,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 17] Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
+      "text": "Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
       "options": [
         "Increases",
         "Decreases",
@@ -3620,7 +3620,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 17] Which halogen has the highest Electron Affinity in Group 17?",
+      "text": "Which halogen has the highest Electron Affinity in Group 17?",
       "options": [
         "Chlorine (Cl)",
         "Fluorine (F)",
@@ -3635,7 +3635,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 17] Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
+      "text": "Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
       "options": [
         "Coordinate (Dative) covalent bond",
         "Electrovalent bond only",
@@ -3650,7 +3650,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 17] Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
+      "text": "Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
       "options": [
         "It is a non-polar covalent compound containing only molecules, no free ions.",
         "It has high melting point.",
@@ -3665,7 +3665,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 17] Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
+      "text": "Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
       "options": [
         "Pale blue precipitate dissolves to give a deep inky blue solution",
         "Chalky white precipitate",
@@ -3680,7 +3680,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 17] Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
+      "text": "Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
       "options": [
         "Zn(OH)₂ / Pb(OH)₂",
         "Fe(OH)₃",
@@ -3695,7 +3695,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 17] What is the mass of 1 mole(s) of CO₂ (C=12, O=16)?",
+      "text": "What is the mass of 1 mole(s) of CO₂ (C=12, O=16)?",
       "options": [
         "44 g",
         "22 g",
@@ -3710,7 +3710,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 17] In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 52 L of NH₃ at STP?",
+      "text": "In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 52 L of NH₃ at STP?",
       "options": [
         "26 L",
         "52 L",
@@ -3725,7 +3725,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "topic": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "difficulty": "Moderate",
-      "text": "[Set 17] During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
+      "text": "During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
       "options": [
         "Cu²⁺ ions enter solution (copper anode dissolves)",
         "Oxygen gas",
@@ -3740,7 +3740,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Metallurgy (Extraction of Aluminium & Alloys)",
       "topic": "Metallurgy (Extraction of Aluminium & Alloys)",
       "difficulty": "Moderate",
-      "text": "[Set 17] Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
+      "text": "Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
       "options": [
         "To lower the fusion temperature from 2050°C to ~950°C and increase conductivity",
         "To oxidise aluminium",
@@ -3755,7 +3755,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 17] Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
+      "text": "Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
       "options": [
         "Quicklime (CaO)",
         "Conc. H₂SO₄",
@@ -3770,7 +3770,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 17] Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
+      "text": "Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
       "options": [
         "Nitric oxide (NO)",
         "Nitrogen dioxide (NO₂)",
@@ -3785,7 +3785,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 17] Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
+      "text": "Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
       "options": [
         "Dehydrating agent",
         "Oxidising agent",
@@ -3800,7 +3800,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 17] What is the IUPAC name of CH₃-CH₂-COOH?",
+      "text": "What is the IUPAC name of CH₃-CH₂-COOH?",
       "options": [
         "Propanoic acid",
         "Ethanoic acid",
@@ -3815,7 +3815,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 17] Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
+      "text": "Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
       "options": [
         "Bromine in CCl₄",
         "Limewater",
@@ -3830,7 +3830,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 18] Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
+      "text": "Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
       "options": [
         "Increases",
         "Decreases",
@@ -3845,7 +3845,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 18] Which halogen has the highest Electron Affinity in Group 17?",
+      "text": "Which halogen has the highest Electron Affinity in Group 17?",
       "options": [
         "Chlorine (Cl)",
         "Fluorine (F)",
@@ -3860,7 +3860,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 18] Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
+      "text": "Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
       "options": [
         "Coordinate (Dative) covalent bond",
         "Electrovalent bond only",
@@ -3875,7 +3875,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 18] Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
+      "text": "Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
       "options": [
         "It is a non-polar covalent compound containing only molecules, no free ions.",
         "It has high melting point.",
@@ -3890,7 +3890,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 18] Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
+      "text": "Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
       "options": [
         "Pale blue precipitate dissolves to give a deep inky blue solution",
         "Chalky white precipitate",
@@ -3905,7 +3905,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 18] Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
+      "text": "Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
       "options": [
         "Zn(OH)₂ / Pb(OH)₂",
         "Fe(OH)₃",
@@ -3920,7 +3920,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 18] What is the mass of 2 mole(s) of CO₂ (C=12, O=16)?",
+      "text": "What is the mass of 2 mole(s) of CO₂ (C=12, O=16)?",
       "options": [
         "88 g",
         "44 g",
@@ -3935,7 +3935,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 18] In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 54 L of NH₃ at STP?",
+      "text": "In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 54 L of NH₃ at STP?",
       "options": [
         "27 L",
         "54 L",
@@ -3950,7 +3950,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "topic": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "difficulty": "Moderate",
-      "text": "[Set 18] During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
+      "text": "During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
       "options": [
         "Cu²⁺ ions enter solution (copper anode dissolves)",
         "Oxygen gas",
@@ -3965,7 +3965,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Metallurgy (Extraction of Aluminium & Alloys)",
       "topic": "Metallurgy (Extraction of Aluminium & Alloys)",
       "difficulty": "Moderate",
-      "text": "[Set 18] Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
+      "text": "Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
       "options": [
         "To lower the fusion temperature from 2050°C to ~950°C and increase conductivity",
         "To oxidise aluminium",
@@ -3980,7 +3980,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 18] Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
+      "text": "Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
       "options": [
         "Quicklime (CaO)",
         "Conc. H₂SO₄",
@@ -3995,7 +3995,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 18] Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
+      "text": "Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
       "options": [
         "Nitric oxide (NO)",
         "Nitrogen dioxide (NO₂)",
@@ -4010,7 +4010,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 18] Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
+      "text": "Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
       "options": [
         "Dehydrating agent",
         "Oxidising agent",
@@ -4025,7 +4025,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 18] What is the IUPAC name of CH₃-CH₂-COOH?",
+      "text": "What is the IUPAC name of CH₃-CH₂-COOH?",
       "options": [
         "Propanoic acid",
         "Ethanoic acid",
@@ -4040,7 +4040,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 18] Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
+      "text": "Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
       "options": [
         "Bromine in CCl₄",
         "Limewater",
@@ -4055,7 +4055,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 19] Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
+      "text": "Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
       "options": [
         "Increases",
         "Decreases",
@@ -4070,7 +4070,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 19] Which halogen has the highest Electron Affinity in Group 17?",
+      "text": "Which halogen has the highest Electron Affinity in Group 17?",
       "options": [
         "Chlorine (Cl)",
         "Fluorine (F)",
@@ -4085,7 +4085,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 19] Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
+      "text": "Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
       "options": [
         "Coordinate (Dative) covalent bond",
         "Electrovalent bond only",
@@ -4100,7 +4100,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 19] Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
+      "text": "Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
       "options": [
         "It is a non-polar covalent compound containing only molecules, no free ions.",
         "It has high melting point.",
@@ -4115,7 +4115,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 19] Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
+      "text": "Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
       "options": [
         "Pale blue precipitate dissolves to give a deep inky blue solution",
         "Chalky white precipitate",
@@ -4130,7 +4130,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 19] Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
+      "text": "Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
       "options": [
         "Zn(OH)₂ / Pb(OH)₂",
         "Fe(OH)₃",
@@ -4145,7 +4145,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 19] What is the mass of 3 mole(s) of CO₂ (C=12, O=16)?",
+      "text": "What is the mass of 3 mole(s) of CO₂ (C=12, O=16)?",
       "options": [
         "132 g",
         "66 g",
@@ -4160,7 +4160,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 19] In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 56 L of NH₃ at STP?",
+      "text": "In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 56 L of NH₃ at STP?",
       "options": [
         "28 L",
         "56 L",
@@ -4175,7 +4175,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "topic": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "difficulty": "Moderate",
-      "text": "[Set 19] During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
+      "text": "During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
       "options": [
         "Cu²⁺ ions enter solution (copper anode dissolves)",
         "Oxygen gas",
@@ -4190,7 +4190,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Metallurgy (Extraction of Aluminium & Alloys)",
       "topic": "Metallurgy (Extraction of Aluminium & Alloys)",
       "difficulty": "Moderate",
-      "text": "[Set 19] Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
+      "text": "Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
       "options": [
         "To lower the fusion temperature from 2050°C to ~950°C and increase conductivity",
         "To oxidise aluminium",
@@ -4205,7 +4205,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 19] Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
+      "text": "Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
       "options": [
         "Quicklime (CaO)",
         "Conc. H₂SO₄",
@@ -4220,7 +4220,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 19] Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
+      "text": "Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
       "options": [
         "Nitric oxide (NO)",
         "Nitrogen dioxide (NO₂)",
@@ -4235,7 +4235,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 19] Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
+      "text": "Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
       "options": [
         "Dehydrating agent",
         "Oxidising agent",
@@ -4250,7 +4250,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 19] What is the IUPAC name of CH₃-CH₂-COOH?",
+      "text": "What is the IUPAC name of CH₃-CH₂-COOH?",
       "options": [
         "Propanoic acid",
         "Ethanoic acid",
@@ -4265,7 +4265,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 19] Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
+      "text": "Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
       "options": [
         "Bromine in CCl₄",
         "Limewater",
@@ -4280,7 +4280,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 20] Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
+      "text": "Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
       "options": [
         "Increases",
         "Decreases",
@@ -4295,7 +4295,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 20] Which halogen has the highest Electron Affinity in Group 17?",
+      "text": "Which halogen has the highest Electron Affinity in Group 17?",
       "options": [
         "Chlorine (Cl)",
         "Fluorine (F)",
@@ -4310,7 +4310,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 20] Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
+      "text": "Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
       "options": [
         "Coordinate (Dative) covalent bond",
         "Electrovalent bond only",
@@ -4325,7 +4325,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 20] Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
+      "text": "Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
       "options": [
         "It is a non-polar covalent compound containing only molecules, no free ions.",
         "It has high melting point.",
@@ -4340,7 +4340,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 20] Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
+      "text": "Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
       "options": [
         "Pale blue precipitate dissolves to give a deep inky blue solution",
         "Chalky white precipitate",
@@ -4355,7 +4355,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 20] Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
+      "text": "Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
       "options": [
         "Zn(OH)₂ / Pb(OH)₂",
         "Fe(OH)₃",
@@ -4370,7 +4370,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 20] What is the mass of 4 mole(s) of CO₂ (C=12, O=16)?",
+      "text": "What is the mass of 4 mole(s) of CO₂ (C=12, O=16)?",
       "options": [
         "176 g",
         "88 g",
@@ -4385,7 +4385,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 20] In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 58 L of NH₃ at STP?",
+      "text": "In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 58 L of NH₃ at STP?",
       "options": [
         "29 L",
         "58 L",
@@ -4400,7 +4400,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "topic": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "difficulty": "Moderate",
-      "text": "[Set 20] During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
+      "text": "During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
       "options": [
         "Cu²⁺ ions enter solution (copper anode dissolves)",
         "Oxygen gas",
@@ -4415,7 +4415,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Metallurgy (Extraction of Aluminium & Alloys)",
       "topic": "Metallurgy (Extraction of Aluminium & Alloys)",
       "difficulty": "Moderate",
-      "text": "[Set 20] Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
+      "text": "Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
       "options": [
         "To lower the fusion temperature from 2050°C to ~950°C and increase conductivity",
         "To oxidise aluminium",
@@ -4430,7 +4430,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 20] Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
+      "text": "Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
       "options": [
         "Quicklime (CaO)",
         "Conc. H₂SO₄",
@@ -4445,7 +4445,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 20] Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
+      "text": "Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
       "options": [
         "Nitric oxide (NO)",
         "Nitrogen dioxide (NO₂)",
@@ -4460,7 +4460,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 20] Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
+      "text": "Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
       "options": [
         "Dehydrating agent",
         "Oxidising agent",
@@ -4475,7 +4475,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 20] What is the IUPAC name of CH₃-CH₂-COOH?",
+      "text": "What is the IUPAC name of CH₃-CH₂-COOH?",
       "options": [
         "Propanoic acid",
         "Ethanoic acid",
@@ -4490,7 +4490,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 20] Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
+      "text": "Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
       "options": [
         "Bromine in CCl₄",
         "Limewater",
@@ -4505,7 +4505,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 21] Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
+      "text": "Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
       "options": [
         "Increases",
         "Decreases",
@@ -4520,7 +4520,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 21] Which halogen has the highest Electron Affinity in Group 17?",
+      "text": "Which halogen has the highest Electron Affinity in Group 17?",
       "options": [
         "Chlorine (Cl)",
         "Fluorine (F)",
@@ -4535,7 +4535,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 21] Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
+      "text": "Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
       "options": [
         "Coordinate (Dative) covalent bond",
         "Electrovalent bond only",
@@ -4550,7 +4550,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 21] Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
+      "text": "Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
       "options": [
         "It is a non-polar covalent compound containing only molecules, no free ions.",
         "It has high melting point.",
@@ -4565,7 +4565,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 21] Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
+      "text": "Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
       "options": [
         "Pale blue precipitate dissolves to give a deep inky blue solution",
         "Chalky white precipitate",
@@ -4580,7 +4580,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 21] Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
+      "text": "Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
       "options": [
         "Zn(OH)₂ / Pb(OH)₂",
         "Fe(OH)₃",
@@ -4595,7 +4595,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 21] What is the mass of 1 mole(s) of CO₂ (C=12, O=16)?",
+      "text": "What is the mass of 1 mole(s) of CO₂ (C=12, O=16)?",
       "options": [
         "44 g",
         "22 g",
@@ -4610,7 +4610,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 21] In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 60 L of NH₃ at STP?",
+      "text": "In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 60 L of NH₃ at STP?",
       "options": [
         "30 L",
         "60 L",
@@ -4625,7 +4625,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "topic": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "difficulty": "Moderate",
-      "text": "[Set 21] During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
+      "text": "During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
       "options": [
         "Cu²⁺ ions enter solution (copper anode dissolves)",
         "Oxygen gas",
@@ -4640,7 +4640,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Metallurgy (Extraction of Aluminium & Alloys)",
       "topic": "Metallurgy (Extraction of Aluminium & Alloys)",
       "difficulty": "Moderate",
-      "text": "[Set 21] Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
+      "text": "Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
       "options": [
         "To lower the fusion temperature from 2050°C to ~950°C and increase conductivity",
         "To oxidise aluminium",
@@ -4655,7 +4655,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 21] Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
+      "text": "Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
       "options": [
         "Quicklime (CaO)",
         "Conc. H₂SO₄",
@@ -4670,7 +4670,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 21] Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
+      "text": "Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
       "options": [
         "Nitric oxide (NO)",
         "Nitrogen dioxide (NO₂)",
@@ -4685,7 +4685,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 21] Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
+      "text": "Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
       "options": [
         "Dehydrating agent",
         "Oxidising agent",
@@ -4700,7 +4700,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 21] What is the IUPAC name of CH₃-CH₂-COOH?",
+      "text": "What is the IUPAC name of CH₃-CH₂-COOH?",
       "options": [
         "Propanoic acid",
         "Ethanoic acid",
@@ -4715,7 +4715,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 21] Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
+      "text": "Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
       "options": [
         "Bromine in CCl₄",
         "Limewater",
@@ -4730,7 +4730,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 22] Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
+      "text": "Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
       "options": [
         "Increases",
         "Decreases",
@@ -4745,7 +4745,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 22] Which halogen has the highest Electron Affinity in Group 17?",
+      "text": "Which halogen has the highest Electron Affinity in Group 17?",
       "options": [
         "Chlorine (Cl)",
         "Fluorine (F)",
@@ -4760,7 +4760,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 22] Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
+      "text": "Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
       "options": [
         "Coordinate (Dative) covalent bond",
         "Electrovalent bond only",
@@ -4775,7 +4775,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 22] Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
+      "text": "Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
       "options": [
         "It is a non-polar covalent compound containing only molecules, no free ions.",
         "It has high melting point.",
@@ -4790,7 +4790,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 22] Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
+      "text": "Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
       "options": [
         "Pale blue precipitate dissolves to give a deep inky blue solution",
         "Chalky white precipitate",
@@ -4805,7 +4805,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 22] Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
+      "text": "Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
       "options": [
         "Zn(OH)₂ / Pb(OH)₂",
         "Fe(OH)₃",
@@ -4820,7 +4820,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 22] What is the mass of 2 mole(s) of CO₂ (C=12, O=16)?",
+      "text": "What is the mass of 2 mole(s) of CO₂ (C=12, O=16)?",
       "options": [
         "88 g",
         "44 g",
@@ -4835,7 +4835,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 22] In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 62 L of NH₃ at STP?",
+      "text": "In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 62 L of NH₃ at STP?",
       "options": [
         "31 L",
         "62 L",
@@ -4850,7 +4850,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "topic": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "difficulty": "Moderate",
-      "text": "[Set 22] During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
+      "text": "During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
       "options": [
         "Cu²⁺ ions enter solution (copper anode dissolves)",
         "Oxygen gas",
@@ -4865,7 +4865,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Metallurgy (Extraction of Aluminium & Alloys)",
       "topic": "Metallurgy (Extraction of Aluminium & Alloys)",
       "difficulty": "Moderate",
-      "text": "[Set 22] Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
+      "text": "Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
       "options": [
         "To lower the fusion temperature from 2050°C to ~950°C and increase conductivity",
         "To oxidise aluminium",
@@ -4880,7 +4880,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 22] Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
+      "text": "Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
       "options": [
         "Quicklime (CaO)",
         "Conc. H₂SO₄",
@@ -4895,7 +4895,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 22] Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
+      "text": "Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
       "options": [
         "Nitric oxide (NO)",
         "Nitrogen dioxide (NO₂)",
@@ -4910,7 +4910,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 22] Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
+      "text": "Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
       "options": [
         "Dehydrating agent",
         "Oxidising agent",
@@ -4925,7 +4925,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 22] What is the IUPAC name of CH₃-CH₂-COOH?",
+      "text": "What is the IUPAC name of CH₃-CH₂-COOH?",
       "options": [
         "Propanoic acid",
         "Ethanoic acid",
@@ -4940,7 +4940,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 22] Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
+      "text": "Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
       "options": [
         "Bromine in CCl₄",
         "Limewater",
@@ -4955,7 +4955,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 23] Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
+      "text": "Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
       "options": [
         "Increases",
         "Decreases",
@@ -4970,7 +4970,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 23] Which halogen has the highest Electron Affinity in Group 17?",
+      "text": "Which halogen has the highest Electron Affinity in Group 17?",
       "options": [
         "Chlorine (Cl)",
         "Fluorine (F)",
@@ -4985,7 +4985,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 23] Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
+      "text": "Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
       "options": [
         "Coordinate (Dative) covalent bond",
         "Electrovalent bond only",
@@ -5000,7 +5000,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 23] Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
+      "text": "Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
       "options": [
         "It is a non-polar covalent compound containing only molecules, no free ions.",
         "It has high melting point.",
@@ -5015,7 +5015,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 23] Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
+      "text": "Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
       "options": [
         "Pale blue precipitate dissolves to give a deep inky blue solution",
         "Chalky white precipitate",
@@ -5030,7 +5030,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 23] Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
+      "text": "Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
       "options": [
         "Zn(OH)₂ / Pb(OH)₂",
         "Fe(OH)₃",
@@ -5045,7 +5045,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 23] What is the mass of 3 mole(s) of CO₂ (C=12, O=16)?",
+      "text": "What is the mass of 3 mole(s) of CO₂ (C=12, O=16)?",
       "options": [
         "132 g",
         "66 g",
@@ -5060,7 +5060,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 23] In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 64 L of NH₃ at STP?",
+      "text": "In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 64 L of NH₃ at STP?",
       "options": [
         "32 L",
         "64 L",
@@ -5075,7 +5075,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "topic": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "difficulty": "Moderate",
-      "text": "[Set 23] During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
+      "text": "During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
       "options": [
         "Cu²⁺ ions enter solution (copper anode dissolves)",
         "Oxygen gas",
@@ -5090,7 +5090,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Metallurgy (Extraction of Aluminium & Alloys)",
       "topic": "Metallurgy (Extraction of Aluminium & Alloys)",
       "difficulty": "Moderate",
-      "text": "[Set 23] Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
+      "text": "Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
       "options": [
         "To lower the fusion temperature from 2050°C to ~950°C and increase conductivity",
         "To oxidise aluminium",
@@ -5105,7 +5105,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 23] Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
+      "text": "Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
       "options": [
         "Quicklime (CaO)",
         "Conc. H₂SO₄",
@@ -5120,7 +5120,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 23] Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
+      "text": "Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
       "options": [
         "Nitric oxide (NO)",
         "Nitrogen dioxide (NO₂)",
@@ -5135,7 +5135,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 23] Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
+      "text": "Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
       "options": [
         "Dehydrating agent",
         "Oxidising agent",
@@ -5150,7 +5150,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 23] What is the IUPAC name of CH₃-CH₂-COOH?",
+      "text": "What is the IUPAC name of CH₃-CH₂-COOH?",
       "options": [
         "Propanoic acid",
         "Ethanoic acid",
@@ -5165,7 +5165,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 23] Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
+      "text": "Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
       "options": [
         "Bromine in CCl₄",
         "Limewater",
@@ -5180,7 +5180,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 24] Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
+      "text": "Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
       "options": [
         "Increases",
         "Decreases",
@@ -5195,7 +5195,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 24] Which halogen has the highest Electron Affinity in Group 17?",
+      "text": "Which halogen has the highest Electron Affinity in Group 17?",
       "options": [
         "Chlorine (Cl)",
         "Fluorine (F)",
@@ -5210,7 +5210,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 24] Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
+      "text": "Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
       "options": [
         "Coordinate (Dative) covalent bond",
         "Electrovalent bond only",
@@ -5225,7 +5225,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 24] Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
+      "text": "Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
       "options": [
         "It is a non-polar covalent compound containing only molecules, no free ions.",
         "It has high melting point.",
@@ -5240,7 +5240,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 24] Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
+      "text": "Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
       "options": [
         "Pale blue precipitate dissolves to give a deep inky blue solution",
         "Chalky white precipitate",
@@ -5255,7 +5255,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 24] Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
+      "text": "Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
       "options": [
         "Zn(OH)₂ / Pb(OH)₂",
         "Fe(OH)₃",
@@ -5270,7 +5270,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 24] What is the mass of 4 mole(s) of CO₂ (C=12, O=16)?",
+      "text": "What is the mass of 4 mole(s) of CO₂ (C=12, O=16)?",
       "options": [
         "176 g",
         "88 g",
@@ -5285,7 +5285,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 24] In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 66 L of NH₃ at STP?",
+      "text": "In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 66 L of NH₃ at STP?",
       "options": [
         "33 L",
         "66 L",
@@ -5300,7 +5300,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "topic": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "difficulty": "Moderate",
-      "text": "[Set 24] During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
+      "text": "During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
       "options": [
         "Cu²⁺ ions enter solution (copper anode dissolves)",
         "Oxygen gas",
@@ -5315,7 +5315,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Metallurgy (Extraction of Aluminium & Alloys)",
       "topic": "Metallurgy (Extraction of Aluminium & Alloys)",
       "difficulty": "Moderate",
-      "text": "[Set 24] Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
+      "text": "Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
       "options": [
         "To lower the fusion temperature from 2050°C to ~950°C and increase conductivity",
         "To oxidise aluminium",
@@ -5330,7 +5330,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 24] Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
+      "text": "Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
       "options": [
         "Quicklime (CaO)",
         "Conc. H₂SO₄",
@@ -5345,7 +5345,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 24] Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
+      "text": "Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
       "options": [
         "Nitric oxide (NO)",
         "Nitrogen dioxide (NO₂)",
@@ -5360,7 +5360,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 24] Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
+      "text": "Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
       "options": [
         "Dehydrating agent",
         "Oxidising agent",
@@ -5375,7 +5375,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 24] What is the IUPAC name of CH₃-CH₂-COOH?",
+      "text": "What is the IUPAC name of CH₃-CH₂-COOH?",
       "options": [
         "Propanoic acid",
         "Ethanoic acid",
@@ -5390,7 +5390,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 24] Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
+      "text": "Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
       "options": [
         "Bromine in CCl₄",
         "Limewater",
@@ -5405,7 +5405,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 25] Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
+      "text": "Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
       "options": [
         "Increases",
         "Decreases",
@@ -5420,7 +5420,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 25] Which halogen has the highest Electron Affinity in Group 17?",
+      "text": "Which halogen has the highest Electron Affinity in Group 17?",
       "options": [
         "Chlorine (Cl)",
         "Fluorine (F)",
@@ -5435,7 +5435,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 25] Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
+      "text": "Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
       "options": [
         "Coordinate (Dative) covalent bond",
         "Electrovalent bond only",
@@ -5450,7 +5450,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 25] Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
+      "text": "Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
       "options": [
         "It is a non-polar covalent compound containing only molecules, no free ions.",
         "It has high melting point.",
@@ -5465,7 +5465,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 25] Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
+      "text": "Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
       "options": [
         "Pale blue precipitate dissolves to give a deep inky blue solution",
         "Chalky white precipitate",
@@ -5480,7 +5480,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 25] Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
+      "text": "Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
       "options": [
         "Zn(OH)₂ / Pb(OH)₂",
         "Fe(OH)₃",
@@ -5495,7 +5495,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 25] What is the mass of 1 mole(s) of CO₂ (C=12, O=16)?",
+      "text": "What is the mass of 1 mole(s) of CO₂ (C=12, O=16)?",
       "options": [
         "44 g",
         "22 g",
@@ -5510,7 +5510,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 25] In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 68 L of NH₃ at STP?",
+      "text": "In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 68 L of NH₃ at STP?",
       "options": [
         "34 L",
         "68 L",
@@ -5525,7 +5525,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "topic": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "difficulty": "Moderate",
-      "text": "[Set 25] During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
+      "text": "During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
       "options": [
         "Cu²⁺ ions enter solution (copper anode dissolves)",
         "Oxygen gas",
@@ -5540,7 +5540,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Metallurgy (Extraction of Aluminium & Alloys)",
       "topic": "Metallurgy (Extraction of Aluminium & Alloys)",
       "difficulty": "Moderate",
-      "text": "[Set 25] Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
+      "text": "Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
       "options": [
         "To lower the fusion temperature from 2050°C to ~950°C and increase conductivity",
         "To oxidise aluminium",
@@ -5555,7 +5555,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 25] Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
+      "text": "Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
       "options": [
         "Quicklime (CaO)",
         "Conc. H₂SO₄",
@@ -5570,7 +5570,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 25] Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
+      "text": "Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
       "options": [
         "Nitric oxide (NO)",
         "Nitrogen dioxide (NO₂)",
@@ -5585,7 +5585,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 25] Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
+      "text": "Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
       "options": [
         "Dehydrating agent",
         "Oxidising agent",
@@ -5600,7 +5600,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 25] What is the IUPAC name of CH₃-CH₂-COOH?",
+      "text": "What is the IUPAC name of CH₃-CH₂-COOH?",
       "options": [
         "Propanoic acid",
         "Ethanoic acid",
@@ -5615,7 +5615,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 25] Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
+      "text": "Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
       "options": [
         "Bromine in CCl₄",
         "Limewater",
@@ -5630,7 +5630,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 26] Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
+      "text": "Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
       "options": [
         "Increases",
         "Decreases",
@@ -5645,7 +5645,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 26] Which halogen has the highest Electron Affinity in Group 17?",
+      "text": "Which halogen has the highest Electron Affinity in Group 17?",
       "options": [
         "Chlorine (Cl)",
         "Fluorine (F)",
@@ -5660,7 +5660,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 26] Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
+      "text": "Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
       "options": [
         "Coordinate (Dative) covalent bond",
         "Electrovalent bond only",
@@ -5675,7 +5675,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 26] Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
+      "text": "Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
       "options": [
         "It is a non-polar covalent compound containing only molecules, no free ions.",
         "It has high melting point.",
@@ -5690,7 +5690,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 26] Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
+      "text": "Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
       "options": [
         "Pale blue precipitate dissolves to give a deep inky blue solution",
         "Chalky white precipitate",
@@ -5705,7 +5705,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 26] Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
+      "text": "Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
       "options": [
         "Zn(OH)₂ / Pb(OH)₂",
         "Fe(OH)₃",
@@ -5720,7 +5720,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 26] What is the mass of 2 mole(s) of CO₂ (C=12, O=16)?",
+      "text": "What is the mass of 2 mole(s) of CO₂ (C=12, O=16)?",
       "options": [
         "88 g",
         "44 g",
@@ -5735,7 +5735,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 26] In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 70 L of NH₃ at STP?",
+      "text": "In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 70 L of NH₃ at STP?",
       "options": [
         "35 L",
         "70 L",
@@ -5750,7 +5750,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "topic": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "difficulty": "Moderate",
-      "text": "[Set 26] During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
+      "text": "During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
       "options": [
         "Cu²⁺ ions enter solution (copper anode dissolves)",
         "Oxygen gas",
@@ -5765,7 +5765,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Metallurgy (Extraction of Aluminium & Alloys)",
       "topic": "Metallurgy (Extraction of Aluminium & Alloys)",
       "difficulty": "Moderate",
-      "text": "[Set 26] Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
+      "text": "Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
       "options": [
         "To lower the fusion temperature from 2050°C to ~950°C and increase conductivity",
         "To oxidise aluminium",
@@ -5780,7 +5780,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 26] Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
+      "text": "Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
       "options": [
         "Quicklime (CaO)",
         "Conc. H₂SO₄",
@@ -5795,7 +5795,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 26] Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
+      "text": "Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
       "options": [
         "Nitric oxide (NO)",
         "Nitrogen dioxide (NO₂)",
@@ -5810,7 +5810,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 26] Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
+      "text": "Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
       "options": [
         "Dehydrating agent",
         "Oxidising agent",
@@ -5825,7 +5825,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 26] What is the IUPAC name of CH₃-CH₂-COOH?",
+      "text": "What is the IUPAC name of CH₃-CH₂-COOH?",
       "options": [
         "Propanoic acid",
         "Ethanoic acid",
@@ -5840,7 +5840,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 26] Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
+      "text": "Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
       "options": [
         "Bromine in CCl₄",
         "Limewater",
@@ -5855,7 +5855,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 27] Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
+      "text": "Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
       "options": [
         "Increases",
         "Decreases",
@@ -5870,7 +5870,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 27] Which halogen has the highest Electron Affinity in Group 17?",
+      "text": "Which halogen has the highest Electron Affinity in Group 17?",
       "options": [
         "Chlorine (Cl)",
         "Fluorine (F)",
@@ -5885,7 +5885,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 27] Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
+      "text": "Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
       "options": [
         "Coordinate (Dative) covalent bond",
         "Electrovalent bond only",
@@ -5900,7 +5900,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 27] Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
+      "text": "Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
       "options": [
         "It is a non-polar covalent compound containing only molecules, no free ions.",
         "It has high melting point.",
@@ -5915,7 +5915,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 27] Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
+      "text": "Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
       "options": [
         "Pale blue precipitate dissolves to give a deep inky blue solution",
         "Chalky white precipitate",
@@ -5930,7 +5930,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 27] Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
+      "text": "Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
       "options": [
         "Zn(OH)₂ / Pb(OH)₂",
         "Fe(OH)₃",
@@ -5945,7 +5945,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 27] What is the mass of 3 mole(s) of CO₂ (C=12, O=16)?",
+      "text": "What is the mass of 3 mole(s) of CO₂ (C=12, O=16)?",
       "options": [
         "132 g",
         "66 g",
@@ -5960,7 +5960,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 27] In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 72 L of NH₃ at STP?",
+      "text": "In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 72 L of NH₃ at STP?",
       "options": [
         "36 L",
         "72 L",
@@ -5975,7 +5975,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "topic": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "difficulty": "Moderate",
-      "text": "[Set 27] During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
+      "text": "During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
       "options": [
         "Cu²⁺ ions enter solution (copper anode dissolves)",
         "Oxygen gas",
@@ -5990,7 +5990,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Metallurgy (Extraction of Aluminium & Alloys)",
       "topic": "Metallurgy (Extraction of Aluminium & Alloys)",
       "difficulty": "Moderate",
-      "text": "[Set 27] Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
+      "text": "Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
       "options": [
         "To lower the fusion temperature from 2050°C to ~950°C and increase conductivity",
         "To oxidise aluminium",
@@ -6005,7 +6005,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 27] Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
+      "text": "Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
       "options": [
         "Quicklime (CaO)",
         "Conc. H₂SO₄",
@@ -6020,7 +6020,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 27] Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
+      "text": "Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
       "options": [
         "Nitric oxide (NO)",
         "Nitrogen dioxide (NO₂)",
@@ -6035,7 +6035,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 27] Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
+      "text": "Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
       "options": [
         "Dehydrating agent",
         "Oxidising agent",
@@ -6050,7 +6050,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 27] What is the IUPAC name of CH₃-CH₂-COOH?",
+      "text": "What is the IUPAC name of CH₃-CH₂-COOH?",
       "options": [
         "Propanoic acid",
         "Ethanoic acid",
@@ -6065,7 +6065,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 27] Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
+      "text": "Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
       "options": [
         "Bromine in CCl₄",
         "Limewater",
@@ -6080,7 +6080,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 28] Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
+      "text": "Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
       "options": [
         "Increases",
         "Decreases",
@@ -6095,7 +6095,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 28] Which halogen has the highest Electron Affinity in Group 17?",
+      "text": "Which halogen has the highest Electron Affinity in Group 17?",
       "options": [
         "Chlorine (Cl)",
         "Fluorine (F)",
@@ -6110,7 +6110,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 28] Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
+      "text": "Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
       "options": [
         "Coordinate (Dative) covalent bond",
         "Electrovalent bond only",
@@ -6125,7 +6125,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 28] Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
+      "text": "Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
       "options": [
         "It is a non-polar covalent compound containing only molecules, no free ions.",
         "It has high melting point.",
@@ -6140,7 +6140,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 28] Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
+      "text": "Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
       "options": [
         "Pale blue precipitate dissolves to give a deep inky blue solution",
         "Chalky white precipitate",
@@ -6155,7 +6155,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 28] Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
+      "text": "Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
       "options": [
         "Zn(OH)₂ / Pb(OH)₂",
         "Fe(OH)₃",
@@ -6170,7 +6170,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 28] What is the mass of 4 mole(s) of CO₂ (C=12, O=16)?",
+      "text": "What is the mass of 4 mole(s) of CO₂ (C=12, O=16)?",
       "options": [
         "176 g",
         "88 g",
@@ -6185,7 +6185,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 28] In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 74 L of NH₃ at STP?",
+      "text": "In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 74 L of NH₃ at STP?",
       "options": [
         "37 L",
         "74 L",
@@ -6200,7 +6200,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "topic": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "difficulty": "Moderate",
-      "text": "[Set 28] During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
+      "text": "During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
       "options": [
         "Cu²⁺ ions enter solution (copper anode dissolves)",
         "Oxygen gas",
@@ -6215,7 +6215,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Metallurgy (Extraction of Aluminium & Alloys)",
       "topic": "Metallurgy (Extraction of Aluminium & Alloys)",
       "difficulty": "Moderate",
-      "text": "[Set 28] Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
+      "text": "Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
       "options": [
         "To lower the fusion temperature from 2050°C to ~950°C and increase conductivity",
         "To oxidise aluminium",
@@ -6230,7 +6230,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 28] Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
+      "text": "Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
       "options": [
         "Quicklime (CaO)",
         "Conc. H₂SO₄",
@@ -6245,7 +6245,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 28] Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
+      "text": "Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
       "options": [
         "Nitric oxide (NO)",
         "Nitrogen dioxide (NO₂)",
@@ -6260,7 +6260,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 28] Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
+      "text": "Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
       "options": [
         "Dehydrating agent",
         "Oxidising agent",
@@ -6275,7 +6275,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 28] What is the IUPAC name of CH₃-CH₂-COOH?",
+      "text": "What is the IUPAC name of CH₃-CH₂-COOH?",
       "options": [
         "Propanoic acid",
         "Ethanoic acid",
@@ -6290,7 +6290,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 28] Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
+      "text": "Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
       "options": [
         "Bromine in CCl₄",
         "Limewater",
@@ -6305,7 +6305,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 29] Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
+      "text": "Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
       "options": [
         "Increases",
         "Decreases",
@@ -6320,7 +6320,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 29] Which halogen has the highest Electron Affinity in Group 17?",
+      "text": "Which halogen has the highest Electron Affinity in Group 17?",
       "options": [
         "Chlorine (Cl)",
         "Fluorine (F)",
@@ -6335,7 +6335,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 29] Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
+      "text": "Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
       "options": [
         "Coordinate (Dative) covalent bond",
         "Electrovalent bond only",
@@ -6350,7 +6350,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 29] Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
+      "text": "Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
       "options": [
         "It is a non-polar covalent compound containing only molecules, no free ions.",
         "It has high melting point.",
@@ -6365,7 +6365,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 29] Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
+      "text": "Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
       "options": [
         "Pale blue precipitate dissolves to give a deep inky blue solution",
         "Chalky white precipitate",
@@ -6380,7 +6380,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 29] Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
+      "text": "Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
       "options": [
         "Zn(OH)₂ / Pb(OH)₂",
         "Fe(OH)₃",
@@ -6395,7 +6395,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 29] What is the mass of 1 mole(s) of CO₂ (C=12, O=16)?",
+      "text": "What is the mass of 1 mole(s) of CO₂ (C=12, O=16)?",
       "options": [
         "44 g",
         "22 g",
@@ -6410,7 +6410,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 29] In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 76 L of NH₃ at STP?",
+      "text": "In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 76 L of NH₃ at STP?",
       "options": [
         "38 L",
         "76 L",
@@ -6425,7 +6425,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "topic": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "difficulty": "Moderate",
-      "text": "[Set 29] During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
+      "text": "During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
       "options": [
         "Cu²⁺ ions enter solution (copper anode dissolves)",
         "Oxygen gas",
@@ -6440,7 +6440,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Metallurgy (Extraction of Aluminium & Alloys)",
       "topic": "Metallurgy (Extraction of Aluminium & Alloys)",
       "difficulty": "Moderate",
-      "text": "[Set 29] Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
+      "text": "Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
       "options": [
         "To lower the fusion temperature from 2050°C to ~950°C and increase conductivity",
         "To oxidise aluminium",
@@ -6455,7 +6455,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 29] Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
+      "text": "Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
       "options": [
         "Quicklime (CaO)",
         "Conc. H₂SO₄",
@@ -6470,7 +6470,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 29] Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
+      "text": "Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
       "options": [
         "Nitric oxide (NO)",
         "Nitrogen dioxide (NO₂)",
@@ -6485,7 +6485,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 29] Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
+      "text": "Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
       "options": [
         "Dehydrating agent",
         "Oxidising agent",
@@ -6500,7 +6500,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 29] What is the IUPAC name of CH₃-CH₂-COOH?",
+      "text": "What is the IUPAC name of CH₃-CH₂-COOH?",
       "options": [
         "Propanoic acid",
         "Ethanoic acid",
@@ -6515,7 +6515,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 29] Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
+      "text": "Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
       "options": [
         "Bromine in CCl₄",
         "Limewater",
@@ -6530,7 +6530,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 30] Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
+      "text": "Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
       "options": [
         "Increases",
         "Decreases",
@@ -6545,7 +6545,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 30] Which halogen has the highest Electron Affinity in Group 17?",
+      "text": "Which halogen has the highest Electron Affinity in Group 17?",
       "options": [
         "Chlorine (Cl)",
         "Fluorine (F)",
@@ -6560,7 +6560,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 30] Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
+      "text": "Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
       "options": [
         "Coordinate (Dative) covalent bond",
         "Electrovalent bond only",
@@ -6575,7 +6575,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 30] Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
+      "text": "Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
       "options": [
         "It is a non-polar covalent compound containing only molecules, no free ions.",
         "It has high melting point.",
@@ -6590,7 +6590,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 30] Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
+      "text": "Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
       "options": [
         "Pale blue precipitate dissolves to give a deep inky blue solution",
         "Chalky white precipitate",
@@ -6605,7 +6605,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 30] Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
+      "text": "Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
       "options": [
         "Zn(OH)₂ / Pb(OH)₂",
         "Fe(OH)₃",
@@ -6620,7 +6620,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 30] What is the mass of 2 mole(s) of CO₂ (C=12, O=16)?",
+      "text": "What is the mass of 2 mole(s) of CO₂ (C=12, O=16)?",
       "options": [
         "88 g",
         "44 g",
@@ -6635,7 +6635,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 30] In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 78 L of NH₃ at STP?",
+      "text": "In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 78 L of NH₃ at STP?",
       "options": [
         "39 L",
         "78 L",
@@ -6650,7 +6650,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "topic": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "difficulty": "Moderate",
-      "text": "[Set 30] During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
+      "text": "During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
       "options": [
         "Cu²⁺ ions enter solution (copper anode dissolves)",
         "Oxygen gas",
@@ -6665,7 +6665,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Metallurgy (Extraction of Aluminium & Alloys)",
       "topic": "Metallurgy (Extraction of Aluminium & Alloys)",
       "difficulty": "Moderate",
-      "text": "[Set 30] Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
+      "text": "Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
       "options": [
         "To lower the fusion temperature from 2050°C to ~950°C and increase conductivity",
         "To oxidise aluminium",
@@ -6680,7 +6680,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 30] Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
+      "text": "Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
       "options": [
         "Quicklime (CaO)",
         "Conc. H₂SO₄",
@@ -6695,7 +6695,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 30] Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
+      "text": "Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
       "options": [
         "Nitric oxide (NO)",
         "Nitrogen dioxide (NO₂)",
@@ -6710,7 +6710,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 30] Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
+      "text": "Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
       "options": [
         "Dehydrating agent",
         "Oxidising agent",
@@ -6725,7 +6725,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 30] What is the IUPAC name of CH₃-CH₂-COOH?",
+      "text": "What is the IUPAC name of CH₃-CH₂-COOH?",
       "options": [
         "Propanoic acid",
         "Ethanoic acid",
@@ -6740,7 +6740,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 30] Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
+      "text": "Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
       "options": [
         "Bromine in CCl₄",
         "Limewater",
@@ -6755,7 +6755,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 31] Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
+      "text": "Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
       "options": [
         "Increases",
         "Decreases",
@@ -6770,7 +6770,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 31] Which halogen has the highest Electron Affinity in Group 17?",
+      "text": "Which halogen has the highest Electron Affinity in Group 17?",
       "options": [
         "Chlorine (Cl)",
         "Fluorine (F)",
@@ -6785,7 +6785,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 31] Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
+      "text": "Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
       "options": [
         "Coordinate (Dative) covalent bond",
         "Electrovalent bond only",
@@ -6800,7 +6800,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 31] Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
+      "text": "Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
       "options": [
         "It is a non-polar covalent compound containing only molecules, no free ions.",
         "It has high melting point.",
@@ -6815,7 +6815,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 31] Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
+      "text": "Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
       "options": [
         "Pale blue precipitate dissolves to give a deep inky blue solution",
         "Chalky white precipitate",
@@ -6830,7 +6830,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 31] Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
+      "text": "Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
       "options": [
         "Zn(OH)₂ / Pb(OH)₂",
         "Fe(OH)₃",
@@ -6845,7 +6845,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 31] What is the mass of 3 mole(s) of CO₂ (C=12, O=16)?",
+      "text": "What is the mass of 3 mole(s) of CO₂ (C=12, O=16)?",
       "options": [
         "132 g",
         "66 g",
@@ -6860,7 +6860,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 31] In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 80 L of NH₃ at STP?",
+      "text": "In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 80 L of NH₃ at STP?",
       "options": [
         "40 L",
         "80 L",
@@ -6875,7 +6875,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "topic": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "difficulty": "Moderate",
-      "text": "[Set 31] During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
+      "text": "During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
       "options": [
         "Cu²⁺ ions enter solution (copper anode dissolves)",
         "Oxygen gas",
@@ -6890,7 +6890,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Metallurgy (Extraction of Aluminium & Alloys)",
       "topic": "Metallurgy (Extraction of Aluminium & Alloys)",
       "difficulty": "Moderate",
-      "text": "[Set 31] Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
+      "text": "Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
       "options": [
         "To lower the fusion temperature from 2050°C to ~950°C and increase conductivity",
         "To oxidise aluminium",
@@ -6905,7 +6905,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 31] Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
+      "text": "Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
       "options": [
         "Quicklime (CaO)",
         "Conc. H₂SO₄",
@@ -6920,7 +6920,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 31] Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
+      "text": "Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
       "options": [
         "Nitric oxide (NO)",
         "Nitrogen dioxide (NO₂)",
@@ -6935,7 +6935,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 31] Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
+      "text": "Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
       "options": [
         "Dehydrating agent",
         "Oxidising agent",
@@ -6950,7 +6950,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 31] What is the IUPAC name of CH₃-CH₂-COOH?",
+      "text": "What is the IUPAC name of CH₃-CH₂-COOH?",
       "options": [
         "Propanoic acid",
         "Ethanoic acid",
@@ -6965,7 +6965,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 31] Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
+      "text": "Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
       "options": [
         "Bromine in CCl₄",
         "Limewater",
@@ -6980,7 +6980,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 32] Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
+      "text": "Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
       "options": [
         "Increases",
         "Decreases",
@@ -6995,7 +6995,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 32] Which halogen has the highest Electron Affinity in Group 17?",
+      "text": "Which halogen has the highest Electron Affinity in Group 17?",
       "options": [
         "Chlorine (Cl)",
         "Fluorine (F)",
@@ -7010,7 +7010,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 32] Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
+      "text": "Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
       "options": [
         "Coordinate (Dative) covalent bond",
         "Electrovalent bond only",
@@ -7025,7 +7025,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 32] Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
+      "text": "Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
       "options": [
         "It is a non-polar covalent compound containing only molecules, no free ions.",
         "It has high melting point.",
@@ -7040,7 +7040,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 32] Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
+      "text": "Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
       "options": [
         "Pale blue precipitate dissolves to give a deep inky blue solution",
         "Chalky white precipitate",
@@ -7055,7 +7055,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 32] Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
+      "text": "Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
       "options": [
         "Zn(OH)₂ / Pb(OH)₂",
         "Fe(OH)₃",
@@ -7070,7 +7070,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 32] What is the mass of 4 mole(s) of CO₂ (C=12, O=16)?",
+      "text": "What is the mass of 4 mole(s) of CO₂ (C=12, O=16)?",
       "options": [
         "176 g",
         "88 g",
@@ -7085,7 +7085,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 32] In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 82 L of NH₃ at STP?",
+      "text": "In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 82 L of NH₃ at STP?",
       "options": [
         "41 L",
         "82 L",
@@ -7100,7 +7100,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "topic": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "difficulty": "Moderate",
-      "text": "[Set 32] During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
+      "text": "During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
       "options": [
         "Cu²⁺ ions enter solution (copper anode dissolves)",
         "Oxygen gas",
@@ -7115,7 +7115,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Metallurgy (Extraction of Aluminium & Alloys)",
       "topic": "Metallurgy (Extraction of Aluminium & Alloys)",
       "difficulty": "Moderate",
-      "text": "[Set 32] Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
+      "text": "Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
       "options": [
         "To lower the fusion temperature from 2050°C to ~950°C and increase conductivity",
         "To oxidise aluminium",
@@ -7130,7 +7130,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 32] Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
+      "text": "Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
       "options": [
         "Quicklime (CaO)",
         "Conc. H₂SO₄",
@@ -7145,7 +7145,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 32] Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
+      "text": "Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
       "options": [
         "Nitric oxide (NO)",
         "Nitrogen dioxide (NO₂)",
@@ -7160,7 +7160,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 32] Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
+      "text": "Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
       "options": [
         "Dehydrating agent",
         "Oxidising agent",
@@ -7175,7 +7175,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 32] What is the IUPAC name of CH₃-CH₂-COOH?",
+      "text": "What is the IUPAC name of CH₃-CH₂-COOH?",
       "options": [
         "Propanoic acid",
         "Ethanoic acid",
@@ -7190,7 +7190,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 32] Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
+      "text": "Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
       "options": [
         "Bromine in CCl₄",
         "Limewater",
@@ -7205,7 +7205,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 33] Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
+      "text": "Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
       "options": [
         "Increases",
         "Decreases",
@@ -7220,7 +7220,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 33] Which halogen has the highest Electron Affinity in Group 17?",
+      "text": "Which halogen has the highest Electron Affinity in Group 17?",
       "options": [
         "Chlorine (Cl)",
         "Fluorine (F)",
@@ -7235,7 +7235,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 33] Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
+      "text": "Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
       "options": [
         "Coordinate (Dative) covalent bond",
         "Electrovalent bond only",
@@ -7250,7 +7250,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 33] Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
+      "text": "Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
       "options": [
         "It is a non-polar covalent compound containing only molecules, no free ions.",
         "It has high melting point.",
@@ -7265,7 +7265,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 33] Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
+      "text": "Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
       "options": [
         "Pale blue precipitate dissolves to give a deep inky blue solution",
         "Chalky white precipitate",
@@ -7280,7 +7280,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 33] Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
+      "text": "Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
       "options": [
         "Zn(OH)₂ / Pb(OH)₂",
         "Fe(OH)₃",
@@ -7295,7 +7295,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 33] What is the mass of 1 mole(s) of CO₂ (C=12, O=16)?",
+      "text": "What is the mass of 1 mole(s) of CO₂ (C=12, O=16)?",
       "options": [
         "44 g",
         "22 g",
@@ -7310,7 +7310,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 33] In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 84 L of NH₃ at STP?",
+      "text": "In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 84 L of NH₃ at STP?",
       "options": [
         "42 L",
         "84 L",
@@ -7325,7 +7325,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "topic": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "difficulty": "Moderate",
-      "text": "[Set 33] During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
+      "text": "During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
       "options": [
         "Cu²⁺ ions enter solution (copper anode dissolves)",
         "Oxygen gas",
@@ -7340,7 +7340,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Metallurgy (Extraction of Aluminium & Alloys)",
       "topic": "Metallurgy (Extraction of Aluminium & Alloys)",
       "difficulty": "Moderate",
-      "text": "[Set 33] Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
+      "text": "Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
       "options": [
         "To lower the fusion temperature from 2050°C to ~950°C and increase conductivity",
         "To oxidise aluminium",
@@ -7355,7 +7355,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 33] Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
+      "text": "Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
       "options": [
         "Quicklime (CaO)",
         "Conc. H₂SO₄",
@@ -7370,7 +7370,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 33] Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
+      "text": "Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
       "options": [
         "Nitric oxide (NO)",
         "Nitrogen dioxide (NO₂)",
@@ -7385,7 +7385,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 33] Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
+      "text": "Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
       "options": [
         "Dehydrating agent",
         "Oxidising agent",
@@ -7400,7 +7400,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 33] What is the IUPAC name of CH₃-CH₂-COOH?",
+      "text": "What is the IUPAC name of CH₃-CH₂-COOH?",
       "options": [
         "Propanoic acid",
         "Ethanoic acid",
@@ -7415,7 +7415,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 33] Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
+      "text": "Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
       "options": [
         "Bromine in CCl₄",
         "Limewater",
@@ -7430,7 +7430,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 34] Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
+      "text": "Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
       "options": [
         "Increases",
         "Decreases",
@@ -7445,7 +7445,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 34] Which halogen has the highest Electron Affinity in Group 17?",
+      "text": "Which halogen has the highest Electron Affinity in Group 17?",
       "options": [
         "Chlorine (Cl)",
         "Fluorine (F)",
@@ -7460,7 +7460,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 34] Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
+      "text": "Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
       "options": [
         "Coordinate (Dative) covalent bond",
         "Electrovalent bond only",
@@ -7475,7 +7475,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 34] Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
+      "text": "Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
       "options": [
         "It is a non-polar covalent compound containing only molecules, no free ions.",
         "It has high melting point.",
@@ -7490,7 +7490,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 34] Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
+      "text": "Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
       "options": [
         "Pale blue precipitate dissolves to give a deep inky blue solution",
         "Chalky white precipitate",
@@ -7505,7 +7505,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 34] Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
+      "text": "Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
       "options": [
         "Zn(OH)₂ / Pb(OH)₂",
         "Fe(OH)₃",
@@ -7520,7 +7520,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 34] What is the mass of 2 mole(s) of CO₂ (C=12, O=16)?",
+      "text": "What is the mass of 2 mole(s) of CO₂ (C=12, O=16)?",
       "options": [
         "88 g",
         "44 g",
@@ -7535,7 +7535,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 34] In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 86 L of NH₃ at STP?",
+      "text": "In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 86 L of NH₃ at STP?",
       "options": [
         "43 L",
         "86 L",
@@ -7550,7 +7550,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "topic": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "difficulty": "Moderate",
-      "text": "[Set 34] During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
+      "text": "During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
       "options": [
         "Cu²⁺ ions enter solution (copper anode dissolves)",
         "Oxygen gas",
@@ -7565,7 +7565,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Metallurgy (Extraction of Aluminium & Alloys)",
       "topic": "Metallurgy (Extraction of Aluminium & Alloys)",
       "difficulty": "Moderate",
-      "text": "[Set 34] Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
+      "text": "Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
       "options": [
         "To lower the fusion temperature from 2050°C to ~950°C and increase conductivity",
         "To oxidise aluminium",
@@ -7580,7 +7580,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 34] Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
+      "text": "Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
       "options": [
         "Quicklime (CaO)",
         "Conc. H₂SO₄",
@@ -7595,7 +7595,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 34] Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
+      "text": "Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
       "options": [
         "Nitric oxide (NO)",
         "Nitrogen dioxide (NO₂)",
@@ -7610,7 +7610,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 34] Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
+      "text": "Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
       "options": [
         "Dehydrating agent",
         "Oxidising agent",
@@ -7625,7 +7625,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 34] What is the IUPAC name of CH₃-CH₂-COOH?",
+      "text": "What is the IUPAC name of CH₃-CH₂-COOH?",
       "options": [
         "Propanoic acid",
         "Ethanoic acid",
@@ -7640,7 +7640,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 34] Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
+      "text": "Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
       "options": [
         "Bromine in CCl₄",
         "Limewater",
@@ -7655,7 +7655,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 35] Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
+      "text": "Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
       "options": [
         "Increases",
         "Decreases",
@@ -7670,7 +7670,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 35] Which halogen has the highest Electron Affinity in Group 17?",
+      "text": "Which halogen has the highest Electron Affinity in Group 17?",
       "options": [
         "Chlorine (Cl)",
         "Fluorine (F)",
@@ -7685,7 +7685,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 35] Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
+      "text": "Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
       "options": [
         "Coordinate (Dative) covalent bond",
         "Electrovalent bond only",
@@ -7700,7 +7700,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 35] Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
+      "text": "Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
       "options": [
         "It is a non-polar covalent compound containing only molecules, no free ions.",
         "It has high melting point.",
@@ -7715,7 +7715,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 35] Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
+      "text": "Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
       "options": [
         "Pale blue precipitate dissolves to give a deep inky blue solution",
         "Chalky white precipitate",
@@ -7730,7 +7730,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 35] Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
+      "text": "Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
       "options": [
         "Zn(OH)₂ / Pb(OH)₂",
         "Fe(OH)₃",
@@ -7745,7 +7745,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 35] What is the mass of 3 mole(s) of CO₂ (C=12, O=16)?",
+      "text": "What is the mass of 3 mole(s) of CO₂ (C=12, O=16)?",
       "options": [
         "132 g",
         "66 g",
@@ -7760,7 +7760,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 35] In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 88 L of NH₃ at STP?",
+      "text": "In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 88 L of NH₃ at STP?",
       "options": [
         "44 L",
         "88 L",
@@ -7775,7 +7775,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "topic": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "difficulty": "Moderate",
-      "text": "[Set 35] During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
+      "text": "During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
       "options": [
         "Cu²⁺ ions enter solution (copper anode dissolves)",
         "Oxygen gas",
@@ -7790,7 +7790,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Metallurgy (Extraction of Aluminium & Alloys)",
       "topic": "Metallurgy (Extraction of Aluminium & Alloys)",
       "difficulty": "Moderate",
-      "text": "[Set 35] Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
+      "text": "Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
       "options": [
         "To lower the fusion temperature from 2050°C to ~950°C and increase conductivity",
         "To oxidise aluminium",
@@ -7805,7 +7805,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 35] Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
+      "text": "Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
       "options": [
         "Quicklime (CaO)",
         "Conc. H₂SO₄",
@@ -7820,7 +7820,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 35] Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
+      "text": "Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
       "options": [
         "Nitric oxide (NO)",
         "Nitrogen dioxide (NO₂)",
@@ -7835,7 +7835,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 35] Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
+      "text": "Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
       "options": [
         "Dehydrating agent",
         "Oxidising agent",
@@ -7850,7 +7850,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 35] What is the IUPAC name of CH₃-CH₂-COOH?",
+      "text": "What is the IUPAC name of CH₃-CH₂-COOH?",
       "options": [
         "Propanoic acid",
         "Ethanoic acid",
@@ -7865,7 +7865,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 35] Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
+      "text": "Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
       "options": [
         "Bromine in CCl₄",
         "Limewater",
@@ -7880,7 +7880,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 36] Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
+      "text": "Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
       "options": [
         "Increases",
         "Decreases",
@@ -7895,7 +7895,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 36] Which halogen has the highest Electron Affinity in Group 17?",
+      "text": "Which halogen has the highest Electron Affinity in Group 17?",
       "options": [
         "Chlorine (Cl)",
         "Fluorine (F)",
@@ -7910,7 +7910,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 36] Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
+      "text": "Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
       "options": [
         "Coordinate (Dative) covalent bond",
         "Electrovalent bond only",
@@ -7925,7 +7925,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 36] Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
+      "text": "Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
       "options": [
         "It is a non-polar covalent compound containing only molecules, no free ions.",
         "It has high melting point.",
@@ -7940,7 +7940,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 36] Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
+      "text": "Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
       "options": [
         "Pale blue precipitate dissolves to give a deep inky blue solution",
         "Chalky white precipitate",
@@ -7955,7 +7955,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 36] Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
+      "text": "Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
       "options": [
         "Zn(OH)₂ / Pb(OH)₂",
         "Fe(OH)₃",
@@ -7970,7 +7970,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 36] What is the mass of 4 mole(s) of CO₂ (C=12, O=16)?",
+      "text": "What is the mass of 4 mole(s) of CO₂ (C=12, O=16)?",
       "options": [
         "176 g",
         "88 g",
@@ -7985,7 +7985,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 36] In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 90 L of NH₃ at STP?",
+      "text": "In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 90 L of NH₃ at STP?",
       "options": [
         "45 L",
         "90 L",
@@ -8000,7 +8000,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "topic": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "difficulty": "Moderate",
-      "text": "[Set 36] During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
+      "text": "During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
       "options": [
         "Cu²⁺ ions enter solution (copper anode dissolves)",
         "Oxygen gas",
@@ -8015,7 +8015,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Metallurgy (Extraction of Aluminium & Alloys)",
       "topic": "Metallurgy (Extraction of Aluminium & Alloys)",
       "difficulty": "Moderate",
-      "text": "[Set 36] Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
+      "text": "Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
       "options": [
         "To lower the fusion temperature from 2050°C to ~950°C and increase conductivity",
         "To oxidise aluminium",
@@ -8030,7 +8030,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 36] Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
+      "text": "Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
       "options": [
         "Quicklime (CaO)",
         "Conc. H₂SO₄",
@@ -8045,7 +8045,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 36] Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
+      "text": "Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
       "options": [
         "Nitric oxide (NO)",
         "Nitrogen dioxide (NO₂)",
@@ -8060,7 +8060,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 36] Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
+      "text": "Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
       "options": [
         "Dehydrating agent",
         "Oxidising agent",
@@ -8075,7 +8075,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 36] What is the IUPAC name of CH₃-CH₂-COOH?",
+      "text": "What is the IUPAC name of CH₃-CH₂-COOH?",
       "options": [
         "Propanoic acid",
         "Ethanoic acid",
@@ -8090,7 +8090,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 36] Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
+      "text": "Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
       "options": [
         "Bromine in CCl₄",
         "Limewater",
@@ -8105,7 +8105,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 37] Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
+      "text": "Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
       "options": [
         "Increases",
         "Decreases",
@@ -8120,7 +8120,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 37] Which halogen has the highest Electron Affinity in Group 17?",
+      "text": "Which halogen has the highest Electron Affinity in Group 17?",
       "options": [
         "Chlorine (Cl)",
         "Fluorine (F)",
@@ -8135,7 +8135,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 37] Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
+      "text": "Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
       "options": [
         "Coordinate (Dative) covalent bond",
         "Electrovalent bond only",
@@ -8150,7 +8150,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 37] Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
+      "text": "Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
       "options": [
         "It is a non-polar covalent compound containing only molecules, no free ions.",
         "It has high melting point.",
@@ -8165,7 +8165,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 37] Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
+      "text": "Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
       "options": [
         "Pale blue precipitate dissolves to give a deep inky blue solution",
         "Chalky white precipitate",
@@ -8180,7 +8180,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 37] Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
+      "text": "Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
       "options": [
         "Zn(OH)₂ / Pb(OH)₂",
         "Fe(OH)₃",
@@ -8195,7 +8195,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 37] What is the mass of 1 mole(s) of CO₂ (C=12, O=16)?",
+      "text": "What is the mass of 1 mole(s) of CO₂ (C=12, O=16)?",
       "options": [
         "44 g",
         "22 g",
@@ -8210,7 +8210,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 37] In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 92 L of NH₃ at STP?",
+      "text": "In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 92 L of NH₃ at STP?",
       "options": [
         "46 L",
         "92 L",
@@ -8225,7 +8225,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "topic": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "difficulty": "Moderate",
-      "text": "[Set 37] During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
+      "text": "During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
       "options": [
         "Cu²⁺ ions enter solution (copper anode dissolves)",
         "Oxygen gas",
@@ -8240,7 +8240,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Metallurgy (Extraction of Aluminium & Alloys)",
       "topic": "Metallurgy (Extraction of Aluminium & Alloys)",
       "difficulty": "Moderate",
-      "text": "[Set 37] Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
+      "text": "Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
       "options": [
         "To lower the fusion temperature from 2050°C to ~950°C and increase conductivity",
         "To oxidise aluminium",
@@ -8255,7 +8255,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 37] Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
+      "text": "Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
       "options": [
         "Quicklime (CaO)",
         "Conc. H₂SO₄",
@@ -8270,7 +8270,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 37] Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
+      "text": "Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
       "options": [
         "Nitric oxide (NO)",
         "Nitrogen dioxide (NO₂)",
@@ -8285,7 +8285,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 37] Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
+      "text": "Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
       "options": [
         "Dehydrating agent",
         "Oxidising agent",
@@ -8300,7 +8300,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 37] What is the IUPAC name of CH₃-CH₂-COOH?",
+      "text": "What is the IUPAC name of CH₃-CH₂-COOH?",
       "options": [
         "Propanoic acid",
         "Ethanoic acid",
@@ -8315,7 +8315,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 37] Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
+      "text": "Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
       "options": [
         "Bromine in CCl₄",
         "Limewater",
@@ -8330,7 +8330,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 38] Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
+      "text": "Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
       "options": [
         "Increases",
         "Decreases",
@@ -8345,7 +8345,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 38] Which halogen has the highest Electron Affinity in Group 17?",
+      "text": "Which halogen has the highest Electron Affinity in Group 17?",
       "options": [
         "Chlorine (Cl)",
         "Fluorine (F)",
@@ -8360,7 +8360,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 38] Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
+      "text": "Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
       "options": [
         "Coordinate (Dative) covalent bond",
         "Electrovalent bond only",
@@ -8375,7 +8375,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 38] Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
+      "text": "Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
       "options": [
         "It is a non-polar covalent compound containing only molecules, no free ions.",
         "It has high melting point.",
@@ -8390,7 +8390,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 38] Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
+      "text": "Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
       "options": [
         "Pale blue precipitate dissolves to give a deep inky blue solution",
         "Chalky white precipitate",
@@ -8405,7 +8405,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 38] Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
+      "text": "Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
       "options": [
         "Zn(OH)₂ / Pb(OH)₂",
         "Fe(OH)₃",
@@ -8420,7 +8420,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 38] What is the mass of 2 mole(s) of CO₂ (C=12, O=16)?",
+      "text": "What is the mass of 2 mole(s) of CO₂ (C=12, O=16)?",
       "options": [
         "88 g",
         "44 g",
@@ -8435,7 +8435,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 38] In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 94 L of NH₃ at STP?",
+      "text": "In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 94 L of NH₃ at STP?",
       "options": [
         "47 L",
         "94 L",
@@ -8450,7 +8450,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "topic": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "difficulty": "Moderate",
-      "text": "[Set 38] During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
+      "text": "During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
       "options": [
         "Cu²⁺ ions enter solution (copper anode dissolves)",
         "Oxygen gas",
@@ -8465,7 +8465,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Metallurgy (Extraction of Aluminium & Alloys)",
       "topic": "Metallurgy (Extraction of Aluminium & Alloys)",
       "difficulty": "Moderate",
-      "text": "[Set 38] Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
+      "text": "Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
       "options": [
         "To lower the fusion temperature from 2050°C to ~950°C and increase conductivity",
         "To oxidise aluminium",
@@ -8480,7 +8480,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 38] Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
+      "text": "Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
       "options": [
         "Quicklime (CaO)",
         "Conc. H₂SO₄",
@@ -8495,7 +8495,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 38] Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
+      "text": "Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
       "options": [
         "Nitric oxide (NO)",
         "Nitrogen dioxide (NO₂)",
@@ -8510,7 +8510,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 38] Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
+      "text": "Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
       "options": [
         "Dehydrating agent",
         "Oxidising agent",
@@ -8525,7 +8525,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 38] What is the IUPAC name of CH₃-CH₂-COOH?",
+      "text": "What is the IUPAC name of CH₃-CH₂-COOH?",
       "options": [
         "Propanoic acid",
         "Ethanoic acid",
@@ -8540,7 +8540,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 38] Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
+      "text": "Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
       "options": [
         "Bromine in CCl₄",
         "Limewater",
@@ -8555,7 +8555,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 39] Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
+      "text": "Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
       "options": [
         "Increases",
         "Decreases",
@@ -8570,7 +8570,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 39] Which halogen has the highest Electron Affinity in Group 17?",
+      "text": "Which halogen has the highest Electron Affinity in Group 17?",
       "options": [
         "Chlorine (Cl)",
         "Fluorine (F)",
@@ -8585,7 +8585,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 39] Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
+      "text": "Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
       "options": [
         "Coordinate (Dative) covalent bond",
         "Electrovalent bond only",
@@ -8600,7 +8600,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 39] Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
+      "text": "Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
       "options": [
         "It is a non-polar covalent compound containing only molecules, no free ions.",
         "It has high melting point.",
@@ -8615,7 +8615,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 39] Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
+      "text": "Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
       "options": [
         "Pale blue precipitate dissolves to give a deep inky blue solution",
         "Chalky white precipitate",
@@ -8630,7 +8630,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 39] Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
+      "text": "Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
       "options": [
         "Zn(OH)₂ / Pb(OH)₂",
         "Fe(OH)₃",
@@ -8645,7 +8645,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 39] What is the mass of 3 mole(s) of CO₂ (C=12, O=16)?",
+      "text": "What is the mass of 3 mole(s) of CO₂ (C=12, O=16)?",
       "options": [
         "132 g",
         "66 g",
@@ -8660,7 +8660,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 39] In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 96 L of NH₃ at STP?",
+      "text": "In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 96 L of NH₃ at STP?",
       "options": [
         "48 L",
         "96 L",
@@ -8675,7 +8675,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "topic": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "difficulty": "Moderate",
-      "text": "[Set 39] During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
+      "text": "During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
       "options": [
         "Cu²⁺ ions enter solution (copper anode dissolves)",
         "Oxygen gas",
@@ -8690,7 +8690,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Metallurgy (Extraction of Aluminium & Alloys)",
       "topic": "Metallurgy (Extraction of Aluminium & Alloys)",
       "difficulty": "Moderate",
-      "text": "[Set 39] Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
+      "text": "Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
       "options": [
         "To lower the fusion temperature from 2050°C to ~950°C and increase conductivity",
         "To oxidise aluminium",
@@ -8705,7 +8705,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 39] Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
+      "text": "Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
       "options": [
         "Quicklime (CaO)",
         "Conc. H₂SO₄",
@@ -8720,7 +8720,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 39] Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
+      "text": "Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
       "options": [
         "Nitric oxide (NO)",
         "Nitrogen dioxide (NO₂)",
@@ -8735,7 +8735,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 39] Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
+      "text": "Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
       "options": [
         "Dehydrating agent",
         "Oxidising agent",
@@ -8750,7 +8750,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 39] What is the IUPAC name of CH₃-CH₂-COOH?",
+      "text": "What is the IUPAC name of CH₃-CH₂-COOH?",
       "options": [
         "Propanoic acid",
         "Ethanoic acid",
@@ -8765,7 +8765,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 39] Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
+      "text": "Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
       "options": [
         "Bromine in CCl₄",
         "Limewater",
@@ -8780,7 +8780,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 40] Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
+      "text": "Across a period from left to right in the Modern Periodic Table, Ionisation Potential generally:",
       "options": [
         "Increases",
         "Decreases",
@@ -8795,7 +8795,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Periodic Table, Periodic Properties and Variations of Properties",
       "topic": "Periodic Table, Periodic Properties and Variations of Properties",
       "difficulty": "Moderate",
-      "text": "[Set 40] Which halogen has the highest Electron Affinity in Group 17?",
+      "text": "Which halogen has the highest Electron Affinity in Group 17?",
       "options": [
         "Chlorine (Cl)",
         "Fluorine (F)",
@@ -8810,7 +8810,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 40] Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
+      "text": "Which type of bond is present in Ammonium ion (NH₄⁺) formed when NH₃ combines with H⁺?",
       "options": [
         "Coordinate (Dative) covalent bond",
         "Electrovalent bond only",
@@ -8825,7 +8825,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "topic": "Chemical Bonding (Electrovalent, Covalent & Coordinate)",
       "difficulty": "Moderate",
-      "text": "[Set 40] Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
+      "text": "Why does Carbon tetrachloride (CCl₄) not conduct electricity?",
       "options": [
         "It is a non-polar covalent compound containing only molecules, no free ions.",
         "It has high melting point.",
@@ -8840,7 +8840,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 40] Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
+      "text": "Adding excess NH₄OH to Copper(II) sulphate solution produces what characteristic observation?",
       "options": [
         "Pale blue precipitate dissolves to give a deep inky blue solution",
         "Chalky white precipitate",
@@ -8855,7 +8855,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 40] Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
+      "text": "Which metallic hydroxide is amphoteric and dissolves in excess NaOH?",
       "options": [
         "Zn(OH)₂ / Pb(OH)₂",
         "Fe(OH)₃",
@@ -8870,7 +8870,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 40] What is the mass of 4 mole(s) of CO₂ (C=12, O=16)?",
+      "text": "What is the mass of 4 mole(s) of CO₂ (C=12, O=16)?",
       "options": [
         "176 g",
         "88 g",
@@ -8885,7 +8885,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "topic": "Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)",
       "difficulty": "Moderate",
-      "text": "[Set 40] In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 98 L of NH₃ at STP?",
+      "text": "In N₂ + 3H₂ -> 2NH₃, what volume of N₂ is needed to produce 98 L of NH₃ at STP?",
       "options": [
         "49 L",
         "98 L",
@@ -8900,7 +8900,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "topic": "Electrolysis (Preferential Discharge, Electroplating & Refining)",
       "difficulty": "Moderate",
-      "text": "[Set 40] During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
+      "text": "During electrolysis of aqueous CuSO₄ using copper electrodes, which product forms at the anode?",
       "options": [
         "Cu²⁺ ions enter solution (copper anode dissolves)",
         "Oxygen gas",
@@ -8915,7 +8915,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Metallurgy (Extraction of Aluminium & Alloys)",
       "topic": "Metallurgy (Extraction of Aluminium & Alloys)",
       "difficulty": "Moderate",
-      "text": "[Set 40] Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
+      "text": "Why is Cryolite (Na₃AlF₆) added to alumina in the Hall-Héroult process?",
       "options": [
         "To lower the fusion temperature from 2050°C to ~950°C and increase conductivity",
         "To oxidise aluminium",
@@ -8930,7 +8930,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 40] Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
+      "text": "Which drying agent is used to dry Ammonia (NH₃) gas in the laboratory?",
       "options": [
         "Quicklime (CaO)",
         "Conc. H₂SO₄",
@@ -8945,7 +8945,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 40] Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
+      "text": "Which gas is evolved when Copper reacts with cold, dilute Nitric Acid (HNO₃)?",
       "options": [
         "Nitric oxide (NO)",
         "Nitrogen dioxide (NO₂)",
@@ -8960,7 +8960,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 40] Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
+      "text": "Which property of conc. H₂SO₄ is shown when it chars sugar (C₁₂H₂₂O₁₁) to black carbon?",
       "options": [
         "Dehydrating agent",
         "Oxidising agent",
@@ -8975,7 +8975,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 40] What is the IUPAC name of CH₃-CH₂-COOH?",
+      "text": "What is the IUPAC name of CH₃-CH₂-COOH?",
       "options": [
         "Propanoic acid",
         "Ethanoic acid",
@@ -8990,7 +8990,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 40] Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
+      "text": "Which reagent decolourises from reddish-brown to colourless when Ethene is bubbled through it?",
       "options": [
         "Bromine in CCl₄",
         "Limewater",
@@ -9008,7 +9008,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
+      "text": "Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
       "ans": "FeSO₄ gives dirty green Fe(OH)₂ ppt; FeCl₃ gives reddish-brown Fe(OH)₃ ppt (both insoluble in excess NaOH).",
       "sol": "Fe²⁺ vs Fe³⁺ cation test.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9017,7 +9017,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
+      "text": "Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
       "ans": "4NH₃ + 5O₂ --(Pt, 800°C)--> 4NO + 6H₂O + Δ.",
       "sol": "First step in industrial manufacture of HNO₃.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9026,7 +9026,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
+      "text": "Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
       "ans": "CaC₂ + 2H₂O -> Ca(OH)₂ + C₂H₂↑.",
       "sol": "Hydrolysis of calcium carbide yields ethyne.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9035,7 +9035,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
+      "text": "Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
       "ans": "FeSO₄ gives dirty green Fe(OH)₂ ppt; FeCl₃ gives reddish-brown Fe(OH)₃ ppt (both insoluble in excess NaOH).",
       "sol": "Fe²⁺ vs Fe³⁺ cation test.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9044,7 +9044,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
+      "text": "Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
       "ans": "4NH₃ + 5O₂ --(Pt, 800°C)--> 4NO + 6H₂O + Δ.",
       "sol": "First step in industrial manufacture of HNO₃.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9053,7 +9053,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
+      "text": "Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
       "ans": "CaC₂ + 2H₂O -> Ca(OH)₂ + C₂H₂↑.",
       "sol": "Hydrolysis of calcium carbide yields ethyne.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9062,7 +9062,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
+      "text": "Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
       "ans": "FeSO₄ gives dirty green Fe(OH)₂ ppt; FeCl₃ gives reddish-brown Fe(OH)₃ ppt (both insoluble in excess NaOH).",
       "sol": "Fe²⁺ vs Fe³⁺ cation test.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9071,7 +9071,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
+      "text": "Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
       "ans": "4NH₃ + 5O₂ --(Pt, 800°C)--> 4NO + 6H₂O + Δ.",
       "sol": "First step in industrial manufacture of HNO₃.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9080,7 +9080,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
+      "text": "Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
       "ans": "CaC₂ + 2H₂O -> Ca(OH)₂ + C₂H₂↑.",
       "sol": "Hydrolysis of calcium carbide yields ethyne.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9089,7 +9089,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
+      "text": "Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
       "ans": "FeSO₄ gives dirty green Fe(OH)₂ ppt; FeCl₃ gives reddish-brown Fe(OH)₃ ppt (both insoluble in excess NaOH).",
       "sol": "Fe²⁺ vs Fe³⁺ cation test.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9098,7 +9098,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
+      "text": "Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
       "ans": "4NH₃ + 5O₂ --(Pt, 800°C)--> 4NO + 6H₂O + Δ.",
       "sol": "First step in industrial manufacture of HNO₃.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9107,7 +9107,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
+      "text": "Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
       "ans": "CaC₂ + 2H₂O -> Ca(OH)₂ + C₂H₂↑.",
       "sol": "Hydrolysis of calcium carbide yields ethyne.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9116,7 +9116,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
+      "text": "Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
       "ans": "FeSO₄ gives dirty green Fe(OH)₂ ppt; FeCl₃ gives reddish-brown Fe(OH)₃ ppt (both insoluble in excess NaOH).",
       "sol": "Fe²⁺ vs Fe³⁺ cation test.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9125,7 +9125,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
+      "text": "Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
       "ans": "4NH₃ + 5O₂ --(Pt, 800°C)--> 4NO + 6H₂O + Δ.",
       "sol": "First step in industrial manufacture of HNO₃.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9134,7 +9134,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
+      "text": "Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
       "ans": "CaC₂ + 2H₂O -> Ca(OH)₂ + C₂H₂↑.",
       "sol": "Hydrolysis of calcium carbide yields ethyne.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9143,7 +9143,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
+      "text": "Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
       "ans": "FeSO₄ gives dirty green Fe(OH)₂ ppt; FeCl₃ gives reddish-brown Fe(OH)₃ ppt (both insoluble in excess NaOH).",
       "sol": "Fe²⁺ vs Fe³⁺ cation test.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9152,7 +9152,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
+      "text": "Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
       "ans": "4NH₃ + 5O₂ --(Pt, 800°C)--> 4NO + 6H₂O + Δ.",
       "sol": "First step in industrial manufacture of HNO₃.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9161,7 +9161,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
+      "text": "Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
       "ans": "CaC₂ + 2H₂O -> Ca(OH)₂ + C₂H₂↑.",
       "sol": "Hydrolysis of calcium carbide yields ethyne.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9170,7 +9170,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
+      "text": "Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
       "ans": "FeSO₄ gives dirty green Fe(OH)₂ ppt; FeCl₃ gives reddish-brown Fe(OH)₃ ppt (both insoluble in excess NaOH).",
       "sol": "Fe²⁺ vs Fe³⁺ cation test.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9179,7 +9179,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
+      "text": "Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
       "ans": "4NH₃ + 5O₂ --(Pt, 800°C)--> 4NO + 6H₂O + Δ.",
       "sol": "First step in industrial manufacture of HNO₃.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9188,7 +9188,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
+      "text": "Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
       "ans": "CaC₂ + 2H₂O -> Ca(OH)₂ + C₂H₂↑.",
       "sol": "Hydrolysis of calcium carbide yields ethyne.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9197,7 +9197,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
+      "text": "Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
       "ans": "FeSO₄ gives dirty green Fe(OH)₂ ppt; FeCl₃ gives reddish-brown Fe(OH)₃ ppt (both insoluble in excess NaOH).",
       "sol": "Fe²⁺ vs Fe³⁺ cation test.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9206,7 +9206,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
+      "text": "Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
       "ans": "4NH₃ + 5O₂ --(Pt, 800°C)--> 4NO + 6H₂O + Δ.",
       "sol": "First step in industrial manufacture of HNO₃.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9215,7 +9215,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
+      "text": "Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
       "ans": "CaC₂ + 2H₂O -> Ca(OH)₂ + C₂H₂↑.",
       "sol": "Hydrolysis of calcium carbide yields ethyne.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9224,7 +9224,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
+      "text": "Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
       "ans": "FeSO₄ gives dirty green Fe(OH)₂ ppt; FeCl₃ gives reddish-brown Fe(OH)₃ ppt (both insoluble in excess NaOH).",
       "sol": "Fe²⁺ vs Fe³⁺ cation test.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9233,7 +9233,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
+      "text": "Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
       "ans": "4NH₃ + 5O₂ --(Pt, 800°C)--> 4NO + 6H₂O + Δ.",
       "sol": "First step in industrial manufacture of HNO₃.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9242,7 +9242,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
+      "text": "Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
       "ans": "CaC₂ + 2H₂O -> Ca(OH)₂ + C₂H₂↑.",
       "sol": "Hydrolysis of calcium carbide yields ethyne.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9251,7 +9251,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
+      "text": "Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
       "ans": "FeSO₄ gives dirty green Fe(OH)₂ ppt; FeCl₃ gives reddish-brown Fe(OH)₃ ppt (both insoluble in excess NaOH).",
       "sol": "Fe²⁺ vs Fe³⁺ cation test.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9260,7 +9260,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
+      "text": "Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
       "ans": "4NH₃ + 5O₂ --(Pt, 800°C)--> 4NO + 6H₂O + Δ.",
       "sol": "First step in industrial manufacture of HNO₃.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9269,7 +9269,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
+      "text": "Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
       "ans": "CaC₂ + 2H₂O -> Ca(OH)₂ + C₂H₂↑.",
       "sol": "Hydrolysis of calcium carbide yields ethyne.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9278,7 +9278,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
+      "text": "Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
       "ans": "FeSO₄ gives dirty green Fe(OH)₂ ppt; FeCl₃ gives reddish-brown Fe(OH)₃ ppt (both insoluble in excess NaOH).",
       "sol": "Fe²⁺ vs Fe³⁺ cation test.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9287,7 +9287,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
+      "text": "Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
       "ans": "4NH₃ + 5O₂ --(Pt, 800°C)--> 4NO + 6H₂O + Δ.",
       "sol": "First step in industrial manufacture of HNO₃.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9296,7 +9296,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
+      "text": "Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
       "ans": "CaC₂ + 2H₂O -> Ca(OH)₂ + C₂H₂↑.",
       "sol": "Hydrolysis of calcium carbide yields ethyne.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9305,7 +9305,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
+      "text": "Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
       "ans": "FeSO₄ gives dirty green Fe(OH)₂ ppt; FeCl₃ gives reddish-brown Fe(OH)₃ ppt (both insoluble in excess NaOH).",
       "sol": "Fe²⁺ vs Fe³⁺ cation test.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9314,7 +9314,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
+      "text": "Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
       "ans": "4NH₃ + 5O₂ --(Pt, 800°C)--> 4NO + 6H₂O + Δ.",
       "sol": "First step in industrial manufacture of HNO₃.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9323,7 +9323,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
+      "text": "Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
       "ans": "CaC₂ + 2H₂O -> Ca(OH)₂ + C₂H₂↑.",
       "sol": "Hydrolysis of calcium carbide yields ethyne.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9332,7 +9332,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
+      "text": "Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
       "ans": "FeSO₄ gives dirty green Fe(OH)₂ ppt; FeCl₃ gives reddish-brown Fe(OH)₃ ppt (both insoluble in excess NaOH).",
       "sol": "Fe²⁺ vs Fe³⁺ cation test.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9341,7 +9341,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
+      "text": "Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
       "ans": "4NH₃ + 5O₂ --(Pt, 800°C)--> 4NO + 6H₂O + Δ.",
       "sol": "First step in industrial manufacture of HNO₃.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9350,7 +9350,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
+      "text": "Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
       "ans": "CaC₂ + 2H₂O -> Ca(OH)₂ + C₂H₂↑.",
       "sol": "Hydrolysis of calcium carbide yields ethyne.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9359,7 +9359,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
+      "text": "Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
       "ans": "FeSO₄ gives dirty green Fe(OH)₂ ppt; FeCl₃ gives reddish-brown Fe(OH)₃ ppt (both insoluble in excess NaOH).",
       "sol": "Fe²⁺ vs Fe³⁺ cation test.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9368,7 +9368,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
+      "text": "Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
       "ans": "4NH₃ + 5O₂ --(Pt, 800°C)--> 4NO + 6H₂O + Δ.",
       "sol": "First step in industrial manufacture of HNO₃.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9377,7 +9377,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
+      "text": "Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
       "ans": "CaC₂ + 2H₂O -> Ca(OH)₂ + C₂H₂↑.",
       "sol": "Hydrolysis of calcium carbide yields ethyne.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9386,7 +9386,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 15] Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
+      "text": "Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
       "ans": "FeSO₄ gives dirty green Fe(OH)₂ ppt; FeCl₃ gives reddish-brown Fe(OH)₃ ppt (both insoluble in excess NaOH).",
       "sol": "Fe²⁺ vs Fe³⁺ cation test.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9395,7 +9395,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 15] Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
+      "text": "Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
       "ans": "4NH₃ + 5O₂ --(Pt, 800°C)--> 4NO + 6H₂O + Δ.",
       "sol": "First step in industrial manufacture of HNO₃.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9404,7 +9404,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 15] Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
+      "text": "Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
       "ans": "CaC₂ + 2H₂O -> Ca(OH)₂ + C₂H₂↑.",
       "sol": "Hydrolysis of calcium carbide yields ethyne.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9413,7 +9413,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 16] Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
+      "text": "Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
       "ans": "FeSO₄ gives dirty green Fe(OH)₂ ppt; FeCl₃ gives reddish-brown Fe(OH)₃ ppt (both insoluble in excess NaOH).",
       "sol": "Fe²⁺ vs Fe³⁺ cation test.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9422,7 +9422,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 16] Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
+      "text": "Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
       "ans": "4NH₃ + 5O₂ --(Pt, 800°C)--> 4NO + 6H₂O + Δ.",
       "sol": "First step in industrial manufacture of HNO₃.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9431,7 +9431,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 16] Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
+      "text": "Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
       "ans": "CaC₂ + 2H₂O -> Ca(OH)₂ + C₂H₂↑.",
       "sol": "Hydrolysis of calcium carbide yields ethyne.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9440,7 +9440,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 17] Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
+      "text": "Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
       "ans": "FeSO₄ gives dirty green Fe(OH)₂ ppt; FeCl₃ gives reddish-brown Fe(OH)₃ ppt (both insoluble in excess NaOH).",
       "sol": "Fe²⁺ vs Fe³⁺ cation test.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9449,7 +9449,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 17] Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
+      "text": "Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
       "ans": "4NH₃ + 5O₂ --(Pt, 800°C)--> 4NO + 6H₂O + Δ.",
       "sol": "First step in industrial manufacture of HNO₃.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9458,7 +9458,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 17] Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
+      "text": "Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
       "ans": "CaC₂ + 2H₂O -> Ca(OH)₂ + C₂H₂↑.",
       "sol": "Hydrolysis of calcium carbide yields ethyne.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9467,7 +9467,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 18] Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
+      "text": "Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
       "ans": "FeSO₄ gives dirty green Fe(OH)₂ ppt; FeCl₃ gives reddish-brown Fe(OH)₃ ppt (both insoluble in excess NaOH).",
       "sol": "Fe²⁺ vs Fe³⁺ cation test.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9476,7 +9476,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 18] Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
+      "text": "Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
       "ans": "4NH₃ + 5O₂ --(Pt, 800°C)--> 4NO + 6H₂O + Δ.",
       "sol": "First step in industrial manufacture of HNO₃.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9485,7 +9485,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 18] Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
+      "text": "Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
       "ans": "CaC₂ + 2H₂O -> Ca(OH)₂ + C₂H₂↑.",
       "sol": "Hydrolysis of calcium carbide yields ethyne.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9494,7 +9494,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 19] Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
+      "text": "Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
       "ans": "FeSO₄ gives dirty green Fe(OH)₂ ppt; FeCl₃ gives reddish-brown Fe(OH)₃ ppt (both insoluble in excess NaOH).",
       "sol": "Fe²⁺ vs Fe³⁺ cation test.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9503,7 +9503,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 19] Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
+      "text": "Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
       "ans": "4NH₃ + 5O₂ --(Pt, 800°C)--> 4NO + 6H₂O + Δ.",
       "sol": "First step in industrial manufacture of HNO₃.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9512,7 +9512,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 19] Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
+      "text": "Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
       "ans": "CaC₂ + 2H₂O -> Ca(OH)₂ + C₂H₂↑.",
       "sol": "Hydrolysis of calcium carbide yields ethyne.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9521,7 +9521,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 20] Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
+      "text": "Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
       "ans": "FeSO₄ gives dirty green Fe(OH)₂ ppt; FeCl₃ gives reddish-brown Fe(OH)₃ ppt (both insoluble in excess NaOH).",
       "sol": "Fe²⁺ vs Fe³⁺ cation test.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9530,7 +9530,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 20] Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
+      "text": "Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
       "ans": "4NH₃ + 5O₂ --(Pt, 800°C)--> 4NO + 6H₂O + Δ.",
       "sol": "First step in industrial manufacture of HNO₃.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9539,7 +9539,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 20] Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
+      "text": "Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
       "ans": "CaC₂ + 2H₂O -> Ca(OH)₂ + C₂H₂↑.",
       "sol": "Hydrolysis of calcium carbide yields ethyne.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9548,7 +9548,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 21] Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
+      "text": "Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
       "ans": "FeSO₄ gives dirty green Fe(OH)₂ ppt; FeCl₃ gives reddish-brown Fe(OH)₃ ppt (both insoluble in excess NaOH).",
       "sol": "Fe²⁺ vs Fe³⁺ cation test.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9557,7 +9557,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 21] Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
+      "text": "Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
       "ans": "4NH₃ + 5O₂ --(Pt, 800°C)--> 4NO + 6H₂O + Δ.",
       "sol": "First step in industrial manufacture of HNO₃.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9566,7 +9566,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 21] Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
+      "text": "Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
       "ans": "CaC₂ + 2H₂O -> Ca(OH)₂ + C₂H₂↑.",
       "sol": "Hydrolysis of calcium carbide yields ethyne.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9575,7 +9575,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 22] Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
+      "text": "Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
       "ans": "FeSO₄ gives dirty green Fe(OH)₂ ppt; FeCl₃ gives reddish-brown Fe(OH)₃ ppt (both insoluble in excess NaOH).",
       "sol": "Fe²⁺ vs Fe³⁺ cation test.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9584,7 +9584,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 22] Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
+      "text": "Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
       "ans": "4NH₃ + 5O₂ --(Pt, 800°C)--> 4NO + 6H₂O + Δ.",
       "sol": "First step in industrial manufacture of HNO₃.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9593,7 +9593,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 22] Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
+      "text": "Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
       "ans": "CaC₂ + 2H₂O -> Ca(OH)₂ + C₂H₂↑.",
       "sol": "Hydrolysis of calcium carbide yields ethyne.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9602,7 +9602,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 23] Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
+      "text": "Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
       "ans": "FeSO₄ gives dirty green Fe(OH)₂ ppt; FeCl₃ gives reddish-brown Fe(OH)₃ ppt (both insoluble in excess NaOH).",
       "sol": "Fe²⁺ vs Fe³⁺ cation test.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9611,7 +9611,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 23] Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
+      "text": "Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
       "ans": "4NH₃ + 5O₂ --(Pt, 800°C)--> 4NO + 6H₂O + Δ.",
       "sol": "First step in industrial manufacture of HNO₃.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9620,7 +9620,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 23] Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
+      "text": "Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
       "ans": "CaC₂ + 2H₂O -> Ca(OH)₂ + C₂H₂↑.",
       "sol": "Hydrolysis of calcium carbide yields ethyne.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9629,7 +9629,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 24] Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
+      "text": "Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
       "ans": "FeSO₄ gives dirty green Fe(OH)₂ ppt; FeCl₃ gives reddish-brown Fe(OH)₃ ppt (both insoluble in excess NaOH).",
       "sol": "Fe²⁺ vs Fe³⁺ cation test.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9638,7 +9638,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 24] Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
+      "text": "Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
       "ans": "4NH₃ + 5O₂ --(Pt, 800°C)--> 4NO + 6H₂O + Δ.",
       "sol": "First step in industrial manufacture of HNO₃.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9647,7 +9647,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 24] Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
+      "text": "Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
       "ans": "CaC₂ + 2H₂O -> Ca(OH)₂ + C₂H₂↑.",
       "sol": "Hydrolysis of calcium carbide yields ethyne.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9656,7 +9656,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 25] Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
+      "text": "Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
       "ans": "FeSO₄ gives dirty green Fe(OH)₂ ppt; FeCl₃ gives reddish-brown Fe(OH)₃ ppt (both insoluble in excess NaOH).",
       "sol": "Fe²⁺ vs Fe³⁺ cation test.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9665,7 +9665,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 25] Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
+      "text": "Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
       "ans": "4NH₃ + 5O₂ --(Pt, 800°C)--> 4NO + 6H₂O + Δ.",
       "sol": "First step in industrial manufacture of HNO₃.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9674,7 +9674,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 25] Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
+      "text": "Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
       "ans": "CaC₂ + 2H₂O -> Ca(OH)₂ + C₂H₂↑.",
       "sol": "Hydrolysis of calcium carbide yields ethyne.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9683,7 +9683,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 26] Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
+      "text": "Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
       "ans": "FeSO₄ gives dirty green Fe(OH)₂ ppt; FeCl₃ gives reddish-brown Fe(OH)₃ ppt (both insoluble in excess NaOH).",
       "sol": "Fe²⁺ vs Fe³⁺ cation test.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9692,7 +9692,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 26] Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
+      "text": "Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
       "ans": "4NH₃ + 5O₂ --(Pt, 800°C)--> 4NO + 6H₂O + Δ.",
       "sol": "First step in industrial manufacture of HNO₃.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9701,7 +9701,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 26] Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
+      "text": "Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
       "ans": "CaC₂ + 2H₂O -> Ca(OH)₂ + C₂H₂↑.",
       "sol": "Hydrolysis of calcium carbide yields ethyne.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9710,7 +9710,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 27] Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
+      "text": "Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
       "ans": "FeSO₄ gives dirty green Fe(OH)₂ ppt; FeCl₃ gives reddish-brown Fe(OH)₃ ppt (both insoluble in excess NaOH).",
       "sol": "Fe²⁺ vs Fe³⁺ cation test.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9719,7 +9719,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 27] Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
+      "text": "Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
       "ans": "4NH₃ + 5O₂ --(Pt, 800°C)--> 4NO + 6H₂O + Δ.",
       "sol": "First step in industrial manufacture of HNO₃.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9728,7 +9728,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 27] Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
+      "text": "Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
       "ans": "CaC₂ + 2H₂O -> Ca(OH)₂ + C₂H₂↑.",
       "sol": "Hydrolysis of calcium carbide yields ethyne.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9737,7 +9737,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 28] Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
+      "text": "Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
       "ans": "FeSO₄ gives dirty green Fe(OH)₂ ppt; FeCl₃ gives reddish-brown Fe(OH)₃ ppt (both insoluble in excess NaOH).",
       "sol": "Fe²⁺ vs Fe³⁺ cation test.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9746,7 +9746,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 28] Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
+      "text": "Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
       "ans": "4NH₃ + 5O₂ --(Pt, 800°C)--> 4NO + 6H₂O + Δ.",
       "sol": "First step in industrial manufacture of HNO₃.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9755,7 +9755,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 28] Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
+      "text": "Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
       "ans": "CaC₂ + 2H₂O -> Ca(OH)₂ + C₂H₂↑.",
       "sol": "Hydrolysis of calcium carbide yields ethyne.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9764,7 +9764,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 29] Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
+      "text": "Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
       "ans": "FeSO₄ gives dirty green Fe(OH)₂ ppt; FeCl₃ gives reddish-brown Fe(OH)₃ ppt (both insoluble in excess NaOH).",
       "sol": "Fe²⁺ vs Fe³⁺ cation test.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9773,7 +9773,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 29] Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
+      "text": "Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
       "ans": "4NH₃ + 5O₂ --(Pt, 800°C)--> 4NO + 6H₂O + Δ.",
       "sol": "First step in industrial manufacture of HNO₃.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9782,7 +9782,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 29] Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
+      "text": "Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
       "ans": "CaC₂ + 2H₂O -> Ca(OH)₂ + C₂H₂↑.",
       "sol": "Hydrolysis of calcium carbide yields ethyne.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9791,7 +9791,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 30] Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
+      "text": "Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
       "ans": "FeSO₄ gives dirty green Fe(OH)₂ ppt; FeCl₃ gives reddish-brown Fe(OH)₃ ppt (both insoluble in excess NaOH).",
       "sol": "Fe²⁺ vs Fe³⁺ cation test.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9800,7 +9800,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 30] Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
+      "text": "Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
       "ans": "4NH₃ + 5O₂ --(Pt, 800°C)--> 4NO + 6H₂O + Δ.",
       "sol": "First step in industrial manufacture of HNO₃.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9809,7 +9809,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 30] Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
+      "text": "Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
       "ans": "CaC₂ + 2H₂O -> Ca(OH)₂ + C₂H₂↑.",
       "sol": "Hydrolysis of calcium carbide yields ethyne.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9818,7 +9818,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 31] Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
+      "text": "Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
       "ans": "FeSO₄ gives dirty green Fe(OH)₂ ppt; FeCl₃ gives reddish-brown Fe(OH)₃ ppt (both insoluble in excess NaOH).",
       "sol": "Fe²⁺ vs Fe³⁺ cation test.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9827,7 +9827,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 31] Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
+      "text": "Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
       "ans": "4NH₃ + 5O₂ --(Pt, 800°C)--> 4NO + 6H₂O + Δ.",
       "sol": "First step in industrial manufacture of HNO₃.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9836,7 +9836,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 31] Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
+      "text": "Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
       "ans": "CaC₂ + 2H₂O -> Ca(OH)₂ + C₂H₂↑.",
       "sol": "Hydrolysis of calcium carbide yields ethyne.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9845,7 +9845,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 32] Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
+      "text": "Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
       "ans": "FeSO₄ gives dirty green Fe(OH)₂ ppt; FeCl₃ gives reddish-brown Fe(OH)₃ ppt (both insoluble in excess NaOH).",
       "sol": "Fe²⁺ vs Fe³⁺ cation test.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9854,7 +9854,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 32] Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
+      "text": "Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
       "ans": "4NH₃ + 5O₂ --(Pt, 800°C)--> 4NO + 6H₂O + Δ.",
       "sol": "First step in industrial manufacture of HNO₃.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9863,7 +9863,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 32] Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
+      "text": "Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
       "ans": "CaC₂ + 2H₂O -> Ca(OH)₂ + C₂H₂↑.",
       "sol": "Hydrolysis of calcium carbide yields ethyne.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9872,7 +9872,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 33] Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
+      "text": "Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
       "ans": "FeSO₄ gives dirty green Fe(OH)₂ ppt; FeCl₃ gives reddish-brown Fe(OH)₃ ppt (both insoluble in excess NaOH).",
       "sol": "Fe²⁺ vs Fe³⁺ cation test.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9881,7 +9881,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 33] Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
+      "text": "Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
       "ans": "4NH₃ + 5O₂ --(Pt, 800°C)--> 4NO + 6H₂O + Δ.",
       "sol": "First step in industrial manufacture of HNO₃.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9890,7 +9890,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 33] Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
+      "text": "Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
       "ans": "CaC₂ + 2H₂O -> Ca(OH)₂ + C₂H₂↑.",
       "sol": "Hydrolysis of calcium carbide yields ethyne.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9899,7 +9899,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 34] Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
+      "text": "Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
       "ans": "FeSO₄ gives dirty green Fe(OH)₂ ppt; FeCl₃ gives reddish-brown Fe(OH)₃ ppt (both insoluble in excess NaOH).",
       "sol": "Fe²⁺ vs Fe³⁺ cation test.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9908,7 +9908,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 34] Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
+      "text": "Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
       "ans": "4NH₃ + 5O₂ --(Pt, 800°C)--> 4NO + 6H₂O + Δ.",
       "sol": "First step in industrial manufacture of HNO₃.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9917,7 +9917,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 34] Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
+      "text": "Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
       "ans": "CaC₂ + 2H₂O -> Ca(OH)₂ + C₂H₂↑.",
       "sol": "Hydrolysis of calcium carbide yields ethyne.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9926,7 +9926,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 35] Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
+      "text": "Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
       "ans": "FeSO₄ gives dirty green Fe(OH)₂ ppt; FeCl₃ gives reddish-brown Fe(OH)₃ ppt (both insoluble in excess NaOH).",
       "sol": "Fe²⁺ vs Fe³⁺ cation test.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9935,7 +9935,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 35] Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
+      "text": "Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
       "ans": "4NH₃ + 5O₂ --(Pt, 800°C)--> 4NO + 6H₂O + Δ.",
       "sol": "First step in industrial manufacture of HNO₃.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9944,7 +9944,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 35] Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
+      "text": "Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
       "ans": "CaC₂ + 2H₂O -> Ca(OH)₂ + C₂H₂↑.",
       "sol": "Hydrolysis of calcium carbide yields ethyne.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9953,7 +9953,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 36] Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
+      "text": "Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
       "ans": "FeSO₄ gives dirty green Fe(OH)₂ ppt; FeCl₃ gives reddish-brown Fe(OH)₃ ppt (both insoluble in excess NaOH).",
       "sol": "Fe²⁺ vs Fe³⁺ cation test.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9962,7 +9962,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 36] Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
+      "text": "Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
       "ans": "4NH₃ + 5O₂ --(Pt, 800°C)--> 4NO + 6H₂O + Δ.",
       "sol": "First step in industrial manufacture of HNO₃.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9971,7 +9971,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 36] Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
+      "text": "Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
       "ans": "CaC₂ + 2H₂O -> Ca(OH)₂ + C₂H₂↑.",
       "sol": "Hydrolysis of calcium carbide yields ethyne.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9980,7 +9980,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 37] Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
+      "text": "Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
       "ans": "FeSO₄ gives dirty green Fe(OH)₂ ppt; FeCl₃ gives reddish-brown Fe(OH)₃ ppt (both insoluble in excess NaOH).",
       "sol": "Fe²⁺ vs Fe³⁺ cation test.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9989,7 +9989,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 37] Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
+      "text": "Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
       "ans": "4NH₃ + 5O₂ --(Pt, 800°C)--> 4NO + 6H₂O + Δ.",
       "sol": "First step in industrial manufacture of HNO₃.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9998,7 +9998,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 37] Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
+      "text": "Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
       "ans": "CaC₂ + 2H₂O -> Ca(OH)₂ + C₂H₂↑.",
       "sol": "Hydrolysis of calcium carbide yields ethyne.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10007,7 +10007,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 38] Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
+      "text": "Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
       "ans": "FeSO₄ gives dirty green Fe(OH)₂ ppt; FeCl₃ gives reddish-brown Fe(OH)₃ ppt (both insoluble in excess NaOH).",
       "sol": "Fe²⁺ vs Fe³⁺ cation test.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10016,7 +10016,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 38] Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
+      "text": "Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
       "ans": "4NH₃ + 5O₂ --(Pt, 800°C)--> 4NO + 6H₂O + Δ.",
       "sol": "First step in industrial manufacture of HNO₃.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10025,7 +10025,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 38] Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
+      "text": "Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
       "ans": "CaC₂ + 2H₂O -> Ca(OH)₂ + C₂H₂↑.",
       "sol": "Hydrolysis of calcium carbide yields ethyne.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10034,7 +10034,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 39] Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
+      "text": "Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
       "ans": "FeSO₄ gives dirty green Fe(OH)₂ ppt; FeCl₃ gives reddish-brown Fe(OH)₃ ppt (both insoluble in excess NaOH).",
       "sol": "Fe²⁺ vs Fe³⁺ cation test.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10043,7 +10043,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 39] Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
+      "text": "Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
       "ans": "4NH₃ + 5O₂ --(Pt, 800°C)--> 4NO + 6H₂O + Δ.",
       "sol": "First step in industrial manufacture of HNO₃.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10052,7 +10052,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 39] Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
+      "text": "Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
       "ans": "CaC₂ + 2H₂O -> Ca(OH)₂ + C₂H₂↑.",
       "sol": "Hydrolysis of calcium carbide yields ethyne.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10061,7 +10061,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 40] Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
+      "text": "Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
       "ans": "FeSO₄ gives dirty green Fe(OH)₂ ppt; FeCl₃ gives reddish-brown Fe(OH)₃ ppt (both insoluble in excess NaOH).",
       "sol": "Fe²⁺ vs Fe³⁺ cation test.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10070,7 +10070,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 40] Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
+      "text": "Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
       "ans": "4NH₃ + 5O₂ --(Pt, 800°C)--> 4NO + 6H₂O + Δ.",
       "sol": "First step in industrial manufacture of HNO₃.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10079,7 +10079,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 40] Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
+      "text": "Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
       "ans": "CaC₂ + 2H₂O -> Ca(OH)₂ + C₂H₂↑.",
       "sol": "Hydrolysis of calcium carbide yields ethyne.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10090,7 +10090,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
+      "text": "Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
       "ans": "FeSO₄ gives dirty green Fe(OH)₂ ppt; FeCl₃ gives reddish-brown Fe(OH)₃ ppt (both insoluble in excess NaOH).",
       "sol": "Fe²⁺ vs Fe³⁺ cation test.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10099,7 +10099,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
+      "text": "Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
       "ans": "4NH₃ + 5O₂ --(Pt, 800°C)--> 4NO + 6H₂O + Δ.",
       "sol": "First step in industrial manufacture of HNO₃.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10108,7 +10108,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
+      "text": "Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
       "ans": "CaC₂ + 2H₂O -> Ca(OH)₂ + C₂H₂↑.",
       "sol": "Hydrolysis of calcium carbide yields ethyne.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10117,7 +10117,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
+      "text": "Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
       "ans": "FeSO₄ gives dirty green Fe(OH)₂ ppt; FeCl₃ gives reddish-brown Fe(OH)₃ ppt (both insoluble in excess NaOH).",
       "sol": "Fe²⁺ vs Fe³⁺ cation test.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10126,7 +10126,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
+      "text": "Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
       "ans": "4NH₃ + 5O₂ --(Pt, 800°C)--> 4NO + 6H₂O + Δ.",
       "sol": "First step in industrial manufacture of HNO₃.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10135,7 +10135,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
+      "text": "Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
       "ans": "CaC₂ + 2H₂O -> Ca(OH)₂ + C₂H₂↑.",
       "sol": "Hydrolysis of calcium carbide yields ethyne.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10144,7 +10144,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
+      "text": "Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
       "ans": "FeSO₄ gives dirty green Fe(OH)₂ ppt; FeCl₃ gives reddish-brown Fe(OH)₃ ppt (both insoluble in excess NaOH).",
       "sol": "Fe²⁺ vs Fe³⁺ cation test.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10153,7 +10153,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
+      "text": "Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
       "ans": "4NH₃ + 5O₂ --(Pt, 800°C)--> 4NO + 6H₂O + Δ.",
       "sol": "First step in industrial manufacture of HNO₃.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10162,7 +10162,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
+      "text": "Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
       "ans": "CaC₂ + 2H₂O -> Ca(OH)₂ + C₂H₂↑.",
       "sol": "Hydrolysis of calcium carbide yields ethyne.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10171,7 +10171,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
+      "text": "Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
       "ans": "FeSO₄ gives dirty green Fe(OH)₂ ppt; FeCl₃ gives reddish-brown Fe(OH)₃ ppt (both insoluble in excess NaOH).",
       "sol": "Fe²⁺ vs Fe³⁺ cation test.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10180,7 +10180,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
+      "text": "Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
       "ans": "4NH₃ + 5O₂ --(Pt, 800°C)--> 4NO + 6H₂O + Δ.",
       "sol": "First step in industrial manufacture of HNO₃.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10189,7 +10189,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
+      "text": "Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
       "ans": "CaC₂ + 2H₂O -> Ca(OH)₂ + C₂H₂↑.",
       "sol": "Hydrolysis of calcium carbide yields ethyne.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10198,7 +10198,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
+      "text": "Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
       "ans": "FeSO₄ gives dirty green Fe(OH)₂ ppt; FeCl₃ gives reddish-brown Fe(OH)₃ ppt (both insoluble in excess NaOH).",
       "sol": "Fe²⁺ vs Fe³⁺ cation test.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10207,7 +10207,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
+      "text": "Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
       "ans": "4NH₃ + 5O₂ --(Pt, 800°C)--> 4NO + 6H₂O + Δ.",
       "sol": "First step in industrial manufacture of HNO₃.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10216,7 +10216,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
+      "text": "Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
       "ans": "CaC₂ + 2H₂O -> Ca(OH)₂ + C₂H₂↑.",
       "sol": "Hydrolysis of calcium carbide yields ethyne.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10225,7 +10225,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
+      "text": "Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
       "ans": "FeSO₄ gives dirty green Fe(OH)₂ ppt; FeCl₃ gives reddish-brown Fe(OH)₃ ppt (both insoluble in excess NaOH).",
       "sol": "Fe²⁺ vs Fe³⁺ cation test.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10234,7 +10234,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
+      "text": "Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
       "ans": "4NH₃ + 5O₂ --(Pt, 800°C)--> 4NO + 6H₂O + Δ.",
       "sol": "First step in industrial manufacture of HNO₃.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10243,7 +10243,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
+      "text": "Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
       "ans": "CaC₂ + 2H₂O -> Ca(OH)₂ + C₂H₂↑.",
       "sol": "Hydrolysis of calcium carbide yields ethyne.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10252,7 +10252,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
+      "text": "Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
       "ans": "FeSO₄ gives dirty green Fe(OH)₂ ppt; FeCl₃ gives reddish-brown Fe(OH)₃ ppt (both insoluble in excess NaOH).",
       "sol": "Fe²⁺ vs Fe³⁺ cation test.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10261,7 +10261,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
+      "text": "Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
       "ans": "4NH₃ + 5O₂ --(Pt, 800°C)--> 4NO + 6H₂O + Δ.",
       "sol": "First step in industrial manufacture of HNO₃.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10270,7 +10270,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
+      "text": "Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
       "ans": "CaC₂ + 2H₂O -> Ca(OH)₂ + C₂H₂↑.",
       "sol": "Hydrolysis of calcium carbide yields ethyne.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10279,7 +10279,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
+      "text": "Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
       "ans": "FeSO₄ gives dirty green Fe(OH)₂ ppt; FeCl₃ gives reddish-brown Fe(OH)₃ ppt (both insoluble in excess NaOH).",
       "sol": "Fe²⁺ vs Fe³⁺ cation test.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10288,7 +10288,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
+      "text": "Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
       "ans": "4NH₃ + 5O₂ --(Pt, 800°C)--> 4NO + 6H₂O + Δ.",
       "sol": "First step in industrial manufacture of HNO₃.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10297,7 +10297,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
+      "text": "Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
       "ans": "CaC₂ + 2H₂O -> Ca(OH)₂ + C₂H₂↑.",
       "sol": "Hydrolysis of calcium carbide yields ethyne.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10306,7 +10306,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
+      "text": "Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
       "ans": "FeSO₄ gives dirty green Fe(OH)₂ ppt; FeCl₃ gives reddish-brown Fe(OH)₃ ppt (both insoluble in excess NaOH).",
       "sol": "Fe²⁺ vs Fe³⁺ cation test.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10315,7 +10315,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
+      "text": "Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
       "ans": "4NH₃ + 5O₂ --(Pt, 800°C)--> 4NO + 6H₂O + Δ.",
       "sol": "First step in industrial manufacture of HNO₃.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10324,7 +10324,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
+      "text": "Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
       "ans": "CaC₂ + 2H₂O -> Ca(OH)₂ + C₂H₂↑.",
       "sol": "Hydrolysis of calcium carbide yields ethyne.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10333,7 +10333,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
+      "text": "Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
       "ans": "FeSO₄ gives dirty green Fe(OH)₂ ppt; FeCl₃ gives reddish-brown Fe(OH)₃ ppt (both insoluble in excess NaOH).",
       "sol": "Fe²⁺ vs Fe³⁺ cation test.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10342,7 +10342,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
+      "text": "Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
       "ans": "4NH₃ + 5O₂ --(Pt, 800°C)--> 4NO + 6H₂O + Δ.",
       "sol": "First step in industrial manufacture of HNO₃.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10351,7 +10351,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
+      "text": "Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
       "ans": "CaC₂ + 2H₂O -> Ca(OH)₂ + C₂H₂↑.",
       "sol": "Hydrolysis of calcium carbide yields ethyne.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10360,7 +10360,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
+      "text": "Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
       "ans": "FeSO₄ gives dirty green Fe(OH)₂ ppt; FeCl₃ gives reddish-brown Fe(OH)₃ ppt (both insoluble in excess NaOH).",
       "sol": "Fe²⁺ vs Fe³⁺ cation test.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10369,7 +10369,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
+      "text": "Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
       "ans": "4NH₃ + 5O₂ --(Pt, 800°C)--> 4NO + 6H₂O + Δ.",
       "sol": "First step in industrial manufacture of HNO₃.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10378,7 +10378,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
+      "text": "Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
       "ans": "CaC₂ + 2H₂O -> Ca(OH)₂ + C₂H₂↑.",
       "sol": "Hydrolysis of calcium carbide yields ethyne.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10387,7 +10387,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
+      "text": "Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
       "ans": "FeSO₄ gives dirty green Fe(OH)₂ ppt; FeCl₃ gives reddish-brown Fe(OH)₃ ppt (both insoluble in excess NaOH).",
       "sol": "Fe²⁺ vs Fe³⁺ cation test.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10396,7 +10396,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
+      "text": "Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
       "ans": "4NH₃ + 5O₂ --(Pt, 800°C)--> 4NO + 6H₂O + Δ.",
       "sol": "First step in industrial manufacture of HNO₃.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10405,7 +10405,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
+      "text": "Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
       "ans": "CaC₂ + 2H₂O -> Ca(OH)₂ + C₂H₂↑.",
       "sol": "Hydrolysis of calcium carbide yields ethyne.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10414,7 +10414,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
+      "text": "Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
       "ans": "FeSO₄ gives dirty green Fe(OH)₂ ppt; FeCl₃ gives reddish-brown Fe(OH)₃ ppt (both insoluble in excess NaOH).",
       "sol": "Fe²⁺ vs Fe³⁺ cation test.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10423,7 +10423,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "topic": "Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
+      "text": "Give the balanced equation for Ostwald's process catalytic oxidation of Ammonia.",
       "ans": "4NH₃ + 5O₂ --(Pt, 800°C)--> 4NO + 6H₂O + Δ.",
       "sol": "First step in industrial manufacture of HNO₃.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10432,7 +10432,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "topic": "Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
+      "text": "Write the balanced equation for laboratory preparation of Ethyne (Acetylene) from Calcium carbide.",
       "ans": "CaC₂ + 2H₂O -> Ca(OH)₂ + C₂H₂↑.",
       "sol": "Hydrolysis of calcium carbide yields ethyne.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10441,7 +10441,7 @@ export const ICSE_10_CHEMISTRY_BANK = {
       "chapter": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "topic": "Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
+      "text": "Distinguish between FeSO₄ and FeCl₃ solutions using NaOH solution.",
       "ans": "FeSO₄ gives dirty green Fe(OH)₂ ppt; FeCl₃ gives reddish-brown Fe(OH)₃ ppt (both insoluble in excess NaOH).",
       "sol": "Fe²⁺ vs Fe³⁺ cation test.",
       "rubric": "2 marks for accurate explanation / working."

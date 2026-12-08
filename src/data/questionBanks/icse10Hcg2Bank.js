@@ -5,7 +5,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 1] On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
+      "text": "On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
       "options": [
         "1 km",
         "2 km",
@@ -20,7 +20,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 1] What does a red broken line on a Survey of India topographical map signify?",
+      "text": "What does a red broken line on a Survey of India topographical map signify?",
       "options": [
         "Cart track",
         "Metalled road",
@@ -35,7 +35,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 1] In grid square 2412, closely spaced contour lines indicate what type of slope?",
+      "text": "In grid square 2412, closely spaced contour lines indicate what type of slope?",
       "options": [
         "Steep slope",
         "Gentle slope",
@@ -50,7 +50,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "topic": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
+      "text": "Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
       "options": [
         "Krishna",
         "Narmada",
@@ -65,7 +65,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 1] What local hot, dry winds blow over Northern Plains during May–June?",
+      "text": "What local hot, dry winds blow over Northern Plains during May–June?",
       "options": [
         "Loo",
         "Kalbaisakhi",
@@ -80,7 +80,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
+      "text": "Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
       "options": [
         "Coromandel Coast (Tamil Nadu)",
         "Malabar Coast",
@@ -95,7 +95,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 1] Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
+      "text": "Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
       "options": [
         "Black Soil (Regur)",
         "Alluvial Soil",
@@ -110,7 +110,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 1] Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
+      "text": "Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
       "options": [
         "Littoral / Mangrove Forests",
         "Tropical Evergreen Forests",
@@ -125,7 +125,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Water Resources and Irrigation",
       "topic": "Water Resources and Irrigation",
       "difficulty": "Moderate",
-      "text": "[Set 1] Why is Tank Irrigation most prevalent in Peninsular India?",
+      "text": "Why is Tank Irrigation most prevalent in Peninsular India?",
       "options": [
         "Hard rocky terrain prevents easy canal digging and natural depressions collect rainwater.",
         "Perennial snow-fed rivers abound.",
@@ -140,7 +140,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Which is the oldest and largest coal-producing field in India (Jharkhand)?",
+      "text": "Which is the oldest and largest coal-producing field in India (Jharkhand)?",
       "options": [
         "Jharia",
         "Neyveli",
@@ -155,7 +155,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Digboi in Assam is historically famous for which mineral resource?",
+      "text": "Digboi in Assam is historically famous for which mineral resource?",
       "options": [
         "Petroleum (Oldest oilfield in India)",
         "Bauxite",
@@ -170,7 +170,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
+      "text": "Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
       "options": [
         "Transplantation method",
         "Broadcasting method",
@@ -185,7 +185,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 1] 'Retting' is a microbiological process associated with the preparation of which crop?",
+      "text": "'Retting' is a microbiological process associated with the preparation of which crop?",
       "options": [
         "Jute",
         "Tea",
@@ -200,7 +200,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "topic": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Which integrated steel plant was set up in Odisha with German technical collaboration?",
+      "text": "Which integrated steel plant was set up in Odisha with German technical collaboration?",
       "options": [
         "Rourkela Steel Plant",
         "Bhilai Steel Plant",
@@ -215,7 +215,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 1] Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
+      "text": "Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
       "options": [
         "Golden Quadrilateral",
         "North-South Corridor",
@@ -230,7 +230,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 2] On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
+      "text": "On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
       "options": [
         "1 km",
         "2 km",
@@ -245,7 +245,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 2] What does a red broken line on a Survey of India topographical map signify?",
+      "text": "What does a red broken line on a Survey of India topographical map signify?",
       "options": [
         "Cart track",
         "Metalled road",
@@ -260,7 +260,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 2] In grid square 2513, closely spaced contour lines indicate what type of slope?",
+      "text": "In grid square 2513, closely spaced contour lines indicate what type of slope?",
       "options": [
         "Steep slope",
         "Gentle slope",
@@ -275,7 +275,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "topic": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
+      "text": "Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
       "options": [
         "Krishna",
         "Narmada",
@@ -290,7 +290,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 2] What local hot, dry winds blow over Northern Plains during May–June?",
+      "text": "What local hot, dry winds blow over Northern Plains during May–June?",
       "options": [
         "Loo",
         "Kalbaisakhi",
@@ -305,7 +305,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
+      "text": "Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
       "options": [
         "Coromandel Coast (Tamil Nadu)",
         "Malabar Coast",
@@ -320,7 +320,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 2] Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
+      "text": "Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
       "options": [
         "Black Soil (Regur)",
         "Alluvial Soil",
@@ -335,7 +335,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 2] Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
+      "text": "Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
       "options": [
         "Littoral / Mangrove Forests",
         "Tropical Evergreen Forests",
@@ -350,7 +350,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Water Resources and Irrigation",
       "topic": "Water Resources and Irrigation",
       "difficulty": "Moderate",
-      "text": "[Set 2] Why is Tank Irrigation most prevalent in Peninsular India?",
+      "text": "Why is Tank Irrigation most prevalent in Peninsular India?",
       "options": [
         "Hard rocky terrain prevents easy canal digging and natural depressions collect rainwater.",
         "Perennial snow-fed rivers abound.",
@@ -365,7 +365,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Which is the oldest and largest coal-producing field in India (Jharkhand)?",
+      "text": "Which is the oldest and largest coal-producing field in India (Jharkhand)?",
       "options": [
         "Jharia",
         "Neyveli",
@@ -380,7 +380,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Digboi in Assam is historically famous for which mineral resource?",
+      "text": "Digboi in Assam is historically famous for which mineral resource?",
       "options": [
         "Petroleum (Oldest oilfield in India)",
         "Bauxite",
@@ -395,7 +395,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
+      "text": "Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
       "options": [
         "Transplantation method",
         "Broadcasting method",
@@ -410,7 +410,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 2] 'Retting' is a microbiological process associated with the preparation of which crop?",
+      "text": "'Retting' is a microbiological process associated with the preparation of which crop?",
       "options": [
         "Jute",
         "Tea",
@@ -425,7 +425,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "topic": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Which integrated steel plant was set up in Odisha with German technical collaboration?",
+      "text": "Which integrated steel plant was set up in Odisha with German technical collaboration?",
       "options": [
         "Rourkela Steel Plant",
         "Bhilai Steel Plant",
@@ -440,7 +440,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 2] Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
+      "text": "Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
       "options": [
         "Golden Quadrilateral",
         "North-South Corridor",
@@ -455,7 +455,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 3] On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
+      "text": "On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
       "options": [
         "1 km",
         "2 km",
@@ -470,7 +470,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 3] What does a red broken line on a Survey of India topographical map signify?",
+      "text": "What does a red broken line on a Survey of India topographical map signify?",
       "options": [
         "Cart track",
         "Metalled road",
@@ -485,7 +485,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 3] In grid square 2614, closely spaced contour lines indicate what type of slope?",
+      "text": "In grid square 2614, closely spaced contour lines indicate what type of slope?",
       "options": [
         "Steep slope",
         "Gentle slope",
@@ -500,7 +500,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "topic": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
+      "text": "Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
       "options": [
         "Krishna",
         "Narmada",
@@ -515,7 +515,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 3] What local hot, dry winds blow over Northern Plains during May–June?",
+      "text": "What local hot, dry winds blow over Northern Plains during May–June?",
       "options": [
         "Loo",
         "Kalbaisakhi",
@@ -530,7 +530,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
+      "text": "Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
       "options": [
         "Coromandel Coast (Tamil Nadu)",
         "Malabar Coast",
@@ -545,7 +545,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 3] Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
+      "text": "Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
       "options": [
         "Black Soil (Regur)",
         "Alluvial Soil",
@@ -560,7 +560,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 3] Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
+      "text": "Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
       "options": [
         "Littoral / Mangrove Forests",
         "Tropical Evergreen Forests",
@@ -575,7 +575,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Water Resources and Irrigation",
       "topic": "Water Resources and Irrigation",
       "difficulty": "Moderate",
-      "text": "[Set 3] Why is Tank Irrigation most prevalent in Peninsular India?",
+      "text": "Why is Tank Irrigation most prevalent in Peninsular India?",
       "options": [
         "Hard rocky terrain prevents easy canal digging and natural depressions collect rainwater.",
         "Perennial snow-fed rivers abound.",
@@ -590,7 +590,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Which is the oldest and largest coal-producing field in India (Jharkhand)?",
+      "text": "Which is the oldest and largest coal-producing field in India (Jharkhand)?",
       "options": [
         "Jharia",
         "Neyveli",
@@ -605,7 +605,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Digboi in Assam is historically famous for which mineral resource?",
+      "text": "Digboi in Assam is historically famous for which mineral resource?",
       "options": [
         "Petroleum (Oldest oilfield in India)",
         "Bauxite",
@@ -620,7 +620,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
+      "text": "Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
       "options": [
         "Transplantation method",
         "Broadcasting method",
@@ -635,7 +635,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 3] 'Retting' is a microbiological process associated with the preparation of which crop?",
+      "text": "'Retting' is a microbiological process associated with the preparation of which crop?",
       "options": [
         "Jute",
         "Tea",
@@ -650,7 +650,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "topic": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Which integrated steel plant was set up in Odisha with German technical collaboration?",
+      "text": "Which integrated steel plant was set up in Odisha with German technical collaboration?",
       "options": [
         "Rourkela Steel Plant",
         "Bhilai Steel Plant",
@@ -665,7 +665,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 3] Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
+      "text": "Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
       "options": [
         "Golden Quadrilateral",
         "North-South Corridor",
@@ -680,7 +680,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 4] On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
+      "text": "On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
       "options": [
         "1 km",
         "2 km",
@@ -695,7 +695,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 4] What does a red broken line on a Survey of India topographical map signify?",
+      "text": "What does a red broken line on a Survey of India topographical map signify?",
       "options": [
         "Cart track",
         "Metalled road",
@@ -710,7 +710,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 4] In grid square 2715, closely spaced contour lines indicate what type of slope?",
+      "text": "In grid square 2715, closely spaced contour lines indicate what type of slope?",
       "options": [
         "Steep slope",
         "Gentle slope",
@@ -725,7 +725,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "topic": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
+      "text": "Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
       "options": [
         "Krishna",
         "Narmada",
@@ -740,7 +740,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 4] What local hot, dry winds blow over Northern Plains during May–June?",
+      "text": "What local hot, dry winds blow over Northern Plains during May–June?",
       "options": [
         "Loo",
         "Kalbaisakhi",
@@ -755,7 +755,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
+      "text": "Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
       "options": [
         "Coromandel Coast (Tamil Nadu)",
         "Malabar Coast",
@@ -770,7 +770,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 4] Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
+      "text": "Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
       "options": [
         "Black Soil (Regur)",
         "Alluvial Soil",
@@ -785,7 +785,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 4] Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
+      "text": "Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
       "options": [
         "Littoral / Mangrove Forests",
         "Tropical Evergreen Forests",
@@ -800,7 +800,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Water Resources and Irrigation",
       "topic": "Water Resources and Irrigation",
       "difficulty": "Moderate",
-      "text": "[Set 4] Why is Tank Irrigation most prevalent in Peninsular India?",
+      "text": "Why is Tank Irrigation most prevalent in Peninsular India?",
       "options": [
         "Hard rocky terrain prevents easy canal digging and natural depressions collect rainwater.",
         "Perennial snow-fed rivers abound.",
@@ -815,7 +815,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Which is the oldest and largest coal-producing field in India (Jharkhand)?",
+      "text": "Which is the oldest and largest coal-producing field in India (Jharkhand)?",
       "options": [
         "Jharia",
         "Neyveli",
@@ -830,7 +830,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Digboi in Assam is historically famous for which mineral resource?",
+      "text": "Digboi in Assam is historically famous for which mineral resource?",
       "options": [
         "Petroleum (Oldest oilfield in India)",
         "Bauxite",
@@ -845,7 +845,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
+      "text": "Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
       "options": [
         "Transplantation method",
         "Broadcasting method",
@@ -860,7 +860,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 4] 'Retting' is a microbiological process associated with the preparation of which crop?",
+      "text": "'Retting' is a microbiological process associated with the preparation of which crop?",
       "options": [
         "Jute",
         "Tea",
@@ -875,7 +875,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "topic": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Which integrated steel plant was set up in Odisha with German technical collaboration?",
+      "text": "Which integrated steel plant was set up in Odisha with German technical collaboration?",
       "options": [
         "Rourkela Steel Plant",
         "Bhilai Steel Plant",
@@ -890,7 +890,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 4] Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
+      "text": "Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
       "options": [
         "Golden Quadrilateral",
         "North-South Corridor",
@@ -905,7 +905,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 5] On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
+      "text": "On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
       "options": [
         "1 km",
         "2 km",
@@ -920,7 +920,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 5] What does a red broken line on a Survey of India topographical map signify?",
+      "text": "What does a red broken line on a Survey of India topographical map signify?",
       "options": [
         "Cart track",
         "Metalled road",
@@ -935,7 +935,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 5] In grid square 2816, closely spaced contour lines indicate what type of slope?",
+      "text": "In grid square 2816, closely spaced contour lines indicate what type of slope?",
       "options": [
         "Steep slope",
         "Gentle slope",
@@ -950,7 +950,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "topic": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
+      "text": "Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
       "options": [
         "Krishna",
         "Narmada",
@@ -965,7 +965,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 5] What local hot, dry winds blow over Northern Plains during May–June?",
+      "text": "What local hot, dry winds blow over Northern Plains during May–June?",
       "options": [
         "Loo",
         "Kalbaisakhi",
@@ -980,7 +980,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
+      "text": "Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
       "options": [
         "Coromandel Coast (Tamil Nadu)",
         "Malabar Coast",
@@ -995,7 +995,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 5] Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
+      "text": "Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
       "options": [
         "Black Soil (Regur)",
         "Alluvial Soil",
@@ -1010,7 +1010,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 5] Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
+      "text": "Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
       "options": [
         "Littoral / Mangrove Forests",
         "Tropical Evergreen Forests",
@@ -1025,7 +1025,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Water Resources and Irrigation",
       "topic": "Water Resources and Irrigation",
       "difficulty": "Moderate",
-      "text": "[Set 5] Why is Tank Irrigation most prevalent in Peninsular India?",
+      "text": "Why is Tank Irrigation most prevalent in Peninsular India?",
       "options": [
         "Hard rocky terrain prevents easy canal digging and natural depressions collect rainwater.",
         "Perennial snow-fed rivers abound.",
@@ -1040,7 +1040,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Which is the oldest and largest coal-producing field in India (Jharkhand)?",
+      "text": "Which is the oldest and largest coal-producing field in India (Jharkhand)?",
       "options": [
         "Jharia",
         "Neyveli",
@@ -1055,7 +1055,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Digboi in Assam is historically famous for which mineral resource?",
+      "text": "Digboi in Assam is historically famous for which mineral resource?",
       "options": [
         "Petroleum (Oldest oilfield in India)",
         "Bauxite",
@@ -1070,7 +1070,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
+      "text": "Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
       "options": [
         "Transplantation method",
         "Broadcasting method",
@@ -1085,7 +1085,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 5] 'Retting' is a microbiological process associated with the preparation of which crop?",
+      "text": "'Retting' is a microbiological process associated with the preparation of which crop?",
       "options": [
         "Jute",
         "Tea",
@@ -1100,7 +1100,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "topic": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Which integrated steel plant was set up in Odisha with German technical collaboration?",
+      "text": "Which integrated steel plant was set up in Odisha with German technical collaboration?",
       "options": [
         "Rourkela Steel Plant",
         "Bhilai Steel Plant",
@@ -1115,7 +1115,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 5] Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
+      "text": "Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
       "options": [
         "Golden Quadrilateral",
         "North-South Corridor",
@@ -1130,7 +1130,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 6] On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
+      "text": "On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
       "options": [
         "1 km",
         "2 km",
@@ -1145,7 +1145,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 6] What does a red broken line on a Survey of India topographical map signify?",
+      "text": "What does a red broken line on a Survey of India topographical map signify?",
       "options": [
         "Cart track",
         "Metalled road",
@@ -1160,7 +1160,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 6] In grid square 2917, closely spaced contour lines indicate what type of slope?",
+      "text": "In grid square 2917, closely spaced contour lines indicate what type of slope?",
       "options": [
         "Steep slope",
         "Gentle slope",
@@ -1175,7 +1175,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "topic": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
+      "text": "Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
       "options": [
         "Krishna",
         "Narmada",
@@ -1190,7 +1190,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 6] What local hot, dry winds blow over Northern Plains during May–June?",
+      "text": "What local hot, dry winds blow over Northern Plains during May–June?",
       "options": [
         "Loo",
         "Kalbaisakhi",
@@ -1205,7 +1205,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
+      "text": "Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
       "options": [
         "Coromandel Coast (Tamil Nadu)",
         "Malabar Coast",
@@ -1220,7 +1220,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 6] Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
+      "text": "Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
       "options": [
         "Black Soil (Regur)",
         "Alluvial Soil",
@@ -1235,7 +1235,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 6] Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
+      "text": "Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
       "options": [
         "Littoral / Mangrove Forests",
         "Tropical Evergreen Forests",
@@ -1250,7 +1250,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Water Resources and Irrigation",
       "topic": "Water Resources and Irrigation",
       "difficulty": "Moderate",
-      "text": "[Set 6] Why is Tank Irrigation most prevalent in Peninsular India?",
+      "text": "Why is Tank Irrigation most prevalent in Peninsular India?",
       "options": [
         "Hard rocky terrain prevents easy canal digging and natural depressions collect rainwater.",
         "Perennial snow-fed rivers abound.",
@@ -1265,7 +1265,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Which is the oldest and largest coal-producing field in India (Jharkhand)?",
+      "text": "Which is the oldest and largest coal-producing field in India (Jharkhand)?",
       "options": [
         "Jharia",
         "Neyveli",
@@ -1280,7 +1280,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Digboi in Assam is historically famous for which mineral resource?",
+      "text": "Digboi in Assam is historically famous for which mineral resource?",
       "options": [
         "Petroleum (Oldest oilfield in India)",
         "Bauxite",
@@ -1295,7 +1295,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
+      "text": "Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
       "options": [
         "Transplantation method",
         "Broadcasting method",
@@ -1310,7 +1310,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 6] 'Retting' is a microbiological process associated with the preparation of which crop?",
+      "text": "'Retting' is a microbiological process associated with the preparation of which crop?",
       "options": [
         "Jute",
         "Tea",
@@ -1325,7 +1325,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "topic": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Which integrated steel plant was set up in Odisha with German technical collaboration?",
+      "text": "Which integrated steel plant was set up in Odisha with German technical collaboration?",
       "options": [
         "Rourkela Steel Plant",
         "Bhilai Steel Plant",
@@ -1340,7 +1340,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 6] Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
+      "text": "Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
       "options": [
         "Golden Quadrilateral",
         "North-South Corridor",
@@ -1355,7 +1355,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 7] On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
+      "text": "On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
       "options": [
         "1 km",
         "2 km",
@@ -1370,7 +1370,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 7] What does a red broken line on a Survey of India topographical map signify?",
+      "text": "What does a red broken line on a Survey of India topographical map signify?",
       "options": [
         "Cart track",
         "Metalled road",
@@ -1385,7 +1385,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 7] In grid square 3018, closely spaced contour lines indicate what type of slope?",
+      "text": "In grid square 3018, closely spaced contour lines indicate what type of slope?",
       "options": [
         "Steep slope",
         "Gentle slope",
@@ -1400,7 +1400,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "topic": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
+      "text": "Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
       "options": [
         "Krishna",
         "Narmada",
@@ -1415,7 +1415,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 7] What local hot, dry winds blow over Northern Plains during May–June?",
+      "text": "What local hot, dry winds blow over Northern Plains during May–June?",
       "options": [
         "Loo",
         "Kalbaisakhi",
@@ -1430,7 +1430,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
+      "text": "Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
       "options": [
         "Coromandel Coast (Tamil Nadu)",
         "Malabar Coast",
@@ -1445,7 +1445,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 7] Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
+      "text": "Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
       "options": [
         "Black Soil (Regur)",
         "Alluvial Soil",
@@ -1460,7 +1460,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 7] Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
+      "text": "Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
       "options": [
         "Littoral / Mangrove Forests",
         "Tropical Evergreen Forests",
@@ -1475,7 +1475,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Water Resources and Irrigation",
       "topic": "Water Resources and Irrigation",
       "difficulty": "Moderate",
-      "text": "[Set 7] Why is Tank Irrigation most prevalent in Peninsular India?",
+      "text": "Why is Tank Irrigation most prevalent in Peninsular India?",
       "options": [
         "Hard rocky terrain prevents easy canal digging and natural depressions collect rainwater.",
         "Perennial snow-fed rivers abound.",
@@ -1490,7 +1490,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Which is the oldest and largest coal-producing field in India (Jharkhand)?",
+      "text": "Which is the oldest and largest coal-producing field in India (Jharkhand)?",
       "options": [
         "Jharia",
         "Neyveli",
@@ -1505,7 +1505,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Digboi in Assam is historically famous for which mineral resource?",
+      "text": "Digboi in Assam is historically famous for which mineral resource?",
       "options": [
         "Petroleum (Oldest oilfield in India)",
         "Bauxite",
@@ -1520,7 +1520,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
+      "text": "Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
       "options": [
         "Transplantation method",
         "Broadcasting method",
@@ -1535,7 +1535,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 7] 'Retting' is a microbiological process associated with the preparation of which crop?",
+      "text": "'Retting' is a microbiological process associated with the preparation of which crop?",
       "options": [
         "Jute",
         "Tea",
@@ -1550,7 +1550,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "topic": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Which integrated steel plant was set up in Odisha with German technical collaboration?",
+      "text": "Which integrated steel plant was set up in Odisha with German technical collaboration?",
       "options": [
         "Rourkela Steel Plant",
         "Bhilai Steel Plant",
@@ -1565,7 +1565,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 7] Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
+      "text": "Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
       "options": [
         "Golden Quadrilateral",
         "North-South Corridor",
@@ -1580,7 +1580,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 8] On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
+      "text": "On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
       "options": [
         "1 km",
         "2 km",
@@ -1595,7 +1595,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 8] What does a red broken line on a Survey of India topographical map signify?",
+      "text": "What does a red broken line on a Survey of India topographical map signify?",
       "options": [
         "Cart track",
         "Metalled road",
@@ -1610,7 +1610,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 8] In grid square 3119, closely spaced contour lines indicate what type of slope?",
+      "text": "In grid square 3119, closely spaced contour lines indicate what type of slope?",
       "options": [
         "Steep slope",
         "Gentle slope",
@@ -1625,7 +1625,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "topic": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
+      "text": "Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
       "options": [
         "Krishna",
         "Narmada",
@@ -1640,7 +1640,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 8] What local hot, dry winds blow over Northern Plains during May–June?",
+      "text": "What local hot, dry winds blow over Northern Plains during May–June?",
       "options": [
         "Loo",
         "Kalbaisakhi",
@@ -1655,7 +1655,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
+      "text": "Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
       "options": [
         "Coromandel Coast (Tamil Nadu)",
         "Malabar Coast",
@@ -1670,7 +1670,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 8] Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
+      "text": "Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
       "options": [
         "Black Soil (Regur)",
         "Alluvial Soil",
@@ -1685,7 +1685,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 8] Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
+      "text": "Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
       "options": [
         "Littoral / Mangrove Forests",
         "Tropical Evergreen Forests",
@@ -1700,7 +1700,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Water Resources and Irrigation",
       "topic": "Water Resources and Irrigation",
       "difficulty": "Moderate",
-      "text": "[Set 8] Why is Tank Irrigation most prevalent in Peninsular India?",
+      "text": "Why is Tank Irrigation most prevalent in Peninsular India?",
       "options": [
         "Hard rocky terrain prevents easy canal digging and natural depressions collect rainwater.",
         "Perennial snow-fed rivers abound.",
@@ -1715,7 +1715,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Which is the oldest and largest coal-producing field in India (Jharkhand)?",
+      "text": "Which is the oldest and largest coal-producing field in India (Jharkhand)?",
       "options": [
         "Jharia",
         "Neyveli",
@@ -1730,7 +1730,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Digboi in Assam is historically famous for which mineral resource?",
+      "text": "Digboi in Assam is historically famous for which mineral resource?",
       "options": [
         "Petroleum (Oldest oilfield in India)",
         "Bauxite",
@@ -1745,7 +1745,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
+      "text": "Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
       "options": [
         "Transplantation method",
         "Broadcasting method",
@@ -1760,7 +1760,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 8] 'Retting' is a microbiological process associated with the preparation of which crop?",
+      "text": "'Retting' is a microbiological process associated with the preparation of which crop?",
       "options": [
         "Jute",
         "Tea",
@@ -1775,7 +1775,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "topic": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Which integrated steel plant was set up in Odisha with German technical collaboration?",
+      "text": "Which integrated steel plant was set up in Odisha with German technical collaboration?",
       "options": [
         "Rourkela Steel Plant",
         "Bhilai Steel Plant",
@@ -1790,7 +1790,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 8] Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
+      "text": "Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
       "options": [
         "Golden Quadrilateral",
         "North-South Corridor",
@@ -1805,7 +1805,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 9] On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
+      "text": "On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
       "options": [
         "1 km",
         "2 km",
@@ -1820,7 +1820,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 9] What does a red broken line on a Survey of India topographical map signify?",
+      "text": "What does a red broken line on a Survey of India topographical map signify?",
       "options": [
         "Cart track",
         "Metalled road",
@@ -1835,7 +1835,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 9] In grid square 3212, closely spaced contour lines indicate what type of slope?",
+      "text": "In grid square 3212, closely spaced contour lines indicate what type of slope?",
       "options": [
         "Steep slope",
         "Gentle slope",
@@ -1850,7 +1850,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "topic": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
+      "text": "Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
       "options": [
         "Krishna",
         "Narmada",
@@ -1865,7 +1865,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 9] What local hot, dry winds blow over Northern Plains during May–June?",
+      "text": "What local hot, dry winds blow over Northern Plains during May–June?",
       "options": [
         "Loo",
         "Kalbaisakhi",
@@ -1880,7 +1880,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
+      "text": "Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
       "options": [
         "Coromandel Coast (Tamil Nadu)",
         "Malabar Coast",
@@ -1895,7 +1895,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 9] Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
+      "text": "Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
       "options": [
         "Black Soil (Regur)",
         "Alluvial Soil",
@@ -1910,7 +1910,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 9] Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
+      "text": "Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
       "options": [
         "Littoral / Mangrove Forests",
         "Tropical Evergreen Forests",
@@ -1925,7 +1925,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Water Resources and Irrigation",
       "topic": "Water Resources and Irrigation",
       "difficulty": "Moderate",
-      "text": "[Set 9] Why is Tank Irrigation most prevalent in Peninsular India?",
+      "text": "Why is Tank Irrigation most prevalent in Peninsular India?",
       "options": [
         "Hard rocky terrain prevents easy canal digging and natural depressions collect rainwater.",
         "Perennial snow-fed rivers abound.",
@@ -1940,7 +1940,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Which is the oldest and largest coal-producing field in India (Jharkhand)?",
+      "text": "Which is the oldest and largest coal-producing field in India (Jharkhand)?",
       "options": [
         "Jharia",
         "Neyveli",
@@ -1955,7 +1955,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Digboi in Assam is historically famous for which mineral resource?",
+      "text": "Digboi in Assam is historically famous for which mineral resource?",
       "options": [
         "Petroleum (Oldest oilfield in India)",
         "Bauxite",
@@ -1970,7 +1970,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
+      "text": "Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
       "options": [
         "Transplantation method",
         "Broadcasting method",
@@ -1985,7 +1985,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 9] 'Retting' is a microbiological process associated with the preparation of which crop?",
+      "text": "'Retting' is a microbiological process associated with the preparation of which crop?",
       "options": [
         "Jute",
         "Tea",
@@ -2000,7 +2000,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "topic": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Which integrated steel plant was set up in Odisha with German technical collaboration?",
+      "text": "Which integrated steel plant was set up in Odisha with German technical collaboration?",
       "options": [
         "Rourkela Steel Plant",
         "Bhilai Steel Plant",
@@ -2015,7 +2015,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 9] Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
+      "text": "Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
       "options": [
         "Golden Quadrilateral",
         "North-South Corridor",
@@ -2030,7 +2030,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 10] On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
+      "text": "On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
       "options": [
         "1 km",
         "2 km",
@@ -2045,7 +2045,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 10] What does a red broken line on a Survey of India topographical map signify?",
+      "text": "What does a red broken line on a Survey of India topographical map signify?",
       "options": [
         "Cart track",
         "Metalled road",
@@ -2060,7 +2060,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 10] In grid square 3313, closely spaced contour lines indicate what type of slope?",
+      "text": "In grid square 3313, closely spaced contour lines indicate what type of slope?",
       "options": [
         "Steep slope",
         "Gentle slope",
@@ -2075,7 +2075,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "topic": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
+      "text": "Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
       "options": [
         "Krishna",
         "Narmada",
@@ -2090,7 +2090,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 10] What local hot, dry winds blow over Northern Plains during May–June?",
+      "text": "What local hot, dry winds blow over Northern Plains during May–June?",
       "options": [
         "Loo",
         "Kalbaisakhi",
@@ -2105,7 +2105,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
+      "text": "Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
       "options": [
         "Coromandel Coast (Tamil Nadu)",
         "Malabar Coast",
@@ -2120,7 +2120,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 10] Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
+      "text": "Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
       "options": [
         "Black Soil (Regur)",
         "Alluvial Soil",
@@ -2135,7 +2135,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 10] Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
+      "text": "Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
       "options": [
         "Littoral / Mangrove Forests",
         "Tropical Evergreen Forests",
@@ -2150,7 +2150,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Water Resources and Irrigation",
       "topic": "Water Resources and Irrigation",
       "difficulty": "Moderate",
-      "text": "[Set 10] Why is Tank Irrigation most prevalent in Peninsular India?",
+      "text": "Why is Tank Irrigation most prevalent in Peninsular India?",
       "options": [
         "Hard rocky terrain prevents easy canal digging and natural depressions collect rainwater.",
         "Perennial snow-fed rivers abound.",
@@ -2165,7 +2165,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Which is the oldest and largest coal-producing field in India (Jharkhand)?",
+      "text": "Which is the oldest and largest coal-producing field in India (Jharkhand)?",
       "options": [
         "Jharia",
         "Neyveli",
@@ -2180,7 +2180,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Digboi in Assam is historically famous for which mineral resource?",
+      "text": "Digboi in Assam is historically famous for which mineral resource?",
       "options": [
         "Petroleum (Oldest oilfield in India)",
         "Bauxite",
@@ -2195,7 +2195,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
+      "text": "Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
       "options": [
         "Transplantation method",
         "Broadcasting method",
@@ -2210,7 +2210,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 10] 'Retting' is a microbiological process associated with the preparation of which crop?",
+      "text": "'Retting' is a microbiological process associated with the preparation of which crop?",
       "options": [
         "Jute",
         "Tea",
@@ -2225,7 +2225,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "topic": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Which integrated steel plant was set up in Odisha with German technical collaboration?",
+      "text": "Which integrated steel plant was set up in Odisha with German technical collaboration?",
       "options": [
         "Rourkela Steel Plant",
         "Bhilai Steel Plant",
@@ -2240,7 +2240,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 10] Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
+      "text": "Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
       "options": [
         "Golden Quadrilateral",
         "North-South Corridor",
@@ -2255,7 +2255,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 11] On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
+      "text": "On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
       "options": [
         "1 km",
         "2 km",
@@ -2270,7 +2270,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 11] What does a red broken line on a Survey of India topographical map signify?",
+      "text": "What does a red broken line on a Survey of India topographical map signify?",
       "options": [
         "Cart track",
         "Metalled road",
@@ -2285,7 +2285,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 11] In grid square 2414, closely spaced contour lines indicate what type of slope?",
+      "text": "In grid square 2414, closely spaced contour lines indicate what type of slope?",
       "options": [
         "Steep slope",
         "Gentle slope",
@@ -2300,7 +2300,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "topic": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
+      "text": "Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
       "options": [
         "Krishna",
         "Narmada",
@@ -2315,7 +2315,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 11] What local hot, dry winds blow over Northern Plains during May–June?",
+      "text": "What local hot, dry winds blow over Northern Plains during May–June?",
       "options": [
         "Loo",
         "Kalbaisakhi",
@@ -2330,7 +2330,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
+      "text": "Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
       "options": [
         "Coromandel Coast (Tamil Nadu)",
         "Malabar Coast",
@@ -2345,7 +2345,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 11] Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
+      "text": "Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
       "options": [
         "Black Soil (Regur)",
         "Alluvial Soil",
@@ -2360,7 +2360,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 11] Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
+      "text": "Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
       "options": [
         "Littoral / Mangrove Forests",
         "Tropical Evergreen Forests",
@@ -2375,7 +2375,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Water Resources and Irrigation",
       "topic": "Water Resources and Irrigation",
       "difficulty": "Moderate",
-      "text": "[Set 11] Why is Tank Irrigation most prevalent in Peninsular India?",
+      "text": "Why is Tank Irrigation most prevalent in Peninsular India?",
       "options": [
         "Hard rocky terrain prevents easy canal digging and natural depressions collect rainwater.",
         "Perennial snow-fed rivers abound.",
@@ -2390,7 +2390,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Which is the oldest and largest coal-producing field in India (Jharkhand)?",
+      "text": "Which is the oldest and largest coal-producing field in India (Jharkhand)?",
       "options": [
         "Jharia",
         "Neyveli",
@@ -2405,7 +2405,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Digboi in Assam is historically famous for which mineral resource?",
+      "text": "Digboi in Assam is historically famous for which mineral resource?",
       "options": [
         "Petroleum (Oldest oilfield in India)",
         "Bauxite",
@@ -2420,7 +2420,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
+      "text": "Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
       "options": [
         "Transplantation method",
         "Broadcasting method",
@@ -2435,7 +2435,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 11] 'Retting' is a microbiological process associated with the preparation of which crop?",
+      "text": "'Retting' is a microbiological process associated with the preparation of which crop?",
       "options": [
         "Jute",
         "Tea",
@@ -2450,7 +2450,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "topic": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Which integrated steel plant was set up in Odisha with German technical collaboration?",
+      "text": "Which integrated steel plant was set up in Odisha with German technical collaboration?",
       "options": [
         "Rourkela Steel Plant",
         "Bhilai Steel Plant",
@@ -2465,7 +2465,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 11] Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
+      "text": "Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
       "options": [
         "Golden Quadrilateral",
         "North-South Corridor",
@@ -2480,7 +2480,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 12] On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
+      "text": "On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
       "options": [
         "1 km",
         "2 km",
@@ -2495,7 +2495,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 12] What does a red broken line on a Survey of India topographical map signify?",
+      "text": "What does a red broken line on a Survey of India topographical map signify?",
       "options": [
         "Cart track",
         "Metalled road",
@@ -2510,7 +2510,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 12] In grid square 2515, closely spaced contour lines indicate what type of slope?",
+      "text": "In grid square 2515, closely spaced contour lines indicate what type of slope?",
       "options": [
         "Steep slope",
         "Gentle slope",
@@ -2525,7 +2525,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "topic": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
+      "text": "Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
       "options": [
         "Krishna",
         "Narmada",
@@ -2540,7 +2540,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 12] What local hot, dry winds blow over Northern Plains during May–June?",
+      "text": "What local hot, dry winds blow over Northern Plains during May–June?",
       "options": [
         "Loo",
         "Kalbaisakhi",
@@ -2555,7 +2555,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
+      "text": "Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
       "options": [
         "Coromandel Coast (Tamil Nadu)",
         "Malabar Coast",
@@ -2570,7 +2570,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 12] Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
+      "text": "Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
       "options": [
         "Black Soil (Regur)",
         "Alluvial Soil",
@@ -2585,7 +2585,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 12] Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
+      "text": "Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
       "options": [
         "Littoral / Mangrove Forests",
         "Tropical Evergreen Forests",
@@ -2600,7 +2600,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Water Resources and Irrigation",
       "topic": "Water Resources and Irrigation",
       "difficulty": "Moderate",
-      "text": "[Set 12] Why is Tank Irrigation most prevalent in Peninsular India?",
+      "text": "Why is Tank Irrigation most prevalent in Peninsular India?",
       "options": [
         "Hard rocky terrain prevents easy canal digging and natural depressions collect rainwater.",
         "Perennial snow-fed rivers abound.",
@@ -2615,7 +2615,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Which is the oldest and largest coal-producing field in India (Jharkhand)?",
+      "text": "Which is the oldest and largest coal-producing field in India (Jharkhand)?",
       "options": [
         "Jharia",
         "Neyveli",
@@ -2630,7 +2630,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Digboi in Assam is historically famous for which mineral resource?",
+      "text": "Digboi in Assam is historically famous for which mineral resource?",
       "options": [
         "Petroleum (Oldest oilfield in India)",
         "Bauxite",
@@ -2645,7 +2645,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
+      "text": "Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
       "options": [
         "Transplantation method",
         "Broadcasting method",
@@ -2660,7 +2660,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 12] 'Retting' is a microbiological process associated with the preparation of which crop?",
+      "text": "'Retting' is a microbiological process associated with the preparation of which crop?",
       "options": [
         "Jute",
         "Tea",
@@ -2675,7 +2675,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "topic": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Which integrated steel plant was set up in Odisha with German technical collaboration?",
+      "text": "Which integrated steel plant was set up in Odisha with German technical collaboration?",
       "options": [
         "Rourkela Steel Plant",
         "Bhilai Steel Plant",
@@ -2690,7 +2690,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 12] Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
+      "text": "Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
       "options": [
         "Golden Quadrilateral",
         "North-South Corridor",
@@ -2705,7 +2705,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 13] On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
+      "text": "On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
       "options": [
         "1 km",
         "2 km",
@@ -2720,7 +2720,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 13] What does a red broken line on a Survey of India topographical map signify?",
+      "text": "What does a red broken line on a Survey of India topographical map signify?",
       "options": [
         "Cart track",
         "Metalled road",
@@ -2735,7 +2735,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 13] In grid square 2616, closely spaced contour lines indicate what type of slope?",
+      "text": "In grid square 2616, closely spaced contour lines indicate what type of slope?",
       "options": [
         "Steep slope",
         "Gentle slope",
@@ -2750,7 +2750,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "topic": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
+      "text": "Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
       "options": [
         "Krishna",
         "Narmada",
@@ -2765,7 +2765,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 13] What local hot, dry winds blow over Northern Plains during May–June?",
+      "text": "What local hot, dry winds blow over Northern Plains during May–June?",
       "options": [
         "Loo",
         "Kalbaisakhi",
@@ -2780,7 +2780,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
+      "text": "Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
       "options": [
         "Coromandel Coast (Tamil Nadu)",
         "Malabar Coast",
@@ -2795,7 +2795,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 13] Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
+      "text": "Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
       "options": [
         "Black Soil (Regur)",
         "Alluvial Soil",
@@ -2810,7 +2810,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 13] Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
+      "text": "Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
       "options": [
         "Littoral / Mangrove Forests",
         "Tropical Evergreen Forests",
@@ -2825,7 +2825,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Water Resources and Irrigation",
       "topic": "Water Resources and Irrigation",
       "difficulty": "Moderate",
-      "text": "[Set 13] Why is Tank Irrigation most prevalent in Peninsular India?",
+      "text": "Why is Tank Irrigation most prevalent in Peninsular India?",
       "options": [
         "Hard rocky terrain prevents easy canal digging and natural depressions collect rainwater.",
         "Perennial snow-fed rivers abound.",
@@ -2840,7 +2840,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Which is the oldest and largest coal-producing field in India (Jharkhand)?",
+      "text": "Which is the oldest and largest coal-producing field in India (Jharkhand)?",
       "options": [
         "Jharia",
         "Neyveli",
@@ -2855,7 +2855,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Digboi in Assam is historically famous for which mineral resource?",
+      "text": "Digboi in Assam is historically famous for which mineral resource?",
       "options": [
         "Petroleum (Oldest oilfield in India)",
         "Bauxite",
@@ -2870,7 +2870,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
+      "text": "Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
       "options": [
         "Transplantation method",
         "Broadcasting method",
@@ -2885,7 +2885,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 13] 'Retting' is a microbiological process associated with the preparation of which crop?",
+      "text": "'Retting' is a microbiological process associated with the preparation of which crop?",
       "options": [
         "Jute",
         "Tea",
@@ -2900,7 +2900,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "topic": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Which integrated steel plant was set up in Odisha with German technical collaboration?",
+      "text": "Which integrated steel plant was set up in Odisha with German technical collaboration?",
       "options": [
         "Rourkela Steel Plant",
         "Bhilai Steel Plant",
@@ -2915,7 +2915,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 13] Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
+      "text": "Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
       "options": [
         "Golden Quadrilateral",
         "North-South Corridor",
@@ -2930,7 +2930,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 14] On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
+      "text": "On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
       "options": [
         "1 km",
         "2 km",
@@ -2945,7 +2945,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 14] What does a red broken line on a Survey of India topographical map signify?",
+      "text": "What does a red broken line on a Survey of India topographical map signify?",
       "options": [
         "Cart track",
         "Metalled road",
@@ -2960,7 +2960,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 14] In grid square 2717, closely spaced contour lines indicate what type of slope?",
+      "text": "In grid square 2717, closely spaced contour lines indicate what type of slope?",
       "options": [
         "Steep slope",
         "Gentle slope",
@@ -2975,7 +2975,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "topic": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
+      "text": "Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
       "options": [
         "Krishna",
         "Narmada",
@@ -2990,7 +2990,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 14] What local hot, dry winds blow over Northern Plains during May–June?",
+      "text": "What local hot, dry winds blow over Northern Plains during May–June?",
       "options": [
         "Loo",
         "Kalbaisakhi",
@@ -3005,7 +3005,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
+      "text": "Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
       "options": [
         "Coromandel Coast (Tamil Nadu)",
         "Malabar Coast",
@@ -3020,7 +3020,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 14] Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
+      "text": "Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
       "options": [
         "Black Soil (Regur)",
         "Alluvial Soil",
@@ -3035,7 +3035,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 14] Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
+      "text": "Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
       "options": [
         "Littoral / Mangrove Forests",
         "Tropical Evergreen Forests",
@@ -3050,7 +3050,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Water Resources and Irrigation",
       "topic": "Water Resources and Irrigation",
       "difficulty": "Moderate",
-      "text": "[Set 14] Why is Tank Irrigation most prevalent in Peninsular India?",
+      "text": "Why is Tank Irrigation most prevalent in Peninsular India?",
       "options": [
         "Hard rocky terrain prevents easy canal digging and natural depressions collect rainwater.",
         "Perennial snow-fed rivers abound.",
@@ -3065,7 +3065,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Which is the oldest and largest coal-producing field in India (Jharkhand)?",
+      "text": "Which is the oldest and largest coal-producing field in India (Jharkhand)?",
       "options": [
         "Jharia",
         "Neyveli",
@@ -3080,7 +3080,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Digboi in Assam is historically famous for which mineral resource?",
+      "text": "Digboi in Assam is historically famous for which mineral resource?",
       "options": [
         "Petroleum (Oldest oilfield in India)",
         "Bauxite",
@@ -3095,7 +3095,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
+      "text": "Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
       "options": [
         "Transplantation method",
         "Broadcasting method",
@@ -3110,7 +3110,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 14] 'Retting' is a microbiological process associated with the preparation of which crop?",
+      "text": "'Retting' is a microbiological process associated with the preparation of which crop?",
       "options": [
         "Jute",
         "Tea",
@@ -3125,7 +3125,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "topic": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Which integrated steel plant was set up in Odisha with German technical collaboration?",
+      "text": "Which integrated steel plant was set up in Odisha with German technical collaboration?",
       "options": [
         "Rourkela Steel Plant",
         "Bhilai Steel Plant",
@@ -3140,7 +3140,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 14] Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
+      "text": "Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
       "options": [
         "Golden Quadrilateral",
         "North-South Corridor",
@@ -3155,7 +3155,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 15] On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
+      "text": "On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
       "options": [
         "1 km",
         "2 km",
@@ -3170,7 +3170,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 15] What does a red broken line on a Survey of India topographical map signify?",
+      "text": "What does a red broken line on a Survey of India topographical map signify?",
       "options": [
         "Cart track",
         "Metalled road",
@@ -3185,7 +3185,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 15] In grid square 2818, closely spaced contour lines indicate what type of slope?",
+      "text": "In grid square 2818, closely spaced contour lines indicate what type of slope?",
       "options": [
         "Steep slope",
         "Gentle slope",
@@ -3200,7 +3200,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "topic": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "difficulty": "Moderate",
-      "text": "[Set 15] Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
+      "text": "Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
       "options": [
         "Krishna",
         "Narmada",
@@ -3215,7 +3215,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 15] What local hot, dry winds blow over Northern Plains during May–June?",
+      "text": "What local hot, dry winds blow over Northern Plains during May–June?",
       "options": [
         "Loo",
         "Kalbaisakhi",
@@ -3230,7 +3230,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 15] Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
+      "text": "Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
       "options": [
         "Coromandel Coast (Tamil Nadu)",
         "Malabar Coast",
@@ -3245,7 +3245,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 15] Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
+      "text": "Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
       "options": [
         "Black Soil (Regur)",
         "Alluvial Soil",
@@ -3260,7 +3260,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 15] Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
+      "text": "Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
       "options": [
         "Littoral / Mangrove Forests",
         "Tropical Evergreen Forests",
@@ -3275,7 +3275,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Water Resources and Irrigation",
       "topic": "Water Resources and Irrigation",
       "difficulty": "Moderate",
-      "text": "[Set 15] Why is Tank Irrigation most prevalent in Peninsular India?",
+      "text": "Why is Tank Irrigation most prevalent in Peninsular India?",
       "options": [
         "Hard rocky terrain prevents easy canal digging and natural depressions collect rainwater.",
         "Perennial snow-fed rivers abound.",
@@ -3290,7 +3290,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 15] Which is the oldest and largest coal-producing field in India (Jharkhand)?",
+      "text": "Which is the oldest and largest coal-producing field in India (Jharkhand)?",
       "options": [
         "Jharia",
         "Neyveli",
@@ -3305,7 +3305,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 15] Digboi in Assam is historically famous for which mineral resource?",
+      "text": "Digboi in Assam is historically famous for which mineral resource?",
       "options": [
         "Petroleum (Oldest oilfield in India)",
         "Bauxite",
@@ -3320,7 +3320,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 15] Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
+      "text": "Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
       "options": [
         "Transplantation method",
         "Broadcasting method",
@@ -3335,7 +3335,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 15] 'Retting' is a microbiological process associated with the preparation of which crop?",
+      "text": "'Retting' is a microbiological process associated with the preparation of which crop?",
       "options": [
         "Jute",
         "Tea",
@@ -3350,7 +3350,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "topic": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "difficulty": "Moderate",
-      "text": "[Set 15] Which integrated steel plant was set up in Odisha with German technical collaboration?",
+      "text": "Which integrated steel plant was set up in Odisha with German technical collaboration?",
       "options": [
         "Rourkela Steel Plant",
         "Bhilai Steel Plant",
@@ -3365,7 +3365,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 15] Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
+      "text": "Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
       "options": [
         "Golden Quadrilateral",
         "North-South Corridor",
@@ -3380,7 +3380,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 16] On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
+      "text": "On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
       "options": [
         "1 km",
         "2 km",
@@ -3395,7 +3395,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 16] What does a red broken line on a Survey of India topographical map signify?",
+      "text": "What does a red broken line on a Survey of India topographical map signify?",
       "options": [
         "Cart track",
         "Metalled road",
@@ -3410,7 +3410,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 16] In grid square 2919, closely spaced contour lines indicate what type of slope?",
+      "text": "In grid square 2919, closely spaced contour lines indicate what type of slope?",
       "options": [
         "Steep slope",
         "Gentle slope",
@@ -3425,7 +3425,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "topic": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "difficulty": "Moderate",
-      "text": "[Set 16] Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
+      "text": "Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
       "options": [
         "Krishna",
         "Narmada",
@@ -3440,7 +3440,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 16] What local hot, dry winds blow over Northern Plains during May–June?",
+      "text": "What local hot, dry winds blow over Northern Plains during May–June?",
       "options": [
         "Loo",
         "Kalbaisakhi",
@@ -3455,7 +3455,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 16] Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
+      "text": "Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
       "options": [
         "Coromandel Coast (Tamil Nadu)",
         "Malabar Coast",
@@ -3470,7 +3470,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 16] Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
+      "text": "Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
       "options": [
         "Black Soil (Regur)",
         "Alluvial Soil",
@@ -3485,7 +3485,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 16] Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
+      "text": "Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
       "options": [
         "Littoral / Mangrove Forests",
         "Tropical Evergreen Forests",
@@ -3500,7 +3500,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Water Resources and Irrigation",
       "topic": "Water Resources and Irrigation",
       "difficulty": "Moderate",
-      "text": "[Set 16] Why is Tank Irrigation most prevalent in Peninsular India?",
+      "text": "Why is Tank Irrigation most prevalent in Peninsular India?",
       "options": [
         "Hard rocky terrain prevents easy canal digging and natural depressions collect rainwater.",
         "Perennial snow-fed rivers abound.",
@@ -3515,7 +3515,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 16] Which is the oldest and largest coal-producing field in India (Jharkhand)?",
+      "text": "Which is the oldest and largest coal-producing field in India (Jharkhand)?",
       "options": [
         "Jharia",
         "Neyveli",
@@ -3530,7 +3530,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 16] Digboi in Assam is historically famous for which mineral resource?",
+      "text": "Digboi in Assam is historically famous for which mineral resource?",
       "options": [
         "Petroleum (Oldest oilfield in India)",
         "Bauxite",
@@ -3545,7 +3545,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 16] Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
+      "text": "Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
       "options": [
         "Transplantation method",
         "Broadcasting method",
@@ -3560,7 +3560,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 16] 'Retting' is a microbiological process associated with the preparation of which crop?",
+      "text": "'Retting' is a microbiological process associated with the preparation of which crop?",
       "options": [
         "Jute",
         "Tea",
@@ -3575,7 +3575,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "topic": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "difficulty": "Moderate",
-      "text": "[Set 16] Which integrated steel plant was set up in Odisha with German technical collaboration?",
+      "text": "Which integrated steel plant was set up in Odisha with German technical collaboration?",
       "options": [
         "Rourkela Steel Plant",
         "Bhilai Steel Plant",
@@ -3590,7 +3590,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 16] Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
+      "text": "Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
       "options": [
         "Golden Quadrilateral",
         "North-South Corridor",
@@ -3605,7 +3605,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 17] On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
+      "text": "On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
       "options": [
         "1 km",
         "2 km",
@@ -3620,7 +3620,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 17] What does a red broken line on a Survey of India topographical map signify?",
+      "text": "What does a red broken line on a Survey of India topographical map signify?",
       "options": [
         "Cart track",
         "Metalled road",
@@ -3635,7 +3635,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 17] In grid square 3012, closely spaced contour lines indicate what type of slope?",
+      "text": "In grid square 3012, closely spaced contour lines indicate what type of slope?",
       "options": [
         "Steep slope",
         "Gentle slope",
@@ -3650,7 +3650,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "topic": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "difficulty": "Moderate",
-      "text": "[Set 17] Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
+      "text": "Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
       "options": [
         "Krishna",
         "Narmada",
@@ -3665,7 +3665,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 17] What local hot, dry winds blow over Northern Plains during May–June?",
+      "text": "What local hot, dry winds blow over Northern Plains during May–June?",
       "options": [
         "Loo",
         "Kalbaisakhi",
@@ -3680,7 +3680,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 17] Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
+      "text": "Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
       "options": [
         "Coromandel Coast (Tamil Nadu)",
         "Malabar Coast",
@@ -3695,7 +3695,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 17] Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
+      "text": "Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
       "options": [
         "Black Soil (Regur)",
         "Alluvial Soil",
@@ -3710,7 +3710,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 17] Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
+      "text": "Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
       "options": [
         "Littoral / Mangrove Forests",
         "Tropical Evergreen Forests",
@@ -3725,7 +3725,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Water Resources and Irrigation",
       "topic": "Water Resources and Irrigation",
       "difficulty": "Moderate",
-      "text": "[Set 17] Why is Tank Irrigation most prevalent in Peninsular India?",
+      "text": "Why is Tank Irrigation most prevalent in Peninsular India?",
       "options": [
         "Hard rocky terrain prevents easy canal digging and natural depressions collect rainwater.",
         "Perennial snow-fed rivers abound.",
@@ -3740,7 +3740,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 17] Which is the oldest and largest coal-producing field in India (Jharkhand)?",
+      "text": "Which is the oldest and largest coal-producing field in India (Jharkhand)?",
       "options": [
         "Jharia",
         "Neyveli",
@@ -3755,7 +3755,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 17] Digboi in Assam is historically famous for which mineral resource?",
+      "text": "Digboi in Assam is historically famous for which mineral resource?",
       "options": [
         "Petroleum (Oldest oilfield in India)",
         "Bauxite",
@@ -3770,7 +3770,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 17] Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
+      "text": "Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
       "options": [
         "Transplantation method",
         "Broadcasting method",
@@ -3785,7 +3785,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 17] 'Retting' is a microbiological process associated with the preparation of which crop?",
+      "text": "'Retting' is a microbiological process associated with the preparation of which crop?",
       "options": [
         "Jute",
         "Tea",
@@ -3800,7 +3800,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "topic": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "difficulty": "Moderate",
-      "text": "[Set 17] Which integrated steel plant was set up in Odisha with German technical collaboration?",
+      "text": "Which integrated steel plant was set up in Odisha with German technical collaboration?",
       "options": [
         "Rourkela Steel Plant",
         "Bhilai Steel Plant",
@@ -3815,7 +3815,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 17] Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
+      "text": "Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
       "options": [
         "Golden Quadrilateral",
         "North-South Corridor",
@@ -3830,7 +3830,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 18] On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
+      "text": "On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
       "options": [
         "1 km",
         "2 km",
@@ -3845,7 +3845,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 18] What does a red broken line on a Survey of India topographical map signify?",
+      "text": "What does a red broken line on a Survey of India topographical map signify?",
       "options": [
         "Cart track",
         "Metalled road",
@@ -3860,7 +3860,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 18] In grid square 3113, closely spaced contour lines indicate what type of slope?",
+      "text": "In grid square 3113, closely spaced contour lines indicate what type of slope?",
       "options": [
         "Steep slope",
         "Gentle slope",
@@ -3875,7 +3875,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "topic": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "difficulty": "Moderate",
-      "text": "[Set 18] Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
+      "text": "Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
       "options": [
         "Krishna",
         "Narmada",
@@ -3890,7 +3890,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 18] What local hot, dry winds blow over Northern Plains during May–June?",
+      "text": "What local hot, dry winds blow over Northern Plains during May–June?",
       "options": [
         "Loo",
         "Kalbaisakhi",
@@ -3905,7 +3905,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 18] Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
+      "text": "Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
       "options": [
         "Coromandel Coast (Tamil Nadu)",
         "Malabar Coast",
@@ -3920,7 +3920,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 18] Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
+      "text": "Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
       "options": [
         "Black Soil (Regur)",
         "Alluvial Soil",
@@ -3935,7 +3935,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 18] Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
+      "text": "Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
       "options": [
         "Littoral / Mangrove Forests",
         "Tropical Evergreen Forests",
@@ -3950,7 +3950,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Water Resources and Irrigation",
       "topic": "Water Resources and Irrigation",
       "difficulty": "Moderate",
-      "text": "[Set 18] Why is Tank Irrigation most prevalent in Peninsular India?",
+      "text": "Why is Tank Irrigation most prevalent in Peninsular India?",
       "options": [
         "Hard rocky terrain prevents easy canal digging and natural depressions collect rainwater.",
         "Perennial snow-fed rivers abound.",
@@ -3965,7 +3965,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 18] Which is the oldest and largest coal-producing field in India (Jharkhand)?",
+      "text": "Which is the oldest and largest coal-producing field in India (Jharkhand)?",
       "options": [
         "Jharia",
         "Neyveli",
@@ -3980,7 +3980,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 18] Digboi in Assam is historically famous for which mineral resource?",
+      "text": "Digboi in Assam is historically famous for which mineral resource?",
       "options": [
         "Petroleum (Oldest oilfield in India)",
         "Bauxite",
@@ -3995,7 +3995,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 18] Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
+      "text": "Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
       "options": [
         "Transplantation method",
         "Broadcasting method",
@@ -4010,7 +4010,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 18] 'Retting' is a microbiological process associated with the preparation of which crop?",
+      "text": "'Retting' is a microbiological process associated with the preparation of which crop?",
       "options": [
         "Jute",
         "Tea",
@@ -4025,7 +4025,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "topic": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "difficulty": "Moderate",
-      "text": "[Set 18] Which integrated steel plant was set up in Odisha with German technical collaboration?",
+      "text": "Which integrated steel plant was set up in Odisha with German technical collaboration?",
       "options": [
         "Rourkela Steel Plant",
         "Bhilai Steel Plant",
@@ -4040,7 +4040,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 18] Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
+      "text": "Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
       "options": [
         "Golden Quadrilateral",
         "North-South Corridor",
@@ -4055,7 +4055,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 19] On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
+      "text": "On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
       "options": [
         "1 km",
         "2 km",
@@ -4070,7 +4070,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 19] What does a red broken line on a Survey of India topographical map signify?",
+      "text": "What does a red broken line on a Survey of India topographical map signify?",
       "options": [
         "Cart track",
         "Metalled road",
@@ -4085,7 +4085,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 19] In grid square 3214, closely spaced contour lines indicate what type of slope?",
+      "text": "In grid square 3214, closely spaced contour lines indicate what type of slope?",
       "options": [
         "Steep slope",
         "Gentle slope",
@@ -4100,7 +4100,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "topic": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "difficulty": "Moderate",
-      "text": "[Set 19] Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
+      "text": "Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
       "options": [
         "Krishna",
         "Narmada",
@@ -4115,7 +4115,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 19] What local hot, dry winds blow over Northern Plains during May–June?",
+      "text": "What local hot, dry winds blow over Northern Plains during May–June?",
       "options": [
         "Loo",
         "Kalbaisakhi",
@@ -4130,7 +4130,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 19] Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
+      "text": "Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
       "options": [
         "Coromandel Coast (Tamil Nadu)",
         "Malabar Coast",
@@ -4145,7 +4145,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 19] Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
+      "text": "Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
       "options": [
         "Black Soil (Regur)",
         "Alluvial Soil",
@@ -4160,7 +4160,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 19] Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
+      "text": "Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
       "options": [
         "Littoral / Mangrove Forests",
         "Tropical Evergreen Forests",
@@ -4175,7 +4175,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Water Resources and Irrigation",
       "topic": "Water Resources and Irrigation",
       "difficulty": "Moderate",
-      "text": "[Set 19] Why is Tank Irrigation most prevalent in Peninsular India?",
+      "text": "Why is Tank Irrigation most prevalent in Peninsular India?",
       "options": [
         "Hard rocky terrain prevents easy canal digging and natural depressions collect rainwater.",
         "Perennial snow-fed rivers abound.",
@@ -4190,7 +4190,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 19] Which is the oldest and largest coal-producing field in India (Jharkhand)?",
+      "text": "Which is the oldest and largest coal-producing field in India (Jharkhand)?",
       "options": [
         "Jharia",
         "Neyveli",
@@ -4205,7 +4205,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 19] Digboi in Assam is historically famous for which mineral resource?",
+      "text": "Digboi in Assam is historically famous for which mineral resource?",
       "options": [
         "Petroleum (Oldest oilfield in India)",
         "Bauxite",
@@ -4220,7 +4220,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 19] Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
+      "text": "Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
       "options": [
         "Transplantation method",
         "Broadcasting method",
@@ -4235,7 +4235,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 19] 'Retting' is a microbiological process associated with the preparation of which crop?",
+      "text": "'Retting' is a microbiological process associated with the preparation of which crop?",
       "options": [
         "Jute",
         "Tea",
@@ -4250,7 +4250,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "topic": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "difficulty": "Moderate",
-      "text": "[Set 19] Which integrated steel plant was set up in Odisha with German technical collaboration?",
+      "text": "Which integrated steel plant was set up in Odisha with German technical collaboration?",
       "options": [
         "Rourkela Steel Plant",
         "Bhilai Steel Plant",
@@ -4265,7 +4265,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 19] Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
+      "text": "Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
       "options": [
         "Golden Quadrilateral",
         "North-South Corridor",
@@ -4280,7 +4280,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 20] On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
+      "text": "On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
       "options": [
         "1 km",
         "2 km",
@@ -4295,7 +4295,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 20] What does a red broken line on a Survey of India topographical map signify?",
+      "text": "What does a red broken line on a Survey of India topographical map signify?",
       "options": [
         "Cart track",
         "Metalled road",
@@ -4310,7 +4310,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 20] In grid square 3315, closely spaced contour lines indicate what type of slope?",
+      "text": "In grid square 3315, closely spaced contour lines indicate what type of slope?",
       "options": [
         "Steep slope",
         "Gentle slope",
@@ -4325,7 +4325,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "topic": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "difficulty": "Moderate",
-      "text": "[Set 20] Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
+      "text": "Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
       "options": [
         "Krishna",
         "Narmada",
@@ -4340,7 +4340,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 20] What local hot, dry winds blow over Northern Plains during May–June?",
+      "text": "What local hot, dry winds blow over Northern Plains during May–June?",
       "options": [
         "Loo",
         "Kalbaisakhi",
@@ -4355,7 +4355,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 20] Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
+      "text": "Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
       "options": [
         "Coromandel Coast (Tamil Nadu)",
         "Malabar Coast",
@@ -4370,7 +4370,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 20] Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
+      "text": "Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
       "options": [
         "Black Soil (Regur)",
         "Alluvial Soil",
@@ -4385,7 +4385,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 20] Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
+      "text": "Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
       "options": [
         "Littoral / Mangrove Forests",
         "Tropical Evergreen Forests",
@@ -4400,7 +4400,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Water Resources and Irrigation",
       "topic": "Water Resources and Irrigation",
       "difficulty": "Moderate",
-      "text": "[Set 20] Why is Tank Irrigation most prevalent in Peninsular India?",
+      "text": "Why is Tank Irrigation most prevalent in Peninsular India?",
       "options": [
         "Hard rocky terrain prevents easy canal digging and natural depressions collect rainwater.",
         "Perennial snow-fed rivers abound.",
@@ -4415,7 +4415,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 20] Which is the oldest and largest coal-producing field in India (Jharkhand)?",
+      "text": "Which is the oldest and largest coal-producing field in India (Jharkhand)?",
       "options": [
         "Jharia",
         "Neyveli",
@@ -4430,7 +4430,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 20] Digboi in Assam is historically famous for which mineral resource?",
+      "text": "Digboi in Assam is historically famous for which mineral resource?",
       "options": [
         "Petroleum (Oldest oilfield in India)",
         "Bauxite",
@@ -4445,7 +4445,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 20] Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
+      "text": "Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
       "options": [
         "Transplantation method",
         "Broadcasting method",
@@ -4460,7 +4460,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 20] 'Retting' is a microbiological process associated with the preparation of which crop?",
+      "text": "'Retting' is a microbiological process associated with the preparation of which crop?",
       "options": [
         "Jute",
         "Tea",
@@ -4475,7 +4475,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "topic": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "difficulty": "Moderate",
-      "text": "[Set 20] Which integrated steel plant was set up in Odisha with German technical collaboration?",
+      "text": "Which integrated steel plant was set up in Odisha with German technical collaboration?",
       "options": [
         "Rourkela Steel Plant",
         "Bhilai Steel Plant",
@@ -4490,7 +4490,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 20] Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
+      "text": "Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
       "options": [
         "Golden Quadrilateral",
         "North-South Corridor",
@@ -4505,7 +4505,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 21] On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
+      "text": "On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
       "options": [
         "1 km",
         "2 km",
@@ -4520,7 +4520,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 21] What does a red broken line on a Survey of India topographical map signify?",
+      "text": "What does a red broken line on a Survey of India topographical map signify?",
       "options": [
         "Cart track",
         "Metalled road",
@@ -4535,7 +4535,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 21] In grid square 2416, closely spaced contour lines indicate what type of slope?",
+      "text": "In grid square 2416, closely spaced contour lines indicate what type of slope?",
       "options": [
         "Steep slope",
         "Gentle slope",
@@ -4550,7 +4550,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "topic": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "difficulty": "Moderate",
-      "text": "[Set 21] Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
+      "text": "Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
       "options": [
         "Krishna",
         "Narmada",
@@ -4565,7 +4565,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 21] What local hot, dry winds blow over Northern Plains during May–June?",
+      "text": "What local hot, dry winds blow over Northern Plains during May–June?",
       "options": [
         "Loo",
         "Kalbaisakhi",
@@ -4580,7 +4580,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 21] Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
+      "text": "Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
       "options": [
         "Coromandel Coast (Tamil Nadu)",
         "Malabar Coast",
@@ -4595,7 +4595,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 21] Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
+      "text": "Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
       "options": [
         "Black Soil (Regur)",
         "Alluvial Soil",
@@ -4610,7 +4610,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 21] Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
+      "text": "Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
       "options": [
         "Littoral / Mangrove Forests",
         "Tropical Evergreen Forests",
@@ -4625,7 +4625,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Water Resources and Irrigation",
       "topic": "Water Resources and Irrigation",
       "difficulty": "Moderate",
-      "text": "[Set 21] Why is Tank Irrigation most prevalent in Peninsular India?",
+      "text": "Why is Tank Irrigation most prevalent in Peninsular India?",
       "options": [
         "Hard rocky terrain prevents easy canal digging and natural depressions collect rainwater.",
         "Perennial snow-fed rivers abound.",
@@ -4640,7 +4640,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 21] Which is the oldest and largest coal-producing field in India (Jharkhand)?",
+      "text": "Which is the oldest and largest coal-producing field in India (Jharkhand)?",
       "options": [
         "Jharia",
         "Neyveli",
@@ -4655,7 +4655,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 21] Digboi in Assam is historically famous for which mineral resource?",
+      "text": "Digboi in Assam is historically famous for which mineral resource?",
       "options": [
         "Petroleum (Oldest oilfield in India)",
         "Bauxite",
@@ -4670,7 +4670,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 21] Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
+      "text": "Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
       "options": [
         "Transplantation method",
         "Broadcasting method",
@@ -4685,7 +4685,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 21] 'Retting' is a microbiological process associated with the preparation of which crop?",
+      "text": "'Retting' is a microbiological process associated with the preparation of which crop?",
       "options": [
         "Jute",
         "Tea",
@@ -4700,7 +4700,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "topic": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "difficulty": "Moderate",
-      "text": "[Set 21] Which integrated steel plant was set up in Odisha with German technical collaboration?",
+      "text": "Which integrated steel plant was set up in Odisha with German technical collaboration?",
       "options": [
         "Rourkela Steel Plant",
         "Bhilai Steel Plant",
@@ -4715,7 +4715,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 21] Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
+      "text": "Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
       "options": [
         "Golden Quadrilateral",
         "North-South Corridor",
@@ -4730,7 +4730,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 22] On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
+      "text": "On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
       "options": [
         "1 km",
         "2 km",
@@ -4745,7 +4745,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 22] What does a red broken line on a Survey of India topographical map signify?",
+      "text": "What does a red broken line on a Survey of India topographical map signify?",
       "options": [
         "Cart track",
         "Metalled road",
@@ -4760,7 +4760,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 22] In grid square 2517, closely spaced contour lines indicate what type of slope?",
+      "text": "In grid square 2517, closely spaced contour lines indicate what type of slope?",
       "options": [
         "Steep slope",
         "Gentle slope",
@@ -4775,7 +4775,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "topic": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "difficulty": "Moderate",
-      "text": "[Set 22] Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
+      "text": "Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
       "options": [
         "Krishna",
         "Narmada",
@@ -4790,7 +4790,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 22] What local hot, dry winds blow over Northern Plains during May–June?",
+      "text": "What local hot, dry winds blow over Northern Plains during May–June?",
       "options": [
         "Loo",
         "Kalbaisakhi",
@@ -4805,7 +4805,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 22] Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
+      "text": "Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
       "options": [
         "Coromandel Coast (Tamil Nadu)",
         "Malabar Coast",
@@ -4820,7 +4820,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 22] Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
+      "text": "Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
       "options": [
         "Black Soil (Regur)",
         "Alluvial Soil",
@@ -4835,7 +4835,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 22] Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
+      "text": "Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
       "options": [
         "Littoral / Mangrove Forests",
         "Tropical Evergreen Forests",
@@ -4850,7 +4850,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Water Resources and Irrigation",
       "topic": "Water Resources and Irrigation",
       "difficulty": "Moderate",
-      "text": "[Set 22] Why is Tank Irrigation most prevalent in Peninsular India?",
+      "text": "Why is Tank Irrigation most prevalent in Peninsular India?",
       "options": [
         "Hard rocky terrain prevents easy canal digging and natural depressions collect rainwater.",
         "Perennial snow-fed rivers abound.",
@@ -4865,7 +4865,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 22] Which is the oldest and largest coal-producing field in India (Jharkhand)?",
+      "text": "Which is the oldest and largest coal-producing field in India (Jharkhand)?",
       "options": [
         "Jharia",
         "Neyveli",
@@ -4880,7 +4880,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 22] Digboi in Assam is historically famous for which mineral resource?",
+      "text": "Digboi in Assam is historically famous for which mineral resource?",
       "options": [
         "Petroleum (Oldest oilfield in India)",
         "Bauxite",
@@ -4895,7 +4895,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 22] Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
+      "text": "Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
       "options": [
         "Transplantation method",
         "Broadcasting method",
@@ -4910,7 +4910,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 22] 'Retting' is a microbiological process associated with the preparation of which crop?",
+      "text": "'Retting' is a microbiological process associated with the preparation of which crop?",
       "options": [
         "Jute",
         "Tea",
@@ -4925,7 +4925,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "topic": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "difficulty": "Moderate",
-      "text": "[Set 22] Which integrated steel plant was set up in Odisha with German technical collaboration?",
+      "text": "Which integrated steel plant was set up in Odisha with German technical collaboration?",
       "options": [
         "Rourkela Steel Plant",
         "Bhilai Steel Plant",
@@ -4940,7 +4940,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 22] Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
+      "text": "Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
       "options": [
         "Golden Quadrilateral",
         "North-South Corridor",
@@ -4955,7 +4955,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 23] On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
+      "text": "On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
       "options": [
         "1 km",
         "2 km",
@@ -4970,7 +4970,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 23] What does a red broken line on a Survey of India topographical map signify?",
+      "text": "What does a red broken line on a Survey of India topographical map signify?",
       "options": [
         "Cart track",
         "Metalled road",
@@ -4985,7 +4985,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 23] In grid square 2618, closely spaced contour lines indicate what type of slope?",
+      "text": "In grid square 2618, closely spaced contour lines indicate what type of slope?",
       "options": [
         "Steep slope",
         "Gentle slope",
@@ -5000,7 +5000,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "topic": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "difficulty": "Moderate",
-      "text": "[Set 23] Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
+      "text": "Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
       "options": [
         "Krishna",
         "Narmada",
@@ -5015,7 +5015,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 23] What local hot, dry winds blow over Northern Plains during May–June?",
+      "text": "What local hot, dry winds blow over Northern Plains during May–June?",
       "options": [
         "Loo",
         "Kalbaisakhi",
@@ -5030,7 +5030,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 23] Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
+      "text": "Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
       "options": [
         "Coromandel Coast (Tamil Nadu)",
         "Malabar Coast",
@@ -5045,7 +5045,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 23] Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
+      "text": "Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
       "options": [
         "Black Soil (Regur)",
         "Alluvial Soil",
@@ -5060,7 +5060,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 23] Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
+      "text": "Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
       "options": [
         "Littoral / Mangrove Forests",
         "Tropical Evergreen Forests",
@@ -5075,7 +5075,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Water Resources and Irrigation",
       "topic": "Water Resources and Irrigation",
       "difficulty": "Moderate",
-      "text": "[Set 23] Why is Tank Irrigation most prevalent in Peninsular India?",
+      "text": "Why is Tank Irrigation most prevalent in Peninsular India?",
       "options": [
         "Hard rocky terrain prevents easy canal digging and natural depressions collect rainwater.",
         "Perennial snow-fed rivers abound.",
@@ -5090,7 +5090,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 23] Which is the oldest and largest coal-producing field in India (Jharkhand)?",
+      "text": "Which is the oldest and largest coal-producing field in India (Jharkhand)?",
       "options": [
         "Jharia",
         "Neyveli",
@@ -5105,7 +5105,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 23] Digboi in Assam is historically famous for which mineral resource?",
+      "text": "Digboi in Assam is historically famous for which mineral resource?",
       "options": [
         "Petroleum (Oldest oilfield in India)",
         "Bauxite",
@@ -5120,7 +5120,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 23] Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
+      "text": "Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
       "options": [
         "Transplantation method",
         "Broadcasting method",
@@ -5135,7 +5135,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 23] 'Retting' is a microbiological process associated with the preparation of which crop?",
+      "text": "'Retting' is a microbiological process associated with the preparation of which crop?",
       "options": [
         "Jute",
         "Tea",
@@ -5150,7 +5150,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "topic": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "difficulty": "Moderate",
-      "text": "[Set 23] Which integrated steel plant was set up in Odisha with German technical collaboration?",
+      "text": "Which integrated steel plant was set up in Odisha with German technical collaboration?",
       "options": [
         "Rourkela Steel Plant",
         "Bhilai Steel Plant",
@@ -5165,7 +5165,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 23] Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
+      "text": "Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
       "options": [
         "Golden Quadrilateral",
         "North-South Corridor",
@@ -5180,7 +5180,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 24] On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
+      "text": "On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
       "options": [
         "1 km",
         "2 km",
@@ -5195,7 +5195,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 24] What does a red broken line on a Survey of India topographical map signify?",
+      "text": "What does a red broken line on a Survey of India topographical map signify?",
       "options": [
         "Cart track",
         "Metalled road",
@@ -5210,7 +5210,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 24] In grid square 2719, closely spaced contour lines indicate what type of slope?",
+      "text": "In grid square 2719, closely spaced contour lines indicate what type of slope?",
       "options": [
         "Steep slope",
         "Gentle slope",
@@ -5225,7 +5225,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "topic": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "difficulty": "Moderate",
-      "text": "[Set 24] Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
+      "text": "Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
       "options": [
         "Krishna",
         "Narmada",
@@ -5240,7 +5240,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 24] What local hot, dry winds blow over Northern Plains during May–June?",
+      "text": "What local hot, dry winds blow over Northern Plains during May–June?",
       "options": [
         "Loo",
         "Kalbaisakhi",
@@ -5255,7 +5255,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 24] Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
+      "text": "Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
       "options": [
         "Coromandel Coast (Tamil Nadu)",
         "Malabar Coast",
@@ -5270,7 +5270,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 24] Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
+      "text": "Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
       "options": [
         "Black Soil (Regur)",
         "Alluvial Soil",
@@ -5285,7 +5285,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 24] Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
+      "text": "Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
       "options": [
         "Littoral / Mangrove Forests",
         "Tropical Evergreen Forests",
@@ -5300,7 +5300,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Water Resources and Irrigation",
       "topic": "Water Resources and Irrigation",
       "difficulty": "Moderate",
-      "text": "[Set 24] Why is Tank Irrigation most prevalent in Peninsular India?",
+      "text": "Why is Tank Irrigation most prevalent in Peninsular India?",
       "options": [
         "Hard rocky terrain prevents easy canal digging and natural depressions collect rainwater.",
         "Perennial snow-fed rivers abound.",
@@ -5315,7 +5315,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 24] Which is the oldest and largest coal-producing field in India (Jharkhand)?",
+      "text": "Which is the oldest and largest coal-producing field in India (Jharkhand)?",
       "options": [
         "Jharia",
         "Neyveli",
@@ -5330,7 +5330,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 24] Digboi in Assam is historically famous for which mineral resource?",
+      "text": "Digboi in Assam is historically famous for which mineral resource?",
       "options": [
         "Petroleum (Oldest oilfield in India)",
         "Bauxite",
@@ -5345,7 +5345,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 24] Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
+      "text": "Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
       "options": [
         "Transplantation method",
         "Broadcasting method",
@@ -5360,7 +5360,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 24] 'Retting' is a microbiological process associated with the preparation of which crop?",
+      "text": "'Retting' is a microbiological process associated with the preparation of which crop?",
       "options": [
         "Jute",
         "Tea",
@@ -5375,7 +5375,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "topic": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "difficulty": "Moderate",
-      "text": "[Set 24] Which integrated steel plant was set up in Odisha with German technical collaboration?",
+      "text": "Which integrated steel plant was set up in Odisha with German technical collaboration?",
       "options": [
         "Rourkela Steel Plant",
         "Bhilai Steel Plant",
@@ -5390,7 +5390,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 24] Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
+      "text": "Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
       "options": [
         "Golden Quadrilateral",
         "North-South Corridor",
@@ -5405,7 +5405,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 25] On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
+      "text": "On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
       "options": [
         "1 km",
         "2 km",
@@ -5420,7 +5420,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 25] What does a red broken line on a Survey of India topographical map signify?",
+      "text": "What does a red broken line on a Survey of India topographical map signify?",
       "options": [
         "Cart track",
         "Metalled road",
@@ -5435,7 +5435,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 25] In grid square 2812, closely spaced contour lines indicate what type of slope?",
+      "text": "In grid square 2812, closely spaced contour lines indicate what type of slope?",
       "options": [
         "Steep slope",
         "Gentle slope",
@@ -5450,7 +5450,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "topic": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "difficulty": "Moderate",
-      "text": "[Set 25] Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
+      "text": "Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
       "options": [
         "Krishna",
         "Narmada",
@@ -5465,7 +5465,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 25] What local hot, dry winds blow over Northern Plains during May–June?",
+      "text": "What local hot, dry winds blow over Northern Plains during May–June?",
       "options": [
         "Loo",
         "Kalbaisakhi",
@@ -5480,7 +5480,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 25] Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
+      "text": "Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
       "options": [
         "Coromandel Coast (Tamil Nadu)",
         "Malabar Coast",
@@ -5495,7 +5495,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 25] Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
+      "text": "Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
       "options": [
         "Black Soil (Regur)",
         "Alluvial Soil",
@@ -5510,7 +5510,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 25] Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
+      "text": "Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
       "options": [
         "Littoral / Mangrove Forests",
         "Tropical Evergreen Forests",
@@ -5525,7 +5525,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Water Resources and Irrigation",
       "topic": "Water Resources and Irrigation",
       "difficulty": "Moderate",
-      "text": "[Set 25] Why is Tank Irrigation most prevalent in Peninsular India?",
+      "text": "Why is Tank Irrigation most prevalent in Peninsular India?",
       "options": [
         "Hard rocky terrain prevents easy canal digging and natural depressions collect rainwater.",
         "Perennial snow-fed rivers abound.",
@@ -5540,7 +5540,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 25] Which is the oldest and largest coal-producing field in India (Jharkhand)?",
+      "text": "Which is the oldest and largest coal-producing field in India (Jharkhand)?",
       "options": [
         "Jharia",
         "Neyveli",
@@ -5555,7 +5555,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 25] Digboi in Assam is historically famous for which mineral resource?",
+      "text": "Digboi in Assam is historically famous for which mineral resource?",
       "options": [
         "Petroleum (Oldest oilfield in India)",
         "Bauxite",
@@ -5570,7 +5570,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 25] Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
+      "text": "Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
       "options": [
         "Transplantation method",
         "Broadcasting method",
@@ -5585,7 +5585,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 25] 'Retting' is a microbiological process associated with the preparation of which crop?",
+      "text": "'Retting' is a microbiological process associated with the preparation of which crop?",
       "options": [
         "Jute",
         "Tea",
@@ -5600,7 +5600,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "topic": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "difficulty": "Moderate",
-      "text": "[Set 25] Which integrated steel plant was set up in Odisha with German technical collaboration?",
+      "text": "Which integrated steel plant was set up in Odisha with German technical collaboration?",
       "options": [
         "Rourkela Steel Plant",
         "Bhilai Steel Plant",
@@ -5615,7 +5615,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 25] Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
+      "text": "Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
       "options": [
         "Golden Quadrilateral",
         "North-South Corridor",
@@ -5630,7 +5630,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 26] On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
+      "text": "On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
       "options": [
         "1 km",
         "2 km",
@@ -5645,7 +5645,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 26] What does a red broken line on a Survey of India topographical map signify?",
+      "text": "What does a red broken line on a Survey of India topographical map signify?",
       "options": [
         "Cart track",
         "Metalled road",
@@ -5660,7 +5660,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 26] In grid square 2913, closely spaced contour lines indicate what type of slope?",
+      "text": "In grid square 2913, closely spaced contour lines indicate what type of slope?",
       "options": [
         "Steep slope",
         "Gentle slope",
@@ -5675,7 +5675,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "topic": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "difficulty": "Moderate",
-      "text": "[Set 26] Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
+      "text": "Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
       "options": [
         "Krishna",
         "Narmada",
@@ -5690,7 +5690,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 26] What local hot, dry winds blow over Northern Plains during May–June?",
+      "text": "What local hot, dry winds blow over Northern Plains during May–June?",
       "options": [
         "Loo",
         "Kalbaisakhi",
@@ -5705,7 +5705,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 26] Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
+      "text": "Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
       "options": [
         "Coromandel Coast (Tamil Nadu)",
         "Malabar Coast",
@@ -5720,7 +5720,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 26] Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
+      "text": "Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
       "options": [
         "Black Soil (Regur)",
         "Alluvial Soil",
@@ -5735,7 +5735,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 26] Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
+      "text": "Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
       "options": [
         "Littoral / Mangrove Forests",
         "Tropical Evergreen Forests",
@@ -5750,7 +5750,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Water Resources and Irrigation",
       "topic": "Water Resources and Irrigation",
       "difficulty": "Moderate",
-      "text": "[Set 26] Why is Tank Irrigation most prevalent in Peninsular India?",
+      "text": "Why is Tank Irrigation most prevalent in Peninsular India?",
       "options": [
         "Hard rocky terrain prevents easy canal digging and natural depressions collect rainwater.",
         "Perennial snow-fed rivers abound.",
@@ -5765,7 +5765,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 26] Which is the oldest and largest coal-producing field in India (Jharkhand)?",
+      "text": "Which is the oldest and largest coal-producing field in India (Jharkhand)?",
       "options": [
         "Jharia",
         "Neyveli",
@@ -5780,7 +5780,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 26] Digboi in Assam is historically famous for which mineral resource?",
+      "text": "Digboi in Assam is historically famous for which mineral resource?",
       "options": [
         "Petroleum (Oldest oilfield in India)",
         "Bauxite",
@@ -5795,7 +5795,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 26] Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
+      "text": "Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
       "options": [
         "Transplantation method",
         "Broadcasting method",
@@ -5810,7 +5810,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 26] 'Retting' is a microbiological process associated with the preparation of which crop?",
+      "text": "'Retting' is a microbiological process associated with the preparation of which crop?",
       "options": [
         "Jute",
         "Tea",
@@ -5825,7 +5825,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "topic": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "difficulty": "Moderate",
-      "text": "[Set 26] Which integrated steel plant was set up in Odisha with German technical collaboration?",
+      "text": "Which integrated steel plant was set up in Odisha with German technical collaboration?",
       "options": [
         "Rourkela Steel Plant",
         "Bhilai Steel Plant",
@@ -5840,7 +5840,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 26] Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
+      "text": "Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
       "options": [
         "Golden Quadrilateral",
         "North-South Corridor",
@@ -5855,7 +5855,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 27] On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
+      "text": "On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
       "options": [
         "1 km",
         "2 km",
@@ -5870,7 +5870,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 27] What does a red broken line on a Survey of India topographical map signify?",
+      "text": "What does a red broken line on a Survey of India topographical map signify?",
       "options": [
         "Cart track",
         "Metalled road",
@@ -5885,7 +5885,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 27] In grid square 3014, closely spaced contour lines indicate what type of slope?",
+      "text": "In grid square 3014, closely spaced contour lines indicate what type of slope?",
       "options": [
         "Steep slope",
         "Gentle slope",
@@ -5900,7 +5900,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "topic": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "difficulty": "Moderate",
-      "text": "[Set 27] Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
+      "text": "Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
       "options": [
         "Krishna",
         "Narmada",
@@ -5915,7 +5915,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 27] What local hot, dry winds blow over Northern Plains during May–June?",
+      "text": "What local hot, dry winds blow over Northern Plains during May–June?",
       "options": [
         "Loo",
         "Kalbaisakhi",
@@ -5930,7 +5930,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 27] Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
+      "text": "Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
       "options": [
         "Coromandel Coast (Tamil Nadu)",
         "Malabar Coast",
@@ -5945,7 +5945,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 27] Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
+      "text": "Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
       "options": [
         "Black Soil (Regur)",
         "Alluvial Soil",
@@ -5960,7 +5960,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 27] Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
+      "text": "Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
       "options": [
         "Littoral / Mangrove Forests",
         "Tropical Evergreen Forests",
@@ -5975,7 +5975,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Water Resources and Irrigation",
       "topic": "Water Resources and Irrigation",
       "difficulty": "Moderate",
-      "text": "[Set 27] Why is Tank Irrigation most prevalent in Peninsular India?",
+      "text": "Why is Tank Irrigation most prevalent in Peninsular India?",
       "options": [
         "Hard rocky terrain prevents easy canal digging and natural depressions collect rainwater.",
         "Perennial snow-fed rivers abound.",
@@ -5990,7 +5990,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 27] Which is the oldest and largest coal-producing field in India (Jharkhand)?",
+      "text": "Which is the oldest and largest coal-producing field in India (Jharkhand)?",
       "options": [
         "Jharia",
         "Neyveli",
@@ -6005,7 +6005,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 27] Digboi in Assam is historically famous for which mineral resource?",
+      "text": "Digboi in Assam is historically famous for which mineral resource?",
       "options": [
         "Petroleum (Oldest oilfield in India)",
         "Bauxite",
@@ -6020,7 +6020,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 27] Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
+      "text": "Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
       "options": [
         "Transplantation method",
         "Broadcasting method",
@@ -6035,7 +6035,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 27] 'Retting' is a microbiological process associated with the preparation of which crop?",
+      "text": "'Retting' is a microbiological process associated with the preparation of which crop?",
       "options": [
         "Jute",
         "Tea",
@@ -6050,7 +6050,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "topic": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "difficulty": "Moderate",
-      "text": "[Set 27] Which integrated steel plant was set up in Odisha with German technical collaboration?",
+      "text": "Which integrated steel plant was set up in Odisha with German technical collaboration?",
       "options": [
         "Rourkela Steel Plant",
         "Bhilai Steel Plant",
@@ -6065,7 +6065,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 27] Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
+      "text": "Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
       "options": [
         "Golden Quadrilateral",
         "North-South Corridor",
@@ -6080,7 +6080,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 28] On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
+      "text": "On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
       "options": [
         "1 km",
         "2 km",
@@ -6095,7 +6095,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 28] What does a red broken line on a Survey of India topographical map signify?",
+      "text": "What does a red broken line on a Survey of India topographical map signify?",
       "options": [
         "Cart track",
         "Metalled road",
@@ -6110,7 +6110,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 28] In grid square 3115, closely spaced contour lines indicate what type of slope?",
+      "text": "In grid square 3115, closely spaced contour lines indicate what type of slope?",
       "options": [
         "Steep slope",
         "Gentle slope",
@@ -6125,7 +6125,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "topic": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "difficulty": "Moderate",
-      "text": "[Set 28] Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
+      "text": "Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
       "options": [
         "Krishna",
         "Narmada",
@@ -6140,7 +6140,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 28] What local hot, dry winds blow over Northern Plains during May–June?",
+      "text": "What local hot, dry winds blow over Northern Plains during May–June?",
       "options": [
         "Loo",
         "Kalbaisakhi",
@@ -6155,7 +6155,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 28] Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
+      "text": "Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
       "options": [
         "Coromandel Coast (Tamil Nadu)",
         "Malabar Coast",
@@ -6170,7 +6170,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 28] Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
+      "text": "Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
       "options": [
         "Black Soil (Regur)",
         "Alluvial Soil",
@@ -6185,7 +6185,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 28] Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
+      "text": "Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
       "options": [
         "Littoral / Mangrove Forests",
         "Tropical Evergreen Forests",
@@ -6200,7 +6200,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Water Resources and Irrigation",
       "topic": "Water Resources and Irrigation",
       "difficulty": "Moderate",
-      "text": "[Set 28] Why is Tank Irrigation most prevalent in Peninsular India?",
+      "text": "Why is Tank Irrigation most prevalent in Peninsular India?",
       "options": [
         "Hard rocky terrain prevents easy canal digging and natural depressions collect rainwater.",
         "Perennial snow-fed rivers abound.",
@@ -6215,7 +6215,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 28] Which is the oldest and largest coal-producing field in India (Jharkhand)?",
+      "text": "Which is the oldest and largest coal-producing field in India (Jharkhand)?",
       "options": [
         "Jharia",
         "Neyveli",
@@ -6230,7 +6230,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 28] Digboi in Assam is historically famous for which mineral resource?",
+      "text": "Digboi in Assam is historically famous for which mineral resource?",
       "options": [
         "Petroleum (Oldest oilfield in India)",
         "Bauxite",
@@ -6245,7 +6245,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 28] Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
+      "text": "Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
       "options": [
         "Transplantation method",
         "Broadcasting method",
@@ -6260,7 +6260,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 28] 'Retting' is a microbiological process associated with the preparation of which crop?",
+      "text": "'Retting' is a microbiological process associated with the preparation of which crop?",
       "options": [
         "Jute",
         "Tea",
@@ -6275,7 +6275,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "topic": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "difficulty": "Moderate",
-      "text": "[Set 28] Which integrated steel plant was set up in Odisha with German technical collaboration?",
+      "text": "Which integrated steel plant was set up in Odisha with German technical collaboration?",
       "options": [
         "Rourkela Steel Plant",
         "Bhilai Steel Plant",
@@ -6290,7 +6290,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 28] Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
+      "text": "Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
       "options": [
         "Golden Quadrilateral",
         "North-South Corridor",
@@ -6305,7 +6305,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 29] On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
+      "text": "On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
       "options": [
         "1 km",
         "2 km",
@@ -6320,7 +6320,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 29] What does a red broken line on a Survey of India topographical map signify?",
+      "text": "What does a red broken line on a Survey of India topographical map signify?",
       "options": [
         "Cart track",
         "Metalled road",
@@ -6335,7 +6335,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 29] In grid square 3216, closely spaced contour lines indicate what type of slope?",
+      "text": "In grid square 3216, closely spaced contour lines indicate what type of slope?",
       "options": [
         "Steep slope",
         "Gentle slope",
@@ -6350,7 +6350,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "topic": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "difficulty": "Moderate",
-      "text": "[Set 29] Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
+      "text": "Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
       "options": [
         "Krishna",
         "Narmada",
@@ -6365,7 +6365,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 29] What local hot, dry winds blow over Northern Plains during May–June?",
+      "text": "What local hot, dry winds blow over Northern Plains during May–June?",
       "options": [
         "Loo",
         "Kalbaisakhi",
@@ -6380,7 +6380,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 29] Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
+      "text": "Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
       "options": [
         "Coromandel Coast (Tamil Nadu)",
         "Malabar Coast",
@@ -6395,7 +6395,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 29] Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
+      "text": "Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
       "options": [
         "Black Soil (Regur)",
         "Alluvial Soil",
@@ -6410,7 +6410,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 29] Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
+      "text": "Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
       "options": [
         "Littoral / Mangrove Forests",
         "Tropical Evergreen Forests",
@@ -6425,7 +6425,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Water Resources and Irrigation",
       "topic": "Water Resources and Irrigation",
       "difficulty": "Moderate",
-      "text": "[Set 29] Why is Tank Irrigation most prevalent in Peninsular India?",
+      "text": "Why is Tank Irrigation most prevalent in Peninsular India?",
       "options": [
         "Hard rocky terrain prevents easy canal digging and natural depressions collect rainwater.",
         "Perennial snow-fed rivers abound.",
@@ -6440,7 +6440,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 29] Which is the oldest and largest coal-producing field in India (Jharkhand)?",
+      "text": "Which is the oldest and largest coal-producing field in India (Jharkhand)?",
       "options": [
         "Jharia",
         "Neyveli",
@@ -6455,7 +6455,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 29] Digboi in Assam is historically famous for which mineral resource?",
+      "text": "Digboi in Assam is historically famous for which mineral resource?",
       "options": [
         "Petroleum (Oldest oilfield in India)",
         "Bauxite",
@@ -6470,7 +6470,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 29] Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
+      "text": "Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
       "options": [
         "Transplantation method",
         "Broadcasting method",
@@ -6485,7 +6485,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 29] 'Retting' is a microbiological process associated with the preparation of which crop?",
+      "text": "'Retting' is a microbiological process associated with the preparation of which crop?",
       "options": [
         "Jute",
         "Tea",
@@ -6500,7 +6500,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "topic": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "difficulty": "Moderate",
-      "text": "[Set 29] Which integrated steel plant was set up in Odisha with German technical collaboration?",
+      "text": "Which integrated steel plant was set up in Odisha with German technical collaboration?",
       "options": [
         "Rourkela Steel Plant",
         "Bhilai Steel Plant",
@@ -6515,7 +6515,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 29] Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
+      "text": "Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
       "options": [
         "Golden Quadrilateral",
         "North-South Corridor",
@@ -6530,7 +6530,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 30] On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
+      "text": "On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
       "options": [
         "1 km",
         "2 km",
@@ -6545,7 +6545,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 30] What does a red broken line on a Survey of India topographical map signify?",
+      "text": "What does a red broken line on a Survey of India topographical map signify?",
       "options": [
         "Cart track",
         "Metalled road",
@@ -6560,7 +6560,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 30] In grid square 3317, closely spaced contour lines indicate what type of slope?",
+      "text": "In grid square 3317, closely spaced contour lines indicate what type of slope?",
       "options": [
         "Steep slope",
         "Gentle slope",
@@ -6575,7 +6575,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "topic": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "difficulty": "Moderate",
-      "text": "[Set 30] Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
+      "text": "Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
       "options": [
         "Krishna",
         "Narmada",
@@ -6590,7 +6590,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 30] What local hot, dry winds blow over Northern Plains during May–June?",
+      "text": "What local hot, dry winds blow over Northern Plains during May–June?",
       "options": [
         "Loo",
         "Kalbaisakhi",
@@ -6605,7 +6605,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 30] Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
+      "text": "Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
       "options": [
         "Coromandel Coast (Tamil Nadu)",
         "Malabar Coast",
@@ -6620,7 +6620,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 30] Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
+      "text": "Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
       "options": [
         "Black Soil (Regur)",
         "Alluvial Soil",
@@ -6635,7 +6635,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 30] Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
+      "text": "Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
       "options": [
         "Littoral / Mangrove Forests",
         "Tropical Evergreen Forests",
@@ -6650,7 +6650,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Water Resources and Irrigation",
       "topic": "Water Resources and Irrigation",
       "difficulty": "Moderate",
-      "text": "[Set 30] Why is Tank Irrigation most prevalent in Peninsular India?",
+      "text": "Why is Tank Irrigation most prevalent in Peninsular India?",
       "options": [
         "Hard rocky terrain prevents easy canal digging and natural depressions collect rainwater.",
         "Perennial snow-fed rivers abound.",
@@ -6665,7 +6665,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 30] Which is the oldest and largest coal-producing field in India (Jharkhand)?",
+      "text": "Which is the oldest and largest coal-producing field in India (Jharkhand)?",
       "options": [
         "Jharia",
         "Neyveli",
@@ -6680,7 +6680,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 30] Digboi in Assam is historically famous for which mineral resource?",
+      "text": "Digboi in Assam is historically famous for which mineral resource?",
       "options": [
         "Petroleum (Oldest oilfield in India)",
         "Bauxite",
@@ -6695,7 +6695,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 30] Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
+      "text": "Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
       "options": [
         "Transplantation method",
         "Broadcasting method",
@@ -6710,7 +6710,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 30] 'Retting' is a microbiological process associated with the preparation of which crop?",
+      "text": "'Retting' is a microbiological process associated with the preparation of which crop?",
       "options": [
         "Jute",
         "Tea",
@@ -6725,7 +6725,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "topic": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "difficulty": "Moderate",
-      "text": "[Set 30] Which integrated steel plant was set up in Odisha with German technical collaboration?",
+      "text": "Which integrated steel plant was set up in Odisha with German technical collaboration?",
       "options": [
         "Rourkela Steel Plant",
         "Bhilai Steel Plant",
@@ -6740,7 +6740,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 30] Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
+      "text": "Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
       "options": [
         "Golden Quadrilateral",
         "North-South Corridor",
@@ -6755,7 +6755,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 31] On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
+      "text": "On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
       "options": [
         "1 km",
         "2 km",
@@ -6770,7 +6770,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 31] What does a red broken line on a Survey of India topographical map signify?",
+      "text": "What does a red broken line on a Survey of India topographical map signify?",
       "options": [
         "Cart track",
         "Metalled road",
@@ -6785,7 +6785,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 31] In grid square 2418, closely spaced contour lines indicate what type of slope?",
+      "text": "In grid square 2418, closely spaced contour lines indicate what type of slope?",
       "options": [
         "Steep slope",
         "Gentle slope",
@@ -6800,7 +6800,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "topic": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "difficulty": "Moderate",
-      "text": "[Set 31] Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
+      "text": "Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
       "options": [
         "Krishna",
         "Narmada",
@@ -6815,7 +6815,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 31] What local hot, dry winds blow over Northern Plains during May–June?",
+      "text": "What local hot, dry winds blow over Northern Plains during May–June?",
       "options": [
         "Loo",
         "Kalbaisakhi",
@@ -6830,7 +6830,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 31] Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
+      "text": "Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
       "options": [
         "Coromandel Coast (Tamil Nadu)",
         "Malabar Coast",
@@ -6845,7 +6845,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 31] Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
+      "text": "Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
       "options": [
         "Black Soil (Regur)",
         "Alluvial Soil",
@@ -6860,7 +6860,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 31] Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
+      "text": "Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
       "options": [
         "Littoral / Mangrove Forests",
         "Tropical Evergreen Forests",
@@ -6875,7 +6875,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Water Resources and Irrigation",
       "topic": "Water Resources and Irrigation",
       "difficulty": "Moderate",
-      "text": "[Set 31] Why is Tank Irrigation most prevalent in Peninsular India?",
+      "text": "Why is Tank Irrigation most prevalent in Peninsular India?",
       "options": [
         "Hard rocky terrain prevents easy canal digging and natural depressions collect rainwater.",
         "Perennial snow-fed rivers abound.",
@@ -6890,7 +6890,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 31] Which is the oldest and largest coal-producing field in India (Jharkhand)?",
+      "text": "Which is the oldest and largest coal-producing field in India (Jharkhand)?",
       "options": [
         "Jharia",
         "Neyveli",
@@ -6905,7 +6905,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 31] Digboi in Assam is historically famous for which mineral resource?",
+      "text": "Digboi in Assam is historically famous for which mineral resource?",
       "options": [
         "Petroleum (Oldest oilfield in India)",
         "Bauxite",
@@ -6920,7 +6920,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 31] Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
+      "text": "Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
       "options": [
         "Transplantation method",
         "Broadcasting method",
@@ -6935,7 +6935,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 31] 'Retting' is a microbiological process associated with the preparation of which crop?",
+      "text": "'Retting' is a microbiological process associated with the preparation of which crop?",
       "options": [
         "Jute",
         "Tea",
@@ -6950,7 +6950,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "topic": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "difficulty": "Moderate",
-      "text": "[Set 31] Which integrated steel plant was set up in Odisha with German technical collaboration?",
+      "text": "Which integrated steel plant was set up in Odisha with German technical collaboration?",
       "options": [
         "Rourkela Steel Plant",
         "Bhilai Steel Plant",
@@ -6965,7 +6965,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 31] Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
+      "text": "Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
       "options": [
         "Golden Quadrilateral",
         "North-South Corridor",
@@ -6980,7 +6980,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 32] On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
+      "text": "On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
       "options": [
         "1 km",
         "2 km",
@@ -6995,7 +6995,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 32] What does a red broken line on a Survey of India topographical map signify?",
+      "text": "What does a red broken line on a Survey of India topographical map signify?",
       "options": [
         "Cart track",
         "Metalled road",
@@ -7010,7 +7010,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 32] In grid square 2519, closely spaced contour lines indicate what type of slope?",
+      "text": "In grid square 2519, closely spaced contour lines indicate what type of slope?",
       "options": [
         "Steep slope",
         "Gentle slope",
@@ -7025,7 +7025,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "topic": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "difficulty": "Moderate",
-      "text": "[Set 32] Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
+      "text": "Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
       "options": [
         "Krishna",
         "Narmada",
@@ -7040,7 +7040,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 32] What local hot, dry winds blow over Northern Plains during May–June?",
+      "text": "What local hot, dry winds blow over Northern Plains during May–June?",
       "options": [
         "Loo",
         "Kalbaisakhi",
@@ -7055,7 +7055,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 32] Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
+      "text": "Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
       "options": [
         "Coromandel Coast (Tamil Nadu)",
         "Malabar Coast",
@@ -7070,7 +7070,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 32] Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
+      "text": "Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
       "options": [
         "Black Soil (Regur)",
         "Alluvial Soil",
@@ -7085,7 +7085,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 32] Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
+      "text": "Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
       "options": [
         "Littoral / Mangrove Forests",
         "Tropical Evergreen Forests",
@@ -7100,7 +7100,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Water Resources and Irrigation",
       "topic": "Water Resources and Irrigation",
       "difficulty": "Moderate",
-      "text": "[Set 32] Why is Tank Irrigation most prevalent in Peninsular India?",
+      "text": "Why is Tank Irrigation most prevalent in Peninsular India?",
       "options": [
         "Hard rocky terrain prevents easy canal digging and natural depressions collect rainwater.",
         "Perennial snow-fed rivers abound.",
@@ -7115,7 +7115,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 32] Which is the oldest and largest coal-producing field in India (Jharkhand)?",
+      "text": "Which is the oldest and largest coal-producing field in India (Jharkhand)?",
       "options": [
         "Jharia",
         "Neyveli",
@@ -7130,7 +7130,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 32] Digboi in Assam is historically famous for which mineral resource?",
+      "text": "Digboi in Assam is historically famous for which mineral resource?",
       "options": [
         "Petroleum (Oldest oilfield in India)",
         "Bauxite",
@@ -7145,7 +7145,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 32] Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
+      "text": "Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
       "options": [
         "Transplantation method",
         "Broadcasting method",
@@ -7160,7 +7160,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 32] 'Retting' is a microbiological process associated with the preparation of which crop?",
+      "text": "'Retting' is a microbiological process associated with the preparation of which crop?",
       "options": [
         "Jute",
         "Tea",
@@ -7175,7 +7175,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "topic": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "difficulty": "Moderate",
-      "text": "[Set 32] Which integrated steel plant was set up in Odisha with German technical collaboration?",
+      "text": "Which integrated steel plant was set up in Odisha with German technical collaboration?",
       "options": [
         "Rourkela Steel Plant",
         "Bhilai Steel Plant",
@@ -7190,7 +7190,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 32] Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
+      "text": "Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
       "options": [
         "Golden Quadrilateral",
         "North-South Corridor",
@@ -7205,7 +7205,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 33] On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
+      "text": "On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
       "options": [
         "1 km",
         "2 km",
@@ -7220,7 +7220,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 33] What does a red broken line on a Survey of India topographical map signify?",
+      "text": "What does a red broken line on a Survey of India topographical map signify?",
       "options": [
         "Cart track",
         "Metalled road",
@@ -7235,7 +7235,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 33] In grid square 2612, closely spaced contour lines indicate what type of slope?",
+      "text": "In grid square 2612, closely spaced contour lines indicate what type of slope?",
       "options": [
         "Steep slope",
         "Gentle slope",
@@ -7250,7 +7250,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "topic": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "difficulty": "Moderate",
-      "text": "[Set 33] Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
+      "text": "Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
       "options": [
         "Krishna",
         "Narmada",
@@ -7265,7 +7265,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 33] What local hot, dry winds blow over Northern Plains during May–June?",
+      "text": "What local hot, dry winds blow over Northern Plains during May–June?",
       "options": [
         "Loo",
         "Kalbaisakhi",
@@ -7280,7 +7280,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 33] Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
+      "text": "Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
       "options": [
         "Coromandel Coast (Tamil Nadu)",
         "Malabar Coast",
@@ -7295,7 +7295,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 33] Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
+      "text": "Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
       "options": [
         "Black Soil (Regur)",
         "Alluvial Soil",
@@ -7310,7 +7310,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 33] Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
+      "text": "Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
       "options": [
         "Littoral / Mangrove Forests",
         "Tropical Evergreen Forests",
@@ -7325,7 +7325,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Water Resources and Irrigation",
       "topic": "Water Resources and Irrigation",
       "difficulty": "Moderate",
-      "text": "[Set 33] Why is Tank Irrigation most prevalent in Peninsular India?",
+      "text": "Why is Tank Irrigation most prevalent in Peninsular India?",
       "options": [
         "Hard rocky terrain prevents easy canal digging and natural depressions collect rainwater.",
         "Perennial snow-fed rivers abound.",
@@ -7340,7 +7340,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 33] Which is the oldest and largest coal-producing field in India (Jharkhand)?",
+      "text": "Which is the oldest and largest coal-producing field in India (Jharkhand)?",
       "options": [
         "Jharia",
         "Neyveli",
@@ -7355,7 +7355,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 33] Digboi in Assam is historically famous for which mineral resource?",
+      "text": "Digboi in Assam is historically famous for which mineral resource?",
       "options": [
         "Petroleum (Oldest oilfield in India)",
         "Bauxite",
@@ -7370,7 +7370,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 33] Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
+      "text": "Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
       "options": [
         "Transplantation method",
         "Broadcasting method",
@@ -7385,7 +7385,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 33] 'Retting' is a microbiological process associated with the preparation of which crop?",
+      "text": "'Retting' is a microbiological process associated with the preparation of which crop?",
       "options": [
         "Jute",
         "Tea",
@@ -7400,7 +7400,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "topic": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "difficulty": "Moderate",
-      "text": "[Set 33] Which integrated steel plant was set up in Odisha with German technical collaboration?",
+      "text": "Which integrated steel plant was set up in Odisha with German technical collaboration?",
       "options": [
         "Rourkela Steel Plant",
         "Bhilai Steel Plant",
@@ -7415,7 +7415,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 33] Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
+      "text": "Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
       "options": [
         "Golden Quadrilateral",
         "North-South Corridor",
@@ -7430,7 +7430,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 34] On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
+      "text": "On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
       "options": [
         "1 km",
         "2 km",
@@ -7445,7 +7445,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 34] What does a red broken line on a Survey of India topographical map signify?",
+      "text": "What does a red broken line on a Survey of India topographical map signify?",
       "options": [
         "Cart track",
         "Metalled road",
@@ -7460,7 +7460,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 34] In grid square 2713, closely spaced contour lines indicate what type of slope?",
+      "text": "In grid square 2713, closely spaced contour lines indicate what type of slope?",
       "options": [
         "Steep slope",
         "Gentle slope",
@@ -7475,7 +7475,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "topic": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "difficulty": "Moderate",
-      "text": "[Set 34] Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
+      "text": "Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
       "options": [
         "Krishna",
         "Narmada",
@@ -7490,7 +7490,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 34] What local hot, dry winds blow over Northern Plains during May–June?",
+      "text": "What local hot, dry winds blow over Northern Plains during May–June?",
       "options": [
         "Loo",
         "Kalbaisakhi",
@@ -7505,7 +7505,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 34] Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
+      "text": "Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
       "options": [
         "Coromandel Coast (Tamil Nadu)",
         "Malabar Coast",
@@ -7520,7 +7520,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 34] Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
+      "text": "Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
       "options": [
         "Black Soil (Regur)",
         "Alluvial Soil",
@@ -7535,7 +7535,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 34] Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
+      "text": "Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
       "options": [
         "Littoral / Mangrove Forests",
         "Tropical Evergreen Forests",
@@ -7550,7 +7550,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Water Resources and Irrigation",
       "topic": "Water Resources and Irrigation",
       "difficulty": "Moderate",
-      "text": "[Set 34] Why is Tank Irrigation most prevalent in Peninsular India?",
+      "text": "Why is Tank Irrigation most prevalent in Peninsular India?",
       "options": [
         "Hard rocky terrain prevents easy canal digging and natural depressions collect rainwater.",
         "Perennial snow-fed rivers abound.",
@@ -7565,7 +7565,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 34] Which is the oldest and largest coal-producing field in India (Jharkhand)?",
+      "text": "Which is the oldest and largest coal-producing field in India (Jharkhand)?",
       "options": [
         "Jharia",
         "Neyveli",
@@ -7580,7 +7580,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 34] Digboi in Assam is historically famous for which mineral resource?",
+      "text": "Digboi in Assam is historically famous for which mineral resource?",
       "options": [
         "Petroleum (Oldest oilfield in India)",
         "Bauxite",
@@ -7595,7 +7595,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 34] Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
+      "text": "Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
       "options": [
         "Transplantation method",
         "Broadcasting method",
@@ -7610,7 +7610,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 34] 'Retting' is a microbiological process associated with the preparation of which crop?",
+      "text": "'Retting' is a microbiological process associated with the preparation of which crop?",
       "options": [
         "Jute",
         "Tea",
@@ -7625,7 +7625,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "topic": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "difficulty": "Moderate",
-      "text": "[Set 34] Which integrated steel plant was set up in Odisha with German technical collaboration?",
+      "text": "Which integrated steel plant was set up in Odisha with German technical collaboration?",
       "options": [
         "Rourkela Steel Plant",
         "Bhilai Steel Plant",
@@ -7640,7 +7640,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 34] Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
+      "text": "Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
       "options": [
         "Golden Quadrilateral",
         "North-South Corridor",
@@ -7655,7 +7655,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 35] On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
+      "text": "On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
       "options": [
         "1 km",
         "2 km",
@@ -7670,7 +7670,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 35] What does a red broken line on a Survey of India topographical map signify?",
+      "text": "What does a red broken line on a Survey of India topographical map signify?",
       "options": [
         "Cart track",
         "Metalled road",
@@ -7685,7 +7685,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 35] In grid square 2814, closely spaced contour lines indicate what type of slope?",
+      "text": "In grid square 2814, closely spaced contour lines indicate what type of slope?",
       "options": [
         "Steep slope",
         "Gentle slope",
@@ -7700,7 +7700,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "topic": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "difficulty": "Moderate",
-      "text": "[Set 35] Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
+      "text": "Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
       "options": [
         "Krishna",
         "Narmada",
@@ -7715,7 +7715,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 35] What local hot, dry winds blow over Northern Plains during May–June?",
+      "text": "What local hot, dry winds blow over Northern Plains during May–June?",
       "options": [
         "Loo",
         "Kalbaisakhi",
@@ -7730,7 +7730,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 35] Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
+      "text": "Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
       "options": [
         "Coromandel Coast (Tamil Nadu)",
         "Malabar Coast",
@@ -7745,7 +7745,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 35] Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
+      "text": "Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
       "options": [
         "Black Soil (Regur)",
         "Alluvial Soil",
@@ -7760,7 +7760,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 35] Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
+      "text": "Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
       "options": [
         "Littoral / Mangrove Forests",
         "Tropical Evergreen Forests",
@@ -7775,7 +7775,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Water Resources and Irrigation",
       "topic": "Water Resources and Irrigation",
       "difficulty": "Moderate",
-      "text": "[Set 35] Why is Tank Irrigation most prevalent in Peninsular India?",
+      "text": "Why is Tank Irrigation most prevalent in Peninsular India?",
       "options": [
         "Hard rocky terrain prevents easy canal digging and natural depressions collect rainwater.",
         "Perennial snow-fed rivers abound.",
@@ -7790,7 +7790,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 35] Which is the oldest and largest coal-producing field in India (Jharkhand)?",
+      "text": "Which is the oldest and largest coal-producing field in India (Jharkhand)?",
       "options": [
         "Jharia",
         "Neyveli",
@@ -7805,7 +7805,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 35] Digboi in Assam is historically famous for which mineral resource?",
+      "text": "Digboi in Assam is historically famous for which mineral resource?",
       "options": [
         "Petroleum (Oldest oilfield in India)",
         "Bauxite",
@@ -7820,7 +7820,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 35] Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
+      "text": "Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
       "options": [
         "Transplantation method",
         "Broadcasting method",
@@ -7835,7 +7835,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 35] 'Retting' is a microbiological process associated with the preparation of which crop?",
+      "text": "'Retting' is a microbiological process associated with the preparation of which crop?",
       "options": [
         "Jute",
         "Tea",
@@ -7850,7 +7850,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "topic": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "difficulty": "Moderate",
-      "text": "[Set 35] Which integrated steel plant was set up in Odisha with German technical collaboration?",
+      "text": "Which integrated steel plant was set up in Odisha with German technical collaboration?",
       "options": [
         "Rourkela Steel Plant",
         "Bhilai Steel Plant",
@@ -7865,7 +7865,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 35] Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
+      "text": "Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
       "options": [
         "Golden Quadrilateral",
         "North-South Corridor",
@@ -7880,7 +7880,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 36] On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
+      "text": "On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
       "options": [
         "1 km",
         "2 km",
@@ -7895,7 +7895,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 36] What does a red broken line on a Survey of India topographical map signify?",
+      "text": "What does a red broken line on a Survey of India topographical map signify?",
       "options": [
         "Cart track",
         "Metalled road",
@@ -7910,7 +7910,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 36] In grid square 2915, closely spaced contour lines indicate what type of slope?",
+      "text": "In grid square 2915, closely spaced contour lines indicate what type of slope?",
       "options": [
         "Steep slope",
         "Gentle slope",
@@ -7925,7 +7925,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "topic": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "difficulty": "Moderate",
-      "text": "[Set 36] Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
+      "text": "Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
       "options": [
         "Krishna",
         "Narmada",
@@ -7940,7 +7940,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 36] What local hot, dry winds blow over Northern Plains during May–June?",
+      "text": "What local hot, dry winds blow over Northern Plains during May–June?",
       "options": [
         "Loo",
         "Kalbaisakhi",
@@ -7955,7 +7955,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 36] Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
+      "text": "Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
       "options": [
         "Coromandel Coast (Tamil Nadu)",
         "Malabar Coast",
@@ -7970,7 +7970,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 36] Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
+      "text": "Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
       "options": [
         "Black Soil (Regur)",
         "Alluvial Soil",
@@ -7985,7 +7985,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 36] Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
+      "text": "Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
       "options": [
         "Littoral / Mangrove Forests",
         "Tropical Evergreen Forests",
@@ -8000,7 +8000,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Water Resources and Irrigation",
       "topic": "Water Resources and Irrigation",
       "difficulty": "Moderate",
-      "text": "[Set 36] Why is Tank Irrigation most prevalent in Peninsular India?",
+      "text": "Why is Tank Irrigation most prevalent in Peninsular India?",
       "options": [
         "Hard rocky terrain prevents easy canal digging and natural depressions collect rainwater.",
         "Perennial snow-fed rivers abound.",
@@ -8015,7 +8015,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 36] Which is the oldest and largest coal-producing field in India (Jharkhand)?",
+      "text": "Which is the oldest and largest coal-producing field in India (Jharkhand)?",
       "options": [
         "Jharia",
         "Neyveli",
@@ -8030,7 +8030,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 36] Digboi in Assam is historically famous for which mineral resource?",
+      "text": "Digboi in Assam is historically famous for which mineral resource?",
       "options": [
         "Petroleum (Oldest oilfield in India)",
         "Bauxite",
@@ -8045,7 +8045,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 36] Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
+      "text": "Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
       "options": [
         "Transplantation method",
         "Broadcasting method",
@@ -8060,7 +8060,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 36] 'Retting' is a microbiological process associated with the preparation of which crop?",
+      "text": "'Retting' is a microbiological process associated with the preparation of which crop?",
       "options": [
         "Jute",
         "Tea",
@@ -8075,7 +8075,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "topic": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "difficulty": "Moderate",
-      "text": "[Set 36] Which integrated steel plant was set up in Odisha with German technical collaboration?",
+      "text": "Which integrated steel plant was set up in Odisha with German technical collaboration?",
       "options": [
         "Rourkela Steel Plant",
         "Bhilai Steel Plant",
@@ -8090,7 +8090,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 36] Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
+      "text": "Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
       "options": [
         "Golden Quadrilateral",
         "North-South Corridor",
@@ -8105,7 +8105,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 37] On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
+      "text": "On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
       "options": [
         "1 km",
         "2 km",
@@ -8120,7 +8120,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 37] What does a red broken line on a Survey of India topographical map signify?",
+      "text": "What does a red broken line on a Survey of India topographical map signify?",
       "options": [
         "Cart track",
         "Metalled road",
@@ -8135,7 +8135,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 37] In grid square 3016, closely spaced contour lines indicate what type of slope?",
+      "text": "In grid square 3016, closely spaced contour lines indicate what type of slope?",
       "options": [
         "Steep slope",
         "Gentle slope",
@@ -8150,7 +8150,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "topic": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "difficulty": "Moderate",
-      "text": "[Set 37] Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
+      "text": "Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
       "options": [
         "Krishna",
         "Narmada",
@@ -8165,7 +8165,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 37] What local hot, dry winds blow over Northern Plains during May–June?",
+      "text": "What local hot, dry winds blow over Northern Plains during May–June?",
       "options": [
         "Loo",
         "Kalbaisakhi",
@@ -8180,7 +8180,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 37] Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
+      "text": "Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
       "options": [
         "Coromandel Coast (Tamil Nadu)",
         "Malabar Coast",
@@ -8195,7 +8195,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 37] Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
+      "text": "Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
       "options": [
         "Black Soil (Regur)",
         "Alluvial Soil",
@@ -8210,7 +8210,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 37] Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
+      "text": "Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
       "options": [
         "Littoral / Mangrove Forests",
         "Tropical Evergreen Forests",
@@ -8225,7 +8225,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Water Resources and Irrigation",
       "topic": "Water Resources and Irrigation",
       "difficulty": "Moderate",
-      "text": "[Set 37] Why is Tank Irrigation most prevalent in Peninsular India?",
+      "text": "Why is Tank Irrigation most prevalent in Peninsular India?",
       "options": [
         "Hard rocky terrain prevents easy canal digging and natural depressions collect rainwater.",
         "Perennial snow-fed rivers abound.",
@@ -8240,7 +8240,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 37] Which is the oldest and largest coal-producing field in India (Jharkhand)?",
+      "text": "Which is the oldest and largest coal-producing field in India (Jharkhand)?",
       "options": [
         "Jharia",
         "Neyveli",
@@ -8255,7 +8255,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 37] Digboi in Assam is historically famous for which mineral resource?",
+      "text": "Digboi in Assam is historically famous for which mineral resource?",
       "options": [
         "Petroleum (Oldest oilfield in India)",
         "Bauxite",
@@ -8270,7 +8270,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 37] Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
+      "text": "Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
       "options": [
         "Transplantation method",
         "Broadcasting method",
@@ -8285,7 +8285,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 37] 'Retting' is a microbiological process associated with the preparation of which crop?",
+      "text": "'Retting' is a microbiological process associated with the preparation of which crop?",
       "options": [
         "Jute",
         "Tea",
@@ -8300,7 +8300,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "topic": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "difficulty": "Moderate",
-      "text": "[Set 37] Which integrated steel plant was set up in Odisha with German technical collaboration?",
+      "text": "Which integrated steel plant was set up in Odisha with German technical collaboration?",
       "options": [
         "Rourkela Steel Plant",
         "Bhilai Steel Plant",
@@ -8315,7 +8315,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 37] Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
+      "text": "Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
       "options": [
         "Golden Quadrilateral",
         "North-South Corridor",
@@ -8330,7 +8330,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 38] On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
+      "text": "On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
       "options": [
         "1 km",
         "2 km",
@@ -8345,7 +8345,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 38] What does a red broken line on a Survey of India topographical map signify?",
+      "text": "What does a red broken line on a Survey of India topographical map signify?",
       "options": [
         "Cart track",
         "Metalled road",
@@ -8360,7 +8360,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 38] In grid square 3117, closely spaced contour lines indicate what type of slope?",
+      "text": "In grid square 3117, closely spaced contour lines indicate what type of slope?",
       "options": [
         "Steep slope",
         "Gentle slope",
@@ -8375,7 +8375,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "topic": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "difficulty": "Moderate",
-      "text": "[Set 38] Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
+      "text": "Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
       "options": [
         "Krishna",
         "Narmada",
@@ -8390,7 +8390,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 38] What local hot, dry winds blow over Northern Plains during May–June?",
+      "text": "What local hot, dry winds blow over Northern Plains during May–June?",
       "options": [
         "Loo",
         "Kalbaisakhi",
@@ -8405,7 +8405,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 38] Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
+      "text": "Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
       "options": [
         "Coromandel Coast (Tamil Nadu)",
         "Malabar Coast",
@@ -8420,7 +8420,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 38] Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
+      "text": "Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
       "options": [
         "Black Soil (Regur)",
         "Alluvial Soil",
@@ -8435,7 +8435,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 38] Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
+      "text": "Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
       "options": [
         "Littoral / Mangrove Forests",
         "Tropical Evergreen Forests",
@@ -8450,7 +8450,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Water Resources and Irrigation",
       "topic": "Water Resources and Irrigation",
       "difficulty": "Moderate",
-      "text": "[Set 38] Why is Tank Irrigation most prevalent in Peninsular India?",
+      "text": "Why is Tank Irrigation most prevalent in Peninsular India?",
       "options": [
         "Hard rocky terrain prevents easy canal digging and natural depressions collect rainwater.",
         "Perennial snow-fed rivers abound.",
@@ -8465,7 +8465,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 38] Which is the oldest and largest coal-producing field in India (Jharkhand)?",
+      "text": "Which is the oldest and largest coal-producing field in India (Jharkhand)?",
       "options": [
         "Jharia",
         "Neyveli",
@@ -8480,7 +8480,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 38] Digboi in Assam is historically famous for which mineral resource?",
+      "text": "Digboi in Assam is historically famous for which mineral resource?",
       "options": [
         "Petroleum (Oldest oilfield in India)",
         "Bauxite",
@@ -8495,7 +8495,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 38] Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
+      "text": "Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
       "options": [
         "Transplantation method",
         "Broadcasting method",
@@ -8510,7 +8510,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 38] 'Retting' is a microbiological process associated with the preparation of which crop?",
+      "text": "'Retting' is a microbiological process associated with the preparation of which crop?",
       "options": [
         "Jute",
         "Tea",
@@ -8525,7 +8525,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "topic": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "difficulty": "Moderate",
-      "text": "[Set 38] Which integrated steel plant was set up in Odisha with German technical collaboration?",
+      "text": "Which integrated steel plant was set up in Odisha with German technical collaboration?",
       "options": [
         "Rourkela Steel Plant",
         "Bhilai Steel Plant",
@@ -8540,7 +8540,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 38] Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
+      "text": "Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
       "options": [
         "Golden Quadrilateral",
         "North-South Corridor",
@@ -8555,7 +8555,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 39] On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
+      "text": "On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
       "options": [
         "1 km",
         "2 km",
@@ -8570,7 +8570,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 39] What does a red broken line on a Survey of India topographical map signify?",
+      "text": "What does a red broken line on a Survey of India topographical map signify?",
       "options": [
         "Cart track",
         "Metalled road",
@@ -8585,7 +8585,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 39] In grid square 3218, closely spaced contour lines indicate what type of slope?",
+      "text": "In grid square 3218, closely spaced contour lines indicate what type of slope?",
       "options": [
         "Steep slope",
         "Gentle slope",
@@ -8600,7 +8600,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "topic": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "difficulty": "Moderate",
-      "text": "[Set 39] Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
+      "text": "Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
       "options": [
         "Krishna",
         "Narmada",
@@ -8615,7 +8615,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 39] What local hot, dry winds blow over Northern Plains during May–June?",
+      "text": "What local hot, dry winds blow over Northern Plains during May–June?",
       "options": [
         "Loo",
         "Kalbaisakhi",
@@ -8630,7 +8630,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 39] Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
+      "text": "Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
       "options": [
         "Coromandel Coast (Tamil Nadu)",
         "Malabar Coast",
@@ -8645,7 +8645,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 39] Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
+      "text": "Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
       "options": [
         "Black Soil (Regur)",
         "Alluvial Soil",
@@ -8660,7 +8660,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 39] Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
+      "text": "Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
       "options": [
         "Littoral / Mangrove Forests",
         "Tropical Evergreen Forests",
@@ -8675,7 +8675,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Water Resources and Irrigation",
       "topic": "Water Resources and Irrigation",
       "difficulty": "Moderate",
-      "text": "[Set 39] Why is Tank Irrigation most prevalent in Peninsular India?",
+      "text": "Why is Tank Irrigation most prevalent in Peninsular India?",
       "options": [
         "Hard rocky terrain prevents easy canal digging and natural depressions collect rainwater.",
         "Perennial snow-fed rivers abound.",
@@ -8690,7 +8690,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 39] Which is the oldest and largest coal-producing field in India (Jharkhand)?",
+      "text": "Which is the oldest and largest coal-producing field in India (Jharkhand)?",
       "options": [
         "Jharia",
         "Neyveli",
@@ -8705,7 +8705,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 39] Digboi in Assam is historically famous for which mineral resource?",
+      "text": "Digboi in Assam is historically famous for which mineral resource?",
       "options": [
         "Petroleum (Oldest oilfield in India)",
         "Bauxite",
@@ -8720,7 +8720,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 39] Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
+      "text": "Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
       "options": [
         "Transplantation method",
         "Broadcasting method",
@@ -8735,7 +8735,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 39] 'Retting' is a microbiological process associated with the preparation of which crop?",
+      "text": "'Retting' is a microbiological process associated with the preparation of which crop?",
       "options": [
         "Jute",
         "Tea",
@@ -8750,7 +8750,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "topic": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "difficulty": "Moderate",
-      "text": "[Set 39] Which integrated steel plant was set up in Odisha with German technical collaboration?",
+      "text": "Which integrated steel plant was set up in Odisha with German technical collaboration?",
       "options": [
         "Rourkela Steel Plant",
         "Bhilai Steel Plant",
@@ -8765,7 +8765,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 39] Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
+      "text": "Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
       "options": [
         "Golden Quadrilateral",
         "North-South Corridor",
@@ -8780,7 +8780,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 40] On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
+      "text": "On a 1:50,000 Survey of India Toposheet, what ground distance does 2 cm on the map represent?",
       "options": [
         "1 km",
         "2 km",
@@ -8795,7 +8795,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 40] What does a red broken line on a Survey of India topographical map signify?",
+      "text": "What does a red broken line on a Survey of India topographical map signify?",
       "options": [
         "Cart track",
         "Metalled road",
@@ -8810,7 +8810,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 40] In grid square 3319, closely spaced contour lines indicate what type of slope?",
+      "text": "In grid square 3319, closely spaced contour lines indicate what type of slope?",
       "options": [
         "Steep slope",
         "Gentle slope",
@@ -8825,7 +8825,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "topic": "Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)",
       "difficulty": "Moderate",
-      "text": "[Set 40] Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
+      "text": "Which river originates near Mahabaleshwar and flows eastward into the Bay of Bengal?",
       "options": [
         "Krishna",
         "Narmada",
@@ -8840,7 +8840,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 40] What local hot, dry winds blow over Northern Plains during May–June?",
+      "text": "What local hot, dry winds blow over Northern Plains during May–June?",
       "options": [
         "Loo",
         "Kalbaisakhi",
@@ -8855,7 +8855,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Climate of India (Monsoons & Seasons)",
       "topic": "Climate of India (Monsoons & Seasons)",
       "difficulty": "Moderate",
-      "text": "[Set 40] Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
+      "text": "Which coast of India receives maximum rainfall from the retreating North-East Monsoon in Oct–Nov?",
       "options": [
         "Coromandel Coast (Tamil Nadu)",
         "Malabar Coast",
@@ -8870,7 +8870,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 40] Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
+      "text": "Which soil is formed by weathering of Deccan Trap basalt and exhibits self-ploughing cracks when dry?",
       "options": [
         "Black Soil (Regur)",
         "Alluvial Soil",
@@ -8885,7 +8885,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 40] Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
+      "text": "Pneumatophores (breathing roots) are a characteristic feature of which forest type?",
       "options": [
         "Littoral / Mangrove Forests",
         "Tropical Evergreen Forests",
@@ -8900,7 +8900,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Water Resources and Irrigation",
       "topic": "Water Resources and Irrigation",
       "difficulty": "Moderate",
-      "text": "[Set 40] Why is Tank Irrigation most prevalent in Peninsular India?",
+      "text": "Why is Tank Irrigation most prevalent in Peninsular India?",
       "options": [
         "Hard rocky terrain prevents easy canal digging and natural depressions collect rainwater.",
         "Perennial snow-fed rivers abound.",
@@ -8915,7 +8915,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 40] Which is the oldest and largest coal-producing field in India (Jharkhand)?",
+      "text": "Which is the oldest and largest coal-producing field in India (Jharkhand)?",
       "options": [
         "Jharia",
         "Neyveli",
@@ -8930,7 +8930,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "topic": "Mineral & Energy Resources (Conventional & Non-Conventional)",
       "difficulty": "Moderate",
-      "text": "[Set 40] Digboi in Assam is historically famous for which mineral resource?",
+      "text": "Digboi in Assam is historically famous for which mineral resource?",
       "options": [
         "Petroleum (Oldest oilfield in India)",
         "Bauxite",
@@ -8945,7 +8945,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 40] Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
+      "text": "Which method of rice cultivation involves transplanting healthy seedlings into puddled fields?",
       "options": [
         "Transplantation method",
         "Broadcasting method",
@@ -8960,7 +8960,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Agriculture in India (Food Crops & Cash Crops)",
       "topic": "Agriculture in India (Food Crops & Cash Crops)",
       "difficulty": "Moderate",
-      "text": "[Set 40] 'Retting' is a microbiological process associated with the preparation of which crop?",
+      "text": "'Retting' is a microbiological process associated with the preparation of which crop?",
       "options": [
         "Jute",
         "Tea",
@@ -8975,7 +8975,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "topic": "Manufacturing Industries (Agro-Based & Mineral-Based)",
       "difficulty": "Moderate",
-      "text": "[Set 40] Which integrated steel plant was set up in Odisha with German technical collaboration?",
+      "text": "Which integrated steel plant was set up in Odisha with German technical collaboration?",
       "options": [
         "Rourkela Steel Plant",
         "Bhilai Steel Plant",
@@ -8990,7 +8990,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 40] Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
+      "text": "Which highway project connects Delhi, Mumbai, Chennai, and Kolkata?",
       "options": [
         "Golden Quadrilateral",
         "North-South Corridor",
@@ -9008,7 +9008,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
+      "text": "Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
       "ans": "Dendritic resembles tree branches (uniform rock); Trellis shows tributaries joining main stream at right angles (alternating hard/soft rock).",
       "sol": "Drainage patterns reflect underlying lithology and slope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9017,7 +9017,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 1] Give two reasons why Laterite soil is infertile yet useful for construction.",
+      "text": "Give two reasons why Laterite soil is infertile yet useful for construction.",
       "ans": "Infertile due to intense leaching of silica/bases by heavy rain; hardens on exposure to air, making durable bricks.",
       "sol": "Found in Western Ghats and Eastern Ghats.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9026,7 +9026,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 1] Explain the difference between Composting and Sanitary Landfill in waste management.",
+      "text": "Explain the difference between Composting and Sanitary Landfill in waste management.",
       "ans": "Composting aerobically decomposes biodegradable organic waste into humus; Sanitary Landfill compacts and covers non-recyclable waste in lined pits to prevent leachate contamination.",
       "sol": "Segregation at source enables safe composting.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9035,7 +9035,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
+      "text": "Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
       "ans": "Dendritic resembles tree branches (uniform rock); Trellis shows tributaries joining main stream at right angles (alternating hard/soft rock).",
       "sol": "Drainage patterns reflect underlying lithology and slope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9044,7 +9044,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 2] Give two reasons why Laterite soil is infertile yet useful for construction.",
+      "text": "Give two reasons why Laterite soil is infertile yet useful for construction.",
       "ans": "Infertile due to intense leaching of silica/bases by heavy rain; hardens on exposure to air, making durable bricks.",
       "sol": "Found in Western Ghats and Eastern Ghats.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9053,7 +9053,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 2] Explain the difference between Composting and Sanitary Landfill in waste management.",
+      "text": "Explain the difference between Composting and Sanitary Landfill in waste management.",
       "ans": "Composting aerobically decomposes biodegradable organic waste into humus; Sanitary Landfill compacts and covers non-recyclable waste in lined pits to prevent leachate contamination.",
       "sol": "Segregation at source enables safe composting.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9062,7 +9062,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
+      "text": "Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
       "ans": "Dendritic resembles tree branches (uniform rock); Trellis shows tributaries joining main stream at right angles (alternating hard/soft rock).",
       "sol": "Drainage patterns reflect underlying lithology and slope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9071,7 +9071,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 3] Give two reasons why Laterite soil is infertile yet useful for construction.",
+      "text": "Give two reasons why Laterite soil is infertile yet useful for construction.",
       "ans": "Infertile due to intense leaching of silica/bases by heavy rain; hardens on exposure to air, making durable bricks.",
       "sol": "Found in Western Ghats and Eastern Ghats.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9080,7 +9080,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 3] Explain the difference between Composting and Sanitary Landfill in waste management.",
+      "text": "Explain the difference between Composting and Sanitary Landfill in waste management.",
       "ans": "Composting aerobically decomposes biodegradable organic waste into humus; Sanitary Landfill compacts and covers non-recyclable waste in lined pits to prevent leachate contamination.",
       "sol": "Segregation at source enables safe composting.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9089,7 +9089,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
+      "text": "Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
       "ans": "Dendritic resembles tree branches (uniform rock); Trellis shows tributaries joining main stream at right angles (alternating hard/soft rock).",
       "sol": "Drainage patterns reflect underlying lithology and slope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9098,7 +9098,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 4] Give two reasons why Laterite soil is infertile yet useful for construction.",
+      "text": "Give two reasons why Laterite soil is infertile yet useful for construction.",
       "ans": "Infertile due to intense leaching of silica/bases by heavy rain; hardens on exposure to air, making durable bricks.",
       "sol": "Found in Western Ghats and Eastern Ghats.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9107,7 +9107,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 4] Explain the difference between Composting and Sanitary Landfill in waste management.",
+      "text": "Explain the difference between Composting and Sanitary Landfill in waste management.",
       "ans": "Composting aerobically decomposes biodegradable organic waste into humus; Sanitary Landfill compacts and covers non-recyclable waste in lined pits to prevent leachate contamination.",
       "sol": "Segregation at source enables safe composting.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9116,7 +9116,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
+      "text": "Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
       "ans": "Dendritic resembles tree branches (uniform rock); Trellis shows tributaries joining main stream at right angles (alternating hard/soft rock).",
       "sol": "Drainage patterns reflect underlying lithology and slope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9125,7 +9125,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 5] Give two reasons why Laterite soil is infertile yet useful for construction.",
+      "text": "Give two reasons why Laterite soil is infertile yet useful for construction.",
       "ans": "Infertile due to intense leaching of silica/bases by heavy rain; hardens on exposure to air, making durable bricks.",
       "sol": "Found in Western Ghats and Eastern Ghats.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9134,7 +9134,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 5] Explain the difference between Composting and Sanitary Landfill in waste management.",
+      "text": "Explain the difference between Composting and Sanitary Landfill in waste management.",
       "ans": "Composting aerobically decomposes biodegradable organic waste into humus; Sanitary Landfill compacts and covers non-recyclable waste in lined pits to prevent leachate contamination.",
       "sol": "Segregation at source enables safe composting.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9143,7 +9143,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
+      "text": "Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
       "ans": "Dendritic resembles tree branches (uniform rock); Trellis shows tributaries joining main stream at right angles (alternating hard/soft rock).",
       "sol": "Drainage patterns reflect underlying lithology and slope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9152,7 +9152,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 6] Give two reasons why Laterite soil is infertile yet useful for construction.",
+      "text": "Give two reasons why Laterite soil is infertile yet useful for construction.",
       "ans": "Infertile due to intense leaching of silica/bases by heavy rain; hardens on exposure to air, making durable bricks.",
       "sol": "Found in Western Ghats and Eastern Ghats.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9161,7 +9161,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 6] Explain the difference between Composting and Sanitary Landfill in waste management.",
+      "text": "Explain the difference between Composting and Sanitary Landfill in waste management.",
       "ans": "Composting aerobically decomposes biodegradable organic waste into humus; Sanitary Landfill compacts and covers non-recyclable waste in lined pits to prevent leachate contamination.",
       "sol": "Segregation at source enables safe composting.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9170,7 +9170,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
+      "text": "Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
       "ans": "Dendritic resembles tree branches (uniform rock); Trellis shows tributaries joining main stream at right angles (alternating hard/soft rock).",
       "sol": "Drainage patterns reflect underlying lithology and slope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9179,7 +9179,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 7] Give two reasons why Laterite soil is infertile yet useful for construction.",
+      "text": "Give two reasons why Laterite soil is infertile yet useful for construction.",
       "ans": "Infertile due to intense leaching of silica/bases by heavy rain; hardens on exposure to air, making durable bricks.",
       "sol": "Found in Western Ghats and Eastern Ghats.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9188,7 +9188,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 7] Explain the difference between Composting and Sanitary Landfill in waste management.",
+      "text": "Explain the difference between Composting and Sanitary Landfill in waste management.",
       "ans": "Composting aerobically decomposes biodegradable organic waste into humus; Sanitary Landfill compacts and covers non-recyclable waste in lined pits to prevent leachate contamination.",
       "sol": "Segregation at source enables safe composting.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9197,7 +9197,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
+      "text": "Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
       "ans": "Dendritic resembles tree branches (uniform rock); Trellis shows tributaries joining main stream at right angles (alternating hard/soft rock).",
       "sol": "Drainage patterns reflect underlying lithology and slope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9206,7 +9206,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 8] Give two reasons why Laterite soil is infertile yet useful for construction.",
+      "text": "Give two reasons why Laterite soil is infertile yet useful for construction.",
       "ans": "Infertile due to intense leaching of silica/bases by heavy rain; hardens on exposure to air, making durable bricks.",
       "sol": "Found in Western Ghats and Eastern Ghats.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9215,7 +9215,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 8] Explain the difference between Composting and Sanitary Landfill in waste management.",
+      "text": "Explain the difference between Composting and Sanitary Landfill in waste management.",
       "ans": "Composting aerobically decomposes biodegradable organic waste into humus; Sanitary Landfill compacts and covers non-recyclable waste in lined pits to prevent leachate contamination.",
       "sol": "Segregation at source enables safe composting.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9224,7 +9224,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
+      "text": "Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
       "ans": "Dendritic resembles tree branches (uniform rock); Trellis shows tributaries joining main stream at right angles (alternating hard/soft rock).",
       "sol": "Drainage patterns reflect underlying lithology and slope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9233,7 +9233,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 9] Give two reasons why Laterite soil is infertile yet useful for construction.",
+      "text": "Give two reasons why Laterite soil is infertile yet useful for construction.",
       "ans": "Infertile due to intense leaching of silica/bases by heavy rain; hardens on exposure to air, making durable bricks.",
       "sol": "Found in Western Ghats and Eastern Ghats.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9242,7 +9242,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 9] Explain the difference between Composting and Sanitary Landfill in waste management.",
+      "text": "Explain the difference between Composting and Sanitary Landfill in waste management.",
       "ans": "Composting aerobically decomposes biodegradable organic waste into humus; Sanitary Landfill compacts and covers non-recyclable waste in lined pits to prevent leachate contamination.",
       "sol": "Segregation at source enables safe composting.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9251,7 +9251,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
+      "text": "Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
       "ans": "Dendritic resembles tree branches (uniform rock); Trellis shows tributaries joining main stream at right angles (alternating hard/soft rock).",
       "sol": "Drainage patterns reflect underlying lithology and slope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9260,7 +9260,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 10] Give two reasons why Laterite soil is infertile yet useful for construction.",
+      "text": "Give two reasons why Laterite soil is infertile yet useful for construction.",
       "ans": "Infertile due to intense leaching of silica/bases by heavy rain; hardens on exposure to air, making durable bricks.",
       "sol": "Found in Western Ghats and Eastern Ghats.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9269,7 +9269,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 10] Explain the difference between Composting and Sanitary Landfill in waste management.",
+      "text": "Explain the difference between Composting and Sanitary Landfill in waste management.",
       "ans": "Composting aerobically decomposes biodegradable organic waste into humus; Sanitary Landfill compacts and covers non-recyclable waste in lined pits to prevent leachate contamination.",
       "sol": "Segregation at source enables safe composting.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9278,7 +9278,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
+      "text": "Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
       "ans": "Dendritic resembles tree branches (uniform rock); Trellis shows tributaries joining main stream at right angles (alternating hard/soft rock).",
       "sol": "Drainage patterns reflect underlying lithology and slope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9287,7 +9287,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 11] Give two reasons why Laterite soil is infertile yet useful for construction.",
+      "text": "Give two reasons why Laterite soil is infertile yet useful for construction.",
       "ans": "Infertile due to intense leaching of silica/bases by heavy rain; hardens on exposure to air, making durable bricks.",
       "sol": "Found in Western Ghats and Eastern Ghats.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9296,7 +9296,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 11] Explain the difference between Composting and Sanitary Landfill in waste management.",
+      "text": "Explain the difference between Composting and Sanitary Landfill in waste management.",
       "ans": "Composting aerobically decomposes biodegradable organic waste into humus; Sanitary Landfill compacts and covers non-recyclable waste in lined pits to prevent leachate contamination.",
       "sol": "Segregation at source enables safe composting.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9305,7 +9305,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
+      "text": "Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
       "ans": "Dendritic resembles tree branches (uniform rock); Trellis shows tributaries joining main stream at right angles (alternating hard/soft rock).",
       "sol": "Drainage patterns reflect underlying lithology and slope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9314,7 +9314,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 12] Give two reasons why Laterite soil is infertile yet useful for construction.",
+      "text": "Give two reasons why Laterite soil is infertile yet useful for construction.",
       "ans": "Infertile due to intense leaching of silica/bases by heavy rain; hardens on exposure to air, making durable bricks.",
       "sol": "Found in Western Ghats and Eastern Ghats.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9323,7 +9323,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 12] Explain the difference between Composting and Sanitary Landfill in waste management.",
+      "text": "Explain the difference between Composting and Sanitary Landfill in waste management.",
       "ans": "Composting aerobically decomposes biodegradable organic waste into humus; Sanitary Landfill compacts and covers non-recyclable waste in lined pits to prevent leachate contamination.",
       "sol": "Segregation at source enables safe composting.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9332,7 +9332,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
+      "text": "Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
       "ans": "Dendritic resembles tree branches (uniform rock); Trellis shows tributaries joining main stream at right angles (alternating hard/soft rock).",
       "sol": "Drainage patterns reflect underlying lithology and slope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9341,7 +9341,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 13] Give two reasons why Laterite soil is infertile yet useful for construction.",
+      "text": "Give two reasons why Laterite soil is infertile yet useful for construction.",
       "ans": "Infertile due to intense leaching of silica/bases by heavy rain; hardens on exposure to air, making durable bricks.",
       "sol": "Found in Western Ghats and Eastern Ghats.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9350,7 +9350,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 13] Explain the difference between Composting and Sanitary Landfill in waste management.",
+      "text": "Explain the difference between Composting and Sanitary Landfill in waste management.",
       "ans": "Composting aerobically decomposes biodegradable organic waste into humus; Sanitary Landfill compacts and covers non-recyclable waste in lined pits to prevent leachate contamination.",
       "sol": "Segregation at source enables safe composting.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9359,7 +9359,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
+      "text": "Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
       "ans": "Dendritic resembles tree branches (uniform rock); Trellis shows tributaries joining main stream at right angles (alternating hard/soft rock).",
       "sol": "Drainage patterns reflect underlying lithology and slope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9368,7 +9368,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 14] Give two reasons why Laterite soil is infertile yet useful for construction.",
+      "text": "Give two reasons why Laterite soil is infertile yet useful for construction.",
       "ans": "Infertile due to intense leaching of silica/bases by heavy rain; hardens on exposure to air, making durable bricks.",
       "sol": "Found in Western Ghats and Eastern Ghats.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9377,7 +9377,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 14] Explain the difference between Composting and Sanitary Landfill in waste management.",
+      "text": "Explain the difference between Composting and Sanitary Landfill in waste management.",
       "ans": "Composting aerobically decomposes biodegradable organic waste into humus; Sanitary Landfill compacts and covers non-recyclable waste in lined pits to prevent leachate contamination.",
       "sol": "Segregation at source enables safe composting.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9386,7 +9386,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 15] Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
+      "text": "Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
       "ans": "Dendritic resembles tree branches (uniform rock); Trellis shows tributaries joining main stream at right angles (alternating hard/soft rock).",
       "sol": "Drainage patterns reflect underlying lithology and slope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9395,7 +9395,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 15] Give two reasons why Laterite soil is infertile yet useful for construction.",
+      "text": "Give two reasons why Laterite soil is infertile yet useful for construction.",
       "ans": "Infertile due to intense leaching of silica/bases by heavy rain; hardens on exposure to air, making durable bricks.",
       "sol": "Found in Western Ghats and Eastern Ghats.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9404,7 +9404,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 15] Explain the difference between Composting and Sanitary Landfill in waste management.",
+      "text": "Explain the difference between Composting and Sanitary Landfill in waste management.",
       "ans": "Composting aerobically decomposes biodegradable organic waste into humus; Sanitary Landfill compacts and covers non-recyclable waste in lined pits to prevent leachate contamination.",
       "sol": "Segregation at source enables safe composting.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9413,7 +9413,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 16] Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
+      "text": "Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
       "ans": "Dendritic resembles tree branches (uniform rock); Trellis shows tributaries joining main stream at right angles (alternating hard/soft rock).",
       "sol": "Drainage patterns reflect underlying lithology and slope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9422,7 +9422,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 16] Give two reasons why Laterite soil is infertile yet useful for construction.",
+      "text": "Give two reasons why Laterite soil is infertile yet useful for construction.",
       "ans": "Infertile due to intense leaching of silica/bases by heavy rain; hardens on exposure to air, making durable bricks.",
       "sol": "Found in Western Ghats and Eastern Ghats.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9431,7 +9431,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 16] Explain the difference between Composting and Sanitary Landfill in waste management.",
+      "text": "Explain the difference between Composting and Sanitary Landfill in waste management.",
       "ans": "Composting aerobically decomposes biodegradable organic waste into humus; Sanitary Landfill compacts and covers non-recyclable waste in lined pits to prevent leachate contamination.",
       "sol": "Segregation at source enables safe composting.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9440,7 +9440,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 17] Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
+      "text": "Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
       "ans": "Dendritic resembles tree branches (uniform rock); Trellis shows tributaries joining main stream at right angles (alternating hard/soft rock).",
       "sol": "Drainage patterns reflect underlying lithology and slope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9449,7 +9449,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 17] Give two reasons why Laterite soil is infertile yet useful for construction.",
+      "text": "Give two reasons why Laterite soil is infertile yet useful for construction.",
       "ans": "Infertile due to intense leaching of silica/bases by heavy rain; hardens on exposure to air, making durable bricks.",
       "sol": "Found in Western Ghats and Eastern Ghats.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9458,7 +9458,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 17] Explain the difference between Composting and Sanitary Landfill in waste management.",
+      "text": "Explain the difference between Composting and Sanitary Landfill in waste management.",
       "ans": "Composting aerobically decomposes biodegradable organic waste into humus; Sanitary Landfill compacts and covers non-recyclable waste in lined pits to prevent leachate contamination.",
       "sol": "Segregation at source enables safe composting.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9467,7 +9467,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 18] Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
+      "text": "Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
       "ans": "Dendritic resembles tree branches (uniform rock); Trellis shows tributaries joining main stream at right angles (alternating hard/soft rock).",
       "sol": "Drainage patterns reflect underlying lithology and slope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9476,7 +9476,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 18] Give two reasons why Laterite soil is infertile yet useful for construction.",
+      "text": "Give two reasons why Laterite soil is infertile yet useful for construction.",
       "ans": "Infertile due to intense leaching of silica/bases by heavy rain; hardens on exposure to air, making durable bricks.",
       "sol": "Found in Western Ghats and Eastern Ghats.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9485,7 +9485,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 18] Explain the difference between Composting and Sanitary Landfill in waste management.",
+      "text": "Explain the difference between Composting and Sanitary Landfill in waste management.",
       "ans": "Composting aerobically decomposes biodegradable organic waste into humus; Sanitary Landfill compacts and covers non-recyclable waste in lined pits to prevent leachate contamination.",
       "sol": "Segregation at source enables safe composting.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9494,7 +9494,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 19] Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
+      "text": "Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
       "ans": "Dendritic resembles tree branches (uniform rock); Trellis shows tributaries joining main stream at right angles (alternating hard/soft rock).",
       "sol": "Drainage patterns reflect underlying lithology and slope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9503,7 +9503,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 19] Give two reasons why Laterite soil is infertile yet useful for construction.",
+      "text": "Give two reasons why Laterite soil is infertile yet useful for construction.",
       "ans": "Infertile due to intense leaching of silica/bases by heavy rain; hardens on exposure to air, making durable bricks.",
       "sol": "Found in Western Ghats and Eastern Ghats.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9512,7 +9512,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 19] Explain the difference between Composting and Sanitary Landfill in waste management.",
+      "text": "Explain the difference between Composting and Sanitary Landfill in waste management.",
       "ans": "Composting aerobically decomposes biodegradable organic waste into humus; Sanitary Landfill compacts and covers non-recyclable waste in lined pits to prevent leachate contamination.",
       "sol": "Segregation at source enables safe composting.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9521,7 +9521,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 20] Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
+      "text": "Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
       "ans": "Dendritic resembles tree branches (uniform rock); Trellis shows tributaries joining main stream at right angles (alternating hard/soft rock).",
       "sol": "Drainage patterns reflect underlying lithology and slope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9530,7 +9530,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 20] Give two reasons why Laterite soil is infertile yet useful for construction.",
+      "text": "Give two reasons why Laterite soil is infertile yet useful for construction.",
       "ans": "Infertile due to intense leaching of silica/bases by heavy rain; hardens on exposure to air, making durable bricks.",
       "sol": "Found in Western Ghats and Eastern Ghats.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9539,7 +9539,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 20] Explain the difference between Composting and Sanitary Landfill in waste management.",
+      "text": "Explain the difference between Composting and Sanitary Landfill in waste management.",
       "ans": "Composting aerobically decomposes biodegradable organic waste into humus; Sanitary Landfill compacts and covers non-recyclable waste in lined pits to prevent leachate contamination.",
       "sol": "Segregation at source enables safe composting.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9548,7 +9548,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 21] Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
+      "text": "Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
       "ans": "Dendritic resembles tree branches (uniform rock); Trellis shows tributaries joining main stream at right angles (alternating hard/soft rock).",
       "sol": "Drainage patterns reflect underlying lithology and slope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9557,7 +9557,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 21] Give two reasons why Laterite soil is infertile yet useful for construction.",
+      "text": "Give two reasons why Laterite soil is infertile yet useful for construction.",
       "ans": "Infertile due to intense leaching of silica/bases by heavy rain; hardens on exposure to air, making durable bricks.",
       "sol": "Found in Western Ghats and Eastern Ghats.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9566,7 +9566,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 21] Explain the difference between Composting and Sanitary Landfill in waste management.",
+      "text": "Explain the difference between Composting and Sanitary Landfill in waste management.",
       "ans": "Composting aerobically decomposes biodegradable organic waste into humus; Sanitary Landfill compacts and covers non-recyclable waste in lined pits to prevent leachate contamination.",
       "sol": "Segregation at source enables safe composting.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9575,7 +9575,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 22] Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
+      "text": "Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
       "ans": "Dendritic resembles tree branches (uniform rock); Trellis shows tributaries joining main stream at right angles (alternating hard/soft rock).",
       "sol": "Drainage patterns reflect underlying lithology and slope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9584,7 +9584,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 22] Give two reasons why Laterite soil is infertile yet useful for construction.",
+      "text": "Give two reasons why Laterite soil is infertile yet useful for construction.",
       "ans": "Infertile due to intense leaching of silica/bases by heavy rain; hardens on exposure to air, making durable bricks.",
       "sol": "Found in Western Ghats and Eastern Ghats.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9593,7 +9593,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 22] Explain the difference between Composting and Sanitary Landfill in waste management.",
+      "text": "Explain the difference between Composting and Sanitary Landfill in waste management.",
       "ans": "Composting aerobically decomposes biodegradable organic waste into humus; Sanitary Landfill compacts and covers non-recyclable waste in lined pits to prevent leachate contamination.",
       "sol": "Segregation at source enables safe composting.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9602,7 +9602,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 23] Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
+      "text": "Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
       "ans": "Dendritic resembles tree branches (uniform rock); Trellis shows tributaries joining main stream at right angles (alternating hard/soft rock).",
       "sol": "Drainage patterns reflect underlying lithology and slope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9611,7 +9611,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 23] Give two reasons why Laterite soil is infertile yet useful for construction.",
+      "text": "Give two reasons why Laterite soil is infertile yet useful for construction.",
       "ans": "Infertile due to intense leaching of silica/bases by heavy rain; hardens on exposure to air, making durable bricks.",
       "sol": "Found in Western Ghats and Eastern Ghats.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9620,7 +9620,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 23] Explain the difference between Composting and Sanitary Landfill in waste management.",
+      "text": "Explain the difference between Composting and Sanitary Landfill in waste management.",
       "ans": "Composting aerobically decomposes biodegradable organic waste into humus; Sanitary Landfill compacts and covers non-recyclable waste in lined pits to prevent leachate contamination.",
       "sol": "Segregation at source enables safe composting.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9629,7 +9629,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 24] Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
+      "text": "Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
       "ans": "Dendritic resembles tree branches (uniform rock); Trellis shows tributaries joining main stream at right angles (alternating hard/soft rock).",
       "sol": "Drainage patterns reflect underlying lithology and slope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9638,7 +9638,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 24] Give two reasons why Laterite soil is infertile yet useful for construction.",
+      "text": "Give two reasons why Laterite soil is infertile yet useful for construction.",
       "ans": "Infertile due to intense leaching of silica/bases by heavy rain; hardens on exposure to air, making durable bricks.",
       "sol": "Found in Western Ghats and Eastern Ghats.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9647,7 +9647,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 24] Explain the difference between Composting and Sanitary Landfill in waste management.",
+      "text": "Explain the difference between Composting and Sanitary Landfill in waste management.",
       "ans": "Composting aerobically decomposes biodegradable organic waste into humus; Sanitary Landfill compacts and covers non-recyclable waste in lined pits to prevent leachate contamination.",
       "sol": "Segregation at source enables safe composting.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9656,7 +9656,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 25] Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
+      "text": "Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
       "ans": "Dendritic resembles tree branches (uniform rock); Trellis shows tributaries joining main stream at right angles (alternating hard/soft rock).",
       "sol": "Drainage patterns reflect underlying lithology and slope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9665,7 +9665,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 25] Give two reasons why Laterite soil is infertile yet useful for construction.",
+      "text": "Give two reasons why Laterite soil is infertile yet useful for construction.",
       "ans": "Infertile due to intense leaching of silica/bases by heavy rain; hardens on exposure to air, making durable bricks.",
       "sol": "Found in Western Ghats and Eastern Ghats.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9674,7 +9674,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 25] Explain the difference between Composting and Sanitary Landfill in waste management.",
+      "text": "Explain the difference between Composting and Sanitary Landfill in waste management.",
       "ans": "Composting aerobically decomposes biodegradable organic waste into humus; Sanitary Landfill compacts and covers non-recyclable waste in lined pits to prevent leachate contamination.",
       "sol": "Segregation at source enables safe composting.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9683,7 +9683,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 26] Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
+      "text": "Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
       "ans": "Dendritic resembles tree branches (uniform rock); Trellis shows tributaries joining main stream at right angles (alternating hard/soft rock).",
       "sol": "Drainage patterns reflect underlying lithology and slope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9692,7 +9692,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 26] Give two reasons why Laterite soil is infertile yet useful for construction.",
+      "text": "Give two reasons why Laterite soil is infertile yet useful for construction.",
       "ans": "Infertile due to intense leaching of silica/bases by heavy rain; hardens on exposure to air, making durable bricks.",
       "sol": "Found in Western Ghats and Eastern Ghats.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9701,7 +9701,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 26] Explain the difference between Composting and Sanitary Landfill in waste management.",
+      "text": "Explain the difference between Composting and Sanitary Landfill in waste management.",
       "ans": "Composting aerobically decomposes biodegradable organic waste into humus; Sanitary Landfill compacts and covers non-recyclable waste in lined pits to prevent leachate contamination.",
       "sol": "Segregation at source enables safe composting.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9710,7 +9710,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 27] Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
+      "text": "Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
       "ans": "Dendritic resembles tree branches (uniform rock); Trellis shows tributaries joining main stream at right angles (alternating hard/soft rock).",
       "sol": "Drainage patterns reflect underlying lithology and slope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9719,7 +9719,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 27] Give two reasons why Laterite soil is infertile yet useful for construction.",
+      "text": "Give two reasons why Laterite soil is infertile yet useful for construction.",
       "ans": "Infertile due to intense leaching of silica/bases by heavy rain; hardens on exposure to air, making durable bricks.",
       "sol": "Found in Western Ghats and Eastern Ghats.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9728,7 +9728,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 27] Explain the difference between Composting and Sanitary Landfill in waste management.",
+      "text": "Explain the difference between Composting and Sanitary Landfill in waste management.",
       "ans": "Composting aerobically decomposes biodegradable organic waste into humus; Sanitary Landfill compacts and covers non-recyclable waste in lined pits to prevent leachate contamination.",
       "sol": "Segregation at source enables safe composting.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9737,7 +9737,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 28] Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
+      "text": "Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
       "ans": "Dendritic resembles tree branches (uniform rock); Trellis shows tributaries joining main stream at right angles (alternating hard/soft rock).",
       "sol": "Drainage patterns reflect underlying lithology and slope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9746,7 +9746,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 28] Give two reasons why Laterite soil is infertile yet useful for construction.",
+      "text": "Give two reasons why Laterite soil is infertile yet useful for construction.",
       "ans": "Infertile due to intense leaching of silica/bases by heavy rain; hardens on exposure to air, making durable bricks.",
       "sol": "Found in Western Ghats and Eastern Ghats.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9755,7 +9755,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 28] Explain the difference between Composting and Sanitary Landfill in waste management.",
+      "text": "Explain the difference between Composting and Sanitary Landfill in waste management.",
       "ans": "Composting aerobically decomposes biodegradable organic waste into humus; Sanitary Landfill compacts and covers non-recyclable waste in lined pits to prevent leachate contamination.",
       "sol": "Segregation at source enables safe composting.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9764,7 +9764,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 29] Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
+      "text": "Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
       "ans": "Dendritic resembles tree branches (uniform rock); Trellis shows tributaries joining main stream at right angles (alternating hard/soft rock).",
       "sol": "Drainage patterns reflect underlying lithology and slope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9773,7 +9773,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 29] Give two reasons why Laterite soil is infertile yet useful for construction.",
+      "text": "Give two reasons why Laterite soil is infertile yet useful for construction.",
       "ans": "Infertile due to intense leaching of silica/bases by heavy rain; hardens on exposure to air, making durable bricks.",
       "sol": "Found in Western Ghats and Eastern Ghats.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9782,7 +9782,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 29] Explain the difference between Composting and Sanitary Landfill in waste management.",
+      "text": "Explain the difference between Composting and Sanitary Landfill in waste management.",
       "ans": "Composting aerobically decomposes biodegradable organic waste into humus; Sanitary Landfill compacts and covers non-recyclable waste in lined pits to prevent leachate contamination.",
       "sol": "Segregation at source enables safe composting.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9791,7 +9791,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 30] Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
+      "text": "Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
       "ans": "Dendritic resembles tree branches (uniform rock); Trellis shows tributaries joining main stream at right angles (alternating hard/soft rock).",
       "sol": "Drainage patterns reflect underlying lithology and slope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9800,7 +9800,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 30] Give two reasons why Laterite soil is infertile yet useful for construction.",
+      "text": "Give two reasons why Laterite soil is infertile yet useful for construction.",
       "ans": "Infertile due to intense leaching of silica/bases by heavy rain; hardens on exposure to air, making durable bricks.",
       "sol": "Found in Western Ghats and Eastern Ghats.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9809,7 +9809,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 30] Explain the difference between Composting and Sanitary Landfill in waste management.",
+      "text": "Explain the difference between Composting and Sanitary Landfill in waste management.",
       "ans": "Composting aerobically decomposes biodegradable organic waste into humus; Sanitary Landfill compacts and covers non-recyclable waste in lined pits to prevent leachate contamination.",
       "sol": "Segregation at source enables safe composting.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9818,7 +9818,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 31] Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
+      "text": "Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
       "ans": "Dendritic resembles tree branches (uniform rock); Trellis shows tributaries joining main stream at right angles (alternating hard/soft rock).",
       "sol": "Drainage patterns reflect underlying lithology and slope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9827,7 +9827,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 31] Give two reasons why Laterite soil is infertile yet useful for construction.",
+      "text": "Give two reasons why Laterite soil is infertile yet useful for construction.",
       "ans": "Infertile due to intense leaching of silica/bases by heavy rain; hardens on exposure to air, making durable bricks.",
       "sol": "Found in Western Ghats and Eastern Ghats.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9836,7 +9836,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 31] Explain the difference between Composting and Sanitary Landfill in waste management.",
+      "text": "Explain the difference between Composting and Sanitary Landfill in waste management.",
       "ans": "Composting aerobically decomposes biodegradable organic waste into humus; Sanitary Landfill compacts and covers non-recyclable waste in lined pits to prevent leachate contamination.",
       "sol": "Segregation at source enables safe composting.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9845,7 +9845,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 32] Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
+      "text": "Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
       "ans": "Dendritic resembles tree branches (uniform rock); Trellis shows tributaries joining main stream at right angles (alternating hard/soft rock).",
       "sol": "Drainage patterns reflect underlying lithology and slope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9854,7 +9854,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 32] Give two reasons why Laterite soil is infertile yet useful for construction.",
+      "text": "Give two reasons why Laterite soil is infertile yet useful for construction.",
       "ans": "Infertile due to intense leaching of silica/bases by heavy rain; hardens on exposure to air, making durable bricks.",
       "sol": "Found in Western Ghats and Eastern Ghats.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9863,7 +9863,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 32] Explain the difference between Composting and Sanitary Landfill in waste management.",
+      "text": "Explain the difference between Composting and Sanitary Landfill in waste management.",
       "ans": "Composting aerobically decomposes biodegradable organic waste into humus; Sanitary Landfill compacts and covers non-recyclable waste in lined pits to prevent leachate contamination.",
       "sol": "Segregation at source enables safe composting.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9872,7 +9872,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 33] Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
+      "text": "Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
       "ans": "Dendritic resembles tree branches (uniform rock); Trellis shows tributaries joining main stream at right angles (alternating hard/soft rock).",
       "sol": "Drainage patterns reflect underlying lithology and slope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9881,7 +9881,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 33] Give two reasons why Laterite soil is infertile yet useful for construction.",
+      "text": "Give two reasons why Laterite soil is infertile yet useful for construction.",
       "ans": "Infertile due to intense leaching of silica/bases by heavy rain; hardens on exposure to air, making durable bricks.",
       "sol": "Found in Western Ghats and Eastern Ghats.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9890,7 +9890,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 33] Explain the difference between Composting and Sanitary Landfill in waste management.",
+      "text": "Explain the difference between Composting and Sanitary Landfill in waste management.",
       "ans": "Composting aerobically decomposes biodegradable organic waste into humus; Sanitary Landfill compacts and covers non-recyclable waste in lined pits to prevent leachate contamination.",
       "sol": "Segregation at source enables safe composting.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9899,7 +9899,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 34] Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
+      "text": "Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
       "ans": "Dendritic resembles tree branches (uniform rock); Trellis shows tributaries joining main stream at right angles (alternating hard/soft rock).",
       "sol": "Drainage patterns reflect underlying lithology and slope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9908,7 +9908,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 34] Give two reasons why Laterite soil is infertile yet useful for construction.",
+      "text": "Give two reasons why Laterite soil is infertile yet useful for construction.",
       "ans": "Infertile due to intense leaching of silica/bases by heavy rain; hardens on exposure to air, making durable bricks.",
       "sol": "Found in Western Ghats and Eastern Ghats.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9917,7 +9917,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 34] Explain the difference between Composting and Sanitary Landfill in waste management.",
+      "text": "Explain the difference between Composting and Sanitary Landfill in waste management.",
       "ans": "Composting aerobically decomposes biodegradable organic waste into humus; Sanitary Landfill compacts and covers non-recyclable waste in lined pits to prevent leachate contamination.",
       "sol": "Segregation at source enables safe composting.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9926,7 +9926,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 35] Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
+      "text": "Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
       "ans": "Dendritic resembles tree branches (uniform rock); Trellis shows tributaries joining main stream at right angles (alternating hard/soft rock).",
       "sol": "Drainage patterns reflect underlying lithology and slope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9935,7 +9935,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 35] Give two reasons why Laterite soil is infertile yet useful for construction.",
+      "text": "Give two reasons why Laterite soil is infertile yet useful for construction.",
       "ans": "Infertile due to intense leaching of silica/bases by heavy rain; hardens on exposure to air, making durable bricks.",
       "sol": "Found in Western Ghats and Eastern Ghats.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9944,7 +9944,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 35] Explain the difference between Composting and Sanitary Landfill in waste management.",
+      "text": "Explain the difference between Composting and Sanitary Landfill in waste management.",
       "ans": "Composting aerobically decomposes biodegradable organic waste into humus; Sanitary Landfill compacts and covers non-recyclable waste in lined pits to prevent leachate contamination.",
       "sol": "Segregation at source enables safe composting.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9953,7 +9953,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 36] Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
+      "text": "Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
       "ans": "Dendritic resembles tree branches (uniform rock); Trellis shows tributaries joining main stream at right angles (alternating hard/soft rock).",
       "sol": "Drainage patterns reflect underlying lithology and slope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9962,7 +9962,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 36] Give two reasons why Laterite soil is infertile yet useful for construction.",
+      "text": "Give two reasons why Laterite soil is infertile yet useful for construction.",
       "ans": "Infertile due to intense leaching of silica/bases by heavy rain; hardens on exposure to air, making durable bricks.",
       "sol": "Found in Western Ghats and Eastern Ghats.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9971,7 +9971,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 36] Explain the difference between Composting and Sanitary Landfill in waste management.",
+      "text": "Explain the difference between Composting and Sanitary Landfill in waste management.",
       "ans": "Composting aerobically decomposes biodegradable organic waste into humus; Sanitary Landfill compacts and covers non-recyclable waste in lined pits to prevent leachate contamination.",
       "sol": "Segregation at source enables safe composting.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9980,7 +9980,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 37] Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
+      "text": "Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
       "ans": "Dendritic resembles tree branches (uniform rock); Trellis shows tributaries joining main stream at right angles (alternating hard/soft rock).",
       "sol": "Drainage patterns reflect underlying lithology and slope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9989,7 +9989,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 37] Give two reasons why Laterite soil is infertile yet useful for construction.",
+      "text": "Give two reasons why Laterite soil is infertile yet useful for construction.",
       "ans": "Infertile due to intense leaching of silica/bases by heavy rain; hardens on exposure to air, making durable bricks.",
       "sol": "Found in Western Ghats and Eastern Ghats.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9998,7 +9998,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 37] Explain the difference between Composting and Sanitary Landfill in waste management.",
+      "text": "Explain the difference between Composting and Sanitary Landfill in waste management.",
       "ans": "Composting aerobically decomposes biodegradable organic waste into humus; Sanitary Landfill compacts and covers non-recyclable waste in lined pits to prevent leachate contamination.",
       "sol": "Segregation at source enables safe composting.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10007,7 +10007,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 38] Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
+      "text": "Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
       "ans": "Dendritic resembles tree branches (uniform rock); Trellis shows tributaries joining main stream at right angles (alternating hard/soft rock).",
       "sol": "Drainage patterns reflect underlying lithology and slope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10016,7 +10016,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 38] Give two reasons why Laterite soil is infertile yet useful for construction.",
+      "text": "Give two reasons why Laterite soil is infertile yet useful for construction.",
       "ans": "Infertile due to intense leaching of silica/bases by heavy rain; hardens on exposure to air, making durable bricks.",
       "sol": "Found in Western Ghats and Eastern Ghats.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10025,7 +10025,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 38] Explain the difference between Composting and Sanitary Landfill in waste management.",
+      "text": "Explain the difference between Composting and Sanitary Landfill in waste management.",
       "ans": "Composting aerobically decomposes biodegradable organic waste into humus; Sanitary Landfill compacts and covers non-recyclable waste in lined pits to prevent leachate contamination.",
       "sol": "Segregation at source enables safe composting.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10034,7 +10034,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 39] Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
+      "text": "Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
       "ans": "Dendritic resembles tree branches (uniform rock); Trellis shows tributaries joining main stream at right angles (alternating hard/soft rock).",
       "sol": "Drainage patterns reflect underlying lithology and slope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10043,7 +10043,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 39] Give two reasons why Laterite soil is infertile yet useful for construction.",
+      "text": "Give two reasons why Laterite soil is infertile yet useful for construction.",
       "ans": "Infertile due to intense leaching of silica/bases by heavy rain; hardens on exposure to air, making durable bricks.",
       "sol": "Found in Western Ghats and Eastern Ghats.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10052,7 +10052,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 39] Explain the difference between Composting and Sanitary Landfill in waste management.",
+      "text": "Explain the difference between Composting and Sanitary Landfill in waste management.",
       "ans": "Composting aerobically decomposes biodegradable organic waste into humus; Sanitary Landfill compacts and covers non-recyclable waste in lined pits to prevent leachate contamination.",
       "sol": "Segregation at source enables safe composting.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10061,7 +10061,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 40] Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
+      "text": "Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
       "ans": "Dendritic resembles tree branches (uniform rock); Trellis shows tributaries joining main stream at right angles (alternating hard/soft rock).",
       "sol": "Drainage patterns reflect underlying lithology and slope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10070,7 +10070,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 40] Give two reasons why Laterite soil is infertile yet useful for construction.",
+      "text": "Give two reasons why Laterite soil is infertile yet useful for construction.",
       "ans": "Infertile due to intense leaching of silica/bases by heavy rain; hardens on exposure to air, making durable bricks.",
       "sol": "Found in Western Ghats and Eastern Ghats.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10079,7 +10079,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 40] Explain the difference between Composting and Sanitary Landfill in waste management.",
+      "text": "Explain the difference between Composting and Sanitary Landfill in waste management.",
       "ans": "Composting aerobically decomposes biodegradable organic waste into humus; Sanitary Landfill compacts and covers non-recyclable waste in lined pits to prevent leachate contamination.",
       "sol": "Segregation at source enables safe composting.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10090,7 +10090,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
+      "text": "Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
       "ans": "Dendritic resembles tree branches (uniform rock); Trellis shows tributaries joining main stream at right angles (alternating hard/soft rock).",
       "sol": "Drainage patterns reflect underlying lithology and slope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10099,7 +10099,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 1] Give two reasons why Laterite soil is infertile yet useful for construction.",
+      "text": "Give two reasons why Laterite soil is infertile yet useful for construction.",
       "ans": "Infertile due to intense leaching of silica/bases by heavy rain; hardens on exposure to air, making durable bricks.",
       "sol": "Found in Western Ghats and Eastern Ghats.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10108,7 +10108,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 1] Explain the difference between Composting and Sanitary Landfill in waste management.",
+      "text": "Explain the difference between Composting and Sanitary Landfill in waste management.",
       "ans": "Composting aerobically decomposes biodegradable organic waste into humus; Sanitary Landfill compacts and covers non-recyclable waste in lined pits to prevent leachate contamination.",
       "sol": "Segregation at source enables safe composting.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10117,7 +10117,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
+      "text": "Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
       "ans": "Dendritic resembles tree branches (uniform rock); Trellis shows tributaries joining main stream at right angles (alternating hard/soft rock).",
       "sol": "Drainage patterns reflect underlying lithology and slope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10126,7 +10126,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 2] Give two reasons why Laterite soil is infertile yet useful for construction.",
+      "text": "Give two reasons why Laterite soil is infertile yet useful for construction.",
       "ans": "Infertile due to intense leaching of silica/bases by heavy rain; hardens on exposure to air, making durable bricks.",
       "sol": "Found in Western Ghats and Eastern Ghats.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10135,7 +10135,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 2] Explain the difference between Composting and Sanitary Landfill in waste management.",
+      "text": "Explain the difference between Composting and Sanitary Landfill in waste management.",
       "ans": "Composting aerobically decomposes biodegradable organic waste into humus; Sanitary Landfill compacts and covers non-recyclable waste in lined pits to prevent leachate contamination.",
       "sol": "Segregation at source enables safe composting.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10144,7 +10144,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
+      "text": "Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
       "ans": "Dendritic resembles tree branches (uniform rock); Trellis shows tributaries joining main stream at right angles (alternating hard/soft rock).",
       "sol": "Drainage patterns reflect underlying lithology and slope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10153,7 +10153,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 3] Give two reasons why Laterite soil is infertile yet useful for construction.",
+      "text": "Give two reasons why Laterite soil is infertile yet useful for construction.",
       "ans": "Infertile due to intense leaching of silica/bases by heavy rain; hardens on exposure to air, making durable bricks.",
       "sol": "Found in Western Ghats and Eastern Ghats.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10162,7 +10162,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 3] Explain the difference between Composting and Sanitary Landfill in waste management.",
+      "text": "Explain the difference between Composting and Sanitary Landfill in waste management.",
       "ans": "Composting aerobically decomposes biodegradable organic waste into humus; Sanitary Landfill compacts and covers non-recyclable waste in lined pits to prevent leachate contamination.",
       "sol": "Segregation at source enables safe composting.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10171,7 +10171,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
+      "text": "Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
       "ans": "Dendritic resembles tree branches (uniform rock); Trellis shows tributaries joining main stream at right angles (alternating hard/soft rock).",
       "sol": "Drainage patterns reflect underlying lithology and slope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10180,7 +10180,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 4] Give two reasons why Laterite soil is infertile yet useful for construction.",
+      "text": "Give two reasons why Laterite soil is infertile yet useful for construction.",
       "ans": "Infertile due to intense leaching of silica/bases by heavy rain; hardens on exposure to air, making durable bricks.",
       "sol": "Found in Western Ghats and Eastern Ghats.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10189,7 +10189,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 4] Explain the difference between Composting and Sanitary Landfill in waste management.",
+      "text": "Explain the difference between Composting and Sanitary Landfill in waste management.",
       "ans": "Composting aerobically decomposes biodegradable organic waste into humus; Sanitary Landfill compacts and covers non-recyclable waste in lined pits to prevent leachate contamination.",
       "sol": "Segregation at source enables safe composting.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10198,7 +10198,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
+      "text": "Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
       "ans": "Dendritic resembles tree branches (uniform rock); Trellis shows tributaries joining main stream at right angles (alternating hard/soft rock).",
       "sol": "Drainage patterns reflect underlying lithology and slope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10207,7 +10207,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 5] Give two reasons why Laterite soil is infertile yet useful for construction.",
+      "text": "Give two reasons why Laterite soil is infertile yet useful for construction.",
       "ans": "Infertile due to intense leaching of silica/bases by heavy rain; hardens on exposure to air, making durable bricks.",
       "sol": "Found in Western Ghats and Eastern Ghats.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10216,7 +10216,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 5] Explain the difference between Composting and Sanitary Landfill in waste management.",
+      "text": "Explain the difference between Composting and Sanitary Landfill in waste management.",
       "ans": "Composting aerobically decomposes biodegradable organic waste into humus; Sanitary Landfill compacts and covers non-recyclable waste in lined pits to prevent leachate contamination.",
       "sol": "Segregation at source enables safe composting.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10225,7 +10225,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
+      "text": "Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
       "ans": "Dendritic resembles tree branches (uniform rock); Trellis shows tributaries joining main stream at right angles (alternating hard/soft rock).",
       "sol": "Drainage patterns reflect underlying lithology and slope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10234,7 +10234,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 6] Give two reasons why Laterite soil is infertile yet useful for construction.",
+      "text": "Give two reasons why Laterite soil is infertile yet useful for construction.",
       "ans": "Infertile due to intense leaching of silica/bases by heavy rain; hardens on exposure to air, making durable bricks.",
       "sol": "Found in Western Ghats and Eastern Ghats.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10243,7 +10243,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 6] Explain the difference between Composting and Sanitary Landfill in waste management.",
+      "text": "Explain the difference between Composting and Sanitary Landfill in waste management.",
       "ans": "Composting aerobically decomposes biodegradable organic waste into humus; Sanitary Landfill compacts and covers non-recyclable waste in lined pits to prevent leachate contamination.",
       "sol": "Segregation at source enables safe composting.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10252,7 +10252,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
+      "text": "Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
       "ans": "Dendritic resembles tree branches (uniform rock); Trellis shows tributaries joining main stream at right angles (alternating hard/soft rock).",
       "sol": "Drainage patterns reflect underlying lithology and slope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10261,7 +10261,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 7] Give two reasons why Laterite soil is infertile yet useful for construction.",
+      "text": "Give two reasons why Laterite soil is infertile yet useful for construction.",
       "ans": "Infertile due to intense leaching of silica/bases by heavy rain; hardens on exposure to air, making durable bricks.",
       "sol": "Found in Western Ghats and Eastern Ghats.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10270,7 +10270,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 7] Explain the difference between Composting and Sanitary Landfill in waste management.",
+      "text": "Explain the difference between Composting and Sanitary Landfill in waste management.",
       "ans": "Composting aerobically decomposes biodegradable organic waste into humus; Sanitary Landfill compacts and covers non-recyclable waste in lined pits to prevent leachate contamination.",
       "sol": "Segregation at source enables safe composting.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10279,7 +10279,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
+      "text": "Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
       "ans": "Dendritic resembles tree branches (uniform rock); Trellis shows tributaries joining main stream at right angles (alternating hard/soft rock).",
       "sol": "Drainage patterns reflect underlying lithology and slope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10288,7 +10288,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 8] Give two reasons why Laterite soil is infertile yet useful for construction.",
+      "text": "Give two reasons why Laterite soil is infertile yet useful for construction.",
       "ans": "Infertile due to intense leaching of silica/bases by heavy rain; hardens on exposure to air, making durable bricks.",
       "sol": "Found in Western Ghats and Eastern Ghats.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10297,7 +10297,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 8] Explain the difference between Composting and Sanitary Landfill in waste management.",
+      "text": "Explain the difference between Composting and Sanitary Landfill in waste management.",
       "ans": "Composting aerobically decomposes biodegradable organic waste into humus; Sanitary Landfill compacts and covers non-recyclable waste in lined pits to prevent leachate contamination.",
       "sol": "Segregation at source enables safe composting.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10306,7 +10306,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
+      "text": "Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
       "ans": "Dendritic resembles tree branches (uniform rock); Trellis shows tributaries joining main stream at right angles (alternating hard/soft rock).",
       "sol": "Drainage patterns reflect underlying lithology and slope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10315,7 +10315,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 9] Give two reasons why Laterite soil is infertile yet useful for construction.",
+      "text": "Give two reasons why Laterite soil is infertile yet useful for construction.",
       "ans": "Infertile due to intense leaching of silica/bases by heavy rain; hardens on exposure to air, making durable bricks.",
       "sol": "Found in Western Ghats and Eastern Ghats.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10324,7 +10324,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 9] Explain the difference between Composting and Sanitary Landfill in waste management.",
+      "text": "Explain the difference between Composting and Sanitary Landfill in waste management.",
       "ans": "Composting aerobically decomposes biodegradable organic waste into humus; Sanitary Landfill compacts and covers non-recyclable waste in lined pits to prevent leachate contamination.",
       "sol": "Segregation at source enables safe composting.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10333,7 +10333,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
+      "text": "Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
       "ans": "Dendritic resembles tree branches (uniform rock); Trellis shows tributaries joining main stream at right angles (alternating hard/soft rock).",
       "sol": "Drainage patterns reflect underlying lithology and slope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10342,7 +10342,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 10] Give two reasons why Laterite soil is infertile yet useful for construction.",
+      "text": "Give two reasons why Laterite soil is infertile yet useful for construction.",
       "ans": "Infertile due to intense leaching of silica/bases by heavy rain; hardens on exposure to air, making durable bricks.",
       "sol": "Found in Western Ghats and Eastern Ghats.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10351,7 +10351,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 10] Explain the difference between Composting and Sanitary Landfill in waste management.",
+      "text": "Explain the difference between Composting and Sanitary Landfill in waste management.",
       "ans": "Composting aerobically decomposes biodegradable organic waste into humus; Sanitary Landfill compacts and covers non-recyclable waste in lined pits to prevent leachate contamination.",
       "sol": "Segregation at source enables safe composting.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10360,7 +10360,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
+      "text": "Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
       "ans": "Dendritic resembles tree branches (uniform rock); Trellis shows tributaries joining main stream at right angles (alternating hard/soft rock).",
       "sol": "Drainage patterns reflect underlying lithology and slope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10369,7 +10369,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 11] Give two reasons why Laterite soil is infertile yet useful for construction.",
+      "text": "Give two reasons why Laterite soil is infertile yet useful for construction.",
       "ans": "Infertile due to intense leaching of silica/bases by heavy rain; hardens on exposure to air, making durable bricks.",
       "sol": "Found in Western Ghats and Eastern Ghats.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10378,7 +10378,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 11] Explain the difference between Composting and Sanitary Landfill in waste management.",
+      "text": "Explain the difference between Composting and Sanitary Landfill in waste management.",
       "ans": "Composting aerobically decomposes biodegradable organic waste into humus; Sanitary Landfill compacts and covers non-recyclable waste in lined pits to prevent leachate contamination.",
       "sol": "Segregation at source enables safe composting.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10387,7 +10387,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
+      "text": "Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
       "ans": "Dendritic resembles tree branches (uniform rock); Trellis shows tributaries joining main stream at right angles (alternating hard/soft rock).",
       "sol": "Drainage patterns reflect underlying lithology and slope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10396,7 +10396,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 12] Give two reasons why Laterite soil is infertile yet useful for construction.",
+      "text": "Give two reasons why Laterite soil is infertile yet useful for construction.",
       "ans": "Infertile due to intense leaching of silica/bases by heavy rain; hardens on exposure to air, making durable bricks.",
       "sol": "Found in Western Ghats and Eastern Ghats.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10405,7 +10405,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 12] Explain the difference between Composting and Sanitary Landfill in waste management.",
+      "text": "Explain the difference between Composting and Sanitary Landfill in waste management.",
       "ans": "Composting aerobically decomposes biodegradable organic waste into humus; Sanitary Landfill compacts and covers non-recyclable waste in lined pits to prevent leachate contamination.",
       "sol": "Segregation at source enables safe composting.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10414,7 +10414,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
+      "text": "Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
       "ans": "Dendritic resembles tree branches (uniform rock); Trellis shows tributaries joining main stream at right angles (alternating hard/soft rock).",
       "sol": "Drainage patterns reflect underlying lithology and slope.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10423,7 +10423,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Soil Resources and Natural Vegetation of India",
       "topic": "Soil Resources and Natural Vegetation of India",
       "difficulty": "Moderate",
-      "text": "[Set 13] Give two reasons why Laterite soil is infertile yet useful for construction.",
+      "text": "Give two reasons why Laterite soil is infertile yet useful for construction.",
       "ans": "Infertile due to intense leaching of silica/bases by heavy rain; hardens on exposure to air, making durable bricks.",
       "sol": "Found in Western Ghats and Eastern Ghats.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10432,7 +10432,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Transport and Waste Management",
       "topic": "Transport and Waste Management",
       "difficulty": "Moderate",
-      "text": "[Set 13] Explain the difference between Composting and Sanitary Landfill in waste management.",
+      "text": "Explain the difference between Composting and Sanitary Landfill in waste management.",
       "ans": "Composting aerobically decomposes biodegradable organic waste into humus; Sanitary Landfill compacts and covers non-recyclable waste in lined pits to prevent leachate contamination.",
       "sol": "Segregation at source enables safe composting.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10441,7 +10441,7 @@ export const ICSE_10_HCG2_BANK = {
       "chapter": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "topic": "Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
+      "text": "Distinguish between 'Trellis' and 'Dendritic' drainage patterns seen on Toposheets.",
       "ans": "Dendritic resembles tree branches (uniform rock); Trellis shows tributaries joining main stream at right angles (alternating hard/soft rock).",
       "sol": "Drainage patterns reflect underlying lithology and slope.",
       "rubric": "2 marks for accurate explanation / working."

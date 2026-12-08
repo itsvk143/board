@@ -5,7 +5,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 1] Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
+      "text": "Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
       "options": [
         "Shareholders (Owners)",
         "Suppliers",
@@ -20,7 +20,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 1] Which stakeholders expect timely payment of invoices and repeat bulk orders?",
+      "text": "Which stakeholders expect timely payment of invoices and repeat bulk orders?",
       "options": [
         "Suppliers",
         "Employees",
@@ -35,7 +35,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Which pricing strategy sets a low initial price to capture mass market share quickly?",
+      "text": "Which pricing strategy sets a low initial price to capture mass market share quickly?",
       "options": [
         "Penetration pricing",
         "Price skimming",
@@ -50,7 +50,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 1] What distinguishes Marketing from Selling?",
+      "text": "What distinguishes Marketing from Selling?",
       "options": [
         "Marketing starts with customer needs and continues after sale; Selling focuses on pushing existing stock.",
         "Marketing ignores profit.",
@@ -65,7 +65,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Expenditure incurred on purchasing new factory machinery (₹50000) is classified as:",
+      "text": "Expenditure incurred on purchasing new factory machinery (₹50000) is classified as:",
       "options": [
         "Capital Expenditure",
         "Revenue Expenditure",
@@ -80,7 +80,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 1] If Net Sales = ₹50000 and Cost of Goods Sold = ₹30000, Gross Profit in Trading Account is:",
+      "text": "If Net Sales = ₹50000 and Cost of Goods Sold = ₹30000, Gross Profit in Trading Account is:",
       "options": [
         "₹20000",
         "₹80000",
@@ -95,7 +95,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
+      "text": "Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
       "options": [
         "Fixed Cost",
         "Variable Cost",
@@ -110,7 +110,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
+      "text": "Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
       "options": [
         "Selection",
         "Recruitment",
@@ -125,7 +125,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Which off-the-job training method simulates actual workplace machinery in a separate training room?",
+      "text": "Which off-the-job training method simulates actual workplace machinery in a separate training room?",
       "options": [
         "Vestibule training",
         "Apprenticeship",
@@ -140,7 +140,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
+      "text": "Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
       "options": [
         "Provident Fund (EPF)",
         "Gratuity only",
@@ -155,7 +155,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
+      "text": "Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
       "options": [
         "Principle of Indemnity",
         "Principle of Subrogation only",
@@ -170,7 +170,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Which warehouse stores imported goods until customs duty is paid by the importer?",
+      "text": "Which warehouse stores imported goods until customs duty is paid by the importer?",
       "options": [
         "Bonded Warehouse",
         "Private Warehouse",
@@ -185,7 +185,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 1] Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
+      "text": "Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
       "options": [
         "RTGS (Real Time Gross Settlement)",
         "NEFT",
@@ -200,7 +200,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 1] Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
+      "text": "Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
       "options": [
         "B2C (Business-to-Consumer)",
         "B2B",
@@ -215,7 +215,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 1] Which government agency registers and enforces food safety and hygiene standards in India?",
+      "text": "Which government agency registers and enforces food safety and hygiene standards in India?",
       "options": [
         "FSSAI",
         "RBI",
@@ -230,7 +230,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 2] Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
+      "text": "Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
       "options": [
         "Shareholders (Owners)",
         "Suppliers",
@@ -245,7 +245,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 2] Which stakeholders expect timely payment of invoices and repeat bulk orders?",
+      "text": "Which stakeholders expect timely payment of invoices and repeat bulk orders?",
       "options": [
         "Suppliers",
         "Employees",
@@ -260,7 +260,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Which pricing strategy sets a low initial price to capture mass market share quickly?",
+      "text": "Which pricing strategy sets a low initial price to capture mass market share quickly?",
       "options": [
         "Penetration pricing",
         "Price skimming",
@@ -275,7 +275,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 2] What distinguishes Marketing from Selling?",
+      "text": "What distinguishes Marketing from Selling?",
       "options": [
         "Marketing starts with customer needs and continues after sale; Selling focuses on pushing existing stock.",
         "Marketing ignores profit.",
@@ -290,7 +290,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Expenditure incurred on purchasing new factory machinery (₹52000) is classified as:",
+      "text": "Expenditure incurred on purchasing new factory machinery (₹52000) is classified as:",
       "options": [
         "Capital Expenditure",
         "Revenue Expenditure",
@@ -305,7 +305,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 2] If Net Sales = ₹52000 and Cost of Goods Sold = ₹31000, Gross Profit in Trading Account is:",
+      "text": "If Net Sales = ₹52000 and Cost of Goods Sold = ₹31000, Gross Profit in Trading Account is:",
       "options": [
         "₹21000",
         "₹83000",
@@ -320,7 +320,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
+      "text": "Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
       "options": [
         "Fixed Cost",
         "Variable Cost",
@@ -335,7 +335,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
+      "text": "Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
       "options": [
         "Selection",
         "Recruitment",
@@ -350,7 +350,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Which off-the-job training method simulates actual workplace machinery in a separate training room?",
+      "text": "Which off-the-job training method simulates actual workplace machinery in a separate training room?",
       "options": [
         "Vestibule training",
         "Apprenticeship",
@@ -365,7 +365,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
+      "text": "Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
       "options": [
         "Provident Fund (EPF)",
         "Gratuity only",
@@ -380,7 +380,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
+      "text": "Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
       "options": [
         "Principle of Indemnity",
         "Principle of Subrogation only",
@@ -395,7 +395,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Which warehouse stores imported goods until customs duty is paid by the importer?",
+      "text": "Which warehouse stores imported goods until customs duty is paid by the importer?",
       "options": [
         "Bonded Warehouse",
         "Private Warehouse",
@@ -410,7 +410,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 2] Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
+      "text": "Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
       "options": [
         "RTGS (Real Time Gross Settlement)",
         "NEFT",
@@ -425,7 +425,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 2] Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
+      "text": "Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
       "options": [
         "B2C (Business-to-Consumer)",
         "B2B",
@@ -440,7 +440,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 2] Which government agency registers and enforces food safety and hygiene standards in India?",
+      "text": "Which government agency registers and enforces food safety and hygiene standards in India?",
       "options": [
         "FSSAI",
         "RBI",
@@ -455,7 +455,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 3] Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
+      "text": "Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
       "options": [
         "Shareholders (Owners)",
         "Suppliers",
@@ -470,7 +470,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 3] Which stakeholders expect timely payment of invoices and repeat bulk orders?",
+      "text": "Which stakeholders expect timely payment of invoices and repeat bulk orders?",
       "options": [
         "Suppliers",
         "Employees",
@@ -485,7 +485,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Which pricing strategy sets a low initial price to capture mass market share quickly?",
+      "text": "Which pricing strategy sets a low initial price to capture mass market share quickly?",
       "options": [
         "Penetration pricing",
         "Price skimming",
@@ -500,7 +500,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 3] What distinguishes Marketing from Selling?",
+      "text": "What distinguishes Marketing from Selling?",
       "options": [
         "Marketing starts with customer needs and continues after sale; Selling focuses on pushing existing stock.",
         "Marketing ignores profit.",
@@ -515,7 +515,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Expenditure incurred on purchasing new factory machinery (₹54000) is classified as:",
+      "text": "Expenditure incurred on purchasing new factory machinery (₹54000) is classified as:",
       "options": [
         "Capital Expenditure",
         "Revenue Expenditure",
@@ -530,7 +530,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 3] If Net Sales = ₹54000 and Cost of Goods Sold = ₹32000, Gross Profit in Trading Account is:",
+      "text": "If Net Sales = ₹54000 and Cost of Goods Sold = ₹32000, Gross Profit in Trading Account is:",
       "options": [
         "₹22000",
         "₹86000",
@@ -545,7 +545,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
+      "text": "Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
       "options": [
         "Fixed Cost",
         "Variable Cost",
@@ -560,7 +560,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
+      "text": "Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
       "options": [
         "Selection",
         "Recruitment",
@@ -575,7 +575,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Which off-the-job training method simulates actual workplace machinery in a separate training room?",
+      "text": "Which off-the-job training method simulates actual workplace machinery in a separate training room?",
       "options": [
         "Vestibule training",
         "Apprenticeship",
@@ -590,7 +590,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
+      "text": "Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
       "options": [
         "Provident Fund (EPF)",
         "Gratuity only",
@@ -605,7 +605,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
+      "text": "Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
       "options": [
         "Principle of Indemnity",
         "Principle of Subrogation only",
@@ -620,7 +620,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Which warehouse stores imported goods until customs duty is paid by the importer?",
+      "text": "Which warehouse stores imported goods until customs duty is paid by the importer?",
       "options": [
         "Bonded Warehouse",
         "Private Warehouse",
@@ -635,7 +635,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 3] Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
+      "text": "Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
       "options": [
         "RTGS (Real Time Gross Settlement)",
         "NEFT",
@@ -650,7 +650,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 3] Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
+      "text": "Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
       "options": [
         "B2C (Business-to-Consumer)",
         "B2B",
@@ -665,7 +665,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 3] Which government agency registers and enforces food safety and hygiene standards in India?",
+      "text": "Which government agency registers and enforces food safety and hygiene standards in India?",
       "options": [
         "FSSAI",
         "RBI",
@@ -680,7 +680,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 4] Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
+      "text": "Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
       "options": [
         "Shareholders (Owners)",
         "Suppliers",
@@ -695,7 +695,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 4] Which stakeholders expect timely payment of invoices and repeat bulk orders?",
+      "text": "Which stakeholders expect timely payment of invoices and repeat bulk orders?",
       "options": [
         "Suppliers",
         "Employees",
@@ -710,7 +710,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Which pricing strategy sets a low initial price to capture mass market share quickly?",
+      "text": "Which pricing strategy sets a low initial price to capture mass market share quickly?",
       "options": [
         "Penetration pricing",
         "Price skimming",
@@ -725,7 +725,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 4] What distinguishes Marketing from Selling?",
+      "text": "What distinguishes Marketing from Selling?",
       "options": [
         "Marketing starts with customer needs and continues after sale; Selling focuses on pushing existing stock.",
         "Marketing ignores profit.",
@@ -740,7 +740,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Expenditure incurred on purchasing new factory machinery (₹56000) is classified as:",
+      "text": "Expenditure incurred on purchasing new factory machinery (₹56000) is classified as:",
       "options": [
         "Capital Expenditure",
         "Revenue Expenditure",
@@ -755,7 +755,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 4] If Net Sales = ₹56000 and Cost of Goods Sold = ₹33000, Gross Profit in Trading Account is:",
+      "text": "If Net Sales = ₹56000 and Cost of Goods Sold = ₹33000, Gross Profit in Trading Account is:",
       "options": [
         "₹23000",
         "₹89000",
@@ -770,7 +770,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
+      "text": "Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
       "options": [
         "Fixed Cost",
         "Variable Cost",
@@ -785,7 +785,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
+      "text": "Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
       "options": [
         "Selection",
         "Recruitment",
@@ -800,7 +800,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Which off-the-job training method simulates actual workplace machinery in a separate training room?",
+      "text": "Which off-the-job training method simulates actual workplace machinery in a separate training room?",
       "options": [
         "Vestibule training",
         "Apprenticeship",
@@ -815,7 +815,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
+      "text": "Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
       "options": [
         "Provident Fund (EPF)",
         "Gratuity only",
@@ -830,7 +830,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
+      "text": "Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
       "options": [
         "Principle of Indemnity",
         "Principle of Subrogation only",
@@ -845,7 +845,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Which warehouse stores imported goods until customs duty is paid by the importer?",
+      "text": "Which warehouse stores imported goods until customs duty is paid by the importer?",
       "options": [
         "Bonded Warehouse",
         "Private Warehouse",
@@ -860,7 +860,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 4] Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
+      "text": "Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
       "options": [
         "RTGS (Real Time Gross Settlement)",
         "NEFT",
@@ -875,7 +875,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 4] Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
+      "text": "Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
       "options": [
         "B2C (Business-to-Consumer)",
         "B2B",
@@ -890,7 +890,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 4] Which government agency registers and enforces food safety and hygiene standards in India?",
+      "text": "Which government agency registers and enforces food safety and hygiene standards in India?",
       "options": [
         "FSSAI",
         "RBI",
@@ -905,7 +905,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 5] Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
+      "text": "Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
       "options": [
         "Shareholders (Owners)",
         "Suppliers",
@@ -920,7 +920,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 5] Which stakeholders expect timely payment of invoices and repeat bulk orders?",
+      "text": "Which stakeholders expect timely payment of invoices and repeat bulk orders?",
       "options": [
         "Suppliers",
         "Employees",
@@ -935,7 +935,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Which pricing strategy sets a low initial price to capture mass market share quickly?",
+      "text": "Which pricing strategy sets a low initial price to capture mass market share quickly?",
       "options": [
         "Penetration pricing",
         "Price skimming",
@@ -950,7 +950,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 5] What distinguishes Marketing from Selling?",
+      "text": "What distinguishes Marketing from Selling?",
       "options": [
         "Marketing starts with customer needs and continues after sale; Selling focuses on pushing existing stock.",
         "Marketing ignores profit.",
@@ -965,7 +965,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Expenditure incurred on purchasing new factory machinery (₹58000) is classified as:",
+      "text": "Expenditure incurred on purchasing new factory machinery (₹58000) is classified as:",
       "options": [
         "Capital Expenditure",
         "Revenue Expenditure",
@@ -980,7 +980,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 5] If Net Sales = ₹58000 and Cost of Goods Sold = ₹34000, Gross Profit in Trading Account is:",
+      "text": "If Net Sales = ₹58000 and Cost of Goods Sold = ₹34000, Gross Profit in Trading Account is:",
       "options": [
         "₹24000",
         "₹92000",
@@ -995,7 +995,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
+      "text": "Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
       "options": [
         "Fixed Cost",
         "Variable Cost",
@@ -1010,7 +1010,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
+      "text": "Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
       "options": [
         "Selection",
         "Recruitment",
@@ -1025,7 +1025,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Which off-the-job training method simulates actual workplace machinery in a separate training room?",
+      "text": "Which off-the-job training method simulates actual workplace machinery in a separate training room?",
       "options": [
         "Vestibule training",
         "Apprenticeship",
@@ -1040,7 +1040,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
+      "text": "Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
       "options": [
         "Provident Fund (EPF)",
         "Gratuity only",
@@ -1055,7 +1055,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
+      "text": "Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
       "options": [
         "Principle of Indemnity",
         "Principle of Subrogation only",
@@ -1070,7 +1070,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Which warehouse stores imported goods until customs duty is paid by the importer?",
+      "text": "Which warehouse stores imported goods until customs duty is paid by the importer?",
       "options": [
         "Bonded Warehouse",
         "Private Warehouse",
@@ -1085,7 +1085,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 5] Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
+      "text": "Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
       "options": [
         "RTGS (Real Time Gross Settlement)",
         "NEFT",
@@ -1100,7 +1100,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 5] Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
+      "text": "Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
       "options": [
         "B2C (Business-to-Consumer)",
         "B2B",
@@ -1115,7 +1115,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 5] Which government agency registers and enforces food safety and hygiene standards in India?",
+      "text": "Which government agency registers and enforces food safety and hygiene standards in India?",
       "options": [
         "FSSAI",
         "RBI",
@@ -1130,7 +1130,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 6] Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
+      "text": "Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
       "options": [
         "Shareholders (Owners)",
         "Suppliers",
@@ -1145,7 +1145,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 6] Which stakeholders expect timely payment of invoices and repeat bulk orders?",
+      "text": "Which stakeholders expect timely payment of invoices and repeat bulk orders?",
       "options": [
         "Suppliers",
         "Employees",
@@ -1160,7 +1160,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Which pricing strategy sets a low initial price to capture mass market share quickly?",
+      "text": "Which pricing strategy sets a low initial price to capture mass market share quickly?",
       "options": [
         "Penetration pricing",
         "Price skimming",
@@ -1175,7 +1175,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 6] What distinguishes Marketing from Selling?",
+      "text": "What distinguishes Marketing from Selling?",
       "options": [
         "Marketing starts with customer needs and continues after sale; Selling focuses on pushing existing stock.",
         "Marketing ignores profit.",
@@ -1190,7 +1190,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Expenditure incurred on purchasing new factory machinery (₹60000) is classified as:",
+      "text": "Expenditure incurred on purchasing new factory machinery (₹60000) is classified as:",
       "options": [
         "Capital Expenditure",
         "Revenue Expenditure",
@@ -1205,7 +1205,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 6] If Net Sales = ₹60000 and Cost of Goods Sold = ₹35000, Gross Profit in Trading Account is:",
+      "text": "If Net Sales = ₹60000 and Cost of Goods Sold = ₹35000, Gross Profit in Trading Account is:",
       "options": [
         "₹25000",
         "₹95000",
@@ -1220,7 +1220,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
+      "text": "Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
       "options": [
         "Fixed Cost",
         "Variable Cost",
@@ -1235,7 +1235,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
+      "text": "Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
       "options": [
         "Selection",
         "Recruitment",
@@ -1250,7 +1250,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Which off-the-job training method simulates actual workplace machinery in a separate training room?",
+      "text": "Which off-the-job training method simulates actual workplace machinery in a separate training room?",
       "options": [
         "Vestibule training",
         "Apprenticeship",
@@ -1265,7 +1265,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
+      "text": "Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
       "options": [
         "Provident Fund (EPF)",
         "Gratuity only",
@@ -1280,7 +1280,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
+      "text": "Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
       "options": [
         "Principle of Indemnity",
         "Principle of Subrogation only",
@@ -1295,7 +1295,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Which warehouse stores imported goods until customs duty is paid by the importer?",
+      "text": "Which warehouse stores imported goods until customs duty is paid by the importer?",
       "options": [
         "Bonded Warehouse",
         "Private Warehouse",
@@ -1310,7 +1310,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 6] Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
+      "text": "Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
       "options": [
         "RTGS (Real Time Gross Settlement)",
         "NEFT",
@@ -1325,7 +1325,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 6] Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
+      "text": "Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
       "options": [
         "B2C (Business-to-Consumer)",
         "B2B",
@@ -1340,7 +1340,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 6] Which government agency registers and enforces food safety and hygiene standards in India?",
+      "text": "Which government agency registers and enforces food safety and hygiene standards in India?",
       "options": [
         "FSSAI",
         "RBI",
@@ -1355,7 +1355,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 7] Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
+      "text": "Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
       "options": [
         "Shareholders (Owners)",
         "Suppliers",
@@ -1370,7 +1370,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 7] Which stakeholders expect timely payment of invoices and repeat bulk orders?",
+      "text": "Which stakeholders expect timely payment of invoices and repeat bulk orders?",
       "options": [
         "Suppliers",
         "Employees",
@@ -1385,7 +1385,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Which pricing strategy sets a low initial price to capture mass market share quickly?",
+      "text": "Which pricing strategy sets a low initial price to capture mass market share quickly?",
       "options": [
         "Penetration pricing",
         "Price skimming",
@@ -1400,7 +1400,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 7] What distinguishes Marketing from Selling?",
+      "text": "What distinguishes Marketing from Selling?",
       "options": [
         "Marketing starts with customer needs and continues after sale; Selling focuses on pushing existing stock.",
         "Marketing ignores profit.",
@@ -1415,7 +1415,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Expenditure incurred on purchasing new factory machinery (₹62000) is classified as:",
+      "text": "Expenditure incurred on purchasing new factory machinery (₹62000) is classified as:",
       "options": [
         "Capital Expenditure",
         "Revenue Expenditure",
@@ -1430,7 +1430,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 7] If Net Sales = ₹62000 and Cost of Goods Sold = ₹36000, Gross Profit in Trading Account is:",
+      "text": "If Net Sales = ₹62000 and Cost of Goods Sold = ₹36000, Gross Profit in Trading Account is:",
       "options": [
         "₹26000",
         "₹98000",
@@ -1445,7 +1445,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
+      "text": "Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
       "options": [
         "Fixed Cost",
         "Variable Cost",
@@ -1460,7 +1460,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
+      "text": "Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
       "options": [
         "Selection",
         "Recruitment",
@@ -1475,7 +1475,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Which off-the-job training method simulates actual workplace machinery in a separate training room?",
+      "text": "Which off-the-job training method simulates actual workplace machinery in a separate training room?",
       "options": [
         "Vestibule training",
         "Apprenticeship",
@@ -1490,7 +1490,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
+      "text": "Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
       "options": [
         "Provident Fund (EPF)",
         "Gratuity only",
@@ -1505,7 +1505,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
+      "text": "Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
       "options": [
         "Principle of Indemnity",
         "Principle of Subrogation only",
@@ -1520,7 +1520,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Which warehouse stores imported goods until customs duty is paid by the importer?",
+      "text": "Which warehouse stores imported goods until customs duty is paid by the importer?",
       "options": [
         "Bonded Warehouse",
         "Private Warehouse",
@@ -1535,7 +1535,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 7] Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
+      "text": "Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
       "options": [
         "RTGS (Real Time Gross Settlement)",
         "NEFT",
@@ -1550,7 +1550,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 7] Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
+      "text": "Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
       "options": [
         "B2C (Business-to-Consumer)",
         "B2B",
@@ -1565,7 +1565,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 7] Which government agency registers and enforces food safety and hygiene standards in India?",
+      "text": "Which government agency registers and enforces food safety and hygiene standards in India?",
       "options": [
         "FSSAI",
         "RBI",
@@ -1580,7 +1580,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 8] Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
+      "text": "Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
       "options": [
         "Shareholders (Owners)",
         "Suppliers",
@@ -1595,7 +1595,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 8] Which stakeholders expect timely payment of invoices and repeat bulk orders?",
+      "text": "Which stakeholders expect timely payment of invoices and repeat bulk orders?",
       "options": [
         "Suppliers",
         "Employees",
@@ -1610,7 +1610,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Which pricing strategy sets a low initial price to capture mass market share quickly?",
+      "text": "Which pricing strategy sets a low initial price to capture mass market share quickly?",
       "options": [
         "Penetration pricing",
         "Price skimming",
@@ -1625,7 +1625,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 8] What distinguishes Marketing from Selling?",
+      "text": "What distinguishes Marketing from Selling?",
       "options": [
         "Marketing starts with customer needs and continues after sale; Selling focuses on pushing existing stock.",
         "Marketing ignores profit.",
@@ -1640,7 +1640,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Expenditure incurred on purchasing new factory machinery (₹64000) is classified as:",
+      "text": "Expenditure incurred on purchasing new factory machinery (₹64000) is classified as:",
       "options": [
         "Capital Expenditure",
         "Revenue Expenditure",
@@ -1655,7 +1655,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 8] If Net Sales = ₹64000 and Cost of Goods Sold = ₹37000, Gross Profit in Trading Account is:",
+      "text": "If Net Sales = ₹64000 and Cost of Goods Sold = ₹37000, Gross Profit in Trading Account is:",
       "options": [
         "₹27000",
         "₹101000",
@@ -1670,7 +1670,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
+      "text": "Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
       "options": [
         "Fixed Cost",
         "Variable Cost",
@@ -1685,7 +1685,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
+      "text": "Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
       "options": [
         "Selection",
         "Recruitment",
@@ -1700,7 +1700,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Which off-the-job training method simulates actual workplace machinery in a separate training room?",
+      "text": "Which off-the-job training method simulates actual workplace machinery in a separate training room?",
       "options": [
         "Vestibule training",
         "Apprenticeship",
@@ -1715,7 +1715,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
+      "text": "Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
       "options": [
         "Provident Fund (EPF)",
         "Gratuity only",
@@ -1730,7 +1730,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
+      "text": "Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
       "options": [
         "Principle of Indemnity",
         "Principle of Subrogation only",
@@ -1745,7 +1745,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Which warehouse stores imported goods until customs duty is paid by the importer?",
+      "text": "Which warehouse stores imported goods until customs duty is paid by the importer?",
       "options": [
         "Bonded Warehouse",
         "Private Warehouse",
@@ -1760,7 +1760,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 8] Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
+      "text": "Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
       "options": [
         "RTGS (Real Time Gross Settlement)",
         "NEFT",
@@ -1775,7 +1775,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 8] Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
+      "text": "Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
       "options": [
         "B2C (Business-to-Consumer)",
         "B2B",
@@ -1790,7 +1790,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 8] Which government agency registers and enforces food safety and hygiene standards in India?",
+      "text": "Which government agency registers and enforces food safety and hygiene standards in India?",
       "options": [
         "FSSAI",
         "RBI",
@@ -1805,7 +1805,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 9] Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
+      "text": "Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
       "options": [
         "Shareholders (Owners)",
         "Suppliers",
@@ -1820,7 +1820,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 9] Which stakeholders expect timely payment of invoices and repeat bulk orders?",
+      "text": "Which stakeholders expect timely payment of invoices and repeat bulk orders?",
       "options": [
         "Suppliers",
         "Employees",
@@ -1835,7 +1835,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Which pricing strategy sets a low initial price to capture mass market share quickly?",
+      "text": "Which pricing strategy sets a low initial price to capture mass market share quickly?",
       "options": [
         "Penetration pricing",
         "Price skimming",
@@ -1850,7 +1850,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 9] What distinguishes Marketing from Selling?",
+      "text": "What distinguishes Marketing from Selling?",
       "options": [
         "Marketing starts with customer needs and continues after sale; Selling focuses on pushing existing stock.",
         "Marketing ignores profit.",
@@ -1865,7 +1865,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Expenditure incurred on purchasing new factory machinery (₹66000) is classified as:",
+      "text": "Expenditure incurred on purchasing new factory machinery (₹66000) is classified as:",
       "options": [
         "Capital Expenditure",
         "Revenue Expenditure",
@@ -1880,7 +1880,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 9] If Net Sales = ₹66000 and Cost of Goods Sold = ₹38000, Gross Profit in Trading Account is:",
+      "text": "If Net Sales = ₹66000 and Cost of Goods Sold = ₹38000, Gross Profit in Trading Account is:",
       "options": [
         "₹28000",
         "₹104000",
@@ -1895,7 +1895,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
+      "text": "Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
       "options": [
         "Fixed Cost",
         "Variable Cost",
@@ -1910,7 +1910,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
+      "text": "Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
       "options": [
         "Selection",
         "Recruitment",
@@ -1925,7 +1925,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Which off-the-job training method simulates actual workplace machinery in a separate training room?",
+      "text": "Which off-the-job training method simulates actual workplace machinery in a separate training room?",
       "options": [
         "Vestibule training",
         "Apprenticeship",
@@ -1940,7 +1940,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
+      "text": "Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
       "options": [
         "Provident Fund (EPF)",
         "Gratuity only",
@@ -1955,7 +1955,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
+      "text": "Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
       "options": [
         "Principle of Indemnity",
         "Principle of Subrogation only",
@@ -1970,7 +1970,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Which warehouse stores imported goods until customs duty is paid by the importer?",
+      "text": "Which warehouse stores imported goods until customs duty is paid by the importer?",
       "options": [
         "Bonded Warehouse",
         "Private Warehouse",
@@ -1985,7 +1985,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 9] Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
+      "text": "Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
       "options": [
         "RTGS (Real Time Gross Settlement)",
         "NEFT",
@@ -2000,7 +2000,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 9] Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
+      "text": "Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
       "options": [
         "B2C (Business-to-Consumer)",
         "B2B",
@@ -2015,7 +2015,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 9] Which government agency registers and enforces food safety and hygiene standards in India?",
+      "text": "Which government agency registers and enforces food safety and hygiene standards in India?",
       "options": [
         "FSSAI",
         "RBI",
@@ -2030,7 +2030,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 10] Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
+      "text": "Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
       "options": [
         "Shareholders (Owners)",
         "Suppliers",
@@ -2045,7 +2045,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 10] Which stakeholders expect timely payment of invoices and repeat bulk orders?",
+      "text": "Which stakeholders expect timely payment of invoices and repeat bulk orders?",
       "options": [
         "Suppliers",
         "Employees",
@@ -2060,7 +2060,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Which pricing strategy sets a low initial price to capture mass market share quickly?",
+      "text": "Which pricing strategy sets a low initial price to capture mass market share quickly?",
       "options": [
         "Penetration pricing",
         "Price skimming",
@@ -2075,7 +2075,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 10] What distinguishes Marketing from Selling?",
+      "text": "What distinguishes Marketing from Selling?",
       "options": [
         "Marketing starts with customer needs and continues after sale; Selling focuses on pushing existing stock.",
         "Marketing ignores profit.",
@@ -2090,7 +2090,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Expenditure incurred on purchasing new factory machinery (₹68000) is classified as:",
+      "text": "Expenditure incurred on purchasing new factory machinery (₹68000) is classified as:",
       "options": [
         "Capital Expenditure",
         "Revenue Expenditure",
@@ -2105,7 +2105,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 10] If Net Sales = ₹68000 and Cost of Goods Sold = ₹39000, Gross Profit in Trading Account is:",
+      "text": "If Net Sales = ₹68000 and Cost of Goods Sold = ₹39000, Gross Profit in Trading Account is:",
       "options": [
         "₹29000",
         "₹107000",
@@ -2120,7 +2120,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
+      "text": "Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
       "options": [
         "Fixed Cost",
         "Variable Cost",
@@ -2135,7 +2135,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
+      "text": "Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
       "options": [
         "Selection",
         "Recruitment",
@@ -2150,7 +2150,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Which off-the-job training method simulates actual workplace machinery in a separate training room?",
+      "text": "Which off-the-job training method simulates actual workplace machinery in a separate training room?",
       "options": [
         "Vestibule training",
         "Apprenticeship",
@@ -2165,7 +2165,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
+      "text": "Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
       "options": [
         "Provident Fund (EPF)",
         "Gratuity only",
@@ -2180,7 +2180,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
+      "text": "Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
       "options": [
         "Principle of Indemnity",
         "Principle of Subrogation only",
@@ -2195,7 +2195,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Which warehouse stores imported goods until customs duty is paid by the importer?",
+      "text": "Which warehouse stores imported goods until customs duty is paid by the importer?",
       "options": [
         "Bonded Warehouse",
         "Private Warehouse",
@@ -2210,7 +2210,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 10] Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
+      "text": "Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
       "options": [
         "RTGS (Real Time Gross Settlement)",
         "NEFT",
@@ -2225,7 +2225,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 10] Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
+      "text": "Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
       "options": [
         "B2C (Business-to-Consumer)",
         "B2B",
@@ -2240,7 +2240,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 10] Which government agency registers and enforces food safety and hygiene standards in India?",
+      "text": "Which government agency registers and enforces food safety and hygiene standards in India?",
       "options": [
         "FSSAI",
         "RBI",
@@ -2255,7 +2255,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 11] Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
+      "text": "Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
       "options": [
         "Shareholders (Owners)",
         "Suppliers",
@@ -2270,7 +2270,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 11] Which stakeholders expect timely payment of invoices and repeat bulk orders?",
+      "text": "Which stakeholders expect timely payment of invoices and repeat bulk orders?",
       "options": [
         "Suppliers",
         "Employees",
@@ -2285,7 +2285,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Which pricing strategy sets a low initial price to capture mass market share quickly?",
+      "text": "Which pricing strategy sets a low initial price to capture mass market share quickly?",
       "options": [
         "Penetration pricing",
         "Price skimming",
@@ -2300,7 +2300,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 11] What distinguishes Marketing from Selling?",
+      "text": "What distinguishes Marketing from Selling?",
       "options": [
         "Marketing starts with customer needs and continues after sale; Selling focuses on pushing existing stock.",
         "Marketing ignores profit.",
@@ -2315,7 +2315,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Expenditure incurred on purchasing new factory machinery (₹70000) is classified as:",
+      "text": "Expenditure incurred on purchasing new factory machinery (₹70000) is classified as:",
       "options": [
         "Capital Expenditure",
         "Revenue Expenditure",
@@ -2330,7 +2330,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 11] If Net Sales = ₹70000 and Cost of Goods Sold = ₹40000, Gross Profit in Trading Account is:",
+      "text": "If Net Sales = ₹70000 and Cost of Goods Sold = ₹40000, Gross Profit in Trading Account is:",
       "options": [
         "₹30000",
         "₹110000",
@@ -2345,7 +2345,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
+      "text": "Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
       "options": [
         "Fixed Cost",
         "Variable Cost",
@@ -2360,7 +2360,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
+      "text": "Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
       "options": [
         "Selection",
         "Recruitment",
@@ -2375,7 +2375,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Which off-the-job training method simulates actual workplace machinery in a separate training room?",
+      "text": "Which off-the-job training method simulates actual workplace machinery in a separate training room?",
       "options": [
         "Vestibule training",
         "Apprenticeship",
@@ -2390,7 +2390,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
+      "text": "Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
       "options": [
         "Provident Fund (EPF)",
         "Gratuity only",
@@ -2405,7 +2405,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
+      "text": "Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
       "options": [
         "Principle of Indemnity",
         "Principle of Subrogation only",
@@ -2420,7 +2420,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Which warehouse stores imported goods until customs duty is paid by the importer?",
+      "text": "Which warehouse stores imported goods until customs duty is paid by the importer?",
       "options": [
         "Bonded Warehouse",
         "Private Warehouse",
@@ -2435,7 +2435,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 11] Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
+      "text": "Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
       "options": [
         "RTGS (Real Time Gross Settlement)",
         "NEFT",
@@ -2450,7 +2450,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 11] Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
+      "text": "Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
       "options": [
         "B2C (Business-to-Consumer)",
         "B2B",
@@ -2465,7 +2465,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 11] Which government agency registers and enforces food safety and hygiene standards in India?",
+      "text": "Which government agency registers and enforces food safety and hygiene standards in India?",
       "options": [
         "FSSAI",
         "RBI",
@@ -2480,7 +2480,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 12] Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
+      "text": "Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
       "options": [
         "Shareholders (Owners)",
         "Suppliers",
@@ -2495,7 +2495,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 12] Which stakeholders expect timely payment of invoices and repeat bulk orders?",
+      "text": "Which stakeholders expect timely payment of invoices and repeat bulk orders?",
       "options": [
         "Suppliers",
         "Employees",
@@ -2510,7 +2510,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Which pricing strategy sets a low initial price to capture mass market share quickly?",
+      "text": "Which pricing strategy sets a low initial price to capture mass market share quickly?",
       "options": [
         "Penetration pricing",
         "Price skimming",
@@ -2525,7 +2525,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 12] What distinguishes Marketing from Selling?",
+      "text": "What distinguishes Marketing from Selling?",
       "options": [
         "Marketing starts with customer needs and continues after sale; Selling focuses on pushing existing stock.",
         "Marketing ignores profit.",
@@ -2540,7 +2540,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Expenditure incurred on purchasing new factory machinery (₹72000) is classified as:",
+      "text": "Expenditure incurred on purchasing new factory machinery (₹72000) is classified as:",
       "options": [
         "Capital Expenditure",
         "Revenue Expenditure",
@@ -2555,7 +2555,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 12] If Net Sales = ₹72000 and Cost of Goods Sold = ₹41000, Gross Profit in Trading Account is:",
+      "text": "If Net Sales = ₹72000 and Cost of Goods Sold = ₹41000, Gross Profit in Trading Account is:",
       "options": [
         "₹31000",
         "₹113000",
@@ -2570,7 +2570,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
+      "text": "Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
       "options": [
         "Fixed Cost",
         "Variable Cost",
@@ -2585,7 +2585,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
+      "text": "Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
       "options": [
         "Selection",
         "Recruitment",
@@ -2600,7 +2600,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Which off-the-job training method simulates actual workplace machinery in a separate training room?",
+      "text": "Which off-the-job training method simulates actual workplace machinery in a separate training room?",
       "options": [
         "Vestibule training",
         "Apprenticeship",
@@ -2615,7 +2615,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
+      "text": "Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
       "options": [
         "Provident Fund (EPF)",
         "Gratuity only",
@@ -2630,7 +2630,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
+      "text": "Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
       "options": [
         "Principle of Indemnity",
         "Principle of Subrogation only",
@@ -2645,7 +2645,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Which warehouse stores imported goods until customs duty is paid by the importer?",
+      "text": "Which warehouse stores imported goods until customs duty is paid by the importer?",
       "options": [
         "Bonded Warehouse",
         "Private Warehouse",
@@ -2660,7 +2660,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 12] Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
+      "text": "Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
       "options": [
         "RTGS (Real Time Gross Settlement)",
         "NEFT",
@@ -2675,7 +2675,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 12] Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
+      "text": "Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
       "options": [
         "B2C (Business-to-Consumer)",
         "B2B",
@@ -2690,7 +2690,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 12] Which government agency registers and enforces food safety and hygiene standards in India?",
+      "text": "Which government agency registers and enforces food safety and hygiene standards in India?",
       "options": [
         "FSSAI",
         "RBI",
@@ -2705,7 +2705,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 13] Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
+      "text": "Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
       "options": [
         "Shareholders (Owners)",
         "Suppliers",
@@ -2720,7 +2720,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 13] Which stakeholders expect timely payment of invoices and repeat bulk orders?",
+      "text": "Which stakeholders expect timely payment of invoices and repeat bulk orders?",
       "options": [
         "Suppliers",
         "Employees",
@@ -2735,7 +2735,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Which pricing strategy sets a low initial price to capture mass market share quickly?",
+      "text": "Which pricing strategy sets a low initial price to capture mass market share quickly?",
       "options": [
         "Penetration pricing",
         "Price skimming",
@@ -2750,7 +2750,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 13] What distinguishes Marketing from Selling?",
+      "text": "What distinguishes Marketing from Selling?",
       "options": [
         "Marketing starts with customer needs and continues after sale; Selling focuses on pushing existing stock.",
         "Marketing ignores profit.",
@@ -2765,7 +2765,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Expenditure incurred on purchasing new factory machinery (₹74000) is classified as:",
+      "text": "Expenditure incurred on purchasing new factory machinery (₹74000) is classified as:",
       "options": [
         "Capital Expenditure",
         "Revenue Expenditure",
@@ -2780,7 +2780,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 13] If Net Sales = ₹74000 and Cost of Goods Sold = ₹42000, Gross Profit in Trading Account is:",
+      "text": "If Net Sales = ₹74000 and Cost of Goods Sold = ₹42000, Gross Profit in Trading Account is:",
       "options": [
         "₹32000",
         "₹116000",
@@ -2795,7 +2795,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
+      "text": "Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
       "options": [
         "Fixed Cost",
         "Variable Cost",
@@ -2810,7 +2810,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
+      "text": "Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
       "options": [
         "Selection",
         "Recruitment",
@@ -2825,7 +2825,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Which off-the-job training method simulates actual workplace machinery in a separate training room?",
+      "text": "Which off-the-job training method simulates actual workplace machinery in a separate training room?",
       "options": [
         "Vestibule training",
         "Apprenticeship",
@@ -2840,7 +2840,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
+      "text": "Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
       "options": [
         "Provident Fund (EPF)",
         "Gratuity only",
@@ -2855,7 +2855,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
+      "text": "Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
       "options": [
         "Principle of Indemnity",
         "Principle of Subrogation only",
@@ -2870,7 +2870,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Which warehouse stores imported goods until customs duty is paid by the importer?",
+      "text": "Which warehouse stores imported goods until customs duty is paid by the importer?",
       "options": [
         "Bonded Warehouse",
         "Private Warehouse",
@@ -2885,7 +2885,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 13] Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
+      "text": "Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
       "options": [
         "RTGS (Real Time Gross Settlement)",
         "NEFT",
@@ -2900,7 +2900,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 13] Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
+      "text": "Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
       "options": [
         "B2C (Business-to-Consumer)",
         "B2B",
@@ -2915,7 +2915,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 13] Which government agency registers and enforces food safety and hygiene standards in India?",
+      "text": "Which government agency registers and enforces food safety and hygiene standards in India?",
       "options": [
         "FSSAI",
         "RBI",
@@ -2930,7 +2930,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 14] Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
+      "text": "Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
       "options": [
         "Shareholders (Owners)",
         "Suppliers",
@@ -2945,7 +2945,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 14] Which stakeholders expect timely payment of invoices and repeat bulk orders?",
+      "text": "Which stakeholders expect timely payment of invoices and repeat bulk orders?",
       "options": [
         "Suppliers",
         "Employees",
@@ -2960,7 +2960,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Which pricing strategy sets a low initial price to capture mass market share quickly?",
+      "text": "Which pricing strategy sets a low initial price to capture mass market share quickly?",
       "options": [
         "Penetration pricing",
         "Price skimming",
@@ -2975,7 +2975,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 14] What distinguishes Marketing from Selling?",
+      "text": "What distinguishes Marketing from Selling?",
       "options": [
         "Marketing starts with customer needs and continues after sale; Selling focuses on pushing existing stock.",
         "Marketing ignores profit.",
@@ -2990,7 +2990,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Expenditure incurred on purchasing new factory machinery (₹76000) is classified as:",
+      "text": "Expenditure incurred on purchasing new factory machinery (₹76000) is classified as:",
       "options": [
         "Capital Expenditure",
         "Revenue Expenditure",
@@ -3005,7 +3005,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 14] If Net Sales = ₹76000 and Cost of Goods Sold = ₹43000, Gross Profit in Trading Account is:",
+      "text": "If Net Sales = ₹76000 and Cost of Goods Sold = ₹43000, Gross Profit in Trading Account is:",
       "options": [
         "₹33000",
         "₹119000",
@@ -3020,7 +3020,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
+      "text": "Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
       "options": [
         "Fixed Cost",
         "Variable Cost",
@@ -3035,7 +3035,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
+      "text": "Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
       "options": [
         "Selection",
         "Recruitment",
@@ -3050,7 +3050,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Which off-the-job training method simulates actual workplace machinery in a separate training room?",
+      "text": "Which off-the-job training method simulates actual workplace machinery in a separate training room?",
       "options": [
         "Vestibule training",
         "Apprenticeship",
@@ -3065,7 +3065,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
+      "text": "Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
       "options": [
         "Provident Fund (EPF)",
         "Gratuity only",
@@ -3080,7 +3080,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
+      "text": "Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
       "options": [
         "Principle of Indemnity",
         "Principle of Subrogation only",
@@ -3095,7 +3095,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Which warehouse stores imported goods until customs duty is paid by the importer?",
+      "text": "Which warehouse stores imported goods until customs duty is paid by the importer?",
       "options": [
         "Bonded Warehouse",
         "Private Warehouse",
@@ -3110,7 +3110,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 14] Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
+      "text": "Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
       "options": [
         "RTGS (Real Time Gross Settlement)",
         "NEFT",
@@ -3125,7 +3125,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 14] Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
+      "text": "Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
       "options": [
         "B2C (Business-to-Consumer)",
         "B2B",
@@ -3140,7 +3140,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 14] Which government agency registers and enforces food safety and hygiene standards in India?",
+      "text": "Which government agency registers and enforces food safety and hygiene standards in India?",
       "options": [
         "FSSAI",
         "RBI",
@@ -3155,7 +3155,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 15] Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
+      "text": "Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
       "options": [
         "Shareholders (Owners)",
         "Suppliers",
@@ -3170,7 +3170,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 15] Which stakeholders expect timely payment of invoices and repeat bulk orders?",
+      "text": "Which stakeholders expect timely payment of invoices and repeat bulk orders?",
       "options": [
         "Suppliers",
         "Employees",
@@ -3185,7 +3185,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 15] Which pricing strategy sets a low initial price to capture mass market share quickly?",
+      "text": "Which pricing strategy sets a low initial price to capture mass market share quickly?",
       "options": [
         "Penetration pricing",
         "Price skimming",
@@ -3200,7 +3200,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 15] What distinguishes Marketing from Selling?",
+      "text": "What distinguishes Marketing from Selling?",
       "options": [
         "Marketing starts with customer needs and continues after sale; Selling focuses on pushing existing stock.",
         "Marketing ignores profit.",
@@ -3215,7 +3215,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 15] Expenditure incurred on purchasing new factory machinery (₹78000) is classified as:",
+      "text": "Expenditure incurred on purchasing new factory machinery (₹78000) is classified as:",
       "options": [
         "Capital Expenditure",
         "Revenue Expenditure",
@@ -3230,7 +3230,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 15] If Net Sales = ₹78000 and Cost of Goods Sold = ₹44000, Gross Profit in Trading Account is:",
+      "text": "If Net Sales = ₹78000 and Cost of Goods Sold = ₹44000, Gross Profit in Trading Account is:",
       "options": [
         "₹34000",
         "₹122000",
@@ -3245,7 +3245,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 15] Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
+      "text": "Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
       "options": [
         "Fixed Cost",
         "Variable Cost",
@@ -3260,7 +3260,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 15] Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
+      "text": "Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
       "options": [
         "Selection",
         "Recruitment",
@@ -3275,7 +3275,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 15] Which off-the-job training method simulates actual workplace machinery in a separate training room?",
+      "text": "Which off-the-job training method simulates actual workplace machinery in a separate training room?",
       "options": [
         "Vestibule training",
         "Apprenticeship",
@@ -3290,7 +3290,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 15] Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
+      "text": "Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
       "options": [
         "Provident Fund (EPF)",
         "Gratuity only",
@@ -3305,7 +3305,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 15] Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
+      "text": "Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
       "options": [
         "Principle of Indemnity",
         "Principle of Subrogation only",
@@ -3320,7 +3320,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 15] Which warehouse stores imported goods until customs duty is paid by the importer?",
+      "text": "Which warehouse stores imported goods until customs duty is paid by the importer?",
       "options": [
         "Bonded Warehouse",
         "Private Warehouse",
@@ -3335,7 +3335,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 15] Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
+      "text": "Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
       "options": [
         "RTGS (Real Time Gross Settlement)",
         "NEFT",
@@ -3350,7 +3350,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 15] Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
+      "text": "Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
       "options": [
         "B2C (Business-to-Consumer)",
         "B2B",
@@ -3365,7 +3365,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 15] Which government agency registers and enforces food safety and hygiene standards in India?",
+      "text": "Which government agency registers and enforces food safety and hygiene standards in India?",
       "options": [
         "FSSAI",
         "RBI",
@@ -3380,7 +3380,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 16] Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
+      "text": "Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
       "options": [
         "Shareholders (Owners)",
         "Suppliers",
@@ -3395,7 +3395,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 16] Which stakeholders expect timely payment of invoices and repeat bulk orders?",
+      "text": "Which stakeholders expect timely payment of invoices and repeat bulk orders?",
       "options": [
         "Suppliers",
         "Employees",
@@ -3410,7 +3410,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 16] Which pricing strategy sets a low initial price to capture mass market share quickly?",
+      "text": "Which pricing strategy sets a low initial price to capture mass market share quickly?",
       "options": [
         "Penetration pricing",
         "Price skimming",
@@ -3425,7 +3425,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 16] What distinguishes Marketing from Selling?",
+      "text": "What distinguishes Marketing from Selling?",
       "options": [
         "Marketing starts with customer needs and continues after sale; Selling focuses on pushing existing stock.",
         "Marketing ignores profit.",
@@ -3440,7 +3440,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 16] Expenditure incurred on purchasing new factory machinery (₹80000) is classified as:",
+      "text": "Expenditure incurred on purchasing new factory machinery (₹80000) is classified as:",
       "options": [
         "Capital Expenditure",
         "Revenue Expenditure",
@@ -3455,7 +3455,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 16] If Net Sales = ₹80000 and Cost of Goods Sold = ₹45000, Gross Profit in Trading Account is:",
+      "text": "If Net Sales = ₹80000 and Cost of Goods Sold = ₹45000, Gross Profit in Trading Account is:",
       "options": [
         "₹35000",
         "₹125000",
@@ -3470,7 +3470,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 16] Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
+      "text": "Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
       "options": [
         "Fixed Cost",
         "Variable Cost",
@@ -3485,7 +3485,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 16] Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
+      "text": "Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
       "options": [
         "Selection",
         "Recruitment",
@@ -3500,7 +3500,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 16] Which off-the-job training method simulates actual workplace machinery in a separate training room?",
+      "text": "Which off-the-job training method simulates actual workplace machinery in a separate training room?",
       "options": [
         "Vestibule training",
         "Apprenticeship",
@@ -3515,7 +3515,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 16] Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
+      "text": "Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
       "options": [
         "Provident Fund (EPF)",
         "Gratuity only",
@@ -3530,7 +3530,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 16] Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
+      "text": "Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
       "options": [
         "Principle of Indemnity",
         "Principle of Subrogation only",
@@ -3545,7 +3545,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 16] Which warehouse stores imported goods until customs duty is paid by the importer?",
+      "text": "Which warehouse stores imported goods until customs duty is paid by the importer?",
       "options": [
         "Bonded Warehouse",
         "Private Warehouse",
@@ -3560,7 +3560,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 16] Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
+      "text": "Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
       "options": [
         "RTGS (Real Time Gross Settlement)",
         "NEFT",
@@ -3575,7 +3575,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 16] Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
+      "text": "Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
       "options": [
         "B2C (Business-to-Consumer)",
         "B2B",
@@ -3590,7 +3590,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 16] Which government agency registers and enforces food safety and hygiene standards in India?",
+      "text": "Which government agency registers and enforces food safety and hygiene standards in India?",
       "options": [
         "FSSAI",
         "RBI",
@@ -3605,7 +3605,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 17] Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
+      "text": "Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
       "options": [
         "Shareholders (Owners)",
         "Suppliers",
@@ -3620,7 +3620,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 17] Which stakeholders expect timely payment of invoices and repeat bulk orders?",
+      "text": "Which stakeholders expect timely payment of invoices and repeat bulk orders?",
       "options": [
         "Suppliers",
         "Employees",
@@ -3635,7 +3635,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 17] Which pricing strategy sets a low initial price to capture mass market share quickly?",
+      "text": "Which pricing strategy sets a low initial price to capture mass market share quickly?",
       "options": [
         "Penetration pricing",
         "Price skimming",
@@ -3650,7 +3650,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 17] What distinguishes Marketing from Selling?",
+      "text": "What distinguishes Marketing from Selling?",
       "options": [
         "Marketing starts with customer needs and continues after sale; Selling focuses on pushing existing stock.",
         "Marketing ignores profit.",
@@ -3665,7 +3665,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 17] Expenditure incurred on purchasing new factory machinery (₹82000) is classified as:",
+      "text": "Expenditure incurred on purchasing new factory machinery (₹82000) is classified as:",
       "options": [
         "Capital Expenditure",
         "Revenue Expenditure",
@@ -3680,7 +3680,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 17] If Net Sales = ₹82000 and Cost of Goods Sold = ₹46000, Gross Profit in Trading Account is:",
+      "text": "If Net Sales = ₹82000 and Cost of Goods Sold = ₹46000, Gross Profit in Trading Account is:",
       "options": [
         "₹36000",
         "₹128000",
@@ -3695,7 +3695,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 17] Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
+      "text": "Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
       "options": [
         "Fixed Cost",
         "Variable Cost",
@@ -3710,7 +3710,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 17] Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
+      "text": "Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
       "options": [
         "Selection",
         "Recruitment",
@@ -3725,7 +3725,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 17] Which off-the-job training method simulates actual workplace machinery in a separate training room?",
+      "text": "Which off-the-job training method simulates actual workplace machinery in a separate training room?",
       "options": [
         "Vestibule training",
         "Apprenticeship",
@@ -3740,7 +3740,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 17] Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
+      "text": "Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
       "options": [
         "Provident Fund (EPF)",
         "Gratuity only",
@@ -3755,7 +3755,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 17] Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
+      "text": "Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
       "options": [
         "Principle of Indemnity",
         "Principle of Subrogation only",
@@ -3770,7 +3770,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 17] Which warehouse stores imported goods until customs duty is paid by the importer?",
+      "text": "Which warehouse stores imported goods until customs duty is paid by the importer?",
       "options": [
         "Bonded Warehouse",
         "Private Warehouse",
@@ -3785,7 +3785,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 17] Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
+      "text": "Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
       "options": [
         "RTGS (Real Time Gross Settlement)",
         "NEFT",
@@ -3800,7 +3800,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 17] Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
+      "text": "Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
       "options": [
         "B2C (Business-to-Consumer)",
         "B2B",
@@ -3815,7 +3815,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 17] Which government agency registers and enforces food safety and hygiene standards in India?",
+      "text": "Which government agency registers and enforces food safety and hygiene standards in India?",
       "options": [
         "FSSAI",
         "RBI",
@@ -3830,7 +3830,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 18] Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
+      "text": "Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
       "options": [
         "Shareholders (Owners)",
         "Suppliers",
@@ -3845,7 +3845,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 18] Which stakeholders expect timely payment of invoices and repeat bulk orders?",
+      "text": "Which stakeholders expect timely payment of invoices and repeat bulk orders?",
       "options": [
         "Suppliers",
         "Employees",
@@ -3860,7 +3860,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 18] Which pricing strategy sets a low initial price to capture mass market share quickly?",
+      "text": "Which pricing strategy sets a low initial price to capture mass market share quickly?",
       "options": [
         "Penetration pricing",
         "Price skimming",
@@ -3875,7 +3875,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 18] What distinguishes Marketing from Selling?",
+      "text": "What distinguishes Marketing from Selling?",
       "options": [
         "Marketing starts with customer needs and continues after sale; Selling focuses on pushing existing stock.",
         "Marketing ignores profit.",
@@ -3890,7 +3890,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 18] Expenditure incurred on purchasing new factory machinery (₹84000) is classified as:",
+      "text": "Expenditure incurred on purchasing new factory machinery (₹84000) is classified as:",
       "options": [
         "Capital Expenditure",
         "Revenue Expenditure",
@@ -3905,7 +3905,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 18] If Net Sales = ₹84000 and Cost of Goods Sold = ₹47000, Gross Profit in Trading Account is:",
+      "text": "If Net Sales = ₹84000 and Cost of Goods Sold = ₹47000, Gross Profit in Trading Account is:",
       "options": [
         "₹37000",
         "₹131000",
@@ -3920,7 +3920,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 18] Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
+      "text": "Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
       "options": [
         "Fixed Cost",
         "Variable Cost",
@@ -3935,7 +3935,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 18] Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
+      "text": "Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
       "options": [
         "Selection",
         "Recruitment",
@@ -3950,7 +3950,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 18] Which off-the-job training method simulates actual workplace machinery in a separate training room?",
+      "text": "Which off-the-job training method simulates actual workplace machinery in a separate training room?",
       "options": [
         "Vestibule training",
         "Apprenticeship",
@@ -3965,7 +3965,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 18] Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
+      "text": "Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
       "options": [
         "Provident Fund (EPF)",
         "Gratuity only",
@@ -3980,7 +3980,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 18] Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
+      "text": "Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
       "options": [
         "Principle of Indemnity",
         "Principle of Subrogation only",
@@ -3995,7 +3995,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 18] Which warehouse stores imported goods until customs duty is paid by the importer?",
+      "text": "Which warehouse stores imported goods until customs duty is paid by the importer?",
       "options": [
         "Bonded Warehouse",
         "Private Warehouse",
@@ -4010,7 +4010,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 18] Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
+      "text": "Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
       "options": [
         "RTGS (Real Time Gross Settlement)",
         "NEFT",
@@ -4025,7 +4025,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 18] Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
+      "text": "Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
       "options": [
         "B2C (Business-to-Consumer)",
         "B2B",
@@ -4040,7 +4040,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 18] Which government agency registers and enforces food safety and hygiene standards in India?",
+      "text": "Which government agency registers and enforces food safety and hygiene standards in India?",
       "options": [
         "FSSAI",
         "RBI",
@@ -4055,7 +4055,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 19] Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
+      "text": "Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
       "options": [
         "Shareholders (Owners)",
         "Suppliers",
@@ -4070,7 +4070,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 19] Which stakeholders expect timely payment of invoices and repeat bulk orders?",
+      "text": "Which stakeholders expect timely payment of invoices and repeat bulk orders?",
       "options": [
         "Suppliers",
         "Employees",
@@ -4085,7 +4085,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 19] Which pricing strategy sets a low initial price to capture mass market share quickly?",
+      "text": "Which pricing strategy sets a low initial price to capture mass market share quickly?",
       "options": [
         "Penetration pricing",
         "Price skimming",
@@ -4100,7 +4100,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 19] What distinguishes Marketing from Selling?",
+      "text": "What distinguishes Marketing from Selling?",
       "options": [
         "Marketing starts with customer needs and continues after sale; Selling focuses on pushing existing stock.",
         "Marketing ignores profit.",
@@ -4115,7 +4115,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 19] Expenditure incurred on purchasing new factory machinery (₹86000) is classified as:",
+      "text": "Expenditure incurred on purchasing new factory machinery (₹86000) is classified as:",
       "options": [
         "Capital Expenditure",
         "Revenue Expenditure",
@@ -4130,7 +4130,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 19] If Net Sales = ₹86000 and Cost of Goods Sold = ₹48000, Gross Profit in Trading Account is:",
+      "text": "If Net Sales = ₹86000 and Cost of Goods Sold = ₹48000, Gross Profit in Trading Account is:",
       "options": [
         "₹38000",
         "₹134000",
@@ -4145,7 +4145,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 19] Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
+      "text": "Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
       "options": [
         "Fixed Cost",
         "Variable Cost",
@@ -4160,7 +4160,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 19] Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
+      "text": "Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
       "options": [
         "Selection",
         "Recruitment",
@@ -4175,7 +4175,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 19] Which off-the-job training method simulates actual workplace machinery in a separate training room?",
+      "text": "Which off-the-job training method simulates actual workplace machinery in a separate training room?",
       "options": [
         "Vestibule training",
         "Apprenticeship",
@@ -4190,7 +4190,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 19] Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
+      "text": "Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
       "options": [
         "Provident Fund (EPF)",
         "Gratuity only",
@@ -4205,7 +4205,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 19] Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
+      "text": "Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
       "options": [
         "Principle of Indemnity",
         "Principle of Subrogation only",
@@ -4220,7 +4220,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 19] Which warehouse stores imported goods until customs duty is paid by the importer?",
+      "text": "Which warehouse stores imported goods until customs duty is paid by the importer?",
       "options": [
         "Bonded Warehouse",
         "Private Warehouse",
@@ -4235,7 +4235,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 19] Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
+      "text": "Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
       "options": [
         "RTGS (Real Time Gross Settlement)",
         "NEFT",
@@ -4250,7 +4250,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 19] Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
+      "text": "Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
       "options": [
         "B2C (Business-to-Consumer)",
         "B2B",
@@ -4265,7 +4265,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 19] Which government agency registers and enforces food safety and hygiene standards in India?",
+      "text": "Which government agency registers and enforces food safety and hygiene standards in India?",
       "options": [
         "FSSAI",
         "RBI",
@@ -4280,7 +4280,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 20] Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
+      "text": "Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
       "options": [
         "Shareholders (Owners)",
         "Suppliers",
@@ -4295,7 +4295,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 20] Which stakeholders expect timely payment of invoices and repeat bulk orders?",
+      "text": "Which stakeholders expect timely payment of invoices and repeat bulk orders?",
       "options": [
         "Suppliers",
         "Employees",
@@ -4310,7 +4310,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 20] Which pricing strategy sets a low initial price to capture mass market share quickly?",
+      "text": "Which pricing strategy sets a low initial price to capture mass market share quickly?",
       "options": [
         "Penetration pricing",
         "Price skimming",
@@ -4325,7 +4325,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 20] What distinguishes Marketing from Selling?",
+      "text": "What distinguishes Marketing from Selling?",
       "options": [
         "Marketing starts with customer needs and continues after sale; Selling focuses on pushing existing stock.",
         "Marketing ignores profit.",
@@ -4340,7 +4340,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 20] Expenditure incurred on purchasing new factory machinery (₹88000) is classified as:",
+      "text": "Expenditure incurred on purchasing new factory machinery (₹88000) is classified as:",
       "options": [
         "Capital Expenditure",
         "Revenue Expenditure",
@@ -4355,7 +4355,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 20] If Net Sales = ₹88000 and Cost of Goods Sold = ₹49000, Gross Profit in Trading Account is:",
+      "text": "If Net Sales = ₹88000 and Cost of Goods Sold = ₹49000, Gross Profit in Trading Account is:",
       "options": [
         "₹39000",
         "₹137000",
@@ -4370,7 +4370,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 20] Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
+      "text": "Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
       "options": [
         "Fixed Cost",
         "Variable Cost",
@@ -4385,7 +4385,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 20] Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
+      "text": "Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
       "options": [
         "Selection",
         "Recruitment",
@@ -4400,7 +4400,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 20] Which off-the-job training method simulates actual workplace machinery in a separate training room?",
+      "text": "Which off-the-job training method simulates actual workplace machinery in a separate training room?",
       "options": [
         "Vestibule training",
         "Apprenticeship",
@@ -4415,7 +4415,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 20] Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
+      "text": "Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
       "options": [
         "Provident Fund (EPF)",
         "Gratuity only",
@@ -4430,7 +4430,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 20] Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
+      "text": "Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
       "options": [
         "Principle of Indemnity",
         "Principle of Subrogation only",
@@ -4445,7 +4445,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 20] Which warehouse stores imported goods until customs duty is paid by the importer?",
+      "text": "Which warehouse stores imported goods until customs duty is paid by the importer?",
       "options": [
         "Bonded Warehouse",
         "Private Warehouse",
@@ -4460,7 +4460,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 20] Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
+      "text": "Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
       "options": [
         "RTGS (Real Time Gross Settlement)",
         "NEFT",
@@ -4475,7 +4475,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 20] Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
+      "text": "Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
       "options": [
         "B2C (Business-to-Consumer)",
         "B2B",
@@ -4490,7 +4490,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 20] Which government agency registers and enforces food safety and hygiene standards in India?",
+      "text": "Which government agency registers and enforces food safety and hygiene standards in India?",
       "options": [
         "FSSAI",
         "RBI",
@@ -4505,7 +4505,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 21] Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
+      "text": "Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
       "options": [
         "Shareholders (Owners)",
         "Suppliers",
@@ -4520,7 +4520,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 21] Which stakeholders expect timely payment of invoices and repeat bulk orders?",
+      "text": "Which stakeholders expect timely payment of invoices and repeat bulk orders?",
       "options": [
         "Suppliers",
         "Employees",
@@ -4535,7 +4535,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 21] Which pricing strategy sets a low initial price to capture mass market share quickly?",
+      "text": "Which pricing strategy sets a low initial price to capture mass market share quickly?",
       "options": [
         "Penetration pricing",
         "Price skimming",
@@ -4550,7 +4550,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 21] What distinguishes Marketing from Selling?",
+      "text": "What distinguishes Marketing from Selling?",
       "options": [
         "Marketing starts with customer needs and continues after sale; Selling focuses on pushing existing stock.",
         "Marketing ignores profit.",
@@ -4565,7 +4565,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 21] Expenditure incurred on purchasing new factory machinery (₹90000) is classified as:",
+      "text": "Expenditure incurred on purchasing new factory machinery (₹90000) is classified as:",
       "options": [
         "Capital Expenditure",
         "Revenue Expenditure",
@@ -4580,7 +4580,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 21] If Net Sales = ₹90000 and Cost of Goods Sold = ₹50000, Gross Profit in Trading Account is:",
+      "text": "If Net Sales = ₹90000 and Cost of Goods Sold = ₹50000, Gross Profit in Trading Account is:",
       "options": [
         "₹40000",
         "₹140000",
@@ -4595,7 +4595,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 21] Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
+      "text": "Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
       "options": [
         "Fixed Cost",
         "Variable Cost",
@@ -4610,7 +4610,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 21] Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
+      "text": "Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
       "options": [
         "Selection",
         "Recruitment",
@@ -4625,7 +4625,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 21] Which off-the-job training method simulates actual workplace machinery in a separate training room?",
+      "text": "Which off-the-job training method simulates actual workplace machinery in a separate training room?",
       "options": [
         "Vestibule training",
         "Apprenticeship",
@@ -4640,7 +4640,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 21] Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
+      "text": "Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
       "options": [
         "Provident Fund (EPF)",
         "Gratuity only",
@@ -4655,7 +4655,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 21] Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
+      "text": "Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
       "options": [
         "Principle of Indemnity",
         "Principle of Subrogation only",
@@ -4670,7 +4670,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 21] Which warehouse stores imported goods until customs duty is paid by the importer?",
+      "text": "Which warehouse stores imported goods until customs duty is paid by the importer?",
       "options": [
         "Bonded Warehouse",
         "Private Warehouse",
@@ -4685,7 +4685,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 21] Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
+      "text": "Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
       "options": [
         "RTGS (Real Time Gross Settlement)",
         "NEFT",
@@ -4700,7 +4700,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 21] Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
+      "text": "Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
       "options": [
         "B2C (Business-to-Consumer)",
         "B2B",
@@ -4715,7 +4715,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 21] Which government agency registers and enforces food safety and hygiene standards in India?",
+      "text": "Which government agency registers and enforces food safety and hygiene standards in India?",
       "options": [
         "FSSAI",
         "RBI",
@@ -4730,7 +4730,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 22] Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
+      "text": "Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
       "options": [
         "Shareholders (Owners)",
         "Suppliers",
@@ -4745,7 +4745,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 22] Which stakeholders expect timely payment of invoices and repeat bulk orders?",
+      "text": "Which stakeholders expect timely payment of invoices and repeat bulk orders?",
       "options": [
         "Suppliers",
         "Employees",
@@ -4760,7 +4760,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 22] Which pricing strategy sets a low initial price to capture mass market share quickly?",
+      "text": "Which pricing strategy sets a low initial price to capture mass market share quickly?",
       "options": [
         "Penetration pricing",
         "Price skimming",
@@ -4775,7 +4775,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 22] What distinguishes Marketing from Selling?",
+      "text": "What distinguishes Marketing from Selling?",
       "options": [
         "Marketing starts with customer needs and continues after sale; Selling focuses on pushing existing stock.",
         "Marketing ignores profit.",
@@ -4790,7 +4790,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 22] Expenditure incurred on purchasing new factory machinery (₹92000) is classified as:",
+      "text": "Expenditure incurred on purchasing new factory machinery (₹92000) is classified as:",
       "options": [
         "Capital Expenditure",
         "Revenue Expenditure",
@@ -4805,7 +4805,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 22] If Net Sales = ₹92000 and Cost of Goods Sold = ₹51000, Gross Profit in Trading Account is:",
+      "text": "If Net Sales = ₹92000 and Cost of Goods Sold = ₹51000, Gross Profit in Trading Account is:",
       "options": [
         "₹41000",
         "₹143000",
@@ -4820,7 +4820,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 22] Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
+      "text": "Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
       "options": [
         "Fixed Cost",
         "Variable Cost",
@@ -4835,7 +4835,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 22] Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
+      "text": "Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
       "options": [
         "Selection",
         "Recruitment",
@@ -4850,7 +4850,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 22] Which off-the-job training method simulates actual workplace machinery in a separate training room?",
+      "text": "Which off-the-job training method simulates actual workplace machinery in a separate training room?",
       "options": [
         "Vestibule training",
         "Apprenticeship",
@@ -4865,7 +4865,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 22] Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
+      "text": "Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
       "options": [
         "Provident Fund (EPF)",
         "Gratuity only",
@@ -4880,7 +4880,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 22] Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
+      "text": "Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
       "options": [
         "Principle of Indemnity",
         "Principle of Subrogation only",
@@ -4895,7 +4895,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 22] Which warehouse stores imported goods until customs duty is paid by the importer?",
+      "text": "Which warehouse stores imported goods until customs duty is paid by the importer?",
       "options": [
         "Bonded Warehouse",
         "Private Warehouse",
@@ -4910,7 +4910,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 22] Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
+      "text": "Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
       "options": [
         "RTGS (Real Time Gross Settlement)",
         "NEFT",
@@ -4925,7 +4925,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 22] Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
+      "text": "Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
       "options": [
         "B2C (Business-to-Consumer)",
         "B2B",
@@ -4940,7 +4940,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 22] Which government agency registers and enforces food safety and hygiene standards in India?",
+      "text": "Which government agency registers and enforces food safety and hygiene standards in India?",
       "options": [
         "FSSAI",
         "RBI",
@@ -4955,7 +4955,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 23] Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
+      "text": "Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
       "options": [
         "Shareholders (Owners)",
         "Suppliers",
@@ -4970,7 +4970,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 23] Which stakeholders expect timely payment of invoices and repeat bulk orders?",
+      "text": "Which stakeholders expect timely payment of invoices and repeat bulk orders?",
       "options": [
         "Suppliers",
         "Employees",
@@ -4985,7 +4985,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 23] Which pricing strategy sets a low initial price to capture mass market share quickly?",
+      "text": "Which pricing strategy sets a low initial price to capture mass market share quickly?",
       "options": [
         "Penetration pricing",
         "Price skimming",
@@ -5000,7 +5000,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 23] What distinguishes Marketing from Selling?",
+      "text": "What distinguishes Marketing from Selling?",
       "options": [
         "Marketing starts with customer needs and continues after sale; Selling focuses on pushing existing stock.",
         "Marketing ignores profit.",
@@ -5015,7 +5015,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 23] Expenditure incurred on purchasing new factory machinery (₹94000) is classified as:",
+      "text": "Expenditure incurred on purchasing new factory machinery (₹94000) is classified as:",
       "options": [
         "Capital Expenditure",
         "Revenue Expenditure",
@@ -5030,7 +5030,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 23] If Net Sales = ₹94000 and Cost of Goods Sold = ₹52000, Gross Profit in Trading Account is:",
+      "text": "If Net Sales = ₹94000 and Cost of Goods Sold = ₹52000, Gross Profit in Trading Account is:",
       "options": [
         "₹42000",
         "₹146000",
@@ -5045,7 +5045,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 23] Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
+      "text": "Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
       "options": [
         "Fixed Cost",
         "Variable Cost",
@@ -5060,7 +5060,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 23] Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
+      "text": "Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
       "options": [
         "Selection",
         "Recruitment",
@@ -5075,7 +5075,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 23] Which off-the-job training method simulates actual workplace machinery in a separate training room?",
+      "text": "Which off-the-job training method simulates actual workplace machinery in a separate training room?",
       "options": [
         "Vestibule training",
         "Apprenticeship",
@@ -5090,7 +5090,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 23] Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
+      "text": "Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
       "options": [
         "Provident Fund (EPF)",
         "Gratuity only",
@@ -5105,7 +5105,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 23] Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
+      "text": "Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
       "options": [
         "Principle of Indemnity",
         "Principle of Subrogation only",
@@ -5120,7 +5120,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 23] Which warehouse stores imported goods until customs duty is paid by the importer?",
+      "text": "Which warehouse stores imported goods until customs duty is paid by the importer?",
       "options": [
         "Bonded Warehouse",
         "Private Warehouse",
@@ -5135,7 +5135,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 23] Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
+      "text": "Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
       "options": [
         "RTGS (Real Time Gross Settlement)",
         "NEFT",
@@ -5150,7 +5150,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 23] Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
+      "text": "Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
       "options": [
         "B2C (Business-to-Consumer)",
         "B2B",
@@ -5165,7 +5165,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 23] Which government agency registers and enforces food safety and hygiene standards in India?",
+      "text": "Which government agency registers and enforces food safety and hygiene standards in India?",
       "options": [
         "FSSAI",
         "RBI",
@@ -5180,7 +5180,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 24] Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
+      "text": "Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
       "options": [
         "Shareholders (Owners)",
         "Suppliers",
@@ -5195,7 +5195,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 24] Which stakeholders expect timely payment of invoices and repeat bulk orders?",
+      "text": "Which stakeholders expect timely payment of invoices and repeat bulk orders?",
       "options": [
         "Suppliers",
         "Employees",
@@ -5210,7 +5210,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 24] Which pricing strategy sets a low initial price to capture mass market share quickly?",
+      "text": "Which pricing strategy sets a low initial price to capture mass market share quickly?",
       "options": [
         "Penetration pricing",
         "Price skimming",
@@ -5225,7 +5225,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 24] What distinguishes Marketing from Selling?",
+      "text": "What distinguishes Marketing from Selling?",
       "options": [
         "Marketing starts with customer needs and continues after sale; Selling focuses on pushing existing stock.",
         "Marketing ignores profit.",
@@ -5240,7 +5240,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 24] Expenditure incurred on purchasing new factory machinery (₹96000) is classified as:",
+      "text": "Expenditure incurred on purchasing new factory machinery (₹96000) is classified as:",
       "options": [
         "Capital Expenditure",
         "Revenue Expenditure",
@@ -5255,7 +5255,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 24] If Net Sales = ₹96000 and Cost of Goods Sold = ₹53000, Gross Profit in Trading Account is:",
+      "text": "If Net Sales = ₹96000 and Cost of Goods Sold = ₹53000, Gross Profit in Trading Account is:",
       "options": [
         "₹43000",
         "₹149000",
@@ -5270,7 +5270,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 24] Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
+      "text": "Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
       "options": [
         "Fixed Cost",
         "Variable Cost",
@@ -5285,7 +5285,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 24] Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
+      "text": "Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
       "options": [
         "Selection",
         "Recruitment",
@@ -5300,7 +5300,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 24] Which off-the-job training method simulates actual workplace machinery in a separate training room?",
+      "text": "Which off-the-job training method simulates actual workplace machinery in a separate training room?",
       "options": [
         "Vestibule training",
         "Apprenticeship",
@@ -5315,7 +5315,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 24] Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
+      "text": "Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
       "options": [
         "Provident Fund (EPF)",
         "Gratuity only",
@@ -5330,7 +5330,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 24] Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
+      "text": "Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
       "options": [
         "Principle of Indemnity",
         "Principle of Subrogation only",
@@ -5345,7 +5345,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 24] Which warehouse stores imported goods until customs duty is paid by the importer?",
+      "text": "Which warehouse stores imported goods until customs duty is paid by the importer?",
       "options": [
         "Bonded Warehouse",
         "Private Warehouse",
@@ -5360,7 +5360,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 24] Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
+      "text": "Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
       "options": [
         "RTGS (Real Time Gross Settlement)",
         "NEFT",
@@ -5375,7 +5375,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 24] Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
+      "text": "Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
       "options": [
         "B2C (Business-to-Consumer)",
         "B2B",
@@ -5390,7 +5390,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 24] Which government agency registers and enforces food safety and hygiene standards in India?",
+      "text": "Which government agency registers and enforces food safety and hygiene standards in India?",
       "options": [
         "FSSAI",
         "RBI",
@@ -5405,7 +5405,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 25] Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
+      "text": "Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
       "options": [
         "Shareholders (Owners)",
         "Suppliers",
@@ -5420,7 +5420,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 25] Which stakeholders expect timely payment of invoices and repeat bulk orders?",
+      "text": "Which stakeholders expect timely payment of invoices and repeat bulk orders?",
       "options": [
         "Suppliers",
         "Employees",
@@ -5435,7 +5435,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 25] Which pricing strategy sets a low initial price to capture mass market share quickly?",
+      "text": "Which pricing strategy sets a low initial price to capture mass market share quickly?",
       "options": [
         "Penetration pricing",
         "Price skimming",
@@ -5450,7 +5450,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 25] What distinguishes Marketing from Selling?",
+      "text": "What distinguishes Marketing from Selling?",
       "options": [
         "Marketing starts with customer needs and continues after sale; Selling focuses on pushing existing stock.",
         "Marketing ignores profit.",
@@ -5465,7 +5465,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 25] Expenditure incurred on purchasing new factory machinery (₹98000) is classified as:",
+      "text": "Expenditure incurred on purchasing new factory machinery (₹98000) is classified as:",
       "options": [
         "Capital Expenditure",
         "Revenue Expenditure",
@@ -5480,7 +5480,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 25] If Net Sales = ₹98000 and Cost of Goods Sold = ₹54000, Gross Profit in Trading Account is:",
+      "text": "If Net Sales = ₹98000 and Cost of Goods Sold = ₹54000, Gross Profit in Trading Account is:",
       "options": [
         "₹44000",
         "₹152000",
@@ -5495,7 +5495,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 25] Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
+      "text": "Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
       "options": [
         "Fixed Cost",
         "Variable Cost",
@@ -5510,7 +5510,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 25] Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
+      "text": "Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
       "options": [
         "Selection",
         "Recruitment",
@@ -5525,7 +5525,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 25] Which off-the-job training method simulates actual workplace machinery in a separate training room?",
+      "text": "Which off-the-job training method simulates actual workplace machinery in a separate training room?",
       "options": [
         "Vestibule training",
         "Apprenticeship",
@@ -5540,7 +5540,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 25] Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
+      "text": "Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
       "options": [
         "Provident Fund (EPF)",
         "Gratuity only",
@@ -5555,7 +5555,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 25] Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
+      "text": "Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
       "options": [
         "Principle of Indemnity",
         "Principle of Subrogation only",
@@ -5570,7 +5570,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 25] Which warehouse stores imported goods until customs duty is paid by the importer?",
+      "text": "Which warehouse stores imported goods until customs duty is paid by the importer?",
       "options": [
         "Bonded Warehouse",
         "Private Warehouse",
@@ -5585,7 +5585,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 25] Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
+      "text": "Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
       "options": [
         "RTGS (Real Time Gross Settlement)",
         "NEFT",
@@ -5600,7 +5600,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 25] Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
+      "text": "Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
       "options": [
         "B2C (Business-to-Consumer)",
         "B2B",
@@ -5615,7 +5615,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 25] Which government agency registers and enforces food safety and hygiene standards in India?",
+      "text": "Which government agency registers and enforces food safety and hygiene standards in India?",
       "options": [
         "FSSAI",
         "RBI",
@@ -5630,7 +5630,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 26] Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
+      "text": "Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
       "options": [
         "Shareholders (Owners)",
         "Suppliers",
@@ -5645,7 +5645,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 26] Which stakeholders expect timely payment of invoices and repeat bulk orders?",
+      "text": "Which stakeholders expect timely payment of invoices and repeat bulk orders?",
       "options": [
         "Suppliers",
         "Employees",
@@ -5660,7 +5660,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 26] Which pricing strategy sets a low initial price to capture mass market share quickly?",
+      "text": "Which pricing strategy sets a low initial price to capture mass market share quickly?",
       "options": [
         "Penetration pricing",
         "Price skimming",
@@ -5675,7 +5675,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 26] What distinguishes Marketing from Selling?",
+      "text": "What distinguishes Marketing from Selling?",
       "options": [
         "Marketing starts with customer needs and continues after sale; Selling focuses on pushing existing stock.",
         "Marketing ignores profit.",
@@ -5690,7 +5690,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 26] Expenditure incurred on purchasing new factory machinery (₹100000) is classified as:",
+      "text": "Expenditure incurred on purchasing new factory machinery (₹100000) is classified as:",
       "options": [
         "Capital Expenditure",
         "Revenue Expenditure",
@@ -5705,7 +5705,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 26] If Net Sales = ₹100000 and Cost of Goods Sold = ₹55000, Gross Profit in Trading Account is:",
+      "text": "If Net Sales = ₹100000 and Cost of Goods Sold = ₹55000, Gross Profit in Trading Account is:",
       "options": [
         "₹45000",
         "₹155000",
@@ -5720,7 +5720,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 26] Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
+      "text": "Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
       "options": [
         "Fixed Cost",
         "Variable Cost",
@@ -5735,7 +5735,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 26] Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
+      "text": "Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
       "options": [
         "Selection",
         "Recruitment",
@@ -5750,7 +5750,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 26] Which off-the-job training method simulates actual workplace machinery in a separate training room?",
+      "text": "Which off-the-job training method simulates actual workplace machinery in a separate training room?",
       "options": [
         "Vestibule training",
         "Apprenticeship",
@@ -5765,7 +5765,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 26] Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
+      "text": "Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
       "options": [
         "Provident Fund (EPF)",
         "Gratuity only",
@@ -5780,7 +5780,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 26] Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
+      "text": "Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
       "options": [
         "Principle of Indemnity",
         "Principle of Subrogation only",
@@ -5795,7 +5795,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 26] Which warehouse stores imported goods until customs duty is paid by the importer?",
+      "text": "Which warehouse stores imported goods until customs duty is paid by the importer?",
       "options": [
         "Bonded Warehouse",
         "Private Warehouse",
@@ -5810,7 +5810,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 26] Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
+      "text": "Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
       "options": [
         "RTGS (Real Time Gross Settlement)",
         "NEFT",
@@ -5825,7 +5825,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 26] Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
+      "text": "Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
       "options": [
         "B2C (Business-to-Consumer)",
         "B2B",
@@ -5840,7 +5840,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 26] Which government agency registers and enforces food safety and hygiene standards in India?",
+      "text": "Which government agency registers and enforces food safety and hygiene standards in India?",
       "options": [
         "FSSAI",
         "RBI",
@@ -5855,7 +5855,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 27] Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
+      "text": "Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
       "options": [
         "Shareholders (Owners)",
         "Suppliers",
@@ -5870,7 +5870,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 27] Which stakeholders expect timely payment of invoices and repeat bulk orders?",
+      "text": "Which stakeholders expect timely payment of invoices and repeat bulk orders?",
       "options": [
         "Suppliers",
         "Employees",
@@ -5885,7 +5885,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 27] Which pricing strategy sets a low initial price to capture mass market share quickly?",
+      "text": "Which pricing strategy sets a low initial price to capture mass market share quickly?",
       "options": [
         "Penetration pricing",
         "Price skimming",
@@ -5900,7 +5900,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 27] What distinguishes Marketing from Selling?",
+      "text": "What distinguishes Marketing from Selling?",
       "options": [
         "Marketing starts with customer needs and continues after sale; Selling focuses on pushing existing stock.",
         "Marketing ignores profit.",
@@ -5915,7 +5915,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 27] Expenditure incurred on purchasing new factory machinery (₹102000) is classified as:",
+      "text": "Expenditure incurred on purchasing new factory machinery (₹102000) is classified as:",
       "options": [
         "Capital Expenditure",
         "Revenue Expenditure",
@@ -5930,7 +5930,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 27] If Net Sales = ₹102000 and Cost of Goods Sold = ₹56000, Gross Profit in Trading Account is:",
+      "text": "If Net Sales = ₹102000 and Cost of Goods Sold = ₹56000, Gross Profit in Trading Account is:",
       "options": [
         "₹46000",
         "₹158000",
@@ -5945,7 +5945,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 27] Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
+      "text": "Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
       "options": [
         "Fixed Cost",
         "Variable Cost",
@@ -5960,7 +5960,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 27] Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
+      "text": "Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
       "options": [
         "Selection",
         "Recruitment",
@@ -5975,7 +5975,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 27] Which off-the-job training method simulates actual workplace machinery in a separate training room?",
+      "text": "Which off-the-job training method simulates actual workplace machinery in a separate training room?",
       "options": [
         "Vestibule training",
         "Apprenticeship",
@@ -5990,7 +5990,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 27] Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
+      "text": "Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
       "options": [
         "Provident Fund (EPF)",
         "Gratuity only",
@@ -6005,7 +6005,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 27] Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
+      "text": "Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
       "options": [
         "Principle of Indemnity",
         "Principle of Subrogation only",
@@ -6020,7 +6020,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 27] Which warehouse stores imported goods until customs duty is paid by the importer?",
+      "text": "Which warehouse stores imported goods until customs duty is paid by the importer?",
       "options": [
         "Bonded Warehouse",
         "Private Warehouse",
@@ -6035,7 +6035,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 27] Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
+      "text": "Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
       "options": [
         "RTGS (Real Time Gross Settlement)",
         "NEFT",
@@ -6050,7 +6050,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 27] Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
+      "text": "Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
       "options": [
         "B2C (Business-to-Consumer)",
         "B2B",
@@ -6065,7 +6065,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 27] Which government agency registers and enforces food safety and hygiene standards in India?",
+      "text": "Which government agency registers and enforces food safety and hygiene standards in India?",
       "options": [
         "FSSAI",
         "RBI",
@@ -6080,7 +6080,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 28] Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
+      "text": "Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
       "options": [
         "Shareholders (Owners)",
         "Suppliers",
@@ -6095,7 +6095,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 28] Which stakeholders expect timely payment of invoices and repeat bulk orders?",
+      "text": "Which stakeholders expect timely payment of invoices and repeat bulk orders?",
       "options": [
         "Suppliers",
         "Employees",
@@ -6110,7 +6110,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 28] Which pricing strategy sets a low initial price to capture mass market share quickly?",
+      "text": "Which pricing strategy sets a low initial price to capture mass market share quickly?",
       "options": [
         "Penetration pricing",
         "Price skimming",
@@ -6125,7 +6125,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 28] What distinguishes Marketing from Selling?",
+      "text": "What distinguishes Marketing from Selling?",
       "options": [
         "Marketing starts with customer needs and continues after sale; Selling focuses on pushing existing stock.",
         "Marketing ignores profit.",
@@ -6140,7 +6140,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 28] Expenditure incurred on purchasing new factory machinery (₹104000) is classified as:",
+      "text": "Expenditure incurred on purchasing new factory machinery (₹104000) is classified as:",
       "options": [
         "Capital Expenditure",
         "Revenue Expenditure",
@@ -6155,7 +6155,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 28] If Net Sales = ₹104000 and Cost of Goods Sold = ₹57000, Gross Profit in Trading Account is:",
+      "text": "If Net Sales = ₹104000 and Cost of Goods Sold = ₹57000, Gross Profit in Trading Account is:",
       "options": [
         "₹47000",
         "₹161000",
@@ -6170,7 +6170,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 28] Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
+      "text": "Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
       "options": [
         "Fixed Cost",
         "Variable Cost",
@@ -6185,7 +6185,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 28] Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
+      "text": "Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
       "options": [
         "Selection",
         "Recruitment",
@@ -6200,7 +6200,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 28] Which off-the-job training method simulates actual workplace machinery in a separate training room?",
+      "text": "Which off-the-job training method simulates actual workplace machinery in a separate training room?",
       "options": [
         "Vestibule training",
         "Apprenticeship",
@@ -6215,7 +6215,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 28] Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
+      "text": "Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
       "options": [
         "Provident Fund (EPF)",
         "Gratuity only",
@@ -6230,7 +6230,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 28] Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
+      "text": "Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
       "options": [
         "Principle of Indemnity",
         "Principle of Subrogation only",
@@ -6245,7 +6245,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 28] Which warehouse stores imported goods until customs duty is paid by the importer?",
+      "text": "Which warehouse stores imported goods until customs duty is paid by the importer?",
       "options": [
         "Bonded Warehouse",
         "Private Warehouse",
@@ -6260,7 +6260,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 28] Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
+      "text": "Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
       "options": [
         "RTGS (Real Time Gross Settlement)",
         "NEFT",
@@ -6275,7 +6275,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 28] Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
+      "text": "Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
       "options": [
         "B2C (Business-to-Consumer)",
         "B2B",
@@ -6290,7 +6290,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 28] Which government agency registers and enforces food safety and hygiene standards in India?",
+      "text": "Which government agency registers and enforces food safety and hygiene standards in India?",
       "options": [
         "FSSAI",
         "RBI",
@@ -6305,7 +6305,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 29] Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
+      "text": "Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
       "options": [
         "Shareholders (Owners)",
         "Suppliers",
@@ -6320,7 +6320,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 29] Which stakeholders expect timely payment of invoices and repeat bulk orders?",
+      "text": "Which stakeholders expect timely payment of invoices and repeat bulk orders?",
       "options": [
         "Suppliers",
         "Employees",
@@ -6335,7 +6335,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 29] Which pricing strategy sets a low initial price to capture mass market share quickly?",
+      "text": "Which pricing strategy sets a low initial price to capture mass market share quickly?",
       "options": [
         "Penetration pricing",
         "Price skimming",
@@ -6350,7 +6350,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 29] What distinguishes Marketing from Selling?",
+      "text": "What distinguishes Marketing from Selling?",
       "options": [
         "Marketing starts with customer needs and continues after sale; Selling focuses on pushing existing stock.",
         "Marketing ignores profit.",
@@ -6365,7 +6365,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 29] Expenditure incurred on purchasing new factory machinery (₹106000) is classified as:",
+      "text": "Expenditure incurred on purchasing new factory machinery (₹106000) is classified as:",
       "options": [
         "Capital Expenditure",
         "Revenue Expenditure",
@@ -6380,7 +6380,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 29] If Net Sales = ₹106000 and Cost of Goods Sold = ₹58000, Gross Profit in Trading Account is:",
+      "text": "If Net Sales = ₹106000 and Cost of Goods Sold = ₹58000, Gross Profit in Trading Account is:",
       "options": [
         "₹48000",
         "₹164000",
@@ -6395,7 +6395,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 29] Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
+      "text": "Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
       "options": [
         "Fixed Cost",
         "Variable Cost",
@@ -6410,7 +6410,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 29] Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
+      "text": "Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
       "options": [
         "Selection",
         "Recruitment",
@@ -6425,7 +6425,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 29] Which off-the-job training method simulates actual workplace machinery in a separate training room?",
+      "text": "Which off-the-job training method simulates actual workplace machinery in a separate training room?",
       "options": [
         "Vestibule training",
         "Apprenticeship",
@@ -6440,7 +6440,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 29] Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
+      "text": "Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
       "options": [
         "Provident Fund (EPF)",
         "Gratuity only",
@@ -6455,7 +6455,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 29] Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
+      "text": "Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
       "options": [
         "Principle of Indemnity",
         "Principle of Subrogation only",
@@ -6470,7 +6470,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 29] Which warehouse stores imported goods until customs duty is paid by the importer?",
+      "text": "Which warehouse stores imported goods until customs duty is paid by the importer?",
       "options": [
         "Bonded Warehouse",
         "Private Warehouse",
@@ -6485,7 +6485,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 29] Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
+      "text": "Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
       "options": [
         "RTGS (Real Time Gross Settlement)",
         "NEFT",
@@ -6500,7 +6500,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 29] Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
+      "text": "Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
       "options": [
         "B2C (Business-to-Consumer)",
         "B2B",
@@ -6515,7 +6515,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 29] Which government agency registers and enforces food safety and hygiene standards in India?",
+      "text": "Which government agency registers and enforces food safety and hygiene standards in India?",
       "options": [
         "FSSAI",
         "RBI",
@@ -6530,7 +6530,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 30] Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
+      "text": "Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
       "options": [
         "Shareholders (Owners)",
         "Suppliers",
@@ -6545,7 +6545,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 30] Which stakeholders expect timely payment of invoices and repeat bulk orders?",
+      "text": "Which stakeholders expect timely payment of invoices and repeat bulk orders?",
       "options": [
         "Suppliers",
         "Employees",
@@ -6560,7 +6560,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 30] Which pricing strategy sets a low initial price to capture mass market share quickly?",
+      "text": "Which pricing strategy sets a low initial price to capture mass market share quickly?",
       "options": [
         "Penetration pricing",
         "Price skimming",
@@ -6575,7 +6575,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 30] What distinguishes Marketing from Selling?",
+      "text": "What distinguishes Marketing from Selling?",
       "options": [
         "Marketing starts with customer needs and continues after sale; Selling focuses on pushing existing stock.",
         "Marketing ignores profit.",
@@ -6590,7 +6590,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 30] Expenditure incurred on purchasing new factory machinery (₹108000) is classified as:",
+      "text": "Expenditure incurred on purchasing new factory machinery (₹108000) is classified as:",
       "options": [
         "Capital Expenditure",
         "Revenue Expenditure",
@@ -6605,7 +6605,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 30] If Net Sales = ₹108000 and Cost of Goods Sold = ₹59000, Gross Profit in Trading Account is:",
+      "text": "If Net Sales = ₹108000 and Cost of Goods Sold = ₹59000, Gross Profit in Trading Account is:",
       "options": [
         "₹49000",
         "₹167000",
@@ -6620,7 +6620,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 30] Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
+      "text": "Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
       "options": [
         "Fixed Cost",
         "Variable Cost",
@@ -6635,7 +6635,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 30] Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
+      "text": "Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
       "options": [
         "Selection",
         "Recruitment",
@@ -6650,7 +6650,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 30] Which off-the-job training method simulates actual workplace machinery in a separate training room?",
+      "text": "Which off-the-job training method simulates actual workplace machinery in a separate training room?",
       "options": [
         "Vestibule training",
         "Apprenticeship",
@@ -6665,7 +6665,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 30] Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
+      "text": "Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
       "options": [
         "Provident Fund (EPF)",
         "Gratuity only",
@@ -6680,7 +6680,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 30] Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
+      "text": "Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
       "options": [
         "Principle of Indemnity",
         "Principle of Subrogation only",
@@ -6695,7 +6695,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 30] Which warehouse stores imported goods until customs duty is paid by the importer?",
+      "text": "Which warehouse stores imported goods until customs duty is paid by the importer?",
       "options": [
         "Bonded Warehouse",
         "Private Warehouse",
@@ -6710,7 +6710,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 30] Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
+      "text": "Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
       "options": [
         "RTGS (Real Time Gross Settlement)",
         "NEFT",
@@ -6725,7 +6725,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 30] Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
+      "text": "Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
       "options": [
         "B2C (Business-to-Consumer)",
         "B2B",
@@ -6740,7 +6740,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 30] Which government agency registers and enforces food safety and hygiene standards in India?",
+      "text": "Which government agency registers and enforces food safety and hygiene standards in India?",
       "options": [
         "FSSAI",
         "RBI",
@@ -6755,7 +6755,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 31] Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
+      "text": "Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
       "options": [
         "Shareholders (Owners)",
         "Suppliers",
@@ -6770,7 +6770,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 31] Which stakeholders expect timely payment of invoices and repeat bulk orders?",
+      "text": "Which stakeholders expect timely payment of invoices and repeat bulk orders?",
       "options": [
         "Suppliers",
         "Employees",
@@ -6785,7 +6785,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 31] Which pricing strategy sets a low initial price to capture mass market share quickly?",
+      "text": "Which pricing strategy sets a low initial price to capture mass market share quickly?",
       "options": [
         "Penetration pricing",
         "Price skimming",
@@ -6800,7 +6800,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 31] What distinguishes Marketing from Selling?",
+      "text": "What distinguishes Marketing from Selling?",
       "options": [
         "Marketing starts with customer needs and continues after sale; Selling focuses on pushing existing stock.",
         "Marketing ignores profit.",
@@ -6815,7 +6815,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 31] Expenditure incurred on purchasing new factory machinery (₹110000) is classified as:",
+      "text": "Expenditure incurred on purchasing new factory machinery (₹110000) is classified as:",
       "options": [
         "Capital Expenditure",
         "Revenue Expenditure",
@@ -6830,7 +6830,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 31] If Net Sales = ₹110000 and Cost of Goods Sold = ₹60000, Gross Profit in Trading Account is:",
+      "text": "If Net Sales = ₹110000 and Cost of Goods Sold = ₹60000, Gross Profit in Trading Account is:",
       "options": [
         "₹50000",
         "₹170000",
@@ -6845,7 +6845,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 31] Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
+      "text": "Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
       "options": [
         "Fixed Cost",
         "Variable Cost",
@@ -6860,7 +6860,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 31] Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
+      "text": "Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
       "options": [
         "Selection",
         "Recruitment",
@@ -6875,7 +6875,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 31] Which off-the-job training method simulates actual workplace machinery in a separate training room?",
+      "text": "Which off-the-job training method simulates actual workplace machinery in a separate training room?",
       "options": [
         "Vestibule training",
         "Apprenticeship",
@@ -6890,7 +6890,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 31] Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
+      "text": "Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
       "options": [
         "Provident Fund (EPF)",
         "Gratuity only",
@@ -6905,7 +6905,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 31] Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
+      "text": "Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
       "options": [
         "Principle of Indemnity",
         "Principle of Subrogation only",
@@ -6920,7 +6920,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 31] Which warehouse stores imported goods until customs duty is paid by the importer?",
+      "text": "Which warehouse stores imported goods until customs duty is paid by the importer?",
       "options": [
         "Bonded Warehouse",
         "Private Warehouse",
@@ -6935,7 +6935,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 31] Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
+      "text": "Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
       "options": [
         "RTGS (Real Time Gross Settlement)",
         "NEFT",
@@ -6950,7 +6950,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 31] Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
+      "text": "Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
       "options": [
         "B2C (Business-to-Consumer)",
         "B2B",
@@ -6965,7 +6965,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 31] Which government agency registers and enforces food safety and hygiene standards in India?",
+      "text": "Which government agency registers and enforces food safety and hygiene standards in India?",
       "options": [
         "FSSAI",
         "RBI",
@@ -6980,7 +6980,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 32] Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
+      "text": "Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
       "options": [
         "Shareholders (Owners)",
         "Suppliers",
@@ -6995,7 +6995,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 32] Which stakeholders expect timely payment of invoices and repeat bulk orders?",
+      "text": "Which stakeholders expect timely payment of invoices and repeat bulk orders?",
       "options": [
         "Suppliers",
         "Employees",
@@ -7010,7 +7010,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 32] Which pricing strategy sets a low initial price to capture mass market share quickly?",
+      "text": "Which pricing strategy sets a low initial price to capture mass market share quickly?",
       "options": [
         "Penetration pricing",
         "Price skimming",
@@ -7025,7 +7025,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 32] What distinguishes Marketing from Selling?",
+      "text": "What distinguishes Marketing from Selling?",
       "options": [
         "Marketing starts with customer needs and continues after sale; Selling focuses on pushing existing stock.",
         "Marketing ignores profit.",
@@ -7040,7 +7040,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 32] Expenditure incurred on purchasing new factory machinery (₹112000) is classified as:",
+      "text": "Expenditure incurred on purchasing new factory machinery (₹112000) is classified as:",
       "options": [
         "Capital Expenditure",
         "Revenue Expenditure",
@@ -7055,7 +7055,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 32] If Net Sales = ₹112000 and Cost of Goods Sold = ₹61000, Gross Profit in Trading Account is:",
+      "text": "If Net Sales = ₹112000 and Cost of Goods Sold = ₹61000, Gross Profit in Trading Account is:",
       "options": [
         "₹51000",
         "₹173000",
@@ -7070,7 +7070,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 32] Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
+      "text": "Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
       "options": [
         "Fixed Cost",
         "Variable Cost",
@@ -7085,7 +7085,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 32] Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
+      "text": "Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
       "options": [
         "Selection",
         "Recruitment",
@@ -7100,7 +7100,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 32] Which off-the-job training method simulates actual workplace machinery in a separate training room?",
+      "text": "Which off-the-job training method simulates actual workplace machinery in a separate training room?",
       "options": [
         "Vestibule training",
         "Apprenticeship",
@@ -7115,7 +7115,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 32] Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
+      "text": "Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
       "options": [
         "Provident Fund (EPF)",
         "Gratuity only",
@@ -7130,7 +7130,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 32] Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
+      "text": "Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
       "options": [
         "Principle of Indemnity",
         "Principle of Subrogation only",
@@ -7145,7 +7145,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 32] Which warehouse stores imported goods until customs duty is paid by the importer?",
+      "text": "Which warehouse stores imported goods until customs duty is paid by the importer?",
       "options": [
         "Bonded Warehouse",
         "Private Warehouse",
@@ -7160,7 +7160,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 32] Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
+      "text": "Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
       "options": [
         "RTGS (Real Time Gross Settlement)",
         "NEFT",
@@ -7175,7 +7175,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 32] Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
+      "text": "Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
       "options": [
         "B2C (Business-to-Consumer)",
         "B2B",
@@ -7190,7 +7190,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 32] Which government agency registers and enforces food safety and hygiene standards in India?",
+      "text": "Which government agency registers and enforces food safety and hygiene standards in India?",
       "options": [
         "FSSAI",
         "RBI",
@@ -7205,7 +7205,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 33] Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
+      "text": "Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
       "options": [
         "Shareholders (Owners)",
         "Suppliers",
@@ -7220,7 +7220,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 33] Which stakeholders expect timely payment of invoices and repeat bulk orders?",
+      "text": "Which stakeholders expect timely payment of invoices and repeat bulk orders?",
       "options": [
         "Suppliers",
         "Employees",
@@ -7235,7 +7235,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 33] Which pricing strategy sets a low initial price to capture mass market share quickly?",
+      "text": "Which pricing strategy sets a low initial price to capture mass market share quickly?",
       "options": [
         "Penetration pricing",
         "Price skimming",
@@ -7250,7 +7250,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 33] What distinguishes Marketing from Selling?",
+      "text": "What distinguishes Marketing from Selling?",
       "options": [
         "Marketing starts with customer needs and continues after sale; Selling focuses on pushing existing stock.",
         "Marketing ignores profit.",
@@ -7265,7 +7265,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 33] Expenditure incurred on purchasing new factory machinery (₹114000) is classified as:",
+      "text": "Expenditure incurred on purchasing new factory machinery (₹114000) is classified as:",
       "options": [
         "Capital Expenditure",
         "Revenue Expenditure",
@@ -7280,7 +7280,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 33] If Net Sales = ₹114000 and Cost of Goods Sold = ₹62000, Gross Profit in Trading Account is:",
+      "text": "If Net Sales = ₹114000 and Cost of Goods Sold = ₹62000, Gross Profit in Trading Account is:",
       "options": [
         "₹52000",
         "₹176000",
@@ -7295,7 +7295,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 33] Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
+      "text": "Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
       "options": [
         "Fixed Cost",
         "Variable Cost",
@@ -7310,7 +7310,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 33] Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
+      "text": "Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
       "options": [
         "Selection",
         "Recruitment",
@@ -7325,7 +7325,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 33] Which off-the-job training method simulates actual workplace machinery in a separate training room?",
+      "text": "Which off-the-job training method simulates actual workplace machinery in a separate training room?",
       "options": [
         "Vestibule training",
         "Apprenticeship",
@@ -7340,7 +7340,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 33] Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
+      "text": "Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
       "options": [
         "Provident Fund (EPF)",
         "Gratuity only",
@@ -7355,7 +7355,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 33] Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
+      "text": "Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
       "options": [
         "Principle of Indemnity",
         "Principle of Subrogation only",
@@ -7370,7 +7370,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 33] Which warehouse stores imported goods until customs duty is paid by the importer?",
+      "text": "Which warehouse stores imported goods until customs duty is paid by the importer?",
       "options": [
         "Bonded Warehouse",
         "Private Warehouse",
@@ -7385,7 +7385,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 33] Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
+      "text": "Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
       "options": [
         "RTGS (Real Time Gross Settlement)",
         "NEFT",
@@ -7400,7 +7400,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 33] Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
+      "text": "Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
       "options": [
         "B2C (Business-to-Consumer)",
         "B2B",
@@ -7415,7 +7415,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 33] Which government agency registers and enforces food safety and hygiene standards in India?",
+      "text": "Which government agency registers and enforces food safety and hygiene standards in India?",
       "options": [
         "FSSAI",
         "RBI",
@@ -7430,7 +7430,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 34] Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
+      "text": "Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
       "options": [
         "Shareholders (Owners)",
         "Suppliers",
@@ -7445,7 +7445,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 34] Which stakeholders expect timely payment of invoices and repeat bulk orders?",
+      "text": "Which stakeholders expect timely payment of invoices and repeat bulk orders?",
       "options": [
         "Suppliers",
         "Employees",
@@ -7460,7 +7460,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 34] Which pricing strategy sets a low initial price to capture mass market share quickly?",
+      "text": "Which pricing strategy sets a low initial price to capture mass market share quickly?",
       "options": [
         "Penetration pricing",
         "Price skimming",
@@ -7475,7 +7475,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 34] What distinguishes Marketing from Selling?",
+      "text": "What distinguishes Marketing from Selling?",
       "options": [
         "Marketing starts with customer needs and continues after sale; Selling focuses on pushing existing stock.",
         "Marketing ignores profit.",
@@ -7490,7 +7490,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 34] Expenditure incurred on purchasing new factory machinery (₹116000) is classified as:",
+      "text": "Expenditure incurred on purchasing new factory machinery (₹116000) is classified as:",
       "options": [
         "Capital Expenditure",
         "Revenue Expenditure",
@@ -7505,7 +7505,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 34] If Net Sales = ₹116000 and Cost of Goods Sold = ₹63000, Gross Profit in Trading Account is:",
+      "text": "If Net Sales = ₹116000 and Cost of Goods Sold = ₹63000, Gross Profit in Trading Account is:",
       "options": [
         "₹53000",
         "₹179000",
@@ -7520,7 +7520,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 34] Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
+      "text": "Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
       "options": [
         "Fixed Cost",
         "Variable Cost",
@@ -7535,7 +7535,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 34] Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
+      "text": "Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
       "options": [
         "Selection",
         "Recruitment",
@@ -7550,7 +7550,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 34] Which off-the-job training method simulates actual workplace machinery in a separate training room?",
+      "text": "Which off-the-job training method simulates actual workplace machinery in a separate training room?",
       "options": [
         "Vestibule training",
         "Apprenticeship",
@@ -7565,7 +7565,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 34] Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
+      "text": "Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
       "options": [
         "Provident Fund (EPF)",
         "Gratuity only",
@@ -7580,7 +7580,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 34] Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
+      "text": "Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
       "options": [
         "Principle of Indemnity",
         "Principle of Subrogation only",
@@ -7595,7 +7595,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 34] Which warehouse stores imported goods until customs duty is paid by the importer?",
+      "text": "Which warehouse stores imported goods until customs duty is paid by the importer?",
       "options": [
         "Bonded Warehouse",
         "Private Warehouse",
@@ -7610,7 +7610,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 34] Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
+      "text": "Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
       "options": [
         "RTGS (Real Time Gross Settlement)",
         "NEFT",
@@ -7625,7 +7625,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 34] Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
+      "text": "Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
       "options": [
         "B2C (Business-to-Consumer)",
         "B2B",
@@ -7640,7 +7640,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 34] Which government agency registers and enforces food safety and hygiene standards in India?",
+      "text": "Which government agency registers and enforces food safety and hygiene standards in India?",
       "options": [
         "FSSAI",
         "RBI",
@@ -7655,7 +7655,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 35] Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
+      "text": "Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
       "options": [
         "Shareholders (Owners)",
         "Suppliers",
@@ -7670,7 +7670,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 35] Which stakeholders expect timely payment of invoices and repeat bulk orders?",
+      "text": "Which stakeholders expect timely payment of invoices and repeat bulk orders?",
       "options": [
         "Suppliers",
         "Employees",
@@ -7685,7 +7685,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 35] Which pricing strategy sets a low initial price to capture mass market share quickly?",
+      "text": "Which pricing strategy sets a low initial price to capture mass market share quickly?",
       "options": [
         "Penetration pricing",
         "Price skimming",
@@ -7700,7 +7700,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 35] What distinguishes Marketing from Selling?",
+      "text": "What distinguishes Marketing from Selling?",
       "options": [
         "Marketing starts with customer needs and continues after sale; Selling focuses on pushing existing stock.",
         "Marketing ignores profit.",
@@ -7715,7 +7715,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 35] Expenditure incurred on purchasing new factory machinery (₹118000) is classified as:",
+      "text": "Expenditure incurred on purchasing new factory machinery (₹118000) is classified as:",
       "options": [
         "Capital Expenditure",
         "Revenue Expenditure",
@@ -7730,7 +7730,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 35] If Net Sales = ₹118000 and Cost of Goods Sold = ₹64000, Gross Profit in Trading Account is:",
+      "text": "If Net Sales = ₹118000 and Cost of Goods Sold = ₹64000, Gross Profit in Trading Account is:",
       "options": [
         "₹54000",
         "₹182000",
@@ -7745,7 +7745,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 35] Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
+      "text": "Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
       "options": [
         "Fixed Cost",
         "Variable Cost",
@@ -7760,7 +7760,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 35] Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
+      "text": "Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
       "options": [
         "Selection",
         "Recruitment",
@@ -7775,7 +7775,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 35] Which off-the-job training method simulates actual workplace machinery in a separate training room?",
+      "text": "Which off-the-job training method simulates actual workplace machinery in a separate training room?",
       "options": [
         "Vestibule training",
         "Apprenticeship",
@@ -7790,7 +7790,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 35] Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
+      "text": "Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
       "options": [
         "Provident Fund (EPF)",
         "Gratuity only",
@@ -7805,7 +7805,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 35] Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
+      "text": "Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
       "options": [
         "Principle of Indemnity",
         "Principle of Subrogation only",
@@ -7820,7 +7820,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 35] Which warehouse stores imported goods until customs duty is paid by the importer?",
+      "text": "Which warehouse stores imported goods until customs duty is paid by the importer?",
       "options": [
         "Bonded Warehouse",
         "Private Warehouse",
@@ -7835,7 +7835,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 35] Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
+      "text": "Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
       "options": [
         "RTGS (Real Time Gross Settlement)",
         "NEFT",
@@ -7850,7 +7850,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 35] Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
+      "text": "Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
       "options": [
         "B2C (Business-to-Consumer)",
         "B2B",
@@ -7865,7 +7865,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 35] Which government agency registers and enforces food safety and hygiene standards in India?",
+      "text": "Which government agency registers and enforces food safety and hygiene standards in India?",
       "options": [
         "FSSAI",
         "RBI",
@@ -7880,7 +7880,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 36] Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
+      "text": "Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
       "options": [
         "Shareholders (Owners)",
         "Suppliers",
@@ -7895,7 +7895,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 36] Which stakeholders expect timely payment of invoices and repeat bulk orders?",
+      "text": "Which stakeholders expect timely payment of invoices and repeat bulk orders?",
       "options": [
         "Suppliers",
         "Employees",
@@ -7910,7 +7910,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 36] Which pricing strategy sets a low initial price to capture mass market share quickly?",
+      "text": "Which pricing strategy sets a low initial price to capture mass market share quickly?",
       "options": [
         "Penetration pricing",
         "Price skimming",
@@ -7925,7 +7925,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 36] What distinguishes Marketing from Selling?",
+      "text": "What distinguishes Marketing from Selling?",
       "options": [
         "Marketing starts with customer needs and continues after sale; Selling focuses on pushing existing stock.",
         "Marketing ignores profit.",
@@ -7940,7 +7940,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 36] Expenditure incurred on purchasing new factory machinery (₹120000) is classified as:",
+      "text": "Expenditure incurred on purchasing new factory machinery (₹120000) is classified as:",
       "options": [
         "Capital Expenditure",
         "Revenue Expenditure",
@@ -7955,7 +7955,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 36] If Net Sales = ₹120000 and Cost of Goods Sold = ₹65000, Gross Profit in Trading Account is:",
+      "text": "If Net Sales = ₹120000 and Cost of Goods Sold = ₹65000, Gross Profit in Trading Account is:",
       "options": [
         "₹55000",
         "₹185000",
@@ -7970,7 +7970,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 36] Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
+      "text": "Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
       "options": [
         "Fixed Cost",
         "Variable Cost",
@@ -7985,7 +7985,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 36] Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
+      "text": "Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
       "options": [
         "Selection",
         "Recruitment",
@@ -8000,7 +8000,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 36] Which off-the-job training method simulates actual workplace machinery in a separate training room?",
+      "text": "Which off-the-job training method simulates actual workplace machinery in a separate training room?",
       "options": [
         "Vestibule training",
         "Apprenticeship",
@@ -8015,7 +8015,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 36] Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
+      "text": "Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
       "options": [
         "Provident Fund (EPF)",
         "Gratuity only",
@@ -8030,7 +8030,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 36] Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
+      "text": "Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
       "options": [
         "Principle of Indemnity",
         "Principle of Subrogation only",
@@ -8045,7 +8045,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 36] Which warehouse stores imported goods until customs duty is paid by the importer?",
+      "text": "Which warehouse stores imported goods until customs duty is paid by the importer?",
       "options": [
         "Bonded Warehouse",
         "Private Warehouse",
@@ -8060,7 +8060,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 36] Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
+      "text": "Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
       "options": [
         "RTGS (Real Time Gross Settlement)",
         "NEFT",
@@ -8075,7 +8075,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 36] Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
+      "text": "Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
       "options": [
         "B2C (Business-to-Consumer)",
         "B2B",
@@ -8090,7 +8090,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 36] Which government agency registers and enforces food safety and hygiene standards in India?",
+      "text": "Which government agency registers and enforces food safety and hygiene standards in India?",
       "options": [
         "FSSAI",
         "RBI",
@@ -8105,7 +8105,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 37] Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
+      "text": "Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
       "options": [
         "Shareholders (Owners)",
         "Suppliers",
@@ -8120,7 +8120,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 37] Which stakeholders expect timely payment of invoices and repeat bulk orders?",
+      "text": "Which stakeholders expect timely payment of invoices and repeat bulk orders?",
       "options": [
         "Suppliers",
         "Employees",
@@ -8135,7 +8135,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 37] Which pricing strategy sets a low initial price to capture mass market share quickly?",
+      "text": "Which pricing strategy sets a low initial price to capture mass market share quickly?",
       "options": [
         "Penetration pricing",
         "Price skimming",
@@ -8150,7 +8150,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 37] What distinguishes Marketing from Selling?",
+      "text": "What distinguishes Marketing from Selling?",
       "options": [
         "Marketing starts with customer needs and continues after sale; Selling focuses on pushing existing stock.",
         "Marketing ignores profit.",
@@ -8165,7 +8165,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 37] Expenditure incurred on purchasing new factory machinery (₹122000) is classified as:",
+      "text": "Expenditure incurred on purchasing new factory machinery (₹122000) is classified as:",
       "options": [
         "Capital Expenditure",
         "Revenue Expenditure",
@@ -8180,7 +8180,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 37] If Net Sales = ₹122000 and Cost of Goods Sold = ₹66000, Gross Profit in Trading Account is:",
+      "text": "If Net Sales = ₹122000 and Cost of Goods Sold = ₹66000, Gross Profit in Trading Account is:",
       "options": [
         "₹56000",
         "₹188000",
@@ -8195,7 +8195,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 37] Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
+      "text": "Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
       "options": [
         "Fixed Cost",
         "Variable Cost",
@@ -8210,7 +8210,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 37] Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
+      "text": "Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
       "options": [
         "Selection",
         "Recruitment",
@@ -8225,7 +8225,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 37] Which off-the-job training method simulates actual workplace machinery in a separate training room?",
+      "text": "Which off-the-job training method simulates actual workplace machinery in a separate training room?",
       "options": [
         "Vestibule training",
         "Apprenticeship",
@@ -8240,7 +8240,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 37] Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
+      "text": "Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
       "options": [
         "Provident Fund (EPF)",
         "Gratuity only",
@@ -8255,7 +8255,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 37] Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
+      "text": "Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
       "options": [
         "Principle of Indemnity",
         "Principle of Subrogation only",
@@ -8270,7 +8270,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 37] Which warehouse stores imported goods until customs duty is paid by the importer?",
+      "text": "Which warehouse stores imported goods until customs duty is paid by the importer?",
       "options": [
         "Bonded Warehouse",
         "Private Warehouse",
@@ -8285,7 +8285,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 37] Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
+      "text": "Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
       "options": [
         "RTGS (Real Time Gross Settlement)",
         "NEFT",
@@ -8300,7 +8300,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 37] Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
+      "text": "Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
       "options": [
         "B2C (Business-to-Consumer)",
         "B2B",
@@ -8315,7 +8315,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 37] Which government agency registers and enforces food safety and hygiene standards in India?",
+      "text": "Which government agency registers and enforces food safety and hygiene standards in India?",
       "options": [
         "FSSAI",
         "RBI",
@@ -8330,7 +8330,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 38] Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
+      "text": "Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
       "options": [
         "Shareholders (Owners)",
         "Suppliers",
@@ -8345,7 +8345,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 38] Which stakeholders expect timely payment of invoices and repeat bulk orders?",
+      "text": "Which stakeholders expect timely payment of invoices and repeat bulk orders?",
       "options": [
         "Suppliers",
         "Employees",
@@ -8360,7 +8360,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 38] Which pricing strategy sets a low initial price to capture mass market share quickly?",
+      "text": "Which pricing strategy sets a low initial price to capture mass market share quickly?",
       "options": [
         "Penetration pricing",
         "Price skimming",
@@ -8375,7 +8375,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 38] What distinguishes Marketing from Selling?",
+      "text": "What distinguishes Marketing from Selling?",
       "options": [
         "Marketing starts with customer needs and continues after sale; Selling focuses on pushing existing stock.",
         "Marketing ignores profit.",
@@ -8390,7 +8390,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 38] Expenditure incurred on purchasing new factory machinery (₹124000) is classified as:",
+      "text": "Expenditure incurred on purchasing new factory machinery (₹124000) is classified as:",
       "options": [
         "Capital Expenditure",
         "Revenue Expenditure",
@@ -8405,7 +8405,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 38] If Net Sales = ₹124000 and Cost of Goods Sold = ₹67000, Gross Profit in Trading Account is:",
+      "text": "If Net Sales = ₹124000 and Cost of Goods Sold = ₹67000, Gross Profit in Trading Account is:",
       "options": [
         "₹57000",
         "₹191000",
@@ -8420,7 +8420,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 38] Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
+      "text": "Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
       "options": [
         "Fixed Cost",
         "Variable Cost",
@@ -8435,7 +8435,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 38] Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
+      "text": "Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
       "options": [
         "Selection",
         "Recruitment",
@@ -8450,7 +8450,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 38] Which off-the-job training method simulates actual workplace machinery in a separate training room?",
+      "text": "Which off-the-job training method simulates actual workplace machinery in a separate training room?",
       "options": [
         "Vestibule training",
         "Apprenticeship",
@@ -8465,7 +8465,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 38] Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
+      "text": "Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
       "options": [
         "Provident Fund (EPF)",
         "Gratuity only",
@@ -8480,7 +8480,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 38] Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
+      "text": "Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
       "options": [
         "Principle of Indemnity",
         "Principle of Subrogation only",
@@ -8495,7 +8495,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 38] Which warehouse stores imported goods until customs duty is paid by the importer?",
+      "text": "Which warehouse stores imported goods until customs duty is paid by the importer?",
       "options": [
         "Bonded Warehouse",
         "Private Warehouse",
@@ -8510,7 +8510,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 38] Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
+      "text": "Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
       "options": [
         "RTGS (Real Time Gross Settlement)",
         "NEFT",
@@ -8525,7 +8525,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 38] Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
+      "text": "Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
       "options": [
         "B2C (Business-to-Consumer)",
         "B2B",
@@ -8540,7 +8540,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 38] Which government agency registers and enforces food safety and hygiene standards in India?",
+      "text": "Which government agency registers and enforces food safety and hygiene standards in India?",
       "options": [
         "FSSAI",
         "RBI",
@@ -8555,7 +8555,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 39] Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
+      "text": "Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
       "options": [
         "Shareholders (Owners)",
         "Suppliers",
@@ -8570,7 +8570,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 39] Which stakeholders expect timely payment of invoices and repeat bulk orders?",
+      "text": "Which stakeholders expect timely payment of invoices and repeat bulk orders?",
       "options": [
         "Suppliers",
         "Employees",
@@ -8585,7 +8585,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 39] Which pricing strategy sets a low initial price to capture mass market share quickly?",
+      "text": "Which pricing strategy sets a low initial price to capture mass market share quickly?",
       "options": [
         "Penetration pricing",
         "Price skimming",
@@ -8600,7 +8600,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 39] What distinguishes Marketing from Selling?",
+      "text": "What distinguishes Marketing from Selling?",
       "options": [
         "Marketing starts with customer needs and continues after sale; Selling focuses on pushing existing stock.",
         "Marketing ignores profit.",
@@ -8615,7 +8615,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 39] Expenditure incurred on purchasing new factory machinery (₹126000) is classified as:",
+      "text": "Expenditure incurred on purchasing new factory machinery (₹126000) is classified as:",
       "options": [
         "Capital Expenditure",
         "Revenue Expenditure",
@@ -8630,7 +8630,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 39] If Net Sales = ₹126000 and Cost of Goods Sold = ₹68000, Gross Profit in Trading Account is:",
+      "text": "If Net Sales = ₹126000 and Cost of Goods Sold = ₹68000, Gross Profit in Trading Account is:",
       "options": [
         "₹58000",
         "₹194000",
@@ -8645,7 +8645,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 39] Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
+      "text": "Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
       "options": [
         "Fixed Cost",
         "Variable Cost",
@@ -8660,7 +8660,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 39] Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
+      "text": "Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
       "options": [
         "Selection",
         "Recruitment",
@@ -8675,7 +8675,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 39] Which off-the-job training method simulates actual workplace machinery in a separate training room?",
+      "text": "Which off-the-job training method simulates actual workplace machinery in a separate training room?",
       "options": [
         "Vestibule training",
         "Apprenticeship",
@@ -8690,7 +8690,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 39] Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
+      "text": "Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
       "options": [
         "Provident Fund (EPF)",
         "Gratuity only",
@@ -8705,7 +8705,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 39] Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
+      "text": "Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
       "options": [
         "Principle of Indemnity",
         "Principle of Subrogation only",
@@ -8720,7 +8720,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 39] Which warehouse stores imported goods until customs duty is paid by the importer?",
+      "text": "Which warehouse stores imported goods until customs duty is paid by the importer?",
       "options": [
         "Bonded Warehouse",
         "Private Warehouse",
@@ -8735,7 +8735,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 39] Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
+      "text": "Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
       "options": [
         "RTGS (Real Time Gross Settlement)",
         "NEFT",
@@ -8750,7 +8750,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 39] Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
+      "text": "Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
       "options": [
         "B2C (Business-to-Consumer)",
         "B2B",
@@ -8765,7 +8765,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 39] Which government agency registers and enforces food safety and hygiene standards in India?",
+      "text": "Which government agency registers and enforces food safety and hygiene standards in India?",
       "options": [
         "FSSAI",
         "RBI",
@@ -8780,7 +8780,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 40] Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
+      "text": "Which stakeholder group supplies equity capital and expects fair dividends and capital appreciation?",
       "options": [
         "Shareholders (Owners)",
         "Suppliers",
@@ -8795,7 +8795,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Stakeholders in Commercial Organisations",
       "topic": "Stakeholders in Commercial Organisations",
       "difficulty": "Moderate",
-      "text": "[Set 40] Which stakeholders expect timely payment of invoices and repeat bulk orders?",
+      "text": "Which stakeholders expect timely payment of invoices and repeat bulk orders?",
       "options": [
         "Suppliers",
         "Employees",
@@ -8810,7 +8810,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 40] Which pricing strategy sets a low initial price to capture mass market share quickly?",
+      "text": "Which pricing strategy sets a low initial price to capture mass market share quickly?",
       "options": [
         "Penetration pricing",
         "Price skimming",
@@ -8825,7 +8825,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "topic": "Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)",
       "difficulty": "Moderate",
-      "text": "[Set 40] What distinguishes Marketing from Selling?",
+      "text": "What distinguishes Marketing from Selling?",
       "options": [
         "Marketing starts with customer needs and continues after sale; Selling focuses on pushing existing stock.",
         "Marketing ignores profit.",
@@ -8840,7 +8840,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 40] Expenditure incurred on purchasing new factory machinery (₹128000) is classified as:",
+      "text": "Expenditure incurred on purchasing new factory machinery (₹128000) is classified as:",
       "options": [
         "Capital Expenditure",
         "Revenue Expenditure",
@@ -8855,7 +8855,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 40] If Net Sales = ₹128000 and Cost of Goods Sold = ₹69000, Gross Profit in Trading Account is:",
+      "text": "If Net Sales = ₹128000 and Cost of Goods Sold = ₹69000, Gross Profit in Trading Account is:",
       "options": [
         "₹59000",
         "₹197000",
@@ -8870,7 +8870,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 40] Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
+      "text": "Which cost remains unchanged in total regardless of short-run output level (e.g. factory rent)?",
       "options": [
         "Fixed Cost",
         "Variable Cost",
@@ -8885,7 +8885,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 40] Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
+      "text": "Which process is called a 'negative process' because it rejects unsuitable applicants from the pool?",
       "options": [
         "Selection",
         "Recruitment",
@@ -8900,7 +8900,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 40] Which off-the-job training method simulates actual workplace machinery in a separate training room?",
+      "text": "Which off-the-job training method simulates actual workplace machinery in a separate training room?",
       "options": [
         "Vestibule training",
         "Apprenticeship",
@@ -8915,7 +8915,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 40] Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
+      "text": "Which statutory fund provides retirement security to salaried employees via matching employer-employee contributions?",
       "options": [
         "Provident Fund (EPF)",
         "Gratuity only",
@@ -8930,7 +8930,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 40] Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
+      "text": "Which insurance principle prevents an insured person from making a profit out of a fire/marine loss?",
       "options": [
         "Principle of Indemnity",
         "Principle of Subrogation only",
@@ -8945,7 +8945,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 40] Which warehouse stores imported goods until customs duty is paid by the importer?",
+      "text": "Which warehouse stores imported goods until customs duty is paid by the importer?",
       "options": [
         "Bonded Warehouse",
         "Private Warehouse",
@@ -8960,7 +8960,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 40] Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
+      "text": "Which electronic fund transfer system settles high-value inter-bank transactions individually in real time?",
       "options": [
         "RTGS (Real Time Gross Settlement)",
         "NEFT",
@@ -8975,7 +8975,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 40] Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
+      "text": "Selling products directly from a manufacturer's website to individual shoppers is which e-commerce model?",
       "options": [
         "B2C (Business-to-Consumer)",
         "B2B",
@@ -8990,7 +8990,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Banking, E-Commerce & Government Initiatives",
       "topic": "Banking, E-Commerce & Government Initiatives",
       "difficulty": "Moderate",
-      "text": "[Set 40] Which government agency registers and enforces food safety and hygiene standards in India?",
+      "text": "Which government agency registers and enforces food safety and hygiene standards in India?",
       "options": [
         "FSSAI",
         "RBI",
@@ -9008,7 +9008,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Distinguish between Capital Receipts and Revenue Receipts with one example each.",
+      "text": "Distinguish between Capital Receipts and Revenue Receipts with one example each.",
       "ans": "Capital Receipts create liability or reduce fixed assets (e.g. bank loan, issue of shares). Revenue Receipts arise from normal operations (e.g. cash sales, commission received).",
       "sol": "Shown in Balance Sheet vs P&L Account.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9017,7 +9017,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 1] State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
+      "text": "State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
       "ans": "1. Boosts employee morale and loyalty. 2. Saves recruitment, advertising, and induction costs.",
       "sol": "Familiarity with company culture reduces orientation time.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9026,7 +9026,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
+      "text": "Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
       "ans": "Both insurer and insured must disclose all material facts truthfully; concealment renders the contract voidable.",
       "sol": "Applies to life, fire, and marine insurance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9035,7 +9035,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Distinguish between Capital Receipts and Revenue Receipts with one example each.",
+      "text": "Distinguish between Capital Receipts and Revenue Receipts with one example each.",
       "ans": "Capital Receipts create liability or reduce fixed assets (e.g. bank loan, issue of shares). Revenue Receipts arise from normal operations (e.g. cash sales, commission received).",
       "sol": "Shown in Balance Sheet vs P&L Account.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9044,7 +9044,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 2] State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
+      "text": "State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
       "ans": "1. Boosts employee morale and loyalty. 2. Saves recruitment, advertising, and induction costs.",
       "sol": "Familiarity with company culture reduces orientation time.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9053,7 +9053,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
+      "text": "Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
       "ans": "Both insurer and insured must disclose all material facts truthfully; concealment renders the contract voidable.",
       "sol": "Applies to life, fire, and marine insurance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9062,7 +9062,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Distinguish between Capital Receipts and Revenue Receipts with one example each.",
+      "text": "Distinguish between Capital Receipts and Revenue Receipts with one example each.",
       "ans": "Capital Receipts create liability or reduce fixed assets (e.g. bank loan, issue of shares). Revenue Receipts arise from normal operations (e.g. cash sales, commission received).",
       "sol": "Shown in Balance Sheet vs P&L Account.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9071,7 +9071,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 3] State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
+      "text": "State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
       "ans": "1. Boosts employee morale and loyalty. 2. Saves recruitment, advertising, and induction costs.",
       "sol": "Familiarity with company culture reduces orientation time.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9080,7 +9080,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
+      "text": "Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
       "ans": "Both insurer and insured must disclose all material facts truthfully; concealment renders the contract voidable.",
       "sol": "Applies to life, fire, and marine insurance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9089,7 +9089,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Distinguish between Capital Receipts and Revenue Receipts with one example each.",
+      "text": "Distinguish between Capital Receipts and Revenue Receipts with one example each.",
       "ans": "Capital Receipts create liability or reduce fixed assets (e.g. bank loan, issue of shares). Revenue Receipts arise from normal operations (e.g. cash sales, commission received).",
       "sol": "Shown in Balance Sheet vs P&L Account.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9098,7 +9098,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 4] State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
+      "text": "State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
       "ans": "1. Boosts employee morale and loyalty. 2. Saves recruitment, advertising, and induction costs.",
       "sol": "Familiarity with company culture reduces orientation time.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9107,7 +9107,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
+      "text": "Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
       "ans": "Both insurer and insured must disclose all material facts truthfully; concealment renders the contract voidable.",
       "sol": "Applies to life, fire, and marine insurance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9116,7 +9116,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Distinguish between Capital Receipts and Revenue Receipts with one example each.",
+      "text": "Distinguish between Capital Receipts and Revenue Receipts with one example each.",
       "ans": "Capital Receipts create liability or reduce fixed assets (e.g. bank loan, issue of shares). Revenue Receipts arise from normal operations (e.g. cash sales, commission received).",
       "sol": "Shown in Balance Sheet vs P&L Account.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9125,7 +9125,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 5] State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
+      "text": "State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
       "ans": "1. Boosts employee morale and loyalty. 2. Saves recruitment, advertising, and induction costs.",
       "sol": "Familiarity with company culture reduces orientation time.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9134,7 +9134,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
+      "text": "Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
       "ans": "Both insurer and insured must disclose all material facts truthfully; concealment renders the contract voidable.",
       "sol": "Applies to life, fire, and marine insurance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9143,7 +9143,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Distinguish between Capital Receipts and Revenue Receipts with one example each.",
+      "text": "Distinguish between Capital Receipts and Revenue Receipts with one example each.",
       "ans": "Capital Receipts create liability or reduce fixed assets (e.g. bank loan, issue of shares). Revenue Receipts arise from normal operations (e.g. cash sales, commission received).",
       "sol": "Shown in Balance Sheet vs P&L Account.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9152,7 +9152,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 6] State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
+      "text": "State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
       "ans": "1. Boosts employee morale and loyalty. 2. Saves recruitment, advertising, and induction costs.",
       "sol": "Familiarity with company culture reduces orientation time.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9161,7 +9161,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
+      "text": "Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
       "ans": "Both insurer and insured must disclose all material facts truthfully; concealment renders the contract voidable.",
       "sol": "Applies to life, fire, and marine insurance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9170,7 +9170,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Distinguish between Capital Receipts and Revenue Receipts with one example each.",
+      "text": "Distinguish between Capital Receipts and Revenue Receipts with one example each.",
       "ans": "Capital Receipts create liability or reduce fixed assets (e.g. bank loan, issue of shares). Revenue Receipts arise from normal operations (e.g. cash sales, commission received).",
       "sol": "Shown in Balance Sheet vs P&L Account.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9179,7 +9179,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 7] State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
+      "text": "State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
       "ans": "1. Boosts employee morale and loyalty. 2. Saves recruitment, advertising, and induction costs.",
       "sol": "Familiarity with company culture reduces orientation time.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9188,7 +9188,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
+      "text": "Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
       "ans": "Both insurer and insured must disclose all material facts truthfully; concealment renders the contract voidable.",
       "sol": "Applies to life, fire, and marine insurance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9197,7 +9197,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Distinguish between Capital Receipts and Revenue Receipts with one example each.",
+      "text": "Distinguish between Capital Receipts and Revenue Receipts with one example each.",
       "ans": "Capital Receipts create liability or reduce fixed assets (e.g. bank loan, issue of shares). Revenue Receipts arise from normal operations (e.g. cash sales, commission received).",
       "sol": "Shown in Balance Sheet vs P&L Account.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9206,7 +9206,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 8] State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
+      "text": "State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
       "ans": "1. Boosts employee morale and loyalty. 2. Saves recruitment, advertising, and induction costs.",
       "sol": "Familiarity with company culture reduces orientation time.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9215,7 +9215,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
+      "text": "Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
       "ans": "Both insurer and insured must disclose all material facts truthfully; concealment renders the contract voidable.",
       "sol": "Applies to life, fire, and marine insurance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9224,7 +9224,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Distinguish between Capital Receipts and Revenue Receipts with one example each.",
+      "text": "Distinguish between Capital Receipts and Revenue Receipts with one example each.",
       "ans": "Capital Receipts create liability or reduce fixed assets (e.g. bank loan, issue of shares). Revenue Receipts arise from normal operations (e.g. cash sales, commission received).",
       "sol": "Shown in Balance Sheet vs P&L Account.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9233,7 +9233,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 9] State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
+      "text": "State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
       "ans": "1. Boosts employee morale and loyalty. 2. Saves recruitment, advertising, and induction costs.",
       "sol": "Familiarity with company culture reduces orientation time.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9242,7 +9242,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
+      "text": "Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
       "ans": "Both insurer and insured must disclose all material facts truthfully; concealment renders the contract voidable.",
       "sol": "Applies to life, fire, and marine insurance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9251,7 +9251,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Distinguish between Capital Receipts and Revenue Receipts with one example each.",
+      "text": "Distinguish between Capital Receipts and Revenue Receipts with one example each.",
       "ans": "Capital Receipts create liability or reduce fixed assets (e.g. bank loan, issue of shares). Revenue Receipts arise from normal operations (e.g. cash sales, commission received).",
       "sol": "Shown in Balance Sheet vs P&L Account.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9260,7 +9260,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 10] State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
+      "text": "State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
       "ans": "1. Boosts employee morale and loyalty. 2. Saves recruitment, advertising, and induction costs.",
       "sol": "Familiarity with company culture reduces orientation time.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9269,7 +9269,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
+      "text": "Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
       "ans": "Both insurer and insured must disclose all material facts truthfully; concealment renders the contract voidable.",
       "sol": "Applies to life, fire, and marine insurance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9278,7 +9278,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Distinguish between Capital Receipts and Revenue Receipts with one example each.",
+      "text": "Distinguish between Capital Receipts and Revenue Receipts with one example each.",
       "ans": "Capital Receipts create liability or reduce fixed assets (e.g. bank loan, issue of shares). Revenue Receipts arise from normal operations (e.g. cash sales, commission received).",
       "sol": "Shown in Balance Sheet vs P&L Account.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9287,7 +9287,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 11] State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
+      "text": "State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
       "ans": "1. Boosts employee morale and loyalty. 2. Saves recruitment, advertising, and induction costs.",
       "sol": "Familiarity with company culture reduces orientation time.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9296,7 +9296,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
+      "text": "Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
       "ans": "Both insurer and insured must disclose all material facts truthfully; concealment renders the contract voidable.",
       "sol": "Applies to life, fire, and marine insurance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9305,7 +9305,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Distinguish between Capital Receipts and Revenue Receipts with one example each.",
+      "text": "Distinguish between Capital Receipts and Revenue Receipts with one example each.",
       "ans": "Capital Receipts create liability or reduce fixed assets (e.g. bank loan, issue of shares). Revenue Receipts arise from normal operations (e.g. cash sales, commission received).",
       "sol": "Shown in Balance Sheet vs P&L Account.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9314,7 +9314,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 12] State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
+      "text": "State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
       "ans": "1. Boosts employee morale and loyalty. 2. Saves recruitment, advertising, and induction costs.",
       "sol": "Familiarity with company culture reduces orientation time.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9323,7 +9323,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
+      "text": "Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
       "ans": "Both insurer and insured must disclose all material facts truthfully; concealment renders the contract voidable.",
       "sol": "Applies to life, fire, and marine insurance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9332,7 +9332,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Distinguish between Capital Receipts and Revenue Receipts with one example each.",
+      "text": "Distinguish between Capital Receipts and Revenue Receipts with one example each.",
       "ans": "Capital Receipts create liability or reduce fixed assets (e.g. bank loan, issue of shares). Revenue Receipts arise from normal operations (e.g. cash sales, commission received).",
       "sol": "Shown in Balance Sheet vs P&L Account.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9341,7 +9341,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 13] State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
+      "text": "State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
       "ans": "1. Boosts employee morale and loyalty. 2. Saves recruitment, advertising, and induction costs.",
       "sol": "Familiarity with company culture reduces orientation time.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9350,7 +9350,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
+      "text": "Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
       "ans": "Both insurer and insured must disclose all material facts truthfully; concealment renders the contract voidable.",
       "sol": "Applies to life, fire, and marine insurance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9359,7 +9359,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Distinguish between Capital Receipts and Revenue Receipts with one example each.",
+      "text": "Distinguish between Capital Receipts and Revenue Receipts with one example each.",
       "ans": "Capital Receipts create liability or reduce fixed assets (e.g. bank loan, issue of shares). Revenue Receipts arise from normal operations (e.g. cash sales, commission received).",
       "sol": "Shown in Balance Sheet vs P&L Account.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9368,7 +9368,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 14] State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
+      "text": "State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
       "ans": "1. Boosts employee morale and loyalty. 2. Saves recruitment, advertising, and induction costs.",
       "sol": "Familiarity with company culture reduces orientation time.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9377,7 +9377,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
+      "text": "Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
       "ans": "Both insurer and insured must disclose all material facts truthfully; concealment renders the contract voidable.",
       "sol": "Applies to life, fire, and marine insurance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9386,7 +9386,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 15] Distinguish between Capital Receipts and Revenue Receipts with one example each.",
+      "text": "Distinguish between Capital Receipts and Revenue Receipts with one example each.",
       "ans": "Capital Receipts create liability or reduce fixed assets (e.g. bank loan, issue of shares). Revenue Receipts arise from normal operations (e.g. cash sales, commission received).",
       "sol": "Shown in Balance Sheet vs P&L Account.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9395,7 +9395,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 15] State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
+      "text": "State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
       "ans": "1. Boosts employee morale and loyalty. 2. Saves recruitment, advertising, and induction costs.",
       "sol": "Familiarity with company culture reduces orientation time.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9404,7 +9404,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 15] Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
+      "text": "Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
       "ans": "Both insurer and insured must disclose all material facts truthfully; concealment renders the contract voidable.",
       "sol": "Applies to life, fire, and marine insurance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9413,7 +9413,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 16] Distinguish between Capital Receipts and Revenue Receipts with one example each.",
+      "text": "Distinguish between Capital Receipts and Revenue Receipts with one example each.",
       "ans": "Capital Receipts create liability or reduce fixed assets (e.g. bank loan, issue of shares). Revenue Receipts arise from normal operations (e.g. cash sales, commission received).",
       "sol": "Shown in Balance Sheet vs P&L Account.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9422,7 +9422,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 16] State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
+      "text": "State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
       "ans": "1. Boosts employee morale and loyalty. 2. Saves recruitment, advertising, and induction costs.",
       "sol": "Familiarity with company culture reduces orientation time.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9431,7 +9431,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 16] Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
+      "text": "Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
       "ans": "Both insurer and insured must disclose all material facts truthfully; concealment renders the contract voidable.",
       "sol": "Applies to life, fire, and marine insurance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9440,7 +9440,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 17] Distinguish between Capital Receipts and Revenue Receipts with one example each.",
+      "text": "Distinguish between Capital Receipts and Revenue Receipts with one example each.",
       "ans": "Capital Receipts create liability or reduce fixed assets (e.g. bank loan, issue of shares). Revenue Receipts arise from normal operations (e.g. cash sales, commission received).",
       "sol": "Shown in Balance Sheet vs P&L Account.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9449,7 +9449,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 17] State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
+      "text": "State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
       "ans": "1. Boosts employee morale and loyalty. 2. Saves recruitment, advertising, and induction costs.",
       "sol": "Familiarity with company culture reduces orientation time.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9458,7 +9458,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 17] Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
+      "text": "Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
       "ans": "Both insurer and insured must disclose all material facts truthfully; concealment renders the contract voidable.",
       "sol": "Applies to life, fire, and marine insurance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9467,7 +9467,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 18] Distinguish between Capital Receipts and Revenue Receipts with one example each.",
+      "text": "Distinguish between Capital Receipts and Revenue Receipts with one example each.",
       "ans": "Capital Receipts create liability or reduce fixed assets (e.g. bank loan, issue of shares). Revenue Receipts arise from normal operations (e.g. cash sales, commission received).",
       "sol": "Shown in Balance Sheet vs P&L Account.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9476,7 +9476,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 18] State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
+      "text": "State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
       "ans": "1. Boosts employee morale and loyalty. 2. Saves recruitment, advertising, and induction costs.",
       "sol": "Familiarity with company culture reduces orientation time.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9485,7 +9485,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 18] Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
+      "text": "Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
       "ans": "Both insurer and insured must disclose all material facts truthfully; concealment renders the contract voidable.",
       "sol": "Applies to life, fire, and marine insurance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9494,7 +9494,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 19] Distinguish between Capital Receipts and Revenue Receipts with one example each.",
+      "text": "Distinguish between Capital Receipts and Revenue Receipts with one example each.",
       "ans": "Capital Receipts create liability or reduce fixed assets (e.g. bank loan, issue of shares). Revenue Receipts arise from normal operations (e.g. cash sales, commission received).",
       "sol": "Shown in Balance Sheet vs P&L Account.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9503,7 +9503,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 19] State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
+      "text": "State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
       "ans": "1. Boosts employee morale and loyalty. 2. Saves recruitment, advertising, and induction costs.",
       "sol": "Familiarity with company culture reduces orientation time.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9512,7 +9512,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 19] Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
+      "text": "Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
       "ans": "Both insurer and insured must disclose all material facts truthfully; concealment renders the contract voidable.",
       "sol": "Applies to life, fire, and marine insurance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9521,7 +9521,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 20] Distinguish between Capital Receipts and Revenue Receipts with one example each.",
+      "text": "Distinguish between Capital Receipts and Revenue Receipts with one example each.",
       "ans": "Capital Receipts create liability or reduce fixed assets (e.g. bank loan, issue of shares). Revenue Receipts arise from normal operations (e.g. cash sales, commission received).",
       "sol": "Shown in Balance Sheet vs P&L Account.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9530,7 +9530,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 20] State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
+      "text": "State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
       "ans": "1. Boosts employee morale and loyalty. 2. Saves recruitment, advertising, and induction costs.",
       "sol": "Familiarity with company culture reduces orientation time.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9539,7 +9539,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 20] Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
+      "text": "Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
       "ans": "Both insurer and insured must disclose all material facts truthfully; concealment renders the contract voidable.",
       "sol": "Applies to life, fire, and marine insurance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9548,7 +9548,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 21] Distinguish between Capital Receipts and Revenue Receipts with one example each.",
+      "text": "Distinguish between Capital Receipts and Revenue Receipts with one example each.",
       "ans": "Capital Receipts create liability or reduce fixed assets (e.g. bank loan, issue of shares). Revenue Receipts arise from normal operations (e.g. cash sales, commission received).",
       "sol": "Shown in Balance Sheet vs P&L Account.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9557,7 +9557,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 21] State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
+      "text": "State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
       "ans": "1. Boosts employee morale and loyalty. 2. Saves recruitment, advertising, and induction costs.",
       "sol": "Familiarity with company culture reduces orientation time.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9566,7 +9566,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 21] Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
+      "text": "Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
       "ans": "Both insurer and insured must disclose all material facts truthfully; concealment renders the contract voidable.",
       "sol": "Applies to life, fire, and marine insurance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9575,7 +9575,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 22] Distinguish between Capital Receipts and Revenue Receipts with one example each.",
+      "text": "Distinguish between Capital Receipts and Revenue Receipts with one example each.",
       "ans": "Capital Receipts create liability or reduce fixed assets (e.g. bank loan, issue of shares). Revenue Receipts arise from normal operations (e.g. cash sales, commission received).",
       "sol": "Shown in Balance Sheet vs P&L Account.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9584,7 +9584,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 22] State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
+      "text": "State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
       "ans": "1. Boosts employee morale and loyalty. 2. Saves recruitment, advertising, and induction costs.",
       "sol": "Familiarity with company culture reduces orientation time.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9593,7 +9593,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 22] Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
+      "text": "Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
       "ans": "Both insurer and insured must disclose all material facts truthfully; concealment renders the contract voidable.",
       "sol": "Applies to life, fire, and marine insurance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9602,7 +9602,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 23] Distinguish between Capital Receipts and Revenue Receipts with one example each.",
+      "text": "Distinguish between Capital Receipts and Revenue Receipts with one example each.",
       "ans": "Capital Receipts create liability or reduce fixed assets (e.g. bank loan, issue of shares). Revenue Receipts arise from normal operations (e.g. cash sales, commission received).",
       "sol": "Shown in Balance Sheet vs P&L Account.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9611,7 +9611,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 23] State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
+      "text": "State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
       "ans": "1. Boosts employee morale and loyalty. 2. Saves recruitment, advertising, and induction costs.",
       "sol": "Familiarity with company culture reduces orientation time.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9620,7 +9620,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 23] Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
+      "text": "Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
       "ans": "Both insurer and insured must disclose all material facts truthfully; concealment renders the contract voidable.",
       "sol": "Applies to life, fire, and marine insurance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9629,7 +9629,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 24] Distinguish between Capital Receipts and Revenue Receipts with one example each.",
+      "text": "Distinguish between Capital Receipts and Revenue Receipts with one example each.",
       "ans": "Capital Receipts create liability or reduce fixed assets (e.g. bank loan, issue of shares). Revenue Receipts arise from normal operations (e.g. cash sales, commission received).",
       "sol": "Shown in Balance Sheet vs P&L Account.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9638,7 +9638,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 24] State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
+      "text": "State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
       "ans": "1. Boosts employee morale and loyalty. 2. Saves recruitment, advertising, and induction costs.",
       "sol": "Familiarity with company culture reduces orientation time.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9647,7 +9647,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 24] Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
+      "text": "Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
       "ans": "Both insurer and insured must disclose all material facts truthfully; concealment renders the contract voidable.",
       "sol": "Applies to life, fire, and marine insurance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9656,7 +9656,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 25] Distinguish between Capital Receipts and Revenue Receipts with one example each.",
+      "text": "Distinguish between Capital Receipts and Revenue Receipts with one example each.",
       "ans": "Capital Receipts create liability or reduce fixed assets (e.g. bank loan, issue of shares). Revenue Receipts arise from normal operations (e.g. cash sales, commission received).",
       "sol": "Shown in Balance Sheet vs P&L Account.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9665,7 +9665,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 25] State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
+      "text": "State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
       "ans": "1. Boosts employee morale and loyalty. 2. Saves recruitment, advertising, and induction costs.",
       "sol": "Familiarity with company culture reduces orientation time.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9674,7 +9674,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 25] Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
+      "text": "Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
       "ans": "Both insurer and insured must disclose all material facts truthfully; concealment renders the contract voidable.",
       "sol": "Applies to life, fire, and marine insurance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9683,7 +9683,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 26] Distinguish between Capital Receipts and Revenue Receipts with one example each.",
+      "text": "Distinguish between Capital Receipts and Revenue Receipts with one example each.",
       "ans": "Capital Receipts create liability or reduce fixed assets (e.g. bank loan, issue of shares). Revenue Receipts arise from normal operations (e.g. cash sales, commission received).",
       "sol": "Shown in Balance Sheet vs P&L Account.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9692,7 +9692,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 26] State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
+      "text": "State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
       "ans": "1. Boosts employee morale and loyalty. 2. Saves recruitment, advertising, and induction costs.",
       "sol": "Familiarity with company culture reduces orientation time.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9701,7 +9701,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 26] Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
+      "text": "Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
       "ans": "Both insurer and insured must disclose all material facts truthfully; concealment renders the contract voidable.",
       "sol": "Applies to life, fire, and marine insurance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9710,7 +9710,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 27] Distinguish between Capital Receipts and Revenue Receipts with one example each.",
+      "text": "Distinguish between Capital Receipts and Revenue Receipts with one example each.",
       "ans": "Capital Receipts create liability or reduce fixed assets (e.g. bank loan, issue of shares). Revenue Receipts arise from normal operations (e.g. cash sales, commission received).",
       "sol": "Shown in Balance Sheet vs P&L Account.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9719,7 +9719,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 27] State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
+      "text": "State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
       "ans": "1. Boosts employee morale and loyalty. 2. Saves recruitment, advertising, and induction costs.",
       "sol": "Familiarity with company culture reduces orientation time.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9728,7 +9728,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 27] Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
+      "text": "Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
       "ans": "Both insurer and insured must disclose all material facts truthfully; concealment renders the contract voidable.",
       "sol": "Applies to life, fire, and marine insurance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9737,7 +9737,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 28] Distinguish between Capital Receipts and Revenue Receipts with one example each.",
+      "text": "Distinguish between Capital Receipts and Revenue Receipts with one example each.",
       "ans": "Capital Receipts create liability or reduce fixed assets (e.g. bank loan, issue of shares). Revenue Receipts arise from normal operations (e.g. cash sales, commission received).",
       "sol": "Shown in Balance Sheet vs P&L Account.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9746,7 +9746,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 28] State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
+      "text": "State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
       "ans": "1. Boosts employee morale and loyalty. 2. Saves recruitment, advertising, and induction costs.",
       "sol": "Familiarity with company culture reduces orientation time.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9755,7 +9755,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 28] Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
+      "text": "Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
       "ans": "Both insurer and insured must disclose all material facts truthfully; concealment renders the contract voidable.",
       "sol": "Applies to life, fire, and marine insurance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9764,7 +9764,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 29] Distinguish between Capital Receipts and Revenue Receipts with one example each.",
+      "text": "Distinguish between Capital Receipts and Revenue Receipts with one example each.",
       "ans": "Capital Receipts create liability or reduce fixed assets (e.g. bank loan, issue of shares). Revenue Receipts arise from normal operations (e.g. cash sales, commission received).",
       "sol": "Shown in Balance Sheet vs P&L Account.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9773,7 +9773,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 29] State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
+      "text": "State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
       "ans": "1. Boosts employee morale and loyalty. 2. Saves recruitment, advertising, and induction costs.",
       "sol": "Familiarity with company culture reduces orientation time.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9782,7 +9782,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 29] Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
+      "text": "Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
       "ans": "Both insurer and insured must disclose all material facts truthfully; concealment renders the contract voidable.",
       "sol": "Applies to life, fire, and marine insurance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9791,7 +9791,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 30] Distinguish between Capital Receipts and Revenue Receipts with one example each.",
+      "text": "Distinguish between Capital Receipts and Revenue Receipts with one example each.",
       "ans": "Capital Receipts create liability or reduce fixed assets (e.g. bank loan, issue of shares). Revenue Receipts arise from normal operations (e.g. cash sales, commission received).",
       "sol": "Shown in Balance Sheet vs P&L Account.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9800,7 +9800,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 30] State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
+      "text": "State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
       "ans": "1. Boosts employee morale and loyalty. 2. Saves recruitment, advertising, and induction costs.",
       "sol": "Familiarity with company culture reduces orientation time.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9809,7 +9809,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 30] Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
+      "text": "Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
       "ans": "Both insurer and insured must disclose all material facts truthfully; concealment renders the contract voidable.",
       "sol": "Applies to life, fire, and marine insurance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9818,7 +9818,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 31] Distinguish between Capital Receipts and Revenue Receipts with one example each.",
+      "text": "Distinguish between Capital Receipts and Revenue Receipts with one example each.",
       "ans": "Capital Receipts create liability or reduce fixed assets (e.g. bank loan, issue of shares). Revenue Receipts arise from normal operations (e.g. cash sales, commission received).",
       "sol": "Shown in Balance Sheet vs P&L Account.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9827,7 +9827,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 31] State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
+      "text": "State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
       "ans": "1. Boosts employee morale and loyalty. 2. Saves recruitment, advertising, and induction costs.",
       "sol": "Familiarity with company culture reduces orientation time.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9836,7 +9836,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 31] Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
+      "text": "Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
       "ans": "Both insurer and insured must disclose all material facts truthfully; concealment renders the contract voidable.",
       "sol": "Applies to life, fire, and marine insurance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9845,7 +9845,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 32] Distinguish between Capital Receipts and Revenue Receipts with one example each.",
+      "text": "Distinguish between Capital Receipts and Revenue Receipts with one example each.",
       "ans": "Capital Receipts create liability or reduce fixed assets (e.g. bank loan, issue of shares). Revenue Receipts arise from normal operations (e.g. cash sales, commission received).",
       "sol": "Shown in Balance Sheet vs P&L Account.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9854,7 +9854,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 32] State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
+      "text": "State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
       "ans": "1. Boosts employee morale and loyalty. 2. Saves recruitment, advertising, and induction costs.",
       "sol": "Familiarity with company culture reduces orientation time.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9863,7 +9863,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 32] Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
+      "text": "Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
       "ans": "Both insurer and insured must disclose all material facts truthfully; concealment renders the contract voidable.",
       "sol": "Applies to life, fire, and marine insurance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9872,7 +9872,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 33] Distinguish between Capital Receipts and Revenue Receipts with one example each.",
+      "text": "Distinguish between Capital Receipts and Revenue Receipts with one example each.",
       "ans": "Capital Receipts create liability or reduce fixed assets (e.g. bank loan, issue of shares). Revenue Receipts arise from normal operations (e.g. cash sales, commission received).",
       "sol": "Shown in Balance Sheet vs P&L Account.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9881,7 +9881,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 33] State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
+      "text": "State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
       "ans": "1. Boosts employee morale and loyalty. 2. Saves recruitment, advertising, and induction costs.",
       "sol": "Familiarity with company culture reduces orientation time.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9890,7 +9890,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 33] Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
+      "text": "Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
       "ans": "Both insurer and insured must disclose all material facts truthfully; concealment renders the contract voidable.",
       "sol": "Applies to life, fire, and marine insurance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9899,7 +9899,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 34] Distinguish between Capital Receipts and Revenue Receipts with one example each.",
+      "text": "Distinguish between Capital Receipts and Revenue Receipts with one example each.",
       "ans": "Capital Receipts create liability or reduce fixed assets (e.g. bank loan, issue of shares). Revenue Receipts arise from normal operations (e.g. cash sales, commission received).",
       "sol": "Shown in Balance Sheet vs P&L Account.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9908,7 +9908,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 34] State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
+      "text": "State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
       "ans": "1. Boosts employee morale and loyalty. 2. Saves recruitment, advertising, and induction costs.",
       "sol": "Familiarity with company culture reduces orientation time.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9917,7 +9917,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 34] Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
+      "text": "Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
       "ans": "Both insurer and insured must disclose all material facts truthfully; concealment renders the contract voidable.",
       "sol": "Applies to life, fire, and marine insurance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9926,7 +9926,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 35] Distinguish between Capital Receipts and Revenue Receipts with one example each.",
+      "text": "Distinguish between Capital Receipts and Revenue Receipts with one example each.",
       "ans": "Capital Receipts create liability or reduce fixed assets (e.g. bank loan, issue of shares). Revenue Receipts arise from normal operations (e.g. cash sales, commission received).",
       "sol": "Shown in Balance Sheet vs P&L Account.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9935,7 +9935,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 35] State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
+      "text": "State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
       "ans": "1. Boosts employee morale and loyalty. 2. Saves recruitment, advertising, and induction costs.",
       "sol": "Familiarity with company culture reduces orientation time.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9944,7 +9944,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 35] Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
+      "text": "Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
       "ans": "Both insurer and insured must disclose all material facts truthfully; concealment renders the contract voidable.",
       "sol": "Applies to life, fire, and marine insurance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9953,7 +9953,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 36] Distinguish between Capital Receipts and Revenue Receipts with one example each.",
+      "text": "Distinguish between Capital Receipts and Revenue Receipts with one example each.",
       "ans": "Capital Receipts create liability or reduce fixed assets (e.g. bank loan, issue of shares). Revenue Receipts arise from normal operations (e.g. cash sales, commission received).",
       "sol": "Shown in Balance Sheet vs P&L Account.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9962,7 +9962,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 36] State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
+      "text": "State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
       "ans": "1. Boosts employee morale and loyalty. 2. Saves recruitment, advertising, and induction costs.",
       "sol": "Familiarity with company culture reduces orientation time.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9971,7 +9971,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 36] Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
+      "text": "Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
       "ans": "Both insurer and insured must disclose all material facts truthfully; concealment renders the contract voidable.",
       "sol": "Applies to life, fire, and marine insurance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9980,7 +9980,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 37] Distinguish between Capital Receipts and Revenue Receipts with one example each.",
+      "text": "Distinguish between Capital Receipts and Revenue Receipts with one example each.",
       "ans": "Capital Receipts create liability or reduce fixed assets (e.g. bank loan, issue of shares). Revenue Receipts arise from normal operations (e.g. cash sales, commission received).",
       "sol": "Shown in Balance Sheet vs P&L Account.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9989,7 +9989,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 37] State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
+      "text": "State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
       "ans": "1. Boosts employee morale and loyalty. 2. Saves recruitment, advertising, and induction costs.",
       "sol": "Familiarity with company culture reduces orientation time.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9998,7 +9998,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 37] Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
+      "text": "Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
       "ans": "Both insurer and insured must disclose all material facts truthfully; concealment renders the contract voidable.",
       "sol": "Applies to life, fire, and marine insurance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10007,7 +10007,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 38] Distinguish between Capital Receipts and Revenue Receipts with one example each.",
+      "text": "Distinguish between Capital Receipts and Revenue Receipts with one example each.",
       "ans": "Capital Receipts create liability or reduce fixed assets (e.g. bank loan, issue of shares). Revenue Receipts arise from normal operations (e.g. cash sales, commission received).",
       "sol": "Shown in Balance Sheet vs P&L Account.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10016,7 +10016,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 38] State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
+      "text": "State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
       "ans": "1. Boosts employee morale and loyalty. 2. Saves recruitment, advertising, and induction costs.",
       "sol": "Familiarity with company culture reduces orientation time.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10025,7 +10025,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 38] Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
+      "text": "Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
       "ans": "Both insurer and insured must disclose all material facts truthfully; concealment renders the contract voidable.",
       "sol": "Applies to life, fire, and marine insurance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10034,7 +10034,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 39] Distinguish between Capital Receipts and Revenue Receipts with one example each.",
+      "text": "Distinguish between Capital Receipts and Revenue Receipts with one example each.",
       "ans": "Capital Receipts create liability or reduce fixed assets (e.g. bank loan, issue of shares). Revenue Receipts arise from normal operations (e.g. cash sales, commission received).",
       "sol": "Shown in Balance Sheet vs P&L Account.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10043,7 +10043,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 39] State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
+      "text": "State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
       "ans": "1. Boosts employee morale and loyalty. 2. Saves recruitment, advertising, and induction costs.",
       "sol": "Familiarity with company culture reduces orientation time.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10052,7 +10052,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 39] Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
+      "text": "Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
       "ans": "Both insurer and insured must disclose all material facts truthfully; concealment renders the contract voidable.",
       "sol": "Applies to life, fire, and marine insurance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10061,7 +10061,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 40] Distinguish between Capital Receipts and Revenue Receipts with one example each.",
+      "text": "Distinguish between Capital Receipts and Revenue Receipts with one example each.",
       "ans": "Capital Receipts create liability or reduce fixed assets (e.g. bank loan, issue of shares). Revenue Receipts arise from normal operations (e.g. cash sales, commission received).",
       "sol": "Shown in Balance Sheet vs P&L Account.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10070,7 +10070,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 40] State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
+      "text": "State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
       "ans": "1. Boosts employee morale and loyalty. 2. Saves recruitment, advertising, and induction costs.",
       "sol": "Familiarity with company culture reduces orientation time.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10079,7 +10079,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 40] Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
+      "text": "Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
       "ans": "Both insurer and insured must disclose all material facts truthfully; concealment renders the contract voidable.",
       "sol": "Applies to life, fire, and marine insurance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10090,7 +10090,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Distinguish between Capital Receipts and Revenue Receipts with one example each.",
+      "text": "Distinguish between Capital Receipts and Revenue Receipts with one example each.",
       "ans": "Capital Receipts create liability or reduce fixed assets (e.g. bank loan, issue of shares). Revenue Receipts arise from normal operations (e.g. cash sales, commission received).",
       "sol": "Shown in Balance Sheet vs P&L Account.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10099,7 +10099,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 1] State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
+      "text": "State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
       "ans": "1. Boosts employee morale and loyalty. 2. Saves recruitment, advertising, and induction costs.",
       "sol": "Familiarity with company culture reduces orientation time.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10108,7 +10108,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
+      "text": "Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
       "ans": "Both insurer and insured must disclose all material facts truthfully; concealment renders the contract voidable.",
       "sol": "Applies to life, fire, and marine insurance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10117,7 +10117,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Distinguish between Capital Receipts and Revenue Receipts with one example each.",
+      "text": "Distinguish between Capital Receipts and Revenue Receipts with one example each.",
       "ans": "Capital Receipts create liability or reduce fixed assets (e.g. bank loan, issue of shares). Revenue Receipts arise from normal operations (e.g. cash sales, commission received).",
       "sol": "Shown in Balance Sheet vs P&L Account.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10126,7 +10126,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 2] State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
+      "text": "State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
       "ans": "1. Boosts employee morale and loyalty. 2. Saves recruitment, advertising, and induction costs.",
       "sol": "Familiarity with company culture reduces orientation time.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10135,7 +10135,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
+      "text": "Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
       "ans": "Both insurer and insured must disclose all material facts truthfully; concealment renders the contract voidable.",
       "sol": "Applies to life, fire, and marine insurance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10144,7 +10144,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Distinguish between Capital Receipts and Revenue Receipts with one example each.",
+      "text": "Distinguish between Capital Receipts and Revenue Receipts with one example each.",
       "ans": "Capital Receipts create liability or reduce fixed assets (e.g. bank loan, issue of shares). Revenue Receipts arise from normal operations (e.g. cash sales, commission received).",
       "sol": "Shown in Balance Sheet vs P&L Account.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10153,7 +10153,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 3] State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
+      "text": "State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
       "ans": "1. Boosts employee morale and loyalty. 2. Saves recruitment, advertising, and induction costs.",
       "sol": "Familiarity with company culture reduces orientation time.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10162,7 +10162,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
+      "text": "Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
       "ans": "Both insurer and insured must disclose all material facts truthfully; concealment renders the contract voidable.",
       "sol": "Applies to life, fire, and marine insurance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10171,7 +10171,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Distinguish between Capital Receipts and Revenue Receipts with one example each.",
+      "text": "Distinguish between Capital Receipts and Revenue Receipts with one example each.",
       "ans": "Capital Receipts create liability or reduce fixed assets (e.g. bank loan, issue of shares). Revenue Receipts arise from normal operations (e.g. cash sales, commission received).",
       "sol": "Shown in Balance Sheet vs P&L Account.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10180,7 +10180,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 4] State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
+      "text": "State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
       "ans": "1. Boosts employee morale and loyalty. 2. Saves recruitment, advertising, and induction costs.",
       "sol": "Familiarity with company culture reduces orientation time.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10189,7 +10189,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
+      "text": "Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
       "ans": "Both insurer and insured must disclose all material facts truthfully; concealment renders the contract voidable.",
       "sol": "Applies to life, fire, and marine insurance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10198,7 +10198,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Distinguish between Capital Receipts and Revenue Receipts with one example each.",
+      "text": "Distinguish between Capital Receipts and Revenue Receipts with one example each.",
       "ans": "Capital Receipts create liability or reduce fixed assets (e.g. bank loan, issue of shares). Revenue Receipts arise from normal operations (e.g. cash sales, commission received).",
       "sol": "Shown in Balance Sheet vs P&L Account.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10207,7 +10207,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 5] State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
+      "text": "State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
       "ans": "1. Boosts employee morale and loyalty. 2. Saves recruitment, advertising, and induction costs.",
       "sol": "Familiarity with company culture reduces orientation time.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10216,7 +10216,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
+      "text": "Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
       "ans": "Both insurer and insured must disclose all material facts truthfully; concealment renders the contract voidable.",
       "sol": "Applies to life, fire, and marine insurance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10225,7 +10225,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Distinguish between Capital Receipts and Revenue Receipts with one example each.",
+      "text": "Distinguish between Capital Receipts and Revenue Receipts with one example each.",
       "ans": "Capital Receipts create liability or reduce fixed assets (e.g. bank loan, issue of shares). Revenue Receipts arise from normal operations (e.g. cash sales, commission received).",
       "sol": "Shown in Balance Sheet vs P&L Account.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10234,7 +10234,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 6] State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
+      "text": "State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
       "ans": "1. Boosts employee morale and loyalty. 2. Saves recruitment, advertising, and induction costs.",
       "sol": "Familiarity with company culture reduces orientation time.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10243,7 +10243,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
+      "text": "Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
       "ans": "Both insurer and insured must disclose all material facts truthfully; concealment renders the contract voidable.",
       "sol": "Applies to life, fire, and marine insurance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10252,7 +10252,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Distinguish between Capital Receipts and Revenue Receipts with one example each.",
+      "text": "Distinguish between Capital Receipts and Revenue Receipts with one example each.",
       "ans": "Capital Receipts create liability or reduce fixed assets (e.g. bank loan, issue of shares). Revenue Receipts arise from normal operations (e.g. cash sales, commission received).",
       "sol": "Shown in Balance Sheet vs P&L Account.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10261,7 +10261,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 7] State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
+      "text": "State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
       "ans": "1. Boosts employee morale and loyalty. 2. Saves recruitment, advertising, and induction costs.",
       "sol": "Familiarity with company culture reduces orientation time.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10270,7 +10270,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
+      "text": "Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
       "ans": "Both insurer and insured must disclose all material facts truthfully; concealment renders the contract voidable.",
       "sol": "Applies to life, fire, and marine insurance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10279,7 +10279,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Distinguish between Capital Receipts and Revenue Receipts with one example each.",
+      "text": "Distinguish between Capital Receipts and Revenue Receipts with one example each.",
       "ans": "Capital Receipts create liability or reduce fixed assets (e.g. bank loan, issue of shares). Revenue Receipts arise from normal operations (e.g. cash sales, commission received).",
       "sol": "Shown in Balance Sheet vs P&L Account.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10288,7 +10288,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 8] State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
+      "text": "State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
       "ans": "1. Boosts employee morale and loyalty. 2. Saves recruitment, advertising, and induction costs.",
       "sol": "Familiarity with company culture reduces orientation time.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10297,7 +10297,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
+      "text": "Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
       "ans": "Both insurer and insured must disclose all material facts truthfully; concealment renders the contract voidable.",
       "sol": "Applies to life, fire, and marine insurance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10306,7 +10306,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Distinguish between Capital Receipts and Revenue Receipts with one example each.",
+      "text": "Distinguish between Capital Receipts and Revenue Receipts with one example each.",
       "ans": "Capital Receipts create liability or reduce fixed assets (e.g. bank loan, issue of shares). Revenue Receipts arise from normal operations (e.g. cash sales, commission received).",
       "sol": "Shown in Balance Sheet vs P&L Account.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10315,7 +10315,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 9] State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
+      "text": "State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
       "ans": "1. Boosts employee morale and loyalty. 2. Saves recruitment, advertising, and induction costs.",
       "sol": "Familiarity with company culture reduces orientation time.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10324,7 +10324,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
+      "text": "Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
       "ans": "Both insurer and insured must disclose all material facts truthfully; concealment renders the contract voidable.",
       "sol": "Applies to life, fire, and marine insurance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10333,7 +10333,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Distinguish between Capital Receipts and Revenue Receipts with one example each.",
+      "text": "Distinguish between Capital Receipts and Revenue Receipts with one example each.",
       "ans": "Capital Receipts create liability or reduce fixed assets (e.g. bank loan, issue of shares). Revenue Receipts arise from normal operations (e.g. cash sales, commission received).",
       "sol": "Shown in Balance Sheet vs P&L Account.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10342,7 +10342,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 10] State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
+      "text": "State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
       "ans": "1. Boosts employee morale and loyalty. 2. Saves recruitment, advertising, and induction costs.",
       "sol": "Familiarity with company culture reduces orientation time.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10351,7 +10351,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
+      "text": "Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
       "ans": "Both insurer and insured must disclose all material facts truthfully; concealment renders the contract voidable.",
       "sol": "Applies to life, fire, and marine insurance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10360,7 +10360,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Distinguish between Capital Receipts and Revenue Receipts with one example each.",
+      "text": "Distinguish between Capital Receipts and Revenue Receipts with one example each.",
       "ans": "Capital Receipts create liability or reduce fixed assets (e.g. bank loan, issue of shares). Revenue Receipts arise from normal operations (e.g. cash sales, commission received).",
       "sol": "Shown in Balance Sheet vs P&L Account.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10369,7 +10369,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 11] State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
+      "text": "State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
       "ans": "1. Boosts employee morale and loyalty. 2. Saves recruitment, advertising, and induction costs.",
       "sol": "Familiarity with company culture reduces orientation time.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10378,7 +10378,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
+      "text": "Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
       "ans": "Both insurer and insured must disclose all material facts truthfully; concealment renders the contract voidable.",
       "sol": "Applies to life, fire, and marine insurance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10387,7 +10387,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Distinguish between Capital Receipts and Revenue Receipts with one example each.",
+      "text": "Distinguish between Capital Receipts and Revenue Receipts with one example each.",
       "ans": "Capital Receipts create liability or reduce fixed assets (e.g. bank loan, issue of shares). Revenue Receipts arise from normal operations (e.g. cash sales, commission received).",
       "sol": "Shown in Balance Sheet vs P&L Account.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10396,7 +10396,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 12] State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
+      "text": "State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
       "ans": "1. Boosts employee morale and loyalty. 2. Saves recruitment, advertising, and induction costs.",
       "sol": "Familiarity with company culture reduces orientation time.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10405,7 +10405,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
+      "text": "Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
       "ans": "Both insurer and insured must disclose all material facts truthfully; concealment renders the contract voidable.",
       "sol": "Applies to life, fire, and marine insurance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10414,7 +10414,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Distinguish between Capital Receipts and Revenue Receipts with one example each.",
+      "text": "Distinguish between Capital Receipts and Revenue Receipts with one example each.",
       "ans": "Capital Receipts create liability or reduce fixed assets (e.g. bank loan, issue of shares). Revenue Receipts arise from normal operations (e.g. cash sales, commission received).",
       "sol": "Shown in Balance Sheet vs P&L Account.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10423,7 +10423,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "topic": "Human Resources (Recruitment, Selection, Training & Industrial Relations)",
       "difficulty": "Moderate",
-      "text": "[Set 13] State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
+      "text": "State two advantages of Internal Sources of Recruitment (Promotion & Transfer).",
       "ans": "1. Boosts employee morale and loyalty. 2. Saves recruitment, advertising, and induction costs.",
       "sol": "Familiarity with company culture reduces orientation time.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10432,7 +10432,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Logistics (Transportation, Warehousing & Insurance)",
       "topic": "Logistics (Transportation, Warehousing & Insurance)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
+      "text": "Explain the principle of 'Utmost Good Faith (Uberrimae Fidei)' in Insurance.",
       "ans": "Both insurer and insured must disclose all material facts truthfully; concealment renders the contract voidable.",
       "sol": "Applies to life, fire, and marine insurance.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10441,7 +10441,7 @@ export const ICSE_10_COMMERCIAL_STUDIES_BANK = {
       "chapter": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "topic": "Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Distinguish between Capital Receipts and Revenue Receipts with one example each.",
+      "text": "Distinguish between Capital Receipts and Revenue Receipts with one example each.",
       "ans": "Capital Receipts create liability or reduce fixed assets (e.g. bank loan, issue of shares). Revenue Receipts arise from normal operations (e.g. cash sales, commission received).",
       "sol": "Shown in Balance Sheet vs P&L Account.",
       "rubric": "2 marks for accurate explanation / working."

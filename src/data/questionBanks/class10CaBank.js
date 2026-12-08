@@ -11307,7 +11307,7 @@ export const CLASS_10_CA_BANK = {
   ],
   "ars": [
     {
-      "text": "**Assertion (A):** [Set 3] `<br>` requires a mandatory `</br>` closing tag in HTML5.\n**Reason (R):** `<br>` is an empty (void) element with no closing tag.",
+      "text": "**Assertion (A):** `<br>` requires a mandatory `</br>` closing tag in HTML5.\n**Reason (R):** `<br>` is an empty (void) element with no closing tag.",
       "chapter": "HTML and CSS",
       "topic": "HTML and CSS",
       "difficulty": "Moderate",
@@ -11327,7 +11327,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0001"
     },
     {
-      "text": "**Assertion (A):** [Set 5] CSS `float: left;` allows text to wrap around the right side of an image.\n**Reason (R):** `float` shifts an element horizontally within its container.",
+      "text": "**Assertion (A):** CSS `float: left;` allows text to wrap around the right side of an image.\n**Reason (R):** `float` shifts an element horizontally within its container.",
       "chapter": "HTML and CSS",
       "topic": "HTML and CSS",
       "difficulty": "Moderate",
@@ -11347,7 +11347,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0002"
     },
     {
-      "text": "**Assertion (A):** [Set 5] Open-Source Software (FOSS) allows users to inspect and modify source code.\n**Reason (R):** Licences such as GPL grant freedoms to study, modify, and redistribute code.",
+      "text": "**Assertion (A):** Open-Source Software (FOSS) allows users to inspect and modify source code.\n**Reason (R):** Licences such as GPL grant freedoms to study, modify, and redistribute code.",
       "chapter": "Cyber Ethics",
       "topic": "Cyber Ethics",
       "difficulty": "Moderate",
@@ -11367,7 +11367,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0003"
     },
     {
-      "text": "**Assertion (A):** [Set 4] SSH is preferred over TELNET for remote server administration.\n**Reason (R):** SSH encrypts credentials and session traffic, whereas TELNET sends plain text.",
+      "text": "**Assertion (A):** SSH is preferred over TELNET for remote server administration.\n**Reason (R):** SSH encrypts credentials and session traffic, whereas TELNET sends plain text.",
       "chapter": "Networking",
       "topic": "Networking",
       "difficulty": "Moderate",
@@ -11387,7 +11387,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0004"
     },
     {
-      "text": "**Assertion (A):** [Set 3] A Search Engine and a Web Browser are identical software tools.\n**Reason (R):** A Web Browser renders pages locally, while a Search Engine indexes websites on remote servers to locate URLs.",
+      "text": "**Assertion (A):** A Search Engine and a Web Browser are identical software tools.\n**Reason (R):** A Web Browser renders pages locally, while a Search Engine indexes websites on remote servers to locate URLs.",
       "chapter": "Networking",
       "topic": "Networking",
       "difficulty": "Moderate",
@@ -11407,7 +11407,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0005"
     },
     {
-      "text": "**Assertion (A):** [Set 3] Open-Source Software (FOSS) allows users to inspect and modify source code.\n**Reason (R):** Licences such as GPL grant freedoms to study, modify, and redistribute code.",
+      "text": "**Assertion (A):** Open-Source Software (FOSS) allows users to inspect and modify source code.\n**Reason (R):** Licences such as GPL grant freedoms to study, modify, and redistribute code.",
       "chapter": "Cyber Ethics",
       "topic": "Cyber Ethics",
       "difficulty": "Moderate",
@@ -11427,7 +11427,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0006"
     },
     {
-      "text": "**Assertion (A):** [Set 1] Radio buttons with the same `name` attribute allow selecting multiple options simultaneously.\n**Reason (R):** Radio buttons enforce single-choice selection; checkboxes allow multiple selections.",
+      "text": "**Assertion (A):** Radio buttons with the same `name` attribute allow selecting multiple options simultaneously.\n**Reason (R):** Radio buttons enforce single-choice selection; checkboxes allow multiple selections.",
       "chapter": "HTML and CSS",
       "topic": "HTML and CSS",
       "difficulty": "Moderate",
@@ -11447,7 +11447,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0007"
     },
     {
-      "text": "**Assertion (A):** [Set 2] A Search Engine and a Web Browser are identical software tools.\n**Reason (R):** A Web Browser renders pages locally, while a Search Engine indexes websites on remote servers to locate URLs.",
+      "text": "**Assertion (A):** A Search Engine and a Web Browser are identical software tools.\n**Reason (R):** A Web Browser renders pages locally, while a Search Engine indexes websites on remote servers to locate URLs.",
       "chapter": "Networking",
       "topic": "Networking",
       "difficulty": "Moderate",
@@ -11467,7 +11467,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0008"
     },
     {
-      "text": "**Assertion (A):** [Set 4] `colspan='2'` merges two adjacent cells horizontally across columns.\n**Reason (R):** `colspan` spans columns, whereas `rowspan` spans rows vertically.",
+      "text": "**Assertion (A):** `colspan='2'` merges two adjacent cells horizontally across columns.\n**Reason (R):** `colspan` spans columns, whereas `rowspan` spans rows vertically.",
       "chapter": "HTML and CSS",
       "topic": "HTML and CSS",
       "difficulty": "Moderate",
@@ -11507,7 +11507,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0010"
     },
     {
-      "text": "**Assertion (A):** [Set 3] CSS `float: left;` allows text to wrap around the right side of an image.\n**Reason (R):** `float` shifts an element horizontally within its container.",
+      "text": "**Assertion (A):** CSS `float: left;` allows text to wrap around the right side of an image.\n**Reason (R):** `float` shifts an element horizontally within its container.",
       "chapter": "HTML and CSS",
       "topic": "HTML and CSS",
       "difficulty": "Moderate",
@@ -11527,7 +11527,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0011"
     },
     {
-      "text": "**Assertion (A):** [Set 6] `colspan='2'` merges two adjacent cells horizontally across columns.\n**Reason (R):** `colspan` spans columns, whereas `rowspan` spans rows vertically.",
+      "text": "**Assertion (A):** `colspan='2'` merges two adjacent cells horizontally across columns.\n**Reason (R):** `colspan` spans columns, whereas `rowspan` spans rows vertically.",
       "chapter": "HTML and CSS",
       "topic": "HTML and CSS",
       "difficulty": "Moderate",
@@ -11547,7 +11547,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0012"
     },
     {
-      "text": "**Assertion (A):** [Set 6] Typing messages in ALL CAPS is considered polite Netiquette.\n**Reason (R):** ALL CAPS is interpreted online as shouting and rude.",
+      "text": "**Assertion (A):** Typing messages in ALL CAPS is considered polite Netiquette.\n**Reason (R):** ALL CAPS is interpreted online as shouting and rude.",
       "chapter": "Cyber Ethics",
       "topic": "Cyber Ethics",
       "difficulty": "Moderate",
@@ -11567,7 +11567,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0013"
     },
     {
-      "text": "**Assertion (A):** [Set 4] 5G networks offer lower latency than 3G networks.\n**Reason (R):** 5G supports faster data rates and real-time IoT responsiveness.",
+      "text": "**Assertion (A):** 5G networks offer lower latency than 3G networks.\n**Reason (R):** 5G supports faster data rates and real-time IoT responsiveness.",
       "chapter": "Networking",
       "topic": "Networking",
       "difficulty": "Moderate",
@@ -11587,7 +11587,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0014"
     },
     {
-      "text": "**Assertion (A):** [Set 6] `<br>` requires a mandatory `</br>` closing tag in HTML5.\n**Reason (R):** `<br>` is an empty (void) element with no closing tag.",
+      "text": "**Assertion (A):** `<br>` requires a mandatory `</br>` closing tag in HTML5.\n**Reason (R):** `<br>` is an empty (void) element with no closing tag.",
       "chapter": "HTML and CSS",
       "topic": "HTML and CSS",
       "difficulty": "Moderate",
@@ -11607,7 +11607,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0015"
     },
     {
-      "text": "**Assertion (A):** [Set 4] CSS `float: left;` allows text to wrap around the right side of an image.\n**Reason (R):** `float` shifts an element horizontally within its container.",
+      "text": "**Assertion (A):** CSS `float: left;` allows text to wrap around the right side of an image.\n**Reason (R):** `float` shifts an element horizontally within its container.",
       "chapter": "HTML and CSS",
       "topic": "HTML and CSS",
       "difficulty": "Moderate",
@@ -11627,7 +11627,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0016"
     },
     {
-      "text": "**Assertion (A):** [Set 5] `colspan='2'` merges two adjacent cells horizontally across columns.\n**Reason (R):** `colspan` spans columns, whereas `rowspan` spans rows vertically.",
+      "text": "**Assertion (A):** `colspan='2'` merges two adjacent cells horizontally across columns.\n**Reason (R):** `colspan` spans columns, whereas `rowspan` spans rows vertically.",
       "chapter": "HTML and CSS",
       "topic": "HTML and CSS",
       "difficulty": "Moderate",
@@ -11647,7 +11647,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0017"
     },
     {
-      "text": "**Assertion (A):** [Set 5] The Digital Divide affects equitable access to e-learning and e-governance.\n**Reason (R):** Lack of affordable devices, electricity, or broadband excludes underserved communities.",
+      "text": "**Assertion (A):** The Digital Divide affects equitable access to e-learning and e-governance.\n**Reason (R):** Lack of affordable devices, electricity, or broadband excludes underserved communities.",
       "chapter": "Cyber Ethics",
       "topic": "Cyber Ethics",
       "difficulty": "Moderate",
@@ -11667,7 +11667,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0018"
     },
     {
-      "text": "**Assertion (A):** [Set 3] 5G networks offer lower latency than 3G networks.\n**Reason (R):** 5G supports faster data rates and real-time IoT responsiveness.",
+      "text": "**Assertion (A):** 5G networks offer lower latency than 3G networks.\n**Reason (R):** 5G supports faster data rates and real-time IoT responsiveness.",
       "chapter": "Networking",
       "topic": "Networking",
       "difficulty": "Moderate",
@@ -11687,7 +11687,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0019"
     },
     {
-      "text": "**Assertion (A):** [Set 4] SMTP is used to retrieve emails from a remote inbox to a client.\n**Reason (R):** SMTP is used for sending/pushing outgoing mail, whereas POP3/IMAP retrieves incoming mail.",
+      "text": "**Assertion (A):** SMTP is used to retrieve emails from a remote inbox to a client.\n**Reason (R):** SMTP is used for sending/pushing outgoing mail, whereas POP3/IMAP retrieves incoming mail.",
       "chapter": "Networking",
       "topic": "Networking",
       "difficulty": "Moderate",
@@ -11707,7 +11707,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0020"
     },
     {
-      "text": "**Assertion (A):** [Set 3] Typing messages in ALL CAPS is considered polite Netiquette.\n**Reason (R):** ALL CAPS is interpreted online as shouting and rude.",
+      "text": "**Assertion (A):** Typing messages in ALL CAPS is considered polite Netiquette.\n**Reason (R):** ALL CAPS is interpreted online as shouting and rude.",
       "chapter": "Cyber Ethics",
       "topic": "Cyber Ethics",
       "difficulty": "Moderate",
@@ -11727,7 +11727,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0021"
     },
     {
-      "text": "**Assertion (A):** [Set 6] SSH is preferred over TELNET for remote server administration.\n**Reason (R):** SSH encrypts credentials and session traffic, whereas TELNET sends plain text.",
+      "text": "**Assertion (A):** SSH is preferred over TELNET for remote server administration.\n**Reason (R):** SSH encrypts credentials and session traffic, whereas TELNET sends plain text.",
       "chapter": "Networking",
       "topic": "Networking",
       "difficulty": "Moderate",
@@ -11747,7 +11747,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0022"
     },
     {
-      "text": "**Assertion (A):** [Set 5] Radio buttons with the same `name` attribute allow selecting multiple options simultaneously.\n**Reason (R):** Radio buttons enforce single-choice selection; checkboxes allow multiple selections.",
+      "text": "**Assertion (A):** Radio buttons with the same `name` attribute allow selecting multiple options simultaneously.\n**Reason (R):** Radio buttons enforce single-choice selection; checkboxes allow multiple selections.",
       "chapter": "HTML and CSS",
       "topic": "HTML and CSS",
       "difficulty": "Moderate",
@@ -11767,7 +11767,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0023"
     },
     {
-      "text": "**Assertion (A):** [Set 1] Plagiarism is acceptable if the copied website lacks a price tag.\n**Reason (R):** Using someone else's original text, images, or code without permission or attribution violates IPR and academic integrity.",
+      "text": "**Assertion (A):** Plagiarism is acceptable if the copied website lacks a price tag.\n**Reason (R):** Using someone else's original text, images, or code without permission or attribution violates IPR and academic integrity.",
       "chapter": "Cyber Ethics",
       "topic": "Cyber Ethics",
       "difficulty": "Moderate",
@@ -11807,7 +11807,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0025"
     },
     {
-      "text": "**Assertion (A):** [Set 3] SMTP is used to retrieve emails from a remote inbox to a client.\n**Reason (R):** SMTP is used for sending/pushing outgoing mail, whereas POP3/IMAP retrieves incoming mail.",
+      "text": "**Assertion (A):** SMTP is used to retrieve emails from a remote inbox to a client.\n**Reason (R):** SMTP is used for sending/pushing outgoing mail, whereas POP3/IMAP retrieves incoming mail.",
       "chapter": "Networking",
       "topic": "Networking",
       "difficulty": "Moderate",
@@ -11827,7 +11827,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0026"
     },
     {
-      "text": "**Assertion (A):** [Set 3] SSH is preferred over TELNET for remote server administration.\n**Reason (R):** SSH encrypts credentials and session traffic, whereas TELNET sends plain text.",
+      "text": "**Assertion (A):** SSH is preferred over TELNET for remote server administration.\n**Reason (R):** SSH encrypts credentials and session traffic, whereas TELNET sends plain text.",
       "chapter": "Networking",
       "topic": "Networking",
       "difficulty": "Moderate",
@@ -11847,7 +11847,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0027"
     },
     {
-      "text": "**Assertion (A):** [Set 5] Typing messages in ALL CAPS is considered polite Netiquette.\n**Reason (R):** ALL CAPS is interpreted online as shouting and rude.",
+      "text": "**Assertion (A):** Typing messages in ALL CAPS is considered polite Netiquette.\n**Reason (R):** ALL CAPS is interpreted online as shouting and rude.",
       "chapter": "Cyber Ethics",
       "topic": "Cyber Ethics",
       "difficulty": "Moderate",
@@ -11867,7 +11867,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0028"
     },
     {
-      "text": "**Assertion (A):** [Set 2] SSH is preferred over TELNET for remote server administration.\n**Reason (R):** SSH encrypts credentials and session traffic, whereas TELNET sends plain text.",
+      "text": "**Assertion (A):** SSH is preferred over TELNET for remote server administration.\n**Reason (R):** SSH encrypts credentials and session traffic, whereas TELNET sends plain text.",
       "chapter": "Networking",
       "topic": "Networking",
       "difficulty": "Moderate",
@@ -11887,7 +11887,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0029"
     },
     {
-      "text": "**Assertion (A):** [Set 1] `colspan='2'` merges two adjacent cells horizontally across columns.\n**Reason (R):** `colspan` spans columns, whereas `rowspan` spans rows vertically.",
+      "text": "**Assertion (A):** `colspan='2'` merges two adjacent cells horizontally across columns.\n**Reason (R):** `colspan` spans columns, whereas `rowspan` spans rows vertically.",
       "chapter": "HTML and CSS",
       "topic": "HTML and CSS",
       "difficulty": "Moderate",
@@ -11907,7 +11907,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0030"
     },
     {
-      "text": "**Assertion (A):** [Set 1] A Search Engine and a Web Browser are identical software tools.\n**Reason (R):** A Web Browser renders pages locally, while a Search Engine indexes websites on remote servers to locate URLs.",
+      "text": "**Assertion (A):** A Search Engine and a Web Browser are identical software tools.\n**Reason (R):** A Web Browser renders pages locally, while a Search Engine indexes websites on remote servers to locate URLs.",
       "chapter": "Networking",
       "topic": "Networking",
       "difficulty": "Moderate",
@@ -11947,7 +11947,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0032"
     },
     {
-      "text": "**Assertion (A):** [Set 2] `colspan='2'` merges two adjacent cells horizontally across columns.\n**Reason (R):** `colspan` spans columns, whereas `rowspan` spans rows vertically.",
+      "text": "**Assertion (A):** `colspan='2'` merges two adjacent cells horizontally across columns.\n**Reason (R):** `colspan` spans columns, whereas `rowspan` spans rows vertically.",
       "chapter": "HTML and CSS",
       "topic": "HTML and CSS",
       "difficulty": "Moderate",
@@ -11987,7 +11987,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0034"
     },
     {
-      "text": "**Assertion (A):** [Set 1] The `alt` attribute in `<img>` improves web accessibility.\n**Reason (R):** Screen readers read `alt` text aloud and browsers display it if the image fails to load.",
+      "text": "**Assertion (A):** The `alt` attribute in `<img>` improves web accessibility.\n**Reason (R):** Screen readers read `alt` text aloud and browsers display it if the image fails to load.",
       "chapter": "HTML and CSS",
       "topic": "HTML and CSS",
       "difficulty": "Moderate",
@@ -12007,7 +12007,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0035"
     },
     {
-      "text": "**Assertion (A):** [Set 1] 5G networks offer lower latency than 3G networks.\n**Reason (R):** 5G supports faster data rates and real-time IoT responsiveness.",
+      "text": "**Assertion (A):** 5G networks offer lower latency than 3G networks.\n**Reason (R):** 5G supports faster data rates and real-time IoT responsiveness.",
       "chapter": "Networking",
       "topic": "Networking",
       "difficulty": "Moderate",
@@ -12027,7 +12027,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0036"
     },
     {
-      "text": "**Assertion (A):** [Set 3] Plagiarism is acceptable if the copied website lacks a price tag.\n**Reason (R):** Using someone else's original text, images, or code without permission or attribution violates IPR and academic integrity.",
+      "text": "**Assertion (A):** Plagiarism is acceptable if the copied website lacks a price tag.\n**Reason (R):** Using someone else's original text, images, or code without permission or attribution violates IPR and academic integrity.",
       "chapter": "Cyber Ethics",
       "topic": "Cyber Ethics",
       "difficulty": "Moderate",
@@ -12047,7 +12047,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0037"
     },
     {
-      "text": "**Assertion (A):** [Set 4] HTTPS is safer than HTTP for online banking and e-shopping.\n**Reason (R):** HTTPS encrypts data in transit using SSL/TLS certificates.",
+      "text": "**Assertion (A):** HTTPS is safer than HTTP for online banking and e-shopping.\n**Reason (R):** HTTPS encrypts data in transit using SSL/TLS certificates.",
       "chapter": "Networking",
       "topic": "Networking",
       "difficulty": "Moderate",
@@ -12087,7 +12087,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0039"
     },
     {
-      "text": "**Assertion (A):** [Set 6] Open-Source Software (FOSS) allows users to inspect and modify source code.\n**Reason (R):** Licences such as GPL grant freedoms to study, modify, and redistribute code.",
+      "text": "**Assertion (A):** Open-Source Software (FOSS) allows users to inspect and modify source code.\n**Reason (R):** Licences such as GPL grant freedoms to study, modify, and redistribute code.",
       "chapter": "Cyber Ethics",
       "topic": "Cyber Ethics",
       "difficulty": "Moderate",
@@ -12107,7 +12107,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0040"
     },
     {
-      "text": "**Assertion (A):** [Set 6] SMTP is used to retrieve emails from a remote inbox to a client.\n**Reason (R):** SMTP is used for sending/pushing outgoing mail, whereas POP3/IMAP retrieves incoming mail.",
+      "text": "**Assertion (A):** SMTP is used to retrieve emails from a remote inbox to a client.\n**Reason (R):** SMTP is used for sending/pushing outgoing mail, whereas POP3/IMAP retrieves incoming mail.",
       "chapter": "Networking",
       "topic": "Networking",
       "difficulty": "Moderate",
@@ -12127,7 +12127,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0041"
     },
     {
-      "text": "**Assertion (A):** [Set 6] CSS `float: left;` allows text to wrap around the right side of an image.\n**Reason (R):** `float` shifts an element horizontally within its container.",
+      "text": "**Assertion (A):** CSS `float: left;` allows text to wrap around the right side of an image.\n**Reason (R):** `float` shifts an element horizontally within its container.",
       "chapter": "HTML and CSS",
       "topic": "HTML and CSS",
       "difficulty": "Moderate",
@@ -12147,7 +12147,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0042"
     },
     {
-      "text": "**Assertion (A):** [Set 2] `<br>` requires a mandatory `</br>` closing tag in HTML5.\n**Reason (R):** `<br>` is an empty (void) element with no closing tag.",
+      "text": "**Assertion (A):** `<br>` requires a mandatory `</br>` closing tag in HTML5.\n**Reason (R):** `<br>` is an empty (void) element with no closing tag.",
       "chapter": "HTML and CSS",
       "topic": "HTML and CSS",
       "difficulty": "Moderate",
@@ -12167,7 +12167,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0043"
     },
     {
-      "text": "**Assertion (A):** [Set 6] The `alt` attribute in `<img>` improves web accessibility.\n**Reason (R):** Screen readers read `alt` text aloud and browsers display it if the image fails to load.",
+      "text": "**Assertion (A):** The `alt` attribute in `<img>` improves web accessibility.\n**Reason (R):** Screen readers read `alt` text aloud and browsers display it if the image fails to load.",
       "chapter": "HTML and CSS",
       "topic": "HTML and CSS",
       "difficulty": "Moderate",
@@ -12187,7 +12187,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0044"
     },
     {
-      "text": "**Assertion (A):** [Set 4] `<br>` requires a mandatory `</br>` closing tag in HTML5.\n**Reason (R):** `<br>` is an empty (void) element with no closing tag.",
+      "text": "**Assertion (A):** `<br>` requires a mandatory `</br>` closing tag in HTML5.\n**Reason (R):** `<br>` is an empty (void) element with no closing tag.",
       "chapter": "HTML and CSS",
       "topic": "HTML and CSS",
       "difficulty": "Moderate",
@@ -12227,7 +12227,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0046"
     },
     {
-      "text": "**Assertion (A):** [Set 2] Typing messages in ALL CAPS is considered polite Netiquette.\n**Reason (R):** ALL CAPS is interpreted online as shouting and rude.",
+      "text": "**Assertion (A):** Typing messages in ALL CAPS is considered polite Netiquette.\n**Reason (R):** ALL CAPS is interpreted online as shouting and rude.",
       "chapter": "Cyber Ethics",
       "topic": "Cyber Ethics",
       "difficulty": "Moderate",
@@ -12247,7 +12247,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0047"
     },
     {
-      "text": "**Assertion (A):** [Set 5] A Search Engine and a Web Browser are identical software tools.\n**Reason (R):** A Web Browser renders pages locally, while a Search Engine indexes websites on remote servers to locate URLs.",
+      "text": "**Assertion (A):** A Search Engine and a Web Browser are identical software tools.\n**Reason (R):** A Web Browser renders pages locally, while a Search Engine indexes websites on remote servers to locate URLs.",
       "chapter": "Networking",
       "topic": "Networking",
       "difficulty": "Moderate",
@@ -12267,7 +12267,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0048"
     },
     {
-      "text": "**Assertion (A):** [Set 3] The Digital Divide affects equitable access to e-learning and e-governance.\n**Reason (R):** Lack of affordable devices, electricity, or broadband excludes underserved communities.",
+      "text": "**Assertion (A):** The Digital Divide affects equitable access to e-learning and e-governance.\n**Reason (R):** Lack of affordable devices, electricity, or broadband excludes underserved communities.",
       "chapter": "Cyber Ethics",
       "topic": "Cyber Ethics",
       "difficulty": "Moderate",
@@ -12287,7 +12287,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0049"
     },
     {
-      "text": "**Assertion (A):** [Set 3] Radio buttons with the same `name` attribute allow selecting multiple options simultaneously.\n**Reason (R):** Radio buttons enforce single-choice selection; checkboxes allow multiple selections.",
+      "text": "**Assertion (A):** Radio buttons with the same `name` attribute allow selecting multiple options simultaneously.\n**Reason (R):** Radio buttons enforce single-choice selection; checkboxes allow multiple selections.",
       "chapter": "HTML and CSS",
       "topic": "HTML and CSS",
       "difficulty": "Moderate",
@@ -12327,7 +12327,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0051"
     },
     {
-      "text": "**Assertion (A):** [Set 6] HTTPS is safer than HTTP for online banking and e-shopping.\n**Reason (R):** HTTPS encrypts data in transit using SSL/TLS certificates.",
+      "text": "**Assertion (A):** HTTPS is safer than HTTP for online banking and e-shopping.\n**Reason (R):** HTTPS encrypts data in transit using SSL/TLS certificates.",
       "chapter": "Networking",
       "topic": "Networking",
       "difficulty": "Moderate",
@@ -12367,7 +12367,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0053"
     },
     {
-      "text": "**Assertion (A):** [Set 5] 5G networks offer lower latency than 3G networks.\n**Reason (R):** 5G supports faster data rates and real-time IoT responsiveness.",
+      "text": "**Assertion (A):** 5G networks offer lower latency than 3G networks.\n**Reason (R):** 5G supports faster data rates and real-time IoT responsiveness.",
       "chapter": "Networking",
       "topic": "Networking",
       "difficulty": "Moderate",
@@ -12387,7 +12387,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0054"
     },
     {
-      "text": "**Assertion (A):** [Set 4] Plagiarism is acceptable if the copied website lacks a price tag.\n**Reason (R):** Using someone else's original text, images, or code without permission or attribution violates IPR and academic integrity.",
+      "text": "**Assertion (A):** Plagiarism is acceptable if the copied website lacks a price tag.\n**Reason (R):** Using someone else's original text, images, or code without permission or attribution violates IPR and academic integrity.",
       "chapter": "Cyber Ethics",
       "topic": "Cyber Ethics",
       "difficulty": "Moderate",
@@ -12407,7 +12407,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0055"
     },
     {
-      "text": "**Assertion (A):** [Set 2] The `alt` attribute in `<img>` improves web accessibility.\n**Reason (R):** Screen readers read `alt` text aloud and browsers display it if the image fails to load.",
+      "text": "**Assertion (A):** The `alt` attribute in `<img>` improves web accessibility.\n**Reason (R):** Screen readers read `alt` text aloud and browsers display it if the image fails to load.",
       "chapter": "HTML and CSS",
       "topic": "HTML and CSS",
       "difficulty": "Moderate",
@@ -12427,7 +12427,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0056"
     },
     {
-      "text": "**Assertion (A):** [Set 2] Radio buttons with the same `name` attribute allow selecting multiple options simultaneously.\n**Reason (R):** Radio buttons enforce single-choice selection; checkboxes allow multiple selections.",
+      "text": "**Assertion (A):** Radio buttons with the same `name` attribute allow selecting multiple options simultaneously.\n**Reason (R):** Radio buttons enforce single-choice selection; checkboxes allow multiple selections.",
       "chapter": "HTML and CSS",
       "topic": "HTML and CSS",
       "difficulty": "Moderate",
@@ -12447,7 +12447,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0057"
     },
     {
-      "text": "**Assertion (A):** [Set 2] HTTPS is safer than HTTP for online banking and e-shopping.\n**Reason (R):** HTTPS encrypts data in transit using SSL/TLS certificates.",
+      "text": "**Assertion (A):** HTTPS is safer than HTTP for online banking and e-shopping.\n**Reason (R):** HTTPS encrypts data in transit using SSL/TLS certificates.",
       "chapter": "Networking",
       "topic": "Networking",
       "difficulty": "Moderate",
@@ -12467,7 +12467,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0058"
     },
     {
-      "text": "**Assertion (A):** [Set 5] SMTP is used to retrieve emails from a remote inbox to a client.\n**Reason (R):** SMTP is used for sending/pushing outgoing mail, whereas POP3/IMAP retrieves incoming mail.",
+      "text": "**Assertion (A):** SMTP is used to retrieve emails from a remote inbox to a client.\n**Reason (R):** SMTP is used for sending/pushing outgoing mail, whereas POP3/IMAP retrieves incoming mail.",
       "chapter": "Networking",
       "topic": "Networking",
       "difficulty": "Moderate",
@@ -12487,7 +12487,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0059"
     },
     {
-      "text": "**Assertion (A):** [Set 1] HTTPS is safer than HTTP for online banking and e-shopping.\n**Reason (R):** HTTPS encrypts data in transit using SSL/TLS certificates.",
+      "text": "**Assertion (A):** HTTPS is safer than HTTP for online banking and e-shopping.\n**Reason (R):** HTTPS encrypts data in transit using SSL/TLS certificates.",
       "chapter": "Networking",
       "topic": "Networking",
       "difficulty": "Moderate",
@@ -12507,7 +12507,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0060"
     },
     {
-      "text": "**Assertion (A):** [Set 2] Open-Source Software (FOSS) allows users to inspect and modify source code.\n**Reason (R):** Licences such as GPL grant freedoms to study, modify, and redistribute code.",
+      "text": "**Assertion (A):** Open-Source Software (FOSS) allows users to inspect and modify source code.\n**Reason (R):** Licences such as GPL grant freedoms to study, modify, and redistribute code.",
       "chapter": "Cyber Ethics",
       "topic": "Cyber Ethics",
       "difficulty": "Moderate",
@@ -12527,7 +12527,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0061"
     },
     {
-      "text": "**Assertion (A):** [Set 2] Plagiarism is acceptable if the copied website lacks a price tag.\n**Reason (R):** Using someone else's original text, images, or code without permission or attribution violates IPR and academic integrity.",
+      "text": "**Assertion (A):** Plagiarism is acceptable if the copied website lacks a price tag.\n**Reason (R):** Using someone else's original text, images, or code without permission or attribution violates IPR and academic integrity.",
       "chapter": "Cyber Ethics",
       "topic": "Cyber Ethics",
       "difficulty": "Moderate",
@@ -12547,7 +12547,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0062"
     },
     {
-      "text": "**Assertion (A):** [Set 4] The Digital Divide affects equitable access to e-learning and e-governance.\n**Reason (R):** Lack of affordable devices, electricity, or broadband excludes underserved communities.",
+      "text": "**Assertion (A):** The Digital Divide affects equitable access to e-learning and e-governance.\n**Reason (R):** Lack of affordable devices, electricity, or broadband excludes underserved communities.",
       "chapter": "Cyber Ethics",
       "topic": "Cyber Ethics",
       "difficulty": "Moderate",
@@ -12567,7 +12567,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0063"
     },
     {
-      "text": "**Assertion (A):** [Set 1] CSS `float: left;` allows text to wrap around the right side of an image.\n**Reason (R):** `float` shifts an element horizontally within its container.",
+      "text": "**Assertion (A):** CSS `float: left;` allows text to wrap around the right side of an image.\n**Reason (R):** `float` shifts an element horizontally within its container.",
       "chapter": "HTML and CSS",
       "topic": "HTML and CSS",
       "difficulty": "Moderate",
@@ -12607,7 +12607,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0065"
     },
     {
-      "text": "**Assertion (A):** [Set 1] SMTP is used to retrieve emails from a remote inbox to a client.\n**Reason (R):** SMTP is used for sending/pushing outgoing mail, whereas POP3/IMAP retrieves incoming mail.",
+      "text": "**Assertion (A):** SMTP is used to retrieve emails from a remote inbox to a client.\n**Reason (R):** SMTP is used for sending/pushing outgoing mail, whereas POP3/IMAP retrieves incoming mail.",
       "chapter": "Networking",
       "topic": "Networking",
       "difficulty": "Moderate",
@@ -12627,7 +12627,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0066"
     },
     {
-      "text": "**Assertion (A):** [Set 4] The `alt` attribute in `<img>` improves web accessibility.\n**Reason (R):** Screen readers read `alt` text aloud and browsers display it if the image fails to load.",
+      "text": "**Assertion (A):** The `alt` attribute in `<img>` improves web accessibility.\n**Reason (R):** Screen readers read `alt` text aloud and browsers display it if the image fails to load.",
       "chapter": "HTML and CSS",
       "topic": "HTML and CSS",
       "difficulty": "Moderate",
@@ -12647,7 +12647,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0067"
     },
     {
-      "text": "**Assertion (A):** [Set 6] Plagiarism is acceptable if the copied website lacks a price tag.\n**Reason (R):** Using someone else's original text, images, or code without permission or attribution violates IPR and academic integrity.",
+      "text": "**Assertion (A):** Plagiarism is acceptable if the copied website lacks a price tag.\n**Reason (R):** Using someone else's original text, images, or code without permission or attribution violates IPR and academic integrity.",
       "chapter": "Cyber Ethics",
       "topic": "Cyber Ethics",
       "difficulty": "Moderate",
@@ -12687,7 +12687,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0069"
     },
     {
-      "text": "**Assertion (A):** [Set 5] SSH is preferred over TELNET for remote server administration.\n**Reason (R):** SSH encrypts credentials and session traffic, whereas TELNET sends plain text.",
+      "text": "**Assertion (A):** SSH is preferred over TELNET for remote server administration.\n**Reason (R):** SSH encrypts credentials and session traffic, whereas TELNET sends plain text.",
       "chapter": "Networking",
       "topic": "Networking",
       "difficulty": "Moderate",
@@ -12727,7 +12727,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0071"
     },
     {
-      "text": "**Assertion (A):** [Set 2] SMTP is used to retrieve emails from a remote inbox to a client.\n**Reason (R):** SMTP is used for sending/pushing outgoing mail, whereas POP3/IMAP retrieves incoming mail.",
+      "text": "**Assertion (A):** SMTP is used to retrieve emails from a remote inbox to a client.\n**Reason (R):** SMTP is used for sending/pushing outgoing mail, whereas POP3/IMAP retrieves incoming mail.",
       "chapter": "Networking",
       "topic": "Networking",
       "difficulty": "Moderate",
@@ -12747,7 +12747,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0072"
     },
     {
-      "text": "**Assertion (A):** [Set 3] `colspan='2'` merges two adjacent cells horizontally across columns.\n**Reason (R):** `colspan` spans columns, whereas `rowspan` spans rows vertically.",
+      "text": "**Assertion (A):** `colspan='2'` merges two adjacent cells horizontally across columns.\n**Reason (R):** `colspan` spans columns, whereas `rowspan` spans rows vertically.",
       "chapter": "HTML and CSS",
       "topic": "HTML and CSS",
       "difficulty": "Moderate",
@@ -12767,7 +12767,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0073"
     },
     {
-      "text": "**Assertion (A):** [Set 4] A Search Engine and a Web Browser are identical software tools.\n**Reason (R):** A Web Browser renders pages locally, while a Search Engine indexes websites on remote servers to locate URLs.",
+      "text": "**Assertion (A):** A Search Engine and a Web Browser are identical software tools.\n**Reason (R):** A Web Browser renders pages locally, while a Search Engine indexes websites on remote servers to locate URLs.",
       "chapter": "Networking",
       "topic": "Networking",
       "difficulty": "Moderate",
@@ -12807,7 +12807,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0075"
     },
     {
-      "text": "**Assertion (A):** [Set 1] SSH is preferred over TELNET for remote server administration.\n**Reason (R):** SSH encrypts credentials and session traffic, whereas TELNET sends plain text.",
+      "text": "**Assertion (A):** SSH is preferred over TELNET for remote server administration.\n**Reason (R):** SSH encrypts credentials and session traffic, whereas TELNET sends plain text.",
       "chapter": "Networking",
       "topic": "Networking",
       "difficulty": "Moderate",
@@ -12827,7 +12827,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0076"
     },
     {
-      "text": "**Assertion (A):** [Set 1] The Digital Divide affects equitable access to e-learning and e-governance.\n**Reason (R):** Lack of affordable devices, electricity, or broadband excludes underserved communities.",
+      "text": "**Assertion (A):** The Digital Divide affects equitable access to e-learning and e-governance.\n**Reason (R):** Lack of affordable devices, electricity, or broadband excludes underserved communities.",
       "chapter": "Cyber Ethics",
       "topic": "Cyber Ethics",
       "difficulty": "Moderate",
@@ -12847,7 +12847,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0077"
     },
     {
-      "text": "**Assertion (A):** [Set 4] Radio buttons with the same `name` attribute allow selecting multiple options simultaneously.\n**Reason (R):** Radio buttons enforce single-choice selection; checkboxes allow multiple selections.",
+      "text": "**Assertion (A):** Radio buttons with the same `name` attribute allow selecting multiple options simultaneously.\n**Reason (R):** Radio buttons enforce single-choice selection; checkboxes allow multiple selections.",
       "chapter": "HTML and CSS",
       "topic": "HTML and CSS",
       "difficulty": "Moderate",
@@ -12867,7 +12867,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0078"
     },
     {
-      "text": "**Assertion (A):** [Set 2] CSS `float: left;` allows text to wrap around the right side of an image.\n**Reason (R):** `float` shifts an element horizontally within its container.",
+      "text": "**Assertion (A):** CSS `float: left;` allows text to wrap around the right side of an image.\n**Reason (R):** `float` shifts an element horizontally within its container.",
       "chapter": "HTML and CSS",
       "topic": "HTML and CSS",
       "difficulty": "Moderate",
@@ -12887,7 +12887,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0079"
     },
     {
-      "text": "**Assertion (A):** [Set 1] `<br>` requires a mandatory `</br>` closing tag in HTML5.\n**Reason (R):** `<br>` is an empty (void) element with no closing tag.",
+      "text": "**Assertion (A):** `<br>` requires a mandatory `</br>` closing tag in HTML5.\n**Reason (R):** `<br>` is an empty (void) element with no closing tag.",
       "chapter": "HTML and CSS",
       "topic": "HTML and CSS",
       "difficulty": "Moderate",
@@ -12907,7 +12907,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0080"
     },
     {
-      "text": "**Assertion (A):** [Set 5] HTTPS is safer than HTTP for online banking and e-shopping.\n**Reason (R):** HTTPS encrypts data in transit using SSL/TLS certificates.",
+      "text": "**Assertion (A):** HTTPS is safer than HTTP for online banking and e-shopping.\n**Reason (R):** HTTPS encrypts data in transit using SSL/TLS certificates.",
       "chapter": "Networking",
       "topic": "Networking",
       "difficulty": "Moderate",
@@ -12927,7 +12927,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0081"
     },
     {
-      "text": "**Assertion (A):** [Set 2] 5G networks offer lower latency than 3G networks.\n**Reason (R):** 5G supports faster data rates and real-time IoT responsiveness.",
+      "text": "**Assertion (A):** 5G networks offer lower latency than 3G networks.\n**Reason (R):** 5G supports faster data rates and real-time IoT responsiveness.",
       "chapter": "Networking",
       "topic": "Networking",
       "difficulty": "Moderate",
@@ -12947,7 +12947,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0082"
     },
     {
-      "text": "**Assertion (A):** [Set 6] The Digital Divide affects equitable access to e-learning and e-governance.\n**Reason (R):** Lack of affordable devices, electricity, or broadband excludes underserved communities.",
+      "text": "**Assertion (A):** The Digital Divide affects equitable access to e-learning and e-governance.\n**Reason (R):** Lack of affordable devices, electricity, or broadband excludes underserved communities.",
       "chapter": "Cyber Ethics",
       "topic": "Cyber Ethics",
       "difficulty": "Moderate",
@@ -12967,7 +12967,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0083"
     },
     {
-      "text": "**Assertion (A):** [Set 6] 5G networks offer lower latency than 3G networks.\n**Reason (R):** 5G supports faster data rates and real-time IoT responsiveness.",
+      "text": "**Assertion (A):** 5G networks offer lower latency than 3G networks.\n**Reason (R):** 5G supports faster data rates and real-time IoT responsiveness.",
       "chapter": "Networking",
       "topic": "Networking",
       "difficulty": "Moderate",
@@ -12987,7 +12987,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0084"
     },
     {
-      "text": "**Assertion (A):** [Set 5] `<br>` requires a mandatory `</br>` closing tag in HTML5.\n**Reason (R):** `<br>` is an empty (void) element with no closing tag.",
+      "text": "**Assertion (A):** `<br>` requires a mandatory `</br>` closing tag in HTML5.\n**Reason (R):** `<br>` is an empty (void) element with no closing tag.",
       "chapter": "HTML and CSS",
       "topic": "HTML and CSS",
       "difficulty": "Moderate",
@@ -13027,7 +13027,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0086"
     },
     {
-      "text": "**Assertion (A):** [Set 5] Plagiarism is acceptable if the copied website lacks a price tag.\n**Reason (R):** Using someone else's original text, images, or code without permission or attribution violates IPR and academic integrity.",
+      "text": "**Assertion (A):** Plagiarism is acceptable if the copied website lacks a price tag.\n**Reason (R):** Using someone else's original text, images, or code without permission or attribution violates IPR and academic integrity.",
       "chapter": "Cyber Ethics",
       "topic": "Cyber Ethics",
       "difficulty": "Moderate",
@@ -13047,7 +13047,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0087"
     },
     {
-      "text": "**Assertion (A):** [Set 1] Typing messages in ALL CAPS is considered polite Netiquette.\n**Reason (R):** ALL CAPS is interpreted online as shouting and rude.",
+      "text": "**Assertion (A):** Typing messages in ALL CAPS is considered polite Netiquette.\n**Reason (R):** ALL CAPS is interpreted online as shouting and rude.",
       "chapter": "Cyber Ethics",
       "topic": "Cyber Ethics",
       "difficulty": "Moderate",
@@ -13067,7 +13067,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0088"
     },
     {
-      "text": "**Assertion (A):** [Set 6] Radio buttons with the same `name` attribute allow selecting multiple options simultaneously.\n**Reason (R):** Radio buttons enforce single-choice selection; checkboxes allow multiple selections.",
+      "text": "**Assertion (A):** Radio buttons with the same `name` attribute allow selecting multiple options simultaneously.\n**Reason (R):** Radio buttons enforce single-choice selection; checkboxes allow multiple selections.",
       "chapter": "HTML and CSS",
       "topic": "HTML and CSS",
       "difficulty": "Moderate",
@@ -13087,7 +13087,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0089"
     },
     {
-      "text": "**Assertion (A):** [Set 4] Typing messages in ALL CAPS is considered polite Netiquette.\n**Reason (R):** ALL CAPS is interpreted online as shouting and rude.",
+      "text": "**Assertion (A):** Typing messages in ALL CAPS is considered polite Netiquette.\n**Reason (R):** ALL CAPS is interpreted online as shouting and rude.",
       "chapter": "Cyber Ethics",
       "topic": "Cyber Ethics",
       "difficulty": "Moderate",
@@ -13107,7 +13107,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0090"
     },
     {
-      "text": "**Assertion (A):** [Set 3] HTTPS is safer than HTTP for online banking and e-shopping.\n**Reason (R):** HTTPS encrypts data in transit using SSL/TLS certificates.",
+      "text": "**Assertion (A):** HTTPS is safer than HTTP for online banking and e-shopping.\n**Reason (R):** HTTPS encrypts data in transit using SSL/TLS certificates.",
       "chapter": "Networking",
       "topic": "Networking",
       "difficulty": "Moderate",
@@ -13127,7 +13127,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0091"
     },
     {
-      "text": "**Assertion (A):** [Set 3] The `alt` attribute in `<img>` improves web accessibility.\n**Reason (R):** Screen readers read `alt` text aloud and browsers display it if the image fails to load.",
+      "text": "**Assertion (A):** The `alt` attribute in `<img>` improves web accessibility.\n**Reason (R):** Screen readers read `alt` text aloud and browsers display it if the image fails to load.",
       "chapter": "HTML and CSS",
       "topic": "HTML and CSS",
       "difficulty": "Moderate",
@@ -13167,7 +13167,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0093"
     },
     {
-      "text": "**Assertion (A):** [Set 5] The `alt` attribute in `<img>` improves web accessibility.\n**Reason (R):** Screen readers read `alt` text aloud and browsers display it if the image fails to load.",
+      "text": "**Assertion (A):** The `alt` attribute in `<img>` improves web accessibility.\n**Reason (R):** Screen readers read `alt` text aloud and browsers display it if the image fails to load.",
       "chapter": "HTML and CSS",
       "topic": "HTML and CSS",
       "difficulty": "Moderate",
@@ -13187,7 +13187,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0094"
     },
     {
-      "text": "**Assertion (A):** [Set 4] Open-Source Software (FOSS) allows users to inspect and modify source code.\n**Reason (R):** Licences such as GPL grant freedoms to study, modify, and redistribute code.",
+      "text": "**Assertion (A):** Open-Source Software (FOSS) allows users to inspect and modify source code.\n**Reason (R):** Licences such as GPL grant freedoms to study, modify, and redistribute code.",
       "chapter": "Cyber Ethics",
       "topic": "Cyber Ethics",
       "difficulty": "Moderate",
@@ -13207,7 +13207,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0095"
     },
     {
-      "text": "**Assertion (A):** [Set 1] Open-Source Software (FOSS) allows users to inspect and modify source code.\n**Reason (R):** Licences such as GPL grant freedoms to study, modify, and redistribute code.",
+      "text": "**Assertion (A):** Open-Source Software (FOSS) allows users to inspect and modify source code.\n**Reason (R):** Licences such as GPL grant freedoms to study, modify, and redistribute code.",
       "chapter": "Cyber Ethics",
       "topic": "Cyber Ethics",
       "difficulty": "Moderate",
@@ -13227,7 +13227,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0096"
     },
     {
-      "text": "**Assertion (A):** [Set 6] A Search Engine and a Web Browser are identical software tools.\n**Reason (R):** A Web Browser renders pages locally, while a Search Engine indexes websites on remote servers to locate URLs.",
+      "text": "**Assertion (A):** A Search Engine and a Web Browser are identical software tools.\n**Reason (R):** A Web Browser renders pages locally, while a Search Engine indexes websites on remote servers to locate URLs.",
       "chapter": "Networking",
       "topic": "Networking",
       "difficulty": "Moderate",
@@ -13247,7 +13247,7 @@ export const CLASS_10_CA_BANK = {
       "id": "ca10-ars-0097"
     },
     {
-      "text": "**Assertion (A):** [Set 2] The Digital Divide affects equitable access to e-learning and e-governance.\n**Reason (R):** Lack of affordable devices, electricity, or broadband excludes underserved communities.",
+      "text": "**Assertion (A):** The Digital Divide affects equitable access to e-learning and e-governance.\n**Reason (R):** Lack of affordable devices, electricity, or broadband excludes underserved communities.",
       "chapter": "Cyber Ethics",
       "topic": "Cyber Ethics",
       "difficulty": "Moderate",

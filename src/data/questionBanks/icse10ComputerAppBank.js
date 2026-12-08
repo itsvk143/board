@@ -5,7 +5,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
+      "text": "Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
       "options": [
         "Encapsulation",
         "Polymorphism",
@@ -20,7 +20,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 1] In Java, what is the exact size in bytes of the `char` primitive data type?",
+      "text": "In Java, what is the exact size in bytes of the `char` primitive data type?",
       "options": [
         "2 bytes (16 bits Unicode)",
         "1 byte",
@@ -35,7 +35,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Evaluate in Java: `int a = 10, b = 3; System.out.print((++a) + (++b));`",
+      "text": "Evaluate in Java: `int a = 10, b = 3; System.out.print((++a) + (++b));`",
       "options": [
         "15",
         "13",
@@ -50,7 +50,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
+      "text": "Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
       "options": [
         "new",
         "this",
@@ -65,7 +65,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Why is a Java class called a 'composite data type'?",
+      "text": "Why is a Java class called a 'composite data type'?",
       "options": [
         "It groups multiple primitive or reference variables of different types under one unit.",
         "It stores only integers.",
@@ -80,7 +80,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 1] A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
+      "text": "A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
       "options": [
         "Impure (mutator) method",
         "Pure method",
@@ -95,7 +95,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Method Overloading in Java implements which Object-Oriented feature?",
+      "text": "Method Overloading in Java implements which Object-Oriented feature?",
       "options": [
         "Compile-time Polymorphism",
         "Multiple Inheritance",
@@ -110,7 +110,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Constructors (Default, Parameterized & Constructor Overloading)",
       "topic": "Constructors (Default, Parameterized & Constructor Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Which statement is true about a Java Constructor?",
+      "text": "Which statement is true about a Java Constructor?",
       "options": [
         "It has the exact same name as the class and no return type, not even void.",
         "It must return int.",
@@ -125,7 +125,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
+      "text": "Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
       "options": [
         "Autoboxing",
         "Unboxing",
@@ -140,7 +140,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 1] What does `Math.rint(-4.5)` return in Java?",
+      "text": "What does `Math.rint(-4.5)` return in Java?",
       "options": [
         "-4.0",
         "-5.0",
@@ -155,7 +155,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Encapsulation and Scope of Variables",
       "topic": "Encapsulation and Scope of Variables",
       "difficulty": "Moderate",
-      "text": "[Set 1] Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
+      "text": "Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
       "options": [
         "protected",
         "private",
@@ -170,7 +170,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 1] What precondition MUST hold before applying Binary Search on a 1D Java array?",
+      "text": "What precondition MUST hold before applying Binary Search on a 1D Java array?",
       "options": [
         "The array must be sorted in ascending or descending order.",
         "The array length must be even.",
@@ -185,7 +185,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 1] For `int arr[] = new int[8];`, what is the valid index range in Java?",
+      "text": "For `int arr[] = new int[8];`, what is the valid index range in Java?",
       "options": [
         "0 to 7",
         "1 to 8",
@@ -200,7 +200,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 1] What does `\"COMPUTER\".substring(1, 4)` return in Java?",
+      "text": "What does `\"COMPUTER\".substring(1, 4)` return in Java?",
       "options": [
         "\"OMP\"",
         "\"COMP\"",
@@ -215,7 +215,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 1] What is the ASCII/Unicode character corresponding to `(char) 65` in Java?",
+      "text": "What is the ASCII/Unicode character corresponding to `(char) 65` in Java?",
       "options": [
         "'A'",
         "'B'",
@@ -230,7 +230,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
+      "text": "Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
       "options": [
         "Encapsulation",
         "Polymorphism",
@@ -245,7 +245,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 2] In Java, what is the exact size in bytes of the `char` primitive data type?",
+      "text": "In Java, what is the exact size in bytes of the `char` primitive data type?",
       "options": [
         "2 bytes (16 bits Unicode)",
         "1 byte",
@@ -260,7 +260,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Evaluate in Java: `int a = 11, b = 4; System.out.print((++a) + (++b));`",
+      "text": "Evaluate in Java: `int a = 11, b = 4; System.out.print((++a) + (++b));`",
       "options": [
         "17",
         "15",
@@ -275,7 +275,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
+      "text": "Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
       "options": [
         "new",
         "this",
@@ -290,7 +290,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Why is a Java class called a 'composite data type'?",
+      "text": "Why is a Java class called a 'composite data type'?",
       "options": [
         "It groups multiple primitive or reference variables of different types under one unit.",
         "It stores only integers.",
@@ -305,7 +305,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 2] A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
+      "text": "A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
       "options": [
         "Impure (mutator) method",
         "Pure method",
@@ -320,7 +320,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Method Overloading in Java implements which Object-Oriented feature?",
+      "text": "Method Overloading in Java implements which Object-Oriented feature?",
       "options": [
         "Compile-time Polymorphism",
         "Multiple Inheritance",
@@ -335,7 +335,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Constructors (Default, Parameterized & Constructor Overloading)",
       "topic": "Constructors (Default, Parameterized & Constructor Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Which statement is true about a Java Constructor?",
+      "text": "Which statement is true about a Java Constructor?",
       "options": [
         "It has the exact same name as the class and no return type, not even void.",
         "It must return int.",
@@ -350,7 +350,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
+      "text": "Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
       "options": [
         "Autoboxing",
         "Unboxing",
@@ -365,7 +365,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 2] What does `Math.rint(-4.5)` return in Java?",
+      "text": "What does `Math.rint(-4.5)` return in Java?",
       "options": [
         "-4.0",
         "-5.0",
@@ -380,7 +380,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Encapsulation and Scope of Variables",
       "topic": "Encapsulation and Scope of Variables",
       "difficulty": "Moderate",
-      "text": "[Set 2] Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
+      "text": "Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
       "options": [
         "protected",
         "private",
@@ -395,7 +395,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 2] What precondition MUST hold before applying Binary Search on a 1D Java array?",
+      "text": "What precondition MUST hold before applying Binary Search on a 1D Java array?",
       "options": [
         "The array must be sorted in ascending or descending order.",
         "The array length must be even.",
@@ -410,7 +410,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 2] For `int arr[] = new int[8];`, what is the valid index range in Java?",
+      "text": "For `int arr[] = new int[8];`, what is the valid index range in Java?",
       "options": [
         "0 to 7",
         "1 to 8",
@@ -425,7 +425,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 2] What does `\"BLUEJ\".substring(1, 4)` return in Java?",
+      "text": "What does `\"BLUEJ\".substring(1, 4)` return in Java?",
       "options": [
         "\"LUE\"",
         "\"BLUE\"",
@@ -440,7 +440,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 2] What is the ASCII/Unicode character corresponding to `(char) 66` in Java?",
+      "text": "What is the ASCII/Unicode character corresponding to `(char) 66` in Java?",
       "options": [
         "'B'",
         "'C'",
@@ -455,7 +455,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
+      "text": "Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
       "options": [
         "Encapsulation",
         "Polymorphism",
@@ -470,7 +470,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 3] In Java, what is the exact size in bytes of the `char` primitive data type?",
+      "text": "In Java, what is the exact size in bytes of the `char` primitive data type?",
       "options": [
         "2 bytes (16 bits Unicode)",
         "1 byte",
@@ -485,7 +485,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Evaluate in Java: `int a = 12, b = 5; System.out.print((++a) + (++b));`",
+      "text": "Evaluate in Java: `int a = 12, b = 5; System.out.print((++a) + (++b));`",
       "options": [
         "19",
         "17",
@@ -500,7 +500,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
+      "text": "Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
       "options": [
         "new",
         "this",
@@ -515,7 +515,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Why is a Java class called a 'composite data type'?",
+      "text": "Why is a Java class called a 'composite data type'?",
       "options": [
         "It groups multiple primitive or reference variables of different types under one unit.",
         "It stores only integers.",
@@ -530,7 +530,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 3] A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
+      "text": "A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
       "options": [
         "Impure (mutator) method",
         "Pure method",
@@ -545,7 +545,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Method Overloading in Java implements which Object-Oriented feature?",
+      "text": "Method Overloading in Java implements which Object-Oriented feature?",
       "options": [
         "Compile-time Polymorphism",
         "Multiple Inheritance",
@@ -560,7 +560,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Constructors (Default, Parameterized & Constructor Overloading)",
       "topic": "Constructors (Default, Parameterized & Constructor Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Which statement is true about a Java Constructor?",
+      "text": "Which statement is true about a Java Constructor?",
       "options": [
         "It has the exact same name as the class and no return type, not even void.",
         "It must return int.",
@@ -575,7 +575,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
+      "text": "Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
       "options": [
         "Autoboxing",
         "Unboxing",
@@ -590,7 +590,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 3] What does `Math.rint(-4.5)` return in Java?",
+      "text": "What does `Math.rint(-4.5)` return in Java?",
       "options": [
         "-4.0",
         "-5.0",
@@ -605,7 +605,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Encapsulation and Scope of Variables",
       "topic": "Encapsulation and Scope of Variables",
       "difficulty": "Moderate",
-      "text": "[Set 3] Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
+      "text": "Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
       "options": [
         "protected",
         "private",
@@ -620,7 +620,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 3] What precondition MUST hold before applying Binary Search on a 1D Java array?",
+      "text": "What precondition MUST hold before applying Binary Search on a 1D Java array?",
       "options": [
         "The array must be sorted in ascending or descending order.",
         "The array length must be even.",
@@ -635,7 +635,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 3] For `int arr[] = new int[8];`, what is the valid index range in Java?",
+      "text": "For `int arr[] = new int[8];`, what is the valid index range in Java?",
       "options": [
         "0 to 7",
         "1 to 8",
@@ -650,7 +650,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 3] What does `\"ALGORITHM\".substring(1, 4)` return in Java?",
+      "text": "What does `\"ALGORITHM\".substring(1, 4)` return in Java?",
       "options": [
         "\"LGO\"",
         "\"ALGO\"",
@@ -665,7 +665,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 3] What is the ASCII/Unicode character corresponding to `(char) 67` in Java?",
+      "text": "What is the ASCII/Unicode character corresponding to `(char) 67` in Java?",
       "options": [
         "'C'",
         "'D'",
@@ -680,7 +680,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
+      "text": "Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
       "options": [
         "Encapsulation",
         "Polymorphism",
@@ -695,7 +695,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 4] In Java, what is the exact size in bytes of the `char` primitive data type?",
+      "text": "In Java, what is the exact size in bytes of the `char` primitive data type?",
       "options": [
         "2 bytes (16 bits Unicode)",
         "1 byte",
@@ -710,7 +710,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Evaluate in Java: `int a = 13, b = 6; System.out.print((++a) + (++b));`",
+      "text": "Evaluate in Java: `int a = 13, b = 6; System.out.print((++a) + (++b));`",
       "options": [
         "21",
         "19",
@@ -725,7 +725,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
+      "text": "Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
       "options": [
         "new",
         "this",
@@ -740,7 +740,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Why is a Java class called a 'composite data type'?",
+      "text": "Why is a Java class called a 'composite data type'?",
       "options": [
         "It groups multiple primitive or reference variables of different types under one unit.",
         "It stores only integers.",
@@ -755,7 +755,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 4] A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
+      "text": "A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
       "options": [
         "Impure (mutator) method",
         "Pure method",
@@ -770,7 +770,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Method Overloading in Java implements which Object-Oriented feature?",
+      "text": "Method Overloading in Java implements which Object-Oriented feature?",
       "options": [
         "Compile-time Polymorphism",
         "Multiple Inheritance",
@@ -785,7 +785,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Constructors (Default, Parameterized & Constructor Overloading)",
       "topic": "Constructors (Default, Parameterized & Constructor Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Which statement is true about a Java Constructor?",
+      "text": "Which statement is true about a Java Constructor?",
       "options": [
         "It has the exact same name as the class and no return type, not even void.",
         "It must return int.",
@@ -800,7 +800,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
+      "text": "Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
       "options": [
         "Autoboxing",
         "Unboxing",
@@ -815,7 +815,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 4] What does `Math.rint(-4.5)` return in Java?",
+      "text": "What does `Math.rint(-4.5)` return in Java?",
       "options": [
         "-4.0",
         "-5.0",
@@ -830,7 +830,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Encapsulation and Scope of Variables",
       "topic": "Encapsulation and Scope of Variables",
       "difficulty": "Moderate",
-      "text": "[Set 4] Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
+      "text": "Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
       "options": [
         "protected",
         "private",
@@ -845,7 +845,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 4] What precondition MUST hold before applying Binary Search on a 1D Java array?",
+      "text": "What precondition MUST hold before applying Binary Search on a 1D Java array?",
       "options": [
         "The array must be sorted in ascending or descending order.",
         "The array length must be even.",
@@ -860,7 +860,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 4] For `int arr[] = new int[8];`, what is the valid index range in Java?",
+      "text": "For `int arr[] = new int[8];`, what is the valid index range in Java?",
       "options": [
         "0 to 7",
         "1 to 8",
@@ -875,7 +875,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 4] What does `\"ENCAPSULATE\".substring(1, 4)` return in Java?",
+      "text": "What does `\"ENCAPSULATE\".substring(1, 4)` return in Java?",
       "options": [
         "\"NCA\"",
         "\"ENCA\"",
@@ -890,7 +890,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 4] What is the ASCII/Unicode character corresponding to `(char) 68` in Java?",
+      "text": "What is the ASCII/Unicode character corresponding to `(char) 68` in Java?",
       "options": [
         "'D'",
         "'E'",
@@ -905,7 +905,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
+      "text": "Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
       "options": [
         "Encapsulation",
         "Polymorphism",
@@ -920,7 +920,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 5] In Java, what is the exact size in bytes of the `char` primitive data type?",
+      "text": "In Java, what is the exact size in bytes of the `char` primitive data type?",
       "options": [
         "2 bytes (16 bits Unicode)",
         "1 byte",
@@ -935,7 +935,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Evaluate in Java: `int a = 14, b = 3; System.out.print((++a) + (++b));`",
+      "text": "Evaluate in Java: `int a = 14, b = 3; System.out.print((++a) + (++b));`",
       "options": [
         "19",
         "17",
@@ -950,7 +950,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
+      "text": "Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
       "options": [
         "new",
         "this",
@@ -965,7 +965,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Why is a Java class called a 'composite data type'?",
+      "text": "Why is a Java class called a 'composite data type'?",
       "options": [
         "It groups multiple primitive or reference variables of different types under one unit.",
         "It stores only integers.",
@@ -980,7 +980,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 5] A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
+      "text": "A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
       "options": [
         "Impure (mutator) method",
         "Pure method",
@@ -995,7 +995,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Method Overloading in Java implements which Object-Oriented feature?",
+      "text": "Method Overloading in Java implements which Object-Oriented feature?",
       "options": [
         "Compile-time Polymorphism",
         "Multiple Inheritance",
@@ -1010,7 +1010,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Constructors (Default, Parameterized & Constructor Overloading)",
       "topic": "Constructors (Default, Parameterized & Constructor Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Which statement is true about a Java Constructor?",
+      "text": "Which statement is true about a Java Constructor?",
       "options": [
         "It has the exact same name as the class and no return type, not even void.",
         "It must return int.",
@@ -1025,7 +1025,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
+      "text": "Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
       "options": [
         "Autoboxing",
         "Unboxing",
@@ -1040,7 +1040,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 5] What does `Math.rint(-4.5)` return in Java?",
+      "text": "What does `Math.rint(-4.5)` return in Java?",
       "options": [
         "-4.0",
         "-5.0",
@@ -1055,7 +1055,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Encapsulation and Scope of Variables",
       "topic": "Encapsulation and Scope of Variables",
       "difficulty": "Moderate",
-      "text": "[Set 5] Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
+      "text": "Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
       "options": [
         "protected",
         "private",
@@ -1070,7 +1070,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 5] What precondition MUST hold before applying Binary Search on a 1D Java array?",
+      "text": "What precondition MUST hold before applying Binary Search on a 1D Java array?",
       "options": [
         "The array must be sorted in ascending or descending order.",
         "The array length must be even.",
@@ -1085,7 +1085,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 5] For `int arr[] = new int[8];`, what is the valid index range in Java?",
+      "text": "For `int arr[] = new int[8];`, what is the valid index range in Java?",
       "options": [
         "0 to 7",
         "1 to 8",
@@ -1100,7 +1100,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 5] What does `\"CONSTRUCTOR\".substring(1, 4)` return in Java?",
+      "text": "What does `\"CONSTRUCTOR\".substring(1, 4)` return in Java?",
       "options": [
         "\"ONS\"",
         "\"CONS\"",
@@ -1115,7 +1115,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 5] What is the ASCII/Unicode character corresponding to `(char) 69` in Java?",
+      "text": "What is the ASCII/Unicode character corresponding to `(char) 69` in Java?",
       "options": [
         "'E'",
         "'F'",
@@ -1130,7 +1130,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
+      "text": "Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
       "options": [
         "Encapsulation",
         "Polymorphism",
@@ -1145,7 +1145,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 6] In Java, what is the exact size in bytes of the `char` primitive data type?",
+      "text": "In Java, what is the exact size in bytes of the `char` primitive data type?",
       "options": [
         "2 bytes (16 bits Unicode)",
         "1 byte",
@@ -1160,7 +1160,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Evaluate in Java: `int a = 15, b = 4; System.out.print((++a) + (++b));`",
+      "text": "Evaluate in Java: `int a = 15, b = 4; System.out.print((++a) + (++b));`",
       "options": [
         "21",
         "19",
@@ -1175,7 +1175,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
+      "text": "Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
       "options": [
         "new",
         "this",
@@ -1190,7 +1190,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Why is a Java class called a 'composite data type'?",
+      "text": "Why is a Java class called a 'composite data type'?",
       "options": [
         "It groups multiple primitive or reference variables of different types under one unit.",
         "It stores only integers.",
@@ -1205,7 +1205,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 6] A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
+      "text": "A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
       "options": [
         "Impure (mutator) method",
         "Pure method",
@@ -1220,7 +1220,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Method Overloading in Java implements which Object-Oriented feature?",
+      "text": "Method Overloading in Java implements which Object-Oriented feature?",
       "options": [
         "Compile-time Polymorphism",
         "Multiple Inheritance",
@@ -1235,7 +1235,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Constructors (Default, Parameterized & Constructor Overloading)",
       "topic": "Constructors (Default, Parameterized & Constructor Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Which statement is true about a Java Constructor?",
+      "text": "Which statement is true about a Java Constructor?",
       "options": [
         "It has the exact same name as the class and no return type, not even void.",
         "It must return int.",
@@ -1250,7 +1250,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
+      "text": "Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
       "options": [
         "Autoboxing",
         "Unboxing",
@@ -1265,7 +1265,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 6] What does `Math.rint(-4.5)` return in Java?",
+      "text": "What does `Math.rint(-4.5)` return in Java?",
       "options": [
         "-4.0",
         "-5.0",
@@ -1280,7 +1280,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Encapsulation and Scope of Variables",
       "topic": "Encapsulation and Scope of Variables",
       "difficulty": "Moderate",
-      "text": "[Set 6] Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
+      "text": "Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
       "options": [
         "protected",
         "private",
@@ -1295,7 +1295,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 6] What precondition MUST hold before applying Binary Search on a 1D Java array?",
+      "text": "What precondition MUST hold before applying Binary Search on a 1D Java array?",
       "options": [
         "The array must be sorted in ascending or descending order.",
         "The array length must be even.",
@@ -1310,7 +1310,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 6] For `int arr[] = new int[8];`, what is the valid index range in Java?",
+      "text": "For `int arr[] = new int[8];`, what is the valid index range in Java?",
       "options": [
         "0 to 7",
         "1 to 8",
@@ -1325,7 +1325,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 6] What does `\"POLYMORPH\".substring(1, 4)` return in Java?",
+      "text": "What does `\"POLYMORPH\".substring(1, 4)` return in Java?",
       "options": [
         "\"OLY\"",
         "\"POLY\"",
@@ -1340,7 +1340,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 6] What is the ASCII/Unicode character corresponding to `(char) 70` in Java?",
+      "text": "What is the ASCII/Unicode character corresponding to `(char) 70` in Java?",
       "options": [
         "'F'",
         "'G'",
@@ -1355,7 +1355,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
+      "text": "Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
       "options": [
         "Encapsulation",
         "Polymorphism",
@@ -1370,7 +1370,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 7] In Java, what is the exact size in bytes of the `char` primitive data type?",
+      "text": "In Java, what is the exact size in bytes of the `char` primitive data type?",
       "options": [
         "2 bytes (16 bits Unicode)",
         "1 byte",
@@ -1385,7 +1385,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Evaluate in Java: `int a = 16, b = 5; System.out.print((++a) + (++b));`",
+      "text": "Evaluate in Java: `int a = 16, b = 5; System.out.print((++a) + (++b));`",
       "options": [
         "23",
         "21",
@@ -1400,7 +1400,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
+      "text": "Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
       "options": [
         "new",
         "this",
@@ -1415,7 +1415,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Why is a Java class called a 'composite data type'?",
+      "text": "Why is a Java class called a 'composite data type'?",
       "options": [
         "It groups multiple primitive or reference variables of different types under one unit.",
         "It stores only integers.",
@@ -1430,7 +1430,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 7] A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
+      "text": "A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
       "options": [
         "Impure (mutator) method",
         "Pure method",
@@ -1445,7 +1445,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Method Overloading in Java implements which Object-Oriented feature?",
+      "text": "Method Overloading in Java implements which Object-Oriented feature?",
       "options": [
         "Compile-time Polymorphism",
         "Multiple Inheritance",
@@ -1460,7 +1460,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Constructors (Default, Parameterized & Constructor Overloading)",
       "topic": "Constructors (Default, Parameterized & Constructor Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Which statement is true about a Java Constructor?",
+      "text": "Which statement is true about a Java Constructor?",
       "options": [
         "It has the exact same name as the class and no return type, not even void.",
         "It must return int.",
@@ -1475,7 +1475,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
+      "text": "Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
       "options": [
         "Autoboxing",
         "Unboxing",
@@ -1490,7 +1490,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 7] What does `Math.rint(-4.5)` return in Java?",
+      "text": "What does `Math.rint(-4.5)` return in Java?",
       "options": [
         "-4.0",
         "-5.0",
@@ -1505,7 +1505,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Encapsulation and Scope of Variables",
       "topic": "Encapsulation and Scope of Variables",
       "difficulty": "Moderate",
-      "text": "[Set 7] Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
+      "text": "Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
       "options": [
         "protected",
         "private",
@@ -1520,7 +1520,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 7] What precondition MUST hold before applying Binary Search on a 1D Java array?",
+      "text": "What precondition MUST hold before applying Binary Search on a 1D Java array?",
       "options": [
         "The array must be sorted in ascending or descending order.",
         "The array length must be even.",
@@ -1535,7 +1535,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 7] For `int arr[] = new int[8];`, what is the valid index range in Java?",
+      "text": "For `int arr[] = new int[8];`, what is the valid index range in Java?",
       "options": [
         "0 to 7",
         "1 to 8",
@@ -1550,7 +1550,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 7] What does `\"INHERITANCE\".substring(1, 4)` return in Java?",
+      "text": "What does `\"INHERITANCE\".substring(1, 4)` return in Java?",
       "options": [
         "\"NHE\"",
         "\"INHE\"",
@@ -1565,7 +1565,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 7] What is the ASCII/Unicode character corresponding to `(char) 71` in Java?",
+      "text": "What is the ASCII/Unicode character corresponding to `(char) 71` in Java?",
       "options": [
         "'G'",
         "'H'",
@@ -1580,7 +1580,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
+      "text": "Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
       "options": [
         "Encapsulation",
         "Polymorphism",
@@ -1595,7 +1595,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 8] In Java, what is the exact size in bytes of the `char` primitive data type?",
+      "text": "In Java, what is the exact size in bytes of the `char` primitive data type?",
       "options": [
         "2 bytes (16 bits Unicode)",
         "1 byte",
@@ -1610,7 +1610,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Evaluate in Java: `int a = 10, b = 6; System.out.print((++a) + (++b));`",
+      "text": "Evaluate in Java: `int a = 10, b = 6; System.out.print((++a) + (++b));`",
       "options": [
         "18",
         "16",
@@ -1625,7 +1625,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
+      "text": "Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
       "options": [
         "new",
         "this",
@@ -1640,7 +1640,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Why is a Java class called a 'composite data type'?",
+      "text": "Why is a Java class called a 'composite data type'?",
       "options": [
         "It groups multiple primitive or reference variables of different types under one unit.",
         "It stores only integers.",
@@ -1655,7 +1655,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 8] A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
+      "text": "A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
       "options": [
         "Impure (mutator) method",
         "Pure method",
@@ -1670,7 +1670,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Method Overloading in Java implements which Object-Oriented feature?",
+      "text": "Method Overloading in Java implements which Object-Oriented feature?",
       "options": [
         "Compile-time Polymorphism",
         "Multiple Inheritance",
@@ -1685,7 +1685,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Constructors (Default, Parameterized & Constructor Overloading)",
       "topic": "Constructors (Default, Parameterized & Constructor Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Which statement is true about a Java Constructor?",
+      "text": "Which statement is true about a Java Constructor?",
       "options": [
         "It has the exact same name as the class and no return type, not even void.",
         "It must return int.",
@@ -1700,7 +1700,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
+      "text": "Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
       "options": [
         "Autoboxing",
         "Unboxing",
@@ -1715,7 +1715,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 8] What does `Math.rint(-4.5)` return in Java?",
+      "text": "What does `Math.rint(-4.5)` return in Java?",
       "options": [
         "-4.0",
         "-5.0",
@@ -1730,7 +1730,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Encapsulation and Scope of Variables",
       "topic": "Encapsulation and Scope of Variables",
       "difficulty": "Moderate",
-      "text": "[Set 8] Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
+      "text": "Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
       "options": [
         "protected",
         "private",
@@ -1745,7 +1745,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 8] What precondition MUST hold before applying Binary Search on a 1D Java array?",
+      "text": "What precondition MUST hold before applying Binary Search on a 1D Java array?",
       "options": [
         "The array must be sorted in ascending or descending order.",
         "The array length must be even.",
@@ -1760,7 +1760,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 8] For `int arr[] = new int[8];`, what is the valid index range in Java?",
+      "text": "For `int arr[] = new int[8];`, what is the valid index range in Java?",
       "options": [
         "0 to 7",
         "1 to 8",
@@ -1775,7 +1775,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 8] What does `\"ABSTRACTION\".substring(1, 4)` return in Java?",
+      "text": "What does `\"ABSTRACTION\".substring(1, 4)` return in Java?",
       "options": [
         "\"BST\"",
         "\"ABST\"",
@@ -1790,7 +1790,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 8] What is the ASCII/Unicode character corresponding to `(char) 72` in Java?",
+      "text": "What is the ASCII/Unicode character corresponding to `(char) 72` in Java?",
       "options": [
         "'H'",
         "'I'",
@@ -1805,7 +1805,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
+      "text": "Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
       "options": [
         "Encapsulation",
         "Polymorphism",
@@ -1820,7 +1820,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 9] In Java, what is the exact size in bytes of the `char` primitive data type?",
+      "text": "In Java, what is the exact size in bytes of the `char` primitive data type?",
       "options": [
         "2 bytes (16 bits Unicode)",
         "1 byte",
@@ -1835,7 +1835,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Evaluate in Java: `int a = 11, b = 3; System.out.print((++a) + (++b));`",
+      "text": "Evaluate in Java: `int a = 11, b = 3; System.out.print((++a) + (++b));`",
       "options": [
         "16",
         "14",
@@ -1850,7 +1850,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
+      "text": "Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
       "options": [
         "new",
         "this",
@@ -1865,7 +1865,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Why is a Java class called a 'composite data type'?",
+      "text": "Why is a Java class called a 'composite data type'?",
       "options": [
         "It groups multiple primitive or reference variables of different types under one unit.",
         "It stores only integers.",
@@ -1880,7 +1880,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 9] A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
+      "text": "A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
       "options": [
         "Impure (mutator) method",
         "Pure method",
@@ -1895,7 +1895,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Method Overloading in Java implements which Object-Oriented feature?",
+      "text": "Method Overloading in Java implements which Object-Oriented feature?",
       "options": [
         "Compile-time Polymorphism",
         "Multiple Inheritance",
@@ -1910,7 +1910,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Constructors (Default, Parameterized & Constructor Overloading)",
       "topic": "Constructors (Default, Parameterized & Constructor Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Which statement is true about a Java Constructor?",
+      "text": "Which statement is true about a Java Constructor?",
       "options": [
         "It has the exact same name as the class and no return type, not even void.",
         "It must return int.",
@@ -1925,7 +1925,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
+      "text": "Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
       "options": [
         "Autoboxing",
         "Unboxing",
@@ -1940,7 +1940,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 9] What does `Math.rint(-4.5)` return in Java?",
+      "text": "What does `Math.rint(-4.5)` return in Java?",
       "options": [
         "-4.0",
         "-5.0",
@@ -1955,7 +1955,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Encapsulation and Scope of Variables",
       "topic": "Encapsulation and Scope of Variables",
       "difficulty": "Moderate",
-      "text": "[Set 9] Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
+      "text": "Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
       "options": [
         "protected",
         "private",
@@ -1970,7 +1970,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 9] What precondition MUST hold before applying Binary Search on a 1D Java array?",
+      "text": "What precondition MUST hold before applying Binary Search on a 1D Java array?",
       "options": [
         "The array must be sorted in ascending or descending order.",
         "The array length must be even.",
@@ -1985,7 +1985,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 9] For `int arr[] = new int[8];`, what is the valid index range in Java?",
+      "text": "For `int arr[] = new int[8];`, what is the valid index range in Java?",
       "options": [
         "0 to 7",
         "1 to 8",
@@ -2000,7 +2000,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 9] What does `\"VARIABLE\".substring(1, 4)` return in Java?",
+      "text": "What does `\"VARIABLE\".substring(1, 4)` return in Java?",
       "options": [
         "\"ARI\"",
         "\"VARI\"",
@@ -2015,7 +2015,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 9] What is the ASCII/Unicode character corresponding to `(char) 73` in Java?",
+      "text": "What is the ASCII/Unicode character corresponding to `(char) 73` in Java?",
       "options": [
         "'I'",
         "'J'",
@@ -2030,7 +2030,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
+      "text": "Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
       "options": [
         "Encapsulation",
         "Polymorphism",
@@ -2045,7 +2045,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 10] In Java, what is the exact size in bytes of the `char` primitive data type?",
+      "text": "In Java, what is the exact size in bytes of the `char` primitive data type?",
       "options": [
         "2 bytes (16 bits Unicode)",
         "1 byte",
@@ -2060,7 +2060,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Evaluate in Java: `int a = 12, b = 4; System.out.print((++a) + (++b));`",
+      "text": "Evaluate in Java: `int a = 12, b = 4; System.out.print((++a) + (++b));`",
       "options": [
         "18",
         "16",
@@ -2075,7 +2075,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
+      "text": "Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
       "options": [
         "new",
         "this",
@@ -2090,7 +2090,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Why is a Java class called a 'composite data type'?",
+      "text": "Why is a Java class called a 'composite data type'?",
       "options": [
         "It groups multiple primitive or reference variables of different types under one unit.",
         "It stores only integers.",
@@ -2105,7 +2105,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 10] A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
+      "text": "A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
       "options": [
         "Impure (mutator) method",
         "Pure method",
@@ -2120,7 +2120,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Method Overloading in Java implements which Object-Oriented feature?",
+      "text": "Method Overloading in Java implements which Object-Oriented feature?",
       "options": [
         "Compile-time Polymorphism",
         "Multiple Inheritance",
@@ -2135,7 +2135,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Constructors (Default, Parameterized & Constructor Overloading)",
       "topic": "Constructors (Default, Parameterized & Constructor Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Which statement is true about a Java Constructor?",
+      "text": "Which statement is true about a Java Constructor?",
       "options": [
         "It has the exact same name as the class and no return type, not even void.",
         "It must return int.",
@@ -2150,7 +2150,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
+      "text": "Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
       "options": [
         "Autoboxing",
         "Unboxing",
@@ -2165,7 +2165,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 10] What does `Math.rint(-4.5)` return in Java?",
+      "text": "What does `Math.rint(-4.5)` return in Java?",
       "options": [
         "-4.0",
         "-5.0",
@@ -2180,7 +2180,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Encapsulation and Scope of Variables",
       "topic": "Encapsulation and Scope of Variables",
       "difficulty": "Moderate",
-      "text": "[Set 10] Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
+      "text": "Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
       "options": [
         "protected",
         "private",
@@ -2195,7 +2195,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 10] What precondition MUST hold before applying Binary Search on a 1D Java array?",
+      "text": "What precondition MUST hold before applying Binary Search on a 1D Java array?",
       "options": [
         "The array must be sorted in ascending or descending order.",
         "The array length must be even.",
@@ -2210,7 +2210,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 10] For `int arr[] = new int[8];`, what is the valid index range in Java?",
+      "text": "For `int arr[] = new int[8];`, what is the valid index range in Java?",
       "options": [
         "0 to 7",
         "1 to 8",
@@ -2225,7 +2225,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 10] What does `\"COMPILER\".substring(1, 4)` return in Java?",
+      "text": "What does `\"COMPILER\".substring(1, 4)` return in Java?",
       "options": [
         "\"OMP\"",
         "\"COMP\"",
@@ -2240,7 +2240,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 10] What is the ASCII/Unicode character corresponding to `(char) 74` in Java?",
+      "text": "What is the ASCII/Unicode character corresponding to `(char) 74` in Java?",
       "options": [
         "'J'",
         "'K'",
@@ -2255,7 +2255,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
+      "text": "Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
       "options": [
         "Encapsulation",
         "Polymorphism",
@@ -2270,7 +2270,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 11] In Java, what is the exact size in bytes of the `char` primitive data type?",
+      "text": "In Java, what is the exact size in bytes of the `char` primitive data type?",
       "options": [
         "2 bytes (16 bits Unicode)",
         "1 byte",
@@ -2285,7 +2285,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Evaluate in Java: `int a = 13, b = 5; System.out.print((++a) + (++b));`",
+      "text": "Evaluate in Java: `int a = 13, b = 5; System.out.print((++a) + (++b));`",
       "options": [
         "20",
         "18",
@@ -2300,7 +2300,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
+      "text": "Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
       "options": [
         "new",
         "this",
@@ -2315,7 +2315,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Why is a Java class called a 'composite data type'?",
+      "text": "Why is a Java class called a 'composite data type'?",
       "options": [
         "It groups multiple primitive or reference variables of different types under one unit.",
         "It stores only integers.",
@@ -2330,7 +2330,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 11] A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
+      "text": "A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
       "options": [
         "Impure (mutator) method",
         "Pure method",
@@ -2345,7 +2345,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Method Overloading in Java implements which Object-Oriented feature?",
+      "text": "Method Overloading in Java implements which Object-Oriented feature?",
       "options": [
         "Compile-time Polymorphism",
         "Multiple Inheritance",
@@ -2360,7 +2360,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Constructors (Default, Parameterized & Constructor Overloading)",
       "topic": "Constructors (Default, Parameterized & Constructor Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Which statement is true about a Java Constructor?",
+      "text": "Which statement is true about a Java Constructor?",
       "options": [
         "It has the exact same name as the class and no return type, not even void.",
         "It must return int.",
@@ -2375,7 +2375,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
+      "text": "Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
       "options": [
         "Autoboxing",
         "Unboxing",
@@ -2390,7 +2390,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 11] What does `Math.rint(-4.5)` return in Java?",
+      "text": "What does `Math.rint(-4.5)` return in Java?",
       "options": [
         "-4.0",
         "-5.0",
@@ -2405,7 +2405,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Encapsulation and Scope of Variables",
       "topic": "Encapsulation and Scope of Variables",
       "difficulty": "Moderate",
-      "text": "[Set 11] Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
+      "text": "Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
       "options": [
         "protected",
         "private",
@@ -2420,7 +2420,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 11] What precondition MUST hold before applying Binary Search on a 1D Java array?",
+      "text": "What precondition MUST hold before applying Binary Search on a 1D Java array?",
       "options": [
         "The array must be sorted in ascending or descending order.",
         "The array length must be even.",
@@ -2435,7 +2435,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 11] For `int arr[] = new int[8];`, what is the valid index range in Java?",
+      "text": "For `int arr[] = new int[8];`, what is the valid index range in Java?",
       "options": [
         "0 to 7",
         "1 to 8",
@@ -2450,7 +2450,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 11] What does `\"COMPUTER\".substring(1, 4)` return in Java?",
+      "text": "What does `\"COMPUTER\".substring(1, 4)` return in Java?",
       "options": [
         "\"OMP\"",
         "\"COMP\"",
@@ -2465,7 +2465,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 11] What is the ASCII/Unicode character corresponding to `(char) 75` in Java?",
+      "text": "What is the ASCII/Unicode character corresponding to `(char) 75` in Java?",
       "options": [
         "'K'",
         "'L'",
@@ -2480,7 +2480,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
+      "text": "Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
       "options": [
         "Encapsulation",
         "Polymorphism",
@@ -2495,7 +2495,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 12] In Java, what is the exact size in bytes of the `char` primitive data type?",
+      "text": "In Java, what is the exact size in bytes of the `char` primitive data type?",
       "options": [
         "2 bytes (16 bits Unicode)",
         "1 byte",
@@ -2510,7 +2510,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Evaluate in Java: `int a = 14, b = 6; System.out.print((++a) + (++b));`",
+      "text": "Evaluate in Java: `int a = 14, b = 6; System.out.print((++a) + (++b));`",
       "options": [
         "22",
         "20",
@@ -2525,7 +2525,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
+      "text": "Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
       "options": [
         "new",
         "this",
@@ -2540,7 +2540,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Why is a Java class called a 'composite data type'?",
+      "text": "Why is a Java class called a 'composite data type'?",
       "options": [
         "It groups multiple primitive or reference variables of different types under one unit.",
         "It stores only integers.",
@@ -2555,7 +2555,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 12] A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
+      "text": "A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
       "options": [
         "Impure (mutator) method",
         "Pure method",
@@ -2570,7 +2570,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Method Overloading in Java implements which Object-Oriented feature?",
+      "text": "Method Overloading in Java implements which Object-Oriented feature?",
       "options": [
         "Compile-time Polymorphism",
         "Multiple Inheritance",
@@ -2585,7 +2585,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Constructors (Default, Parameterized & Constructor Overloading)",
       "topic": "Constructors (Default, Parameterized & Constructor Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Which statement is true about a Java Constructor?",
+      "text": "Which statement is true about a Java Constructor?",
       "options": [
         "It has the exact same name as the class and no return type, not even void.",
         "It must return int.",
@@ -2600,7 +2600,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
+      "text": "Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
       "options": [
         "Autoboxing",
         "Unboxing",
@@ -2615,7 +2615,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 12] What does `Math.rint(-4.5)` return in Java?",
+      "text": "What does `Math.rint(-4.5)` return in Java?",
       "options": [
         "-4.0",
         "-5.0",
@@ -2630,7 +2630,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Encapsulation and Scope of Variables",
       "topic": "Encapsulation and Scope of Variables",
       "difficulty": "Moderate",
-      "text": "[Set 12] Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
+      "text": "Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
       "options": [
         "protected",
         "private",
@@ -2645,7 +2645,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 12] What precondition MUST hold before applying Binary Search on a 1D Java array?",
+      "text": "What precondition MUST hold before applying Binary Search on a 1D Java array?",
       "options": [
         "The array must be sorted in ascending or descending order.",
         "The array length must be even.",
@@ -2660,7 +2660,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 12] For `int arr[] = new int[8];`, what is the valid index range in Java?",
+      "text": "For `int arr[] = new int[8];`, what is the valid index range in Java?",
       "options": [
         "0 to 7",
         "1 to 8",
@@ -2675,7 +2675,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 12] What does `\"BLUEJ\".substring(1, 4)` return in Java?",
+      "text": "What does `\"BLUEJ\".substring(1, 4)` return in Java?",
       "options": [
         "\"LUE\"",
         "\"BLUE\"",
@@ -2690,7 +2690,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 12] What is the ASCII/Unicode character corresponding to `(char) 76` in Java?",
+      "text": "What is the ASCII/Unicode character corresponding to `(char) 76` in Java?",
       "options": [
         "'L'",
         "'M'",
@@ -2705,7 +2705,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
+      "text": "Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
       "options": [
         "Encapsulation",
         "Polymorphism",
@@ -2720,7 +2720,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 13] In Java, what is the exact size in bytes of the `char` primitive data type?",
+      "text": "In Java, what is the exact size in bytes of the `char` primitive data type?",
       "options": [
         "2 bytes (16 bits Unicode)",
         "1 byte",
@@ -2735,7 +2735,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Evaluate in Java: `int a = 15, b = 3; System.out.print((++a) + (++b));`",
+      "text": "Evaluate in Java: `int a = 15, b = 3; System.out.print((++a) + (++b));`",
       "options": [
         "20",
         "18",
@@ -2750,7 +2750,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
+      "text": "Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
       "options": [
         "new",
         "this",
@@ -2765,7 +2765,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Why is a Java class called a 'composite data type'?",
+      "text": "Why is a Java class called a 'composite data type'?",
       "options": [
         "It groups multiple primitive or reference variables of different types under one unit.",
         "It stores only integers.",
@@ -2780,7 +2780,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 13] A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
+      "text": "A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
       "options": [
         "Impure (mutator) method",
         "Pure method",
@@ -2795,7 +2795,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Method Overloading in Java implements which Object-Oriented feature?",
+      "text": "Method Overloading in Java implements which Object-Oriented feature?",
       "options": [
         "Compile-time Polymorphism",
         "Multiple Inheritance",
@@ -2810,7 +2810,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Constructors (Default, Parameterized & Constructor Overloading)",
       "topic": "Constructors (Default, Parameterized & Constructor Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Which statement is true about a Java Constructor?",
+      "text": "Which statement is true about a Java Constructor?",
       "options": [
         "It has the exact same name as the class and no return type, not even void.",
         "It must return int.",
@@ -2825,7 +2825,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
+      "text": "Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
       "options": [
         "Autoboxing",
         "Unboxing",
@@ -2840,7 +2840,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 13] What does `Math.rint(-4.5)` return in Java?",
+      "text": "What does `Math.rint(-4.5)` return in Java?",
       "options": [
         "-4.0",
         "-5.0",
@@ -2855,7 +2855,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Encapsulation and Scope of Variables",
       "topic": "Encapsulation and Scope of Variables",
       "difficulty": "Moderate",
-      "text": "[Set 13] Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
+      "text": "Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
       "options": [
         "protected",
         "private",
@@ -2870,7 +2870,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 13] What precondition MUST hold before applying Binary Search on a 1D Java array?",
+      "text": "What precondition MUST hold before applying Binary Search on a 1D Java array?",
       "options": [
         "The array must be sorted in ascending or descending order.",
         "The array length must be even.",
@@ -2885,7 +2885,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 13] For `int arr[] = new int[8];`, what is the valid index range in Java?",
+      "text": "For `int arr[] = new int[8];`, what is the valid index range in Java?",
       "options": [
         "0 to 7",
         "1 to 8",
@@ -2900,7 +2900,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 13] What does `\"ALGORITHM\".substring(1, 4)` return in Java?",
+      "text": "What does `\"ALGORITHM\".substring(1, 4)` return in Java?",
       "options": [
         "\"LGO\"",
         "\"ALGO\"",
@@ -2915,7 +2915,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 13] What is the ASCII/Unicode character corresponding to `(char) 77` in Java?",
+      "text": "What is the ASCII/Unicode character corresponding to `(char) 77` in Java?",
       "options": [
         "'M'",
         "'N'",
@@ -2930,7 +2930,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
+      "text": "Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
       "options": [
         "Encapsulation",
         "Polymorphism",
@@ -2945,7 +2945,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 14] In Java, what is the exact size in bytes of the `char` primitive data type?",
+      "text": "In Java, what is the exact size in bytes of the `char` primitive data type?",
       "options": [
         "2 bytes (16 bits Unicode)",
         "1 byte",
@@ -2960,7 +2960,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Evaluate in Java: `int a = 16, b = 4; System.out.print((++a) + (++b));`",
+      "text": "Evaluate in Java: `int a = 16, b = 4; System.out.print((++a) + (++b));`",
       "options": [
         "22",
         "20",
@@ -2975,7 +2975,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
+      "text": "Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
       "options": [
         "new",
         "this",
@@ -2990,7 +2990,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Why is a Java class called a 'composite data type'?",
+      "text": "Why is a Java class called a 'composite data type'?",
       "options": [
         "It groups multiple primitive or reference variables of different types under one unit.",
         "It stores only integers.",
@@ -3005,7 +3005,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 14] A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
+      "text": "A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
       "options": [
         "Impure (mutator) method",
         "Pure method",
@@ -3020,7 +3020,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Method Overloading in Java implements which Object-Oriented feature?",
+      "text": "Method Overloading in Java implements which Object-Oriented feature?",
       "options": [
         "Compile-time Polymorphism",
         "Multiple Inheritance",
@@ -3035,7 +3035,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Constructors (Default, Parameterized & Constructor Overloading)",
       "topic": "Constructors (Default, Parameterized & Constructor Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Which statement is true about a Java Constructor?",
+      "text": "Which statement is true about a Java Constructor?",
       "options": [
         "It has the exact same name as the class and no return type, not even void.",
         "It must return int.",
@@ -3050,7 +3050,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
+      "text": "Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
       "options": [
         "Autoboxing",
         "Unboxing",
@@ -3065,7 +3065,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 14] What does `Math.rint(-4.5)` return in Java?",
+      "text": "What does `Math.rint(-4.5)` return in Java?",
       "options": [
         "-4.0",
         "-5.0",
@@ -3080,7 +3080,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Encapsulation and Scope of Variables",
       "topic": "Encapsulation and Scope of Variables",
       "difficulty": "Moderate",
-      "text": "[Set 14] Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
+      "text": "Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
       "options": [
         "protected",
         "private",
@@ -3095,7 +3095,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 14] What precondition MUST hold before applying Binary Search on a 1D Java array?",
+      "text": "What precondition MUST hold before applying Binary Search on a 1D Java array?",
       "options": [
         "The array must be sorted in ascending or descending order.",
         "The array length must be even.",
@@ -3110,7 +3110,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 14] For `int arr[] = new int[8];`, what is the valid index range in Java?",
+      "text": "For `int arr[] = new int[8];`, what is the valid index range in Java?",
       "options": [
         "0 to 7",
         "1 to 8",
@@ -3125,7 +3125,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 14] What does `\"ENCAPSULATE\".substring(1, 4)` return in Java?",
+      "text": "What does `\"ENCAPSULATE\".substring(1, 4)` return in Java?",
       "options": [
         "\"NCA\"",
         "\"ENCA\"",
@@ -3140,7 +3140,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 14] What is the ASCII/Unicode character corresponding to `(char) 78` in Java?",
+      "text": "What is the ASCII/Unicode character corresponding to `(char) 78` in Java?",
       "options": [
         "'N'",
         "'O'",
@@ -3155,7 +3155,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 15] Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
+      "text": "Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
       "options": [
         "Encapsulation",
         "Polymorphism",
@@ -3170,7 +3170,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 15] In Java, what is the exact size in bytes of the `char` primitive data type?",
+      "text": "In Java, what is the exact size in bytes of the `char` primitive data type?",
       "options": [
         "2 bytes (16 bits Unicode)",
         "1 byte",
@@ -3185,7 +3185,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 15] Evaluate in Java: `int a = 10, b = 5; System.out.print((++a) + (++b));`",
+      "text": "Evaluate in Java: `int a = 10, b = 5; System.out.print((++a) + (++b));`",
       "options": [
         "17",
         "15",
@@ -3200,7 +3200,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 15] Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
+      "text": "Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
       "options": [
         "new",
         "this",
@@ -3215,7 +3215,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 15] Why is a Java class called a 'composite data type'?",
+      "text": "Why is a Java class called a 'composite data type'?",
       "options": [
         "It groups multiple primitive or reference variables of different types under one unit.",
         "It stores only integers.",
@@ -3230,7 +3230,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 15] A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
+      "text": "A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
       "options": [
         "Impure (mutator) method",
         "Pure method",
@@ -3245,7 +3245,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 15] Method Overloading in Java implements which Object-Oriented feature?",
+      "text": "Method Overloading in Java implements which Object-Oriented feature?",
       "options": [
         "Compile-time Polymorphism",
         "Multiple Inheritance",
@@ -3260,7 +3260,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Constructors (Default, Parameterized & Constructor Overloading)",
       "topic": "Constructors (Default, Parameterized & Constructor Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 15] Which statement is true about a Java Constructor?",
+      "text": "Which statement is true about a Java Constructor?",
       "options": [
         "It has the exact same name as the class and no return type, not even void.",
         "It must return int.",
@@ -3275,7 +3275,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 15] Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
+      "text": "Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
       "options": [
         "Autoboxing",
         "Unboxing",
@@ -3290,7 +3290,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 15] What does `Math.rint(-4.5)` return in Java?",
+      "text": "What does `Math.rint(-4.5)` return in Java?",
       "options": [
         "-4.0",
         "-5.0",
@@ -3305,7 +3305,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Encapsulation and Scope of Variables",
       "topic": "Encapsulation and Scope of Variables",
       "difficulty": "Moderate",
-      "text": "[Set 15] Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
+      "text": "Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
       "options": [
         "protected",
         "private",
@@ -3320,7 +3320,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 15] What precondition MUST hold before applying Binary Search on a 1D Java array?",
+      "text": "What precondition MUST hold before applying Binary Search on a 1D Java array?",
       "options": [
         "The array must be sorted in ascending or descending order.",
         "The array length must be even.",
@@ -3335,7 +3335,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 15] For `int arr[] = new int[8];`, what is the valid index range in Java?",
+      "text": "For `int arr[] = new int[8];`, what is the valid index range in Java?",
       "options": [
         "0 to 7",
         "1 to 8",
@@ -3350,7 +3350,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 15] What does `\"CONSTRUCTOR\".substring(1, 4)` return in Java?",
+      "text": "What does `\"CONSTRUCTOR\".substring(1, 4)` return in Java?",
       "options": [
         "\"ONS\"",
         "\"CONS\"",
@@ -3365,7 +3365,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 15] What is the ASCII/Unicode character corresponding to `(char) 79` in Java?",
+      "text": "What is the ASCII/Unicode character corresponding to `(char) 79` in Java?",
       "options": [
         "'O'",
         "'P'",
@@ -3380,7 +3380,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 16] Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
+      "text": "Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
       "options": [
         "Encapsulation",
         "Polymorphism",
@@ -3395,7 +3395,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 16] In Java, what is the exact size in bytes of the `char` primitive data type?",
+      "text": "In Java, what is the exact size in bytes of the `char` primitive data type?",
       "options": [
         "2 bytes (16 bits Unicode)",
         "1 byte",
@@ -3410,7 +3410,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 16] Evaluate in Java: `int a = 11, b = 6; System.out.print((++a) + (++b));`",
+      "text": "Evaluate in Java: `int a = 11, b = 6; System.out.print((++a) + (++b));`",
       "options": [
         "19",
         "17",
@@ -3425,7 +3425,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 16] Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
+      "text": "Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
       "options": [
         "new",
         "this",
@@ -3440,7 +3440,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 16] Why is a Java class called a 'composite data type'?",
+      "text": "Why is a Java class called a 'composite data type'?",
       "options": [
         "It groups multiple primitive or reference variables of different types under one unit.",
         "It stores only integers.",
@@ -3455,7 +3455,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 16] A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
+      "text": "A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
       "options": [
         "Impure (mutator) method",
         "Pure method",
@@ -3470,7 +3470,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 16] Method Overloading in Java implements which Object-Oriented feature?",
+      "text": "Method Overloading in Java implements which Object-Oriented feature?",
       "options": [
         "Compile-time Polymorphism",
         "Multiple Inheritance",
@@ -3485,7 +3485,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Constructors (Default, Parameterized & Constructor Overloading)",
       "topic": "Constructors (Default, Parameterized & Constructor Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 16] Which statement is true about a Java Constructor?",
+      "text": "Which statement is true about a Java Constructor?",
       "options": [
         "It has the exact same name as the class and no return type, not even void.",
         "It must return int.",
@@ -3500,7 +3500,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 16] Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
+      "text": "Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
       "options": [
         "Autoboxing",
         "Unboxing",
@@ -3515,7 +3515,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 16] What does `Math.rint(-4.5)` return in Java?",
+      "text": "What does `Math.rint(-4.5)` return in Java?",
       "options": [
         "-4.0",
         "-5.0",
@@ -3530,7 +3530,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Encapsulation and Scope of Variables",
       "topic": "Encapsulation and Scope of Variables",
       "difficulty": "Moderate",
-      "text": "[Set 16] Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
+      "text": "Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
       "options": [
         "protected",
         "private",
@@ -3545,7 +3545,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 16] What precondition MUST hold before applying Binary Search on a 1D Java array?",
+      "text": "What precondition MUST hold before applying Binary Search on a 1D Java array?",
       "options": [
         "The array must be sorted in ascending or descending order.",
         "The array length must be even.",
@@ -3560,7 +3560,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 16] For `int arr[] = new int[8];`, what is the valid index range in Java?",
+      "text": "For `int arr[] = new int[8];`, what is the valid index range in Java?",
       "options": [
         "0 to 7",
         "1 to 8",
@@ -3575,7 +3575,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 16] What does `\"POLYMORPH\".substring(1, 4)` return in Java?",
+      "text": "What does `\"POLYMORPH\".substring(1, 4)` return in Java?",
       "options": [
         "\"OLY\"",
         "\"POLY\"",
@@ -3590,7 +3590,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 16] What is the ASCII/Unicode character corresponding to `(char) 80` in Java?",
+      "text": "What is the ASCII/Unicode character corresponding to `(char) 80` in Java?",
       "options": [
         "'P'",
         "'Q'",
@@ -3605,7 +3605,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 17] Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
+      "text": "Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
       "options": [
         "Encapsulation",
         "Polymorphism",
@@ -3620,7 +3620,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 17] In Java, what is the exact size in bytes of the `char` primitive data type?",
+      "text": "In Java, what is the exact size in bytes of the `char` primitive data type?",
       "options": [
         "2 bytes (16 bits Unicode)",
         "1 byte",
@@ -3635,7 +3635,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 17] Evaluate in Java: `int a = 12, b = 3; System.out.print((++a) + (++b));`",
+      "text": "Evaluate in Java: `int a = 12, b = 3; System.out.print((++a) + (++b));`",
       "options": [
         "17",
         "15",
@@ -3650,7 +3650,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 17] Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
+      "text": "Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
       "options": [
         "new",
         "this",
@@ -3665,7 +3665,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 17] Why is a Java class called a 'composite data type'?",
+      "text": "Why is a Java class called a 'composite data type'?",
       "options": [
         "It groups multiple primitive or reference variables of different types under one unit.",
         "It stores only integers.",
@@ -3680,7 +3680,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 17] A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
+      "text": "A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
       "options": [
         "Impure (mutator) method",
         "Pure method",
@@ -3695,7 +3695,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 17] Method Overloading in Java implements which Object-Oriented feature?",
+      "text": "Method Overloading in Java implements which Object-Oriented feature?",
       "options": [
         "Compile-time Polymorphism",
         "Multiple Inheritance",
@@ -3710,7 +3710,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Constructors (Default, Parameterized & Constructor Overloading)",
       "topic": "Constructors (Default, Parameterized & Constructor Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 17] Which statement is true about a Java Constructor?",
+      "text": "Which statement is true about a Java Constructor?",
       "options": [
         "It has the exact same name as the class and no return type, not even void.",
         "It must return int.",
@@ -3725,7 +3725,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 17] Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
+      "text": "Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
       "options": [
         "Autoboxing",
         "Unboxing",
@@ -3740,7 +3740,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 17] What does `Math.rint(-4.5)` return in Java?",
+      "text": "What does `Math.rint(-4.5)` return in Java?",
       "options": [
         "-4.0",
         "-5.0",
@@ -3755,7 +3755,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Encapsulation and Scope of Variables",
       "topic": "Encapsulation and Scope of Variables",
       "difficulty": "Moderate",
-      "text": "[Set 17] Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
+      "text": "Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
       "options": [
         "protected",
         "private",
@@ -3770,7 +3770,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 17] What precondition MUST hold before applying Binary Search on a 1D Java array?",
+      "text": "What precondition MUST hold before applying Binary Search on a 1D Java array?",
       "options": [
         "The array must be sorted in ascending or descending order.",
         "The array length must be even.",
@@ -3785,7 +3785,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 17] For `int arr[] = new int[8];`, what is the valid index range in Java?",
+      "text": "For `int arr[] = new int[8];`, what is the valid index range in Java?",
       "options": [
         "0 to 7",
         "1 to 8",
@@ -3800,7 +3800,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 17] What does `\"INHERITANCE\".substring(1, 4)` return in Java?",
+      "text": "What does `\"INHERITANCE\".substring(1, 4)` return in Java?",
       "options": [
         "\"NHE\"",
         "\"INHE\"",
@@ -3815,7 +3815,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 17] What is the ASCII/Unicode character corresponding to `(char) 81` in Java?",
+      "text": "What is the ASCII/Unicode character corresponding to `(char) 81` in Java?",
       "options": [
         "'Q'",
         "'R'",
@@ -3830,7 +3830,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 18] Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
+      "text": "Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
       "options": [
         "Encapsulation",
         "Polymorphism",
@@ -3845,7 +3845,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 18] In Java, what is the exact size in bytes of the `char` primitive data type?",
+      "text": "In Java, what is the exact size in bytes of the `char` primitive data type?",
       "options": [
         "2 bytes (16 bits Unicode)",
         "1 byte",
@@ -3860,7 +3860,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 18] Evaluate in Java: `int a = 13, b = 4; System.out.print((++a) + (++b));`",
+      "text": "Evaluate in Java: `int a = 13, b = 4; System.out.print((++a) + (++b));`",
       "options": [
         "19",
         "17",
@@ -3875,7 +3875,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 18] Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
+      "text": "Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
       "options": [
         "new",
         "this",
@@ -3890,7 +3890,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 18] Why is a Java class called a 'composite data type'?",
+      "text": "Why is a Java class called a 'composite data type'?",
       "options": [
         "It groups multiple primitive or reference variables of different types under one unit.",
         "It stores only integers.",
@@ -3905,7 +3905,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 18] A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
+      "text": "A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
       "options": [
         "Impure (mutator) method",
         "Pure method",
@@ -3920,7 +3920,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 18] Method Overloading in Java implements which Object-Oriented feature?",
+      "text": "Method Overloading in Java implements which Object-Oriented feature?",
       "options": [
         "Compile-time Polymorphism",
         "Multiple Inheritance",
@@ -3935,7 +3935,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Constructors (Default, Parameterized & Constructor Overloading)",
       "topic": "Constructors (Default, Parameterized & Constructor Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 18] Which statement is true about a Java Constructor?",
+      "text": "Which statement is true about a Java Constructor?",
       "options": [
         "It has the exact same name as the class and no return type, not even void.",
         "It must return int.",
@@ -3950,7 +3950,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 18] Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
+      "text": "Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
       "options": [
         "Autoboxing",
         "Unboxing",
@@ -3965,7 +3965,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 18] What does `Math.rint(-4.5)` return in Java?",
+      "text": "What does `Math.rint(-4.5)` return in Java?",
       "options": [
         "-4.0",
         "-5.0",
@@ -3980,7 +3980,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Encapsulation and Scope of Variables",
       "topic": "Encapsulation and Scope of Variables",
       "difficulty": "Moderate",
-      "text": "[Set 18] Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
+      "text": "Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
       "options": [
         "protected",
         "private",
@@ -3995,7 +3995,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 18] What precondition MUST hold before applying Binary Search on a 1D Java array?",
+      "text": "What precondition MUST hold before applying Binary Search on a 1D Java array?",
       "options": [
         "The array must be sorted in ascending or descending order.",
         "The array length must be even.",
@@ -4010,7 +4010,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 18] For `int arr[] = new int[8];`, what is the valid index range in Java?",
+      "text": "For `int arr[] = new int[8];`, what is the valid index range in Java?",
       "options": [
         "0 to 7",
         "1 to 8",
@@ -4025,7 +4025,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 18] What does `\"ABSTRACTION\".substring(1, 4)` return in Java?",
+      "text": "What does `\"ABSTRACTION\".substring(1, 4)` return in Java?",
       "options": [
         "\"BST\"",
         "\"ABST\"",
@@ -4040,7 +4040,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 18] What is the ASCII/Unicode character corresponding to `(char) 82` in Java?",
+      "text": "What is the ASCII/Unicode character corresponding to `(char) 82` in Java?",
       "options": [
         "'R'",
         "'S'",
@@ -4055,7 +4055,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 19] Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
+      "text": "Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
       "options": [
         "Encapsulation",
         "Polymorphism",
@@ -4070,7 +4070,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 19] In Java, what is the exact size in bytes of the `char` primitive data type?",
+      "text": "In Java, what is the exact size in bytes of the `char` primitive data type?",
       "options": [
         "2 bytes (16 bits Unicode)",
         "1 byte",
@@ -4085,7 +4085,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 19] Evaluate in Java: `int a = 14, b = 5; System.out.print((++a) + (++b));`",
+      "text": "Evaluate in Java: `int a = 14, b = 5; System.out.print((++a) + (++b));`",
       "options": [
         "21",
         "19",
@@ -4100,7 +4100,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 19] Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
+      "text": "Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
       "options": [
         "new",
         "this",
@@ -4115,7 +4115,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 19] Why is a Java class called a 'composite data type'?",
+      "text": "Why is a Java class called a 'composite data type'?",
       "options": [
         "It groups multiple primitive or reference variables of different types under one unit.",
         "It stores only integers.",
@@ -4130,7 +4130,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 19] A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
+      "text": "A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
       "options": [
         "Impure (mutator) method",
         "Pure method",
@@ -4145,7 +4145,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 19] Method Overloading in Java implements which Object-Oriented feature?",
+      "text": "Method Overloading in Java implements which Object-Oriented feature?",
       "options": [
         "Compile-time Polymorphism",
         "Multiple Inheritance",
@@ -4160,7 +4160,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Constructors (Default, Parameterized & Constructor Overloading)",
       "topic": "Constructors (Default, Parameterized & Constructor Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 19] Which statement is true about a Java Constructor?",
+      "text": "Which statement is true about a Java Constructor?",
       "options": [
         "It has the exact same name as the class and no return type, not even void.",
         "It must return int.",
@@ -4175,7 +4175,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 19] Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
+      "text": "Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
       "options": [
         "Autoboxing",
         "Unboxing",
@@ -4190,7 +4190,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 19] What does `Math.rint(-4.5)` return in Java?",
+      "text": "What does `Math.rint(-4.5)` return in Java?",
       "options": [
         "-4.0",
         "-5.0",
@@ -4205,7 +4205,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Encapsulation and Scope of Variables",
       "topic": "Encapsulation and Scope of Variables",
       "difficulty": "Moderate",
-      "text": "[Set 19] Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
+      "text": "Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
       "options": [
         "protected",
         "private",
@@ -4220,7 +4220,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 19] What precondition MUST hold before applying Binary Search on a 1D Java array?",
+      "text": "What precondition MUST hold before applying Binary Search on a 1D Java array?",
       "options": [
         "The array must be sorted in ascending or descending order.",
         "The array length must be even.",
@@ -4235,7 +4235,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 19] For `int arr[] = new int[8];`, what is the valid index range in Java?",
+      "text": "For `int arr[] = new int[8];`, what is the valid index range in Java?",
       "options": [
         "0 to 7",
         "1 to 8",
@@ -4250,7 +4250,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 19] What does `\"VARIABLE\".substring(1, 4)` return in Java?",
+      "text": "What does `\"VARIABLE\".substring(1, 4)` return in Java?",
       "options": [
         "\"ARI\"",
         "\"VARI\"",
@@ -4265,7 +4265,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 19] What is the ASCII/Unicode character corresponding to `(char) 83` in Java?",
+      "text": "What is the ASCII/Unicode character corresponding to `(char) 83` in Java?",
       "options": [
         "'S'",
         "'T'",
@@ -4280,7 +4280,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 20] Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
+      "text": "Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
       "options": [
         "Encapsulation",
         "Polymorphism",
@@ -4295,7 +4295,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 20] In Java, what is the exact size in bytes of the `char` primitive data type?",
+      "text": "In Java, what is the exact size in bytes of the `char` primitive data type?",
       "options": [
         "2 bytes (16 bits Unicode)",
         "1 byte",
@@ -4310,7 +4310,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 20] Evaluate in Java: `int a = 15, b = 6; System.out.print((++a) + (++b));`",
+      "text": "Evaluate in Java: `int a = 15, b = 6; System.out.print((++a) + (++b));`",
       "options": [
         "23",
         "21",
@@ -4325,7 +4325,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 20] Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
+      "text": "Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
       "options": [
         "new",
         "this",
@@ -4340,7 +4340,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 20] Why is a Java class called a 'composite data type'?",
+      "text": "Why is a Java class called a 'composite data type'?",
       "options": [
         "It groups multiple primitive or reference variables of different types under one unit.",
         "It stores only integers.",
@@ -4355,7 +4355,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 20] A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
+      "text": "A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
       "options": [
         "Impure (mutator) method",
         "Pure method",
@@ -4370,7 +4370,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 20] Method Overloading in Java implements which Object-Oriented feature?",
+      "text": "Method Overloading in Java implements which Object-Oriented feature?",
       "options": [
         "Compile-time Polymorphism",
         "Multiple Inheritance",
@@ -4385,7 +4385,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Constructors (Default, Parameterized & Constructor Overloading)",
       "topic": "Constructors (Default, Parameterized & Constructor Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 20] Which statement is true about a Java Constructor?",
+      "text": "Which statement is true about a Java Constructor?",
       "options": [
         "It has the exact same name as the class and no return type, not even void.",
         "It must return int.",
@@ -4400,7 +4400,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 20] Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
+      "text": "Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
       "options": [
         "Autoboxing",
         "Unboxing",
@@ -4415,7 +4415,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 20] What does `Math.rint(-4.5)` return in Java?",
+      "text": "What does `Math.rint(-4.5)` return in Java?",
       "options": [
         "-4.0",
         "-5.0",
@@ -4430,7 +4430,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Encapsulation and Scope of Variables",
       "topic": "Encapsulation and Scope of Variables",
       "difficulty": "Moderate",
-      "text": "[Set 20] Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
+      "text": "Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
       "options": [
         "protected",
         "private",
@@ -4445,7 +4445,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 20] What precondition MUST hold before applying Binary Search on a 1D Java array?",
+      "text": "What precondition MUST hold before applying Binary Search on a 1D Java array?",
       "options": [
         "The array must be sorted in ascending or descending order.",
         "The array length must be even.",
@@ -4460,7 +4460,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 20] For `int arr[] = new int[8];`, what is the valid index range in Java?",
+      "text": "For `int arr[] = new int[8];`, what is the valid index range in Java?",
       "options": [
         "0 to 7",
         "1 to 8",
@@ -4475,7 +4475,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 20] What does `\"COMPILER\".substring(1, 4)` return in Java?",
+      "text": "What does `\"COMPILER\".substring(1, 4)` return in Java?",
       "options": [
         "\"OMP\"",
         "\"COMP\"",
@@ -4490,7 +4490,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 20] What is the ASCII/Unicode character corresponding to `(char) 84` in Java?",
+      "text": "What is the ASCII/Unicode character corresponding to `(char) 84` in Java?",
       "options": [
         "'T'",
         "'U'",
@@ -4505,7 +4505,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 21] Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
+      "text": "Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
       "options": [
         "Encapsulation",
         "Polymorphism",
@@ -4520,7 +4520,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 21] In Java, what is the exact size in bytes of the `char` primitive data type?",
+      "text": "In Java, what is the exact size in bytes of the `char` primitive data type?",
       "options": [
         "2 bytes (16 bits Unicode)",
         "1 byte",
@@ -4535,7 +4535,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 21] Evaluate in Java: `int a = 16, b = 3; System.out.print((++a) + (++b));`",
+      "text": "Evaluate in Java: `int a = 16, b = 3; System.out.print((++a) + (++b));`",
       "options": [
         "21",
         "19",
@@ -4550,7 +4550,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 21] Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
+      "text": "Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
       "options": [
         "new",
         "this",
@@ -4565,7 +4565,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 21] Why is a Java class called a 'composite data type'?",
+      "text": "Why is a Java class called a 'composite data type'?",
       "options": [
         "It groups multiple primitive or reference variables of different types under one unit.",
         "It stores only integers.",
@@ -4580,7 +4580,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 21] A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
+      "text": "A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
       "options": [
         "Impure (mutator) method",
         "Pure method",
@@ -4595,7 +4595,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 21] Method Overloading in Java implements which Object-Oriented feature?",
+      "text": "Method Overloading in Java implements which Object-Oriented feature?",
       "options": [
         "Compile-time Polymorphism",
         "Multiple Inheritance",
@@ -4610,7 +4610,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Constructors (Default, Parameterized & Constructor Overloading)",
       "topic": "Constructors (Default, Parameterized & Constructor Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 21] Which statement is true about a Java Constructor?",
+      "text": "Which statement is true about a Java Constructor?",
       "options": [
         "It has the exact same name as the class and no return type, not even void.",
         "It must return int.",
@@ -4625,7 +4625,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 21] Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
+      "text": "Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
       "options": [
         "Autoboxing",
         "Unboxing",
@@ -4640,7 +4640,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 21] What does `Math.rint(-4.5)` return in Java?",
+      "text": "What does `Math.rint(-4.5)` return in Java?",
       "options": [
         "-4.0",
         "-5.0",
@@ -4655,7 +4655,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Encapsulation and Scope of Variables",
       "topic": "Encapsulation and Scope of Variables",
       "difficulty": "Moderate",
-      "text": "[Set 21] Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
+      "text": "Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
       "options": [
         "protected",
         "private",
@@ -4670,7 +4670,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 21] What precondition MUST hold before applying Binary Search on a 1D Java array?",
+      "text": "What precondition MUST hold before applying Binary Search on a 1D Java array?",
       "options": [
         "The array must be sorted in ascending or descending order.",
         "The array length must be even.",
@@ -4685,7 +4685,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 21] For `int arr[] = new int[8];`, what is the valid index range in Java?",
+      "text": "For `int arr[] = new int[8];`, what is the valid index range in Java?",
       "options": [
         "0 to 7",
         "1 to 8",
@@ -4700,7 +4700,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 21] What does `\"COMPUTER\".substring(1, 4)` return in Java?",
+      "text": "What does `\"COMPUTER\".substring(1, 4)` return in Java?",
       "options": [
         "\"OMP\"",
         "\"COMP\"",
@@ -4715,7 +4715,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 21] What is the ASCII/Unicode character corresponding to `(char) 65` in Java?",
+      "text": "What is the ASCII/Unicode character corresponding to `(char) 65` in Java?",
       "options": [
         "'A'",
         "'B'",
@@ -4730,7 +4730,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 22] Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
+      "text": "Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
       "options": [
         "Encapsulation",
         "Polymorphism",
@@ -4745,7 +4745,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 22] In Java, what is the exact size in bytes of the `char` primitive data type?",
+      "text": "In Java, what is the exact size in bytes of the `char` primitive data type?",
       "options": [
         "2 bytes (16 bits Unicode)",
         "1 byte",
@@ -4760,7 +4760,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 22] Evaluate in Java: `int a = 10, b = 4; System.out.print((++a) + (++b));`",
+      "text": "Evaluate in Java: `int a = 10, b = 4; System.out.print((++a) + (++b));`",
       "options": [
         "16",
         "14",
@@ -4775,7 +4775,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 22] Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
+      "text": "Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
       "options": [
         "new",
         "this",
@@ -4790,7 +4790,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 22] Why is a Java class called a 'composite data type'?",
+      "text": "Why is a Java class called a 'composite data type'?",
       "options": [
         "It groups multiple primitive or reference variables of different types under one unit.",
         "It stores only integers.",
@@ -4805,7 +4805,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 22] A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
+      "text": "A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
       "options": [
         "Impure (mutator) method",
         "Pure method",
@@ -4820,7 +4820,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 22] Method Overloading in Java implements which Object-Oriented feature?",
+      "text": "Method Overloading in Java implements which Object-Oriented feature?",
       "options": [
         "Compile-time Polymorphism",
         "Multiple Inheritance",
@@ -4835,7 +4835,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Constructors (Default, Parameterized & Constructor Overloading)",
       "topic": "Constructors (Default, Parameterized & Constructor Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 22] Which statement is true about a Java Constructor?",
+      "text": "Which statement is true about a Java Constructor?",
       "options": [
         "It has the exact same name as the class and no return type, not even void.",
         "It must return int.",
@@ -4850,7 +4850,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 22] Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
+      "text": "Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
       "options": [
         "Autoboxing",
         "Unboxing",
@@ -4865,7 +4865,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 22] What does `Math.rint(-4.5)` return in Java?",
+      "text": "What does `Math.rint(-4.5)` return in Java?",
       "options": [
         "-4.0",
         "-5.0",
@@ -4880,7 +4880,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Encapsulation and Scope of Variables",
       "topic": "Encapsulation and Scope of Variables",
       "difficulty": "Moderate",
-      "text": "[Set 22] Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
+      "text": "Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
       "options": [
         "protected",
         "private",
@@ -4895,7 +4895,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 22] What precondition MUST hold before applying Binary Search on a 1D Java array?",
+      "text": "What precondition MUST hold before applying Binary Search on a 1D Java array?",
       "options": [
         "The array must be sorted in ascending or descending order.",
         "The array length must be even.",
@@ -4910,7 +4910,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 22] For `int arr[] = new int[8];`, what is the valid index range in Java?",
+      "text": "For `int arr[] = new int[8];`, what is the valid index range in Java?",
       "options": [
         "0 to 7",
         "1 to 8",
@@ -4925,7 +4925,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 22] What does `\"BLUEJ\".substring(1, 4)` return in Java?",
+      "text": "What does `\"BLUEJ\".substring(1, 4)` return in Java?",
       "options": [
         "\"LUE\"",
         "\"BLUE\"",
@@ -4940,7 +4940,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 22] What is the ASCII/Unicode character corresponding to `(char) 66` in Java?",
+      "text": "What is the ASCII/Unicode character corresponding to `(char) 66` in Java?",
       "options": [
         "'B'",
         "'C'",
@@ -4955,7 +4955,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 23] Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
+      "text": "Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
       "options": [
         "Encapsulation",
         "Polymorphism",
@@ -4970,7 +4970,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 23] In Java, what is the exact size in bytes of the `char` primitive data type?",
+      "text": "In Java, what is the exact size in bytes of the `char` primitive data type?",
       "options": [
         "2 bytes (16 bits Unicode)",
         "1 byte",
@@ -4985,7 +4985,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 23] Evaluate in Java: `int a = 11, b = 5; System.out.print((++a) + (++b));`",
+      "text": "Evaluate in Java: `int a = 11, b = 5; System.out.print((++a) + (++b));`",
       "options": [
         "18",
         "16",
@@ -5000,7 +5000,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 23] Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
+      "text": "Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
       "options": [
         "new",
         "this",
@@ -5015,7 +5015,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 23] Why is a Java class called a 'composite data type'?",
+      "text": "Why is a Java class called a 'composite data type'?",
       "options": [
         "It groups multiple primitive or reference variables of different types under one unit.",
         "It stores only integers.",
@@ -5030,7 +5030,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 23] A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
+      "text": "A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
       "options": [
         "Impure (mutator) method",
         "Pure method",
@@ -5045,7 +5045,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 23] Method Overloading in Java implements which Object-Oriented feature?",
+      "text": "Method Overloading in Java implements which Object-Oriented feature?",
       "options": [
         "Compile-time Polymorphism",
         "Multiple Inheritance",
@@ -5060,7 +5060,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Constructors (Default, Parameterized & Constructor Overloading)",
       "topic": "Constructors (Default, Parameterized & Constructor Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 23] Which statement is true about a Java Constructor?",
+      "text": "Which statement is true about a Java Constructor?",
       "options": [
         "It has the exact same name as the class and no return type, not even void.",
         "It must return int.",
@@ -5075,7 +5075,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 23] Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
+      "text": "Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
       "options": [
         "Autoboxing",
         "Unboxing",
@@ -5090,7 +5090,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 23] What does `Math.rint(-4.5)` return in Java?",
+      "text": "What does `Math.rint(-4.5)` return in Java?",
       "options": [
         "-4.0",
         "-5.0",
@@ -5105,7 +5105,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Encapsulation and Scope of Variables",
       "topic": "Encapsulation and Scope of Variables",
       "difficulty": "Moderate",
-      "text": "[Set 23] Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
+      "text": "Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
       "options": [
         "protected",
         "private",
@@ -5120,7 +5120,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 23] What precondition MUST hold before applying Binary Search on a 1D Java array?",
+      "text": "What precondition MUST hold before applying Binary Search on a 1D Java array?",
       "options": [
         "The array must be sorted in ascending or descending order.",
         "The array length must be even.",
@@ -5135,7 +5135,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 23] For `int arr[] = new int[8];`, what is the valid index range in Java?",
+      "text": "For `int arr[] = new int[8];`, what is the valid index range in Java?",
       "options": [
         "0 to 7",
         "1 to 8",
@@ -5150,7 +5150,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 23] What does `\"ALGORITHM\".substring(1, 4)` return in Java?",
+      "text": "What does `\"ALGORITHM\".substring(1, 4)` return in Java?",
       "options": [
         "\"LGO\"",
         "\"ALGO\"",
@@ -5165,7 +5165,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 23] What is the ASCII/Unicode character corresponding to `(char) 67` in Java?",
+      "text": "What is the ASCII/Unicode character corresponding to `(char) 67` in Java?",
       "options": [
         "'C'",
         "'D'",
@@ -5180,7 +5180,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 24] Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
+      "text": "Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
       "options": [
         "Encapsulation",
         "Polymorphism",
@@ -5195,7 +5195,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 24] In Java, what is the exact size in bytes of the `char` primitive data type?",
+      "text": "In Java, what is the exact size in bytes of the `char` primitive data type?",
       "options": [
         "2 bytes (16 bits Unicode)",
         "1 byte",
@@ -5210,7 +5210,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 24] Evaluate in Java: `int a = 12, b = 6; System.out.print((++a) + (++b));`",
+      "text": "Evaluate in Java: `int a = 12, b = 6; System.out.print((++a) + (++b));`",
       "options": [
         "20",
         "18",
@@ -5225,7 +5225,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 24] Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
+      "text": "Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
       "options": [
         "new",
         "this",
@@ -5240,7 +5240,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 24] Why is a Java class called a 'composite data type'?",
+      "text": "Why is a Java class called a 'composite data type'?",
       "options": [
         "It groups multiple primitive or reference variables of different types under one unit.",
         "It stores only integers.",
@@ -5255,7 +5255,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 24] A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
+      "text": "A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
       "options": [
         "Impure (mutator) method",
         "Pure method",
@@ -5270,7 +5270,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 24] Method Overloading in Java implements which Object-Oriented feature?",
+      "text": "Method Overloading in Java implements which Object-Oriented feature?",
       "options": [
         "Compile-time Polymorphism",
         "Multiple Inheritance",
@@ -5285,7 +5285,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Constructors (Default, Parameterized & Constructor Overloading)",
       "topic": "Constructors (Default, Parameterized & Constructor Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 24] Which statement is true about a Java Constructor?",
+      "text": "Which statement is true about a Java Constructor?",
       "options": [
         "It has the exact same name as the class and no return type, not even void.",
         "It must return int.",
@@ -5300,7 +5300,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 24] Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
+      "text": "Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
       "options": [
         "Autoboxing",
         "Unboxing",
@@ -5315,7 +5315,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 24] What does `Math.rint(-4.5)` return in Java?",
+      "text": "What does `Math.rint(-4.5)` return in Java?",
       "options": [
         "-4.0",
         "-5.0",
@@ -5330,7 +5330,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Encapsulation and Scope of Variables",
       "topic": "Encapsulation and Scope of Variables",
       "difficulty": "Moderate",
-      "text": "[Set 24] Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
+      "text": "Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
       "options": [
         "protected",
         "private",
@@ -5345,7 +5345,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 24] What precondition MUST hold before applying Binary Search on a 1D Java array?",
+      "text": "What precondition MUST hold before applying Binary Search on a 1D Java array?",
       "options": [
         "The array must be sorted in ascending or descending order.",
         "The array length must be even.",
@@ -5360,7 +5360,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 24] For `int arr[] = new int[8];`, what is the valid index range in Java?",
+      "text": "For `int arr[] = new int[8];`, what is the valid index range in Java?",
       "options": [
         "0 to 7",
         "1 to 8",
@@ -5375,7 +5375,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 24] What does `\"ENCAPSULATE\".substring(1, 4)` return in Java?",
+      "text": "What does `\"ENCAPSULATE\".substring(1, 4)` return in Java?",
       "options": [
         "\"NCA\"",
         "\"ENCA\"",
@@ -5390,7 +5390,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 24] What is the ASCII/Unicode character corresponding to `(char) 68` in Java?",
+      "text": "What is the ASCII/Unicode character corresponding to `(char) 68` in Java?",
       "options": [
         "'D'",
         "'E'",
@@ -5405,7 +5405,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 25] Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
+      "text": "Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
       "options": [
         "Encapsulation",
         "Polymorphism",
@@ -5420,7 +5420,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 25] In Java, what is the exact size in bytes of the `char` primitive data type?",
+      "text": "In Java, what is the exact size in bytes of the `char` primitive data type?",
       "options": [
         "2 bytes (16 bits Unicode)",
         "1 byte",
@@ -5435,7 +5435,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 25] Evaluate in Java: `int a = 13, b = 3; System.out.print((++a) + (++b));`",
+      "text": "Evaluate in Java: `int a = 13, b = 3; System.out.print((++a) + (++b));`",
       "options": [
         "18",
         "16",
@@ -5450,7 +5450,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 25] Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
+      "text": "Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
       "options": [
         "new",
         "this",
@@ -5465,7 +5465,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 25] Why is a Java class called a 'composite data type'?",
+      "text": "Why is a Java class called a 'composite data type'?",
       "options": [
         "It groups multiple primitive or reference variables of different types under one unit.",
         "It stores only integers.",
@@ -5480,7 +5480,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 25] A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
+      "text": "A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
       "options": [
         "Impure (mutator) method",
         "Pure method",
@@ -5495,7 +5495,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 25] Method Overloading in Java implements which Object-Oriented feature?",
+      "text": "Method Overloading in Java implements which Object-Oriented feature?",
       "options": [
         "Compile-time Polymorphism",
         "Multiple Inheritance",
@@ -5510,7 +5510,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Constructors (Default, Parameterized & Constructor Overloading)",
       "topic": "Constructors (Default, Parameterized & Constructor Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 25] Which statement is true about a Java Constructor?",
+      "text": "Which statement is true about a Java Constructor?",
       "options": [
         "It has the exact same name as the class and no return type, not even void.",
         "It must return int.",
@@ -5525,7 +5525,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 25] Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
+      "text": "Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
       "options": [
         "Autoboxing",
         "Unboxing",
@@ -5540,7 +5540,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 25] What does `Math.rint(-4.5)` return in Java?",
+      "text": "What does `Math.rint(-4.5)` return in Java?",
       "options": [
         "-4.0",
         "-5.0",
@@ -5555,7 +5555,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Encapsulation and Scope of Variables",
       "topic": "Encapsulation and Scope of Variables",
       "difficulty": "Moderate",
-      "text": "[Set 25] Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
+      "text": "Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
       "options": [
         "protected",
         "private",
@@ -5570,7 +5570,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 25] What precondition MUST hold before applying Binary Search on a 1D Java array?",
+      "text": "What precondition MUST hold before applying Binary Search on a 1D Java array?",
       "options": [
         "The array must be sorted in ascending or descending order.",
         "The array length must be even.",
@@ -5585,7 +5585,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 25] For `int arr[] = new int[8];`, what is the valid index range in Java?",
+      "text": "For `int arr[] = new int[8];`, what is the valid index range in Java?",
       "options": [
         "0 to 7",
         "1 to 8",
@@ -5600,7 +5600,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 25] What does `\"CONSTRUCTOR\".substring(1, 4)` return in Java?",
+      "text": "What does `\"CONSTRUCTOR\".substring(1, 4)` return in Java?",
       "options": [
         "\"ONS\"",
         "\"CONS\"",
@@ -5615,7 +5615,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 25] What is the ASCII/Unicode character corresponding to `(char) 69` in Java?",
+      "text": "What is the ASCII/Unicode character corresponding to `(char) 69` in Java?",
       "options": [
         "'E'",
         "'F'",
@@ -5630,7 +5630,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 26] Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
+      "text": "Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
       "options": [
         "Encapsulation",
         "Polymorphism",
@@ -5645,7 +5645,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 26] In Java, what is the exact size in bytes of the `char` primitive data type?",
+      "text": "In Java, what is the exact size in bytes of the `char` primitive data type?",
       "options": [
         "2 bytes (16 bits Unicode)",
         "1 byte",
@@ -5660,7 +5660,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 26] Evaluate in Java: `int a = 14, b = 4; System.out.print((++a) + (++b));`",
+      "text": "Evaluate in Java: `int a = 14, b = 4; System.out.print((++a) + (++b));`",
       "options": [
         "20",
         "18",
@@ -5675,7 +5675,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 26] Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
+      "text": "Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
       "options": [
         "new",
         "this",
@@ -5690,7 +5690,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 26] Why is a Java class called a 'composite data type'?",
+      "text": "Why is a Java class called a 'composite data type'?",
       "options": [
         "It groups multiple primitive or reference variables of different types under one unit.",
         "It stores only integers.",
@@ -5705,7 +5705,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 26] A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
+      "text": "A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
       "options": [
         "Impure (mutator) method",
         "Pure method",
@@ -5720,7 +5720,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 26] Method Overloading in Java implements which Object-Oriented feature?",
+      "text": "Method Overloading in Java implements which Object-Oriented feature?",
       "options": [
         "Compile-time Polymorphism",
         "Multiple Inheritance",
@@ -5735,7 +5735,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Constructors (Default, Parameterized & Constructor Overloading)",
       "topic": "Constructors (Default, Parameterized & Constructor Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 26] Which statement is true about a Java Constructor?",
+      "text": "Which statement is true about a Java Constructor?",
       "options": [
         "It has the exact same name as the class and no return type, not even void.",
         "It must return int.",
@@ -5750,7 +5750,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 26] Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
+      "text": "Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
       "options": [
         "Autoboxing",
         "Unboxing",
@@ -5765,7 +5765,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 26] What does `Math.rint(-4.5)` return in Java?",
+      "text": "What does `Math.rint(-4.5)` return in Java?",
       "options": [
         "-4.0",
         "-5.0",
@@ -5780,7 +5780,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Encapsulation and Scope of Variables",
       "topic": "Encapsulation and Scope of Variables",
       "difficulty": "Moderate",
-      "text": "[Set 26] Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
+      "text": "Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
       "options": [
         "protected",
         "private",
@@ -5795,7 +5795,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 26] What precondition MUST hold before applying Binary Search on a 1D Java array?",
+      "text": "What precondition MUST hold before applying Binary Search on a 1D Java array?",
       "options": [
         "The array must be sorted in ascending or descending order.",
         "The array length must be even.",
@@ -5810,7 +5810,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 26] For `int arr[] = new int[8];`, what is the valid index range in Java?",
+      "text": "For `int arr[] = new int[8];`, what is the valid index range in Java?",
       "options": [
         "0 to 7",
         "1 to 8",
@@ -5825,7 +5825,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 26] What does `\"POLYMORPH\".substring(1, 4)` return in Java?",
+      "text": "What does `\"POLYMORPH\".substring(1, 4)` return in Java?",
       "options": [
         "\"OLY\"",
         "\"POLY\"",
@@ -5840,7 +5840,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 26] What is the ASCII/Unicode character corresponding to `(char) 70` in Java?",
+      "text": "What is the ASCII/Unicode character corresponding to `(char) 70` in Java?",
       "options": [
         "'F'",
         "'G'",
@@ -5855,7 +5855,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 27] Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
+      "text": "Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
       "options": [
         "Encapsulation",
         "Polymorphism",
@@ -5870,7 +5870,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 27] In Java, what is the exact size in bytes of the `char` primitive data type?",
+      "text": "In Java, what is the exact size in bytes of the `char` primitive data type?",
       "options": [
         "2 bytes (16 bits Unicode)",
         "1 byte",
@@ -5885,7 +5885,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 27] Evaluate in Java: `int a = 15, b = 5; System.out.print((++a) + (++b));`",
+      "text": "Evaluate in Java: `int a = 15, b = 5; System.out.print((++a) + (++b));`",
       "options": [
         "22",
         "20",
@@ -5900,7 +5900,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 27] Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
+      "text": "Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
       "options": [
         "new",
         "this",
@@ -5915,7 +5915,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 27] Why is a Java class called a 'composite data type'?",
+      "text": "Why is a Java class called a 'composite data type'?",
       "options": [
         "It groups multiple primitive or reference variables of different types under one unit.",
         "It stores only integers.",
@@ -5930,7 +5930,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 27] A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
+      "text": "A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
       "options": [
         "Impure (mutator) method",
         "Pure method",
@@ -5945,7 +5945,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 27] Method Overloading in Java implements which Object-Oriented feature?",
+      "text": "Method Overloading in Java implements which Object-Oriented feature?",
       "options": [
         "Compile-time Polymorphism",
         "Multiple Inheritance",
@@ -5960,7 +5960,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Constructors (Default, Parameterized & Constructor Overloading)",
       "topic": "Constructors (Default, Parameterized & Constructor Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 27] Which statement is true about a Java Constructor?",
+      "text": "Which statement is true about a Java Constructor?",
       "options": [
         "It has the exact same name as the class and no return type, not even void.",
         "It must return int.",
@@ -5975,7 +5975,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 27] Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
+      "text": "Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
       "options": [
         "Autoboxing",
         "Unboxing",
@@ -5990,7 +5990,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 27] What does `Math.rint(-4.5)` return in Java?",
+      "text": "What does `Math.rint(-4.5)` return in Java?",
       "options": [
         "-4.0",
         "-5.0",
@@ -6005,7 +6005,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Encapsulation and Scope of Variables",
       "topic": "Encapsulation and Scope of Variables",
       "difficulty": "Moderate",
-      "text": "[Set 27] Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
+      "text": "Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
       "options": [
         "protected",
         "private",
@@ -6020,7 +6020,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 27] What precondition MUST hold before applying Binary Search on a 1D Java array?",
+      "text": "What precondition MUST hold before applying Binary Search on a 1D Java array?",
       "options": [
         "The array must be sorted in ascending or descending order.",
         "The array length must be even.",
@@ -6035,7 +6035,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 27] For `int arr[] = new int[8];`, what is the valid index range in Java?",
+      "text": "For `int arr[] = new int[8];`, what is the valid index range in Java?",
       "options": [
         "0 to 7",
         "1 to 8",
@@ -6050,7 +6050,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 27] What does `\"INHERITANCE\".substring(1, 4)` return in Java?",
+      "text": "What does `\"INHERITANCE\".substring(1, 4)` return in Java?",
       "options": [
         "\"NHE\"",
         "\"INHE\"",
@@ -6065,7 +6065,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 27] What is the ASCII/Unicode character corresponding to `(char) 71` in Java?",
+      "text": "What is the ASCII/Unicode character corresponding to `(char) 71` in Java?",
       "options": [
         "'G'",
         "'H'",
@@ -6080,7 +6080,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 28] Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
+      "text": "Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
       "options": [
         "Encapsulation",
         "Polymorphism",
@@ -6095,7 +6095,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 28] In Java, what is the exact size in bytes of the `char` primitive data type?",
+      "text": "In Java, what is the exact size in bytes of the `char` primitive data type?",
       "options": [
         "2 bytes (16 bits Unicode)",
         "1 byte",
@@ -6110,7 +6110,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 28] Evaluate in Java: `int a = 16, b = 6; System.out.print((++a) + (++b));`",
+      "text": "Evaluate in Java: `int a = 16, b = 6; System.out.print((++a) + (++b));`",
       "options": [
         "24",
         "22",
@@ -6125,7 +6125,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 28] Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
+      "text": "Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
       "options": [
         "new",
         "this",
@@ -6140,7 +6140,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 28] Why is a Java class called a 'composite data type'?",
+      "text": "Why is a Java class called a 'composite data type'?",
       "options": [
         "It groups multiple primitive or reference variables of different types under one unit.",
         "It stores only integers.",
@@ -6155,7 +6155,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 28] A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
+      "text": "A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
       "options": [
         "Impure (mutator) method",
         "Pure method",
@@ -6170,7 +6170,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 28] Method Overloading in Java implements which Object-Oriented feature?",
+      "text": "Method Overloading in Java implements which Object-Oriented feature?",
       "options": [
         "Compile-time Polymorphism",
         "Multiple Inheritance",
@@ -6185,7 +6185,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Constructors (Default, Parameterized & Constructor Overloading)",
       "topic": "Constructors (Default, Parameterized & Constructor Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 28] Which statement is true about a Java Constructor?",
+      "text": "Which statement is true about a Java Constructor?",
       "options": [
         "It has the exact same name as the class and no return type, not even void.",
         "It must return int.",
@@ -6200,7 +6200,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 28] Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
+      "text": "Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
       "options": [
         "Autoboxing",
         "Unboxing",
@@ -6215,7 +6215,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 28] What does `Math.rint(-4.5)` return in Java?",
+      "text": "What does `Math.rint(-4.5)` return in Java?",
       "options": [
         "-4.0",
         "-5.0",
@@ -6230,7 +6230,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Encapsulation and Scope of Variables",
       "topic": "Encapsulation and Scope of Variables",
       "difficulty": "Moderate",
-      "text": "[Set 28] Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
+      "text": "Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
       "options": [
         "protected",
         "private",
@@ -6245,7 +6245,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 28] What precondition MUST hold before applying Binary Search on a 1D Java array?",
+      "text": "What precondition MUST hold before applying Binary Search on a 1D Java array?",
       "options": [
         "The array must be sorted in ascending or descending order.",
         "The array length must be even.",
@@ -6260,7 +6260,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 28] For `int arr[] = new int[8];`, what is the valid index range in Java?",
+      "text": "For `int arr[] = new int[8];`, what is the valid index range in Java?",
       "options": [
         "0 to 7",
         "1 to 8",
@@ -6275,7 +6275,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 28] What does `\"ABSTRACTION\".substring(1, 4)` return in Java?",
+      "text": "What does `\"ABSTRACTION\".substring(1, 4)` return in Java?",
       "options": [
         "\"BST\"",
         "\"ABST\"",
@@ -6290,7 +6290,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 28] What is the ASCII/Unicode character corresponding to `(char) 72` in Java?",
+      "text": "What is the ASCII/Unicode character corresponding to `(char) 72` in Java?",
       "options": [
         "'H'",
         "'I'",
@@ -6305,7 +6305,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 29] Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
+      "text": "Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
       "options": [
         "Encapsulation",
         "Polymorphism",
@@ -6320,7 +6320,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 29] In Java, what is the exact size in bytes of the `char` primitive data type?",
+      "text": "In Java, what is the exact size in bytes of the `char` primitive data type?",
       "options": [
         "2 bytes (16 bits Unicode)",
         "1 byte",
@@ -6335,7 +6335,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 29] Evaluate in Java: `int a = 10, b = 3; System.out.print((++a) + (++b));`",
+      "text": "Evaluate in Java: `int a = 10, b = 3; System.out.print((++a) + (++b));`",
       "options": [
         "15",
         "13",
@@ -6350,7 +6350,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 29] Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
+      "text": "Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
       "options": [
         "new",
         "this",
@@ -6365,7 +6365,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 29] Why is a Java class called a 'composite data type'?",
+      "text": "Why is a Java class called a 'composite data type'?",
       "options": [
         "It groups multiple primitive or reference variables of different types under one unit.",
         "It stores only integers.",
@@ -6380,7 +6380,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 29] A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
+      "text": "A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
       "options": [
         "Impure (mutator) method",
         "Pure method",
@@ -6395,7 +6395,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 29] Method Overloading in Java implements which Object-Oriented feature?",
+      "text": "Method Overloading in Java implements which Object-Oriented feature?",
       "options": [
         "Compile-time Polymorphism",
         "Multiple Inheritance",
@@ -6410,7 +6410,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Constructors (Default, Parameterized & Constructor Overloading)",
       "topic": "Constructors (Default, Parameterized & Constructor Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 29] Which statement is true about a Java Constructor?",
+      "text": "Which statement is true about a Java Constructor?",
       "options": [
         "It has the exact same name as the class and no return type, not even void.",
         "It must return int.",
@@ -6425,7 +6425,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 29] Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
+      "text": "Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
       "options": [
         "Autoboxing",
         "Unboxing",
@@ -6440,7 +6440,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 29] What does `Math.rint(-4.5)` return in Java?",
+      "text": "What does `Math.rint(-4.5)` return in Java?",
       "options": [
         "-4.0",
         "-5.0",
@@ -6455,7 +6455,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Encapsulation and Scope of Variables",
       "topic": "Encapsulation and Scope of Variables",
       "difficulty": "Moderate",
-      "text": "[Set 29] Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
+      "text": "Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
       "options": [
         "protected",
         "private",
@@ -6470,7 +6470,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 29] What precondition MUST hold before applying Binary Search on a 1D Java array?",
+      "text": "What precondition MUST hold before applying Binary Search on a 1D Java array?",
       "options": [
         "The array must be sorted in ascending or descending order.",
         "The array length must be even.",
@@ -6485,7 +6485,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 29] For `int arr[] = new int[8];`, what is the valid index range in Java?",
+      "text": "For `int arr[] = new int[8];`, what is the valid index range in Java?",
       "options": [
         "0 to 7",
         "1 to 8",
@@ -6500,7 +6500,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 29] What does `\"VARIABLE\".substring(1, 4)` return in Java?",
+      "text": "What does `\"VARIABLE\".substring(1, 4)` return in Java?",
       "options": [
         "\"ARI\"",
         "\"VARI\"",
@@ -6515,7 +6515,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 29] What is the ASCII/Unicode character corresponding to `(char) 73` in Java?",
+      "text": "What is the ASCII/Unicode character corresponding to `(char) 73` in Java?",
       "options": [
         "'I'",
         "'J'",
@@ -6530,7 +6530,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 30] Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
+      "text": "Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
       "options": [
         "Encapsulation",
         "Polymorphism",
@@ -6545,7 +6545,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 30] In Java, what is the exact size in bytes of the `char` primitive data type?",
+      "text": "In Java, what is the exact size in bytes of the `char` primitive data type?",
       "options": [
         "2 bytes (16 bits Unicode)",
         "1 byte",
@@ -6560,7 +6560,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 30] Evaluate in Java: `int a = 11, b = 4; System.out.print((++a) + (++b));`",
+      "text": "Evaluate in Java: `int a = 11, b = 4; System.out.print((++a) + (++b));`",
       "options": [
         "17",
         "15",
@@ -6575,7 +6575,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 30] Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
+      "text": "Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
       "options": [
         "new",
         "this",
@@ -6590,7 +6590,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 30] Why is a Java class called a 'composite data type'?",
+      "text": "Why is a Java class called a 'composite data type'?",
       "options": [
         "It groups multiple primitive or reference variables of different types under one unit.",
         "It stores only integers.",
@@ -6605,7 +6605,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 30] A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
+      "text": "A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
       "options": [
         "Impure (mutator) method",
         "Pure method",
@@ -6620,7 +6620,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 30] Method Overloading in Java implements which Object-Oriented feature?",
+      "text": "Method Overloading in Java implements which Object-Oriented feature?",
       "options": [
         "Compile-time Polymorphism",
         "Multiple Inheritance",
@@ -6635,7 +6635,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Constructors (Default, Parameterized & Constructor Overloading)",
       "topic": "Constructors (Default, Parameterized & Constructor Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 30] Which statement is true about a Java Constructor?",
+      "text": "Which statement is true about a Java Constructor?",
       "options": [
         "It has the exact same name as the class and no return type, not even void.",
         "It must return int.",
@@ -6650,7 +6650,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 30] Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
+      "text": "Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
       "options": [
         "Autoboxing",
         "Unboxing",
@@ -6665,7 +6665,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 30] What does `Math.rint(-4.5)` return in Java?",
+      "text": "What does `Math.rint(-4.5)` return in Java?",
       "options": [
         "-4.0",
         "-5.0",
@@ -6680,7 +6680,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Encapsulation and Scope of Variables",
       "topic": "Encapsulation and Scope of Variables",
       "difficulty": "Moderate",
-      "text": "[Set 30] Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
+      "text": "Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
       "options": [
         "protected",
         "private",
@@ -6695,7 +6695,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 30] What precondition MUST hold before applying Binary Search on a 1D Java array?",
+      "text": "What precondition MUST hold before applying Binary Search on a 1D Java array?",
       "options": [
         "The array must be sorted in ascending or descending order.",
         "The array length must be even.",
@@ -6710,7 +6710,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 30] For `int arr[] = new int[8];`, what is the valid index range in Java?",
+      "text": "For `int arr[] = new int[8];`, what is the valid index range in Java?",
       "options": [
         "0 to 7",
         "1 to 8",
@@ -6725,7 +6725,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 30] What does `\"COMPILER\".substring(1, 4)` return in Java?",
+      "text": "What does `\"COMPILER\".substring(1, 4)` return in Java?",
       "options": [
         "\"OMP\"",
         "\"COMP\"",
@@ -6740,7 +6740,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 30] What is the ASCII/Unicode character corresponding to `(char) 74` in Java?",
+      "text": "What is the ASCII/Unicode character corresponding to `(char) 74` in Java?",
       "options": [
         "'J'",
         "'K'",
@@ -6755,7 +6755,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 31] Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
+      "text": "Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
       "options": [
         "Encapsulation",
         "Polymorphism",
@@ -6770,7 +6770,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 31] In Java, what is the exact size in bytes of the `char` primitive data type?",
+      "text": "In Java, what is the exact size in bytes of the `char` primitive data type?",
       "options": [
         "2 bytes (16 bits Unicode)",
         "1 byte",
@@ -6785,7 +6785,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 31] Evaluate in Java: `int a = 12, b = 5; System.out.print((++a) + (++b));`",
+      "text": "Evaluate in Java: `int a = 12, b = 5; System.out.print((++a) + (++b));`",
       "options": [
         "19",
         "17",
@@ -6800,7 +6800,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 31] Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
+      "text": "Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
       "options": [
         "new",
         "this",
@@ -6815,7 +6815,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 31] Why is a Java class called a 'composite data type'?",
+      "text": "Why is a Java class called a 'composite data type'?",
       "options": [
         "It groups multiple primitive or reference variables of different types under one unit.",
         "It stores only integers.",
@@ -6830,7 +6830,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 31] A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
+      "text": "A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
       "options": [
         "Impure (mutator) method",
         "Pure method",
@@ -6845,7 +6845,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 31] Method Overloading in Java implements which Object-Oriented feature?",
+      "text": "Method Overloading in Java implements which Object-Oriented feature?",
       "options": [
         "Compile-time Polymorphism",
         "Multiple Inheritance",
@@ -6860,7 +6860,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Constructors (Default, Parameterized & Constructor Overloading)",
       "topic": "Constructors (Default, Parameterized & Constructor Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 31] Which statement is true about a Java Constructor?",
+      "text": "Which statement is true about a Java Constructor?",
       "options": [
         "It has the exact same name as the class and no return type, not even void.",
         "It must return int.",
@@ -6875,7 +6875,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 31] Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
+      "text": "Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
       "options": [
         "Autoboxing",
         "Unboxing",
@@ -6890,7 +6890,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 31] What does `Math.rint(-4.5)` return in Java?",
+      "text": "What does `Math.rint(-4.5)` return in Java?",
       "options": [
         "-4.0",
         "-5.0",
@@ -6905,7 +6905,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Encapsulation and Scope of Variables",
       "topic": "Encapsulation and Scope of Variables",
       "difficulty": "Moderate",
-      "text": "[Set 31] Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
+      "text": "Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
       "options": [
         "protected",
         "private",
@@ -6920,7 +6920,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 31] What precondition MUST hold before applying Binary Search on a 1D Java array?",
+      "text": "What precondition MUST hold before applying Binary Search on a 1D Java array?",
       "options": [
         "The array must be sorted in ascending or descending order.",
         "The array length must be even.",
@@ -6935,7 +6935,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 31] For `int arr[] = new int[8];`, what is the valid index range in Java?",
+      "text": "For `int arr[] = new int[8];`, what is the valid index range in Java?",
       "options": [
         "0 to 7",
         "1 to 8",
@@ -6950,7 +6950,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 31] What does `\"COMPUTER\".substring(1, 4)` return in Java?",
+      "text": "What does `\"COMPUTER\".substring(1, 4)` return in Java?",
       "options": [
         "\"OMP\"",
         "\"COMP\"",
@@ -6965,7 +6965,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 31] What is the ASCII/Unicode character corresponding to `(char) 75` in Java?",
+      "text": "What is the ASCII/Unicode character corresponding to `(char) 75` in Java?",
       "options": [
         "'K'",
         "'L'",
@@ -6980,7 +6980,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 32] Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
+      "text": "Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
       "options": [
         "Encapsulation",
         "Polymorphism",
@@ -6995,7 +6995,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 32] In Java, what is the exact size in bytes of the `char` primitive data type?",
+      "text": "In Java, what is the exact size in bytes of the `char` primitive data type?",
       "options": [
         "2 bytes (16 bits Unicode)",
         "1 byte",
@@ -7010,7 +7010,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 32] Evaluate in Java: `int a = 13, b = 6; System.out.print((++a) + (++b));`",
+      "text": "Evaluate in Java: `int a = 13, b = 6; System.out.print((++a) + (++b));`",
       "options": [
         "21",
         "19",
@@ -7025,7 +7025,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 32] Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
+      "text": "Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
       "options": [
         "new",
         "this",
@@ -7040,7 +7040,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 32] Why is a Java class called a 'composite data type'?",
+      "text": "Why is a Java class called a 'composite data type'?",
       "options": [
         "It groups multiple primitive or reference variables of different types under one unit.",
         "It stores only integers.",
@@ -7055,7 +7055,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 32] A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
+      "text": "A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
       "options": [
         "Impure (mutator) method",
         "Pure method",
@@ -7070,7 +7070,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 32] Method Overloading in Java implements which Object-Oriented feature?",
+      "text": "Method Overloading in Java implements which Object-Oriented feature?",
       "options": [
         "Compile-time Polymorphism",
         "Multiple Inheritance",
@@ -7085,7 +7085,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Constructors (Default, Parameterized & Constructor Overloading)",
       "topic": "Constructors (Default, Parameterized & Constructor Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 32] Which statement is true about a Java Constructor?",
+      "text": "Which statement is true about a Java Constructor?",
       "options": [
         "It has the exact same name as the class and no return type, not even void.",
         "It must return int.",
@@ -7100,7 +7100,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 32] Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
+      "text": "Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
       "options": [
         "Autoboxing",
         "Unboxing",
@@ -7115,7 +7115,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 32] What does `Math.rint(-4.5)` return in Java?",
+      "text": "What does `Math.rint(-4.5)` return in Java?",
       "options": [
         "-4.0",
         "-5.0",
@@ -7130,7 +7130,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Encapsulation and Scope of Variables",
       "topic": "Encapsulation and Scope of Variables",
       "difficulty": "Moderate",
-      "text": "[Set 32] Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
+      "text": "Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
       "options": [
         "protected",
         "private",
@@ -7145,7 +7145,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 32] What precondition MUST hold before applying Binary Search on a 1D Java array?",
+      "text": "What precondition MUST hold before applying Binary Search on a 1D Java array?",
       "options": [
         "The array must be sorted in ascending or descending order.",
         "The array length must be even.",
@@ -7160,7 +7160,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 32] For `int arr[] = new int[8];`, what is the valid index range in Java?",
+      "text": "For `int arr[] = new int[8];`, what is the valid index range in Java?",
       "options": [
         "0 to 7",
         "1 to 8",
@@ -7175,7 +7175,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 32] What does `\"BLUEJ\".substring(1, 4)` return in Java?",
+      "text": "What does `\"BLUEJ\".substring(1, 4)` return in Java?",
       "options": [
         "\"LUE\"",
         "\"BLUE\"",
@@ -7190,7 +7190,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 32] What is the ASCII/Unicode character corresponding to `(char) 76` in Java?",
+      "text": "What is the ASCII/Unicode character corresponding to `(char) 76` in Java?",
       "options": [
         "'L'",
         "'M'",
@@ -7205,7 +7205,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 33] Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
+      "text": "Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
       "options": [
         "Encapsulation",
         "Polymorphism",
@@ -7220,7 +7220,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 33] In Java, what is the exact size in bytes of the `char` primitive data type?",
+      "text": "In Java, what is the exact size in bytes of the `char` primitive data type?",
       "options": [
         "2 bytes (16 bits Unicode)",
         "1 byte",
@@ -7235,7 +7235,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 33] Evaluate in Java: `int a = 14, b = 3; System.out.print((++a) + (++b));`",
+      "text": "Evaluate in Java: `int a = 14, b = 3; System.out.print((++a) + (++b));`",
       "options": [
         "19",
         "17",
@@ -7250,7 +7250,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 33] Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
+      "text": "Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
       "options": [
         "new",
         "this",
@@ -7265,7 +7265,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 33] Why is a Java class called a 'composite data type'?",
+      "text": "Why is a Java class called a 'composite data type'?",
       "options": [
         "It groups multiple primitive or reference variables of different types under one unit.",
         "It stores only integers.",
@@ -7280,7 +7280,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 33] A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
+      "text": "A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
       "options": [
         "Impure (mutator) method",
         "Pure method",
@@ -7295,7 +7295,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 33] Method Overloading in Java implements which Object-Oriented feature?",
+      "text": "Method Overloading in Java implements which Object-Oriented feature?",
       "options": [
         "Compile-time Polymorphism",
         "Multiple Inheritance",
@@ -7310,7 +7310,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Constructors (Default, Parameterized & Constructor Overloading)",
       "topic": "Constructors (Default, Parameterized & Constructor Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 33] Which statement is true about a Java Constructor?",
+      "text": "Which statement is true about a Java Constructor?",
       "options": [
         "It has the exact same name as the class and no return type, not even void.",
         "It must return int.",
@@ -7325,7 +7325,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 33] Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
+      "text": "Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
       "options": [
         "Autoboxing",
         "Unboxing",
@@ -7340,7 +7340,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 33] What does `Math.rint(-4.5)` return in Java?",
+      "text": "What does `Math.rint(-4.5)` return in Java?",
       "options": [
         "-4.0",
         "-5.0",
@@ -7355,7 +7355,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Encapsulation and Scope of Variables",
       "topic": "Encapsulation and Scope of Variables",
       "difficulty": "Moderate",
-      "text": "[Set 33] Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
+      "text": "Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
       "options": [
         "protected",
         "private",
@@ -7370,7 +7370,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 33] What precondition MUST hold before applying Binary Search on a 1D Java array?",
+      "text": "What precondition MUST hold before applying Binary Search on a 1D Java array?",
       "options": [
         "The array must be sorted in ascending or descending order.",
         "The array length must be even.",
@@ -7385,7 +7385,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 33] For `int arr[] = new int[8];`, what is the valid index range in Java?",
+      "text": "For `int arr[] = new int[8];`, what is the valid index range in Java?",
       "options": [
         "0 to 7",
         "1 to 8",
@@ -7400,7 +7400,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 33] What does `\"ALGORITHM\".substring(1, 4)` return in Java?",
+      "text": "What does `\"ALGORITHM\".substring(1, 4)` return in Java?",
       "options": [
         "\"LGO\"",
         "\"ALGO\"",
@@ -7415,7 +7415,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 33] What is the ASCII/Unicode character corresponding to `(char) 77` in Java?",
+      "text": "What is the ASCII/Unicode character corresponding to `(char) 77` in Java?",
       "options": [
         "'M'",
         "'N'",
@@ -7430,7 +7430,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 34] Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
+      "text": "Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
       "options": [
         "Encapsulation",
         "Polymorphism",
@@ -7445,7 +7445,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 34] In Java, what is the exact size in bytes of the `char` primitive data type?",
+      "text": "In Java, what is the exact size in bytes of the `char` primitive data type?",
       "options": [
         "2 bytes (16 bits Unicode)",
         "1 byte",
@@ -7460,7 +7460,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 34] Evaluate in Java: `int a = 15, b = 4; System.out.print((++a) + (++b));`",
+      "text": "Evaluate in Java: `int a = 15, b = 4; System.out.print((++a) + (++b));`",
       "options": [
         "21",
         "19",
@@ -7475,7 +7475,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 34] Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
+      "text": "Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
       "options": [
         "new",
         "this",
@@ -7490,7 +7490,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 34] Why is a Java class called a 'composite data type'?",
+      "text": "Why is a Java class called a 'composite data type'?",
       "options": [
         "It groups multiple primitive or reference variables of different types under one unit.",
         "It stores only integers.",
@@ -7505,7 +7505,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 34] A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
+      "text": "A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
       "options": [
         "Impure (mutator) method",
         "Pure method",
@@ -7520,7 +7520,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 34] Method Overloading in Java implements which Object-Oriented feature?",
+      "text": "Method Overloading in Java implements which Object-Oriented feature?",
       "options": [
         "Compile-time Polymorphism",
         "Multiple Inheritance",
@@ -7535,7 +7535,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Constructors (Default, Parameterized & Constructor Overloading)",
       "topic": "Constructors (Default, Parameterized & Constructor Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 34] Which statement is true about a Java Constructor?",
+      "text": "Which statement is true about a Java Constructor?",
       "options": [
         "It has the exact same name as the class and no return type, not even void.",
         "It must return int.",
@@ -7550,7 +7550,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 34] Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
+      "text": "Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
       "options": [
         "Autoboxing",
         "Unboxing",
@@ -7565,7 +7565,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 34] What does `Math.rint(-4.5)` return in Java?",
+      "text": "What does `Math.rint(-4.5)` return in Java?",
       "options": [
         "-4.0",
         "-5.0",
@@ -7580,7 +7580,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Encapsulation and Scope of Variables",
       "topic": "Encapsulation and Scope of Variables",
       "difficulty": "Moderate",
-      "text": "[Set 34] Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
+      "text": "Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
       "options": [
         "protected",
         "private",
@@ -7595,7 +7595,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 34] What precondition MUST hold before applying Binary Search on a 1D Java array?",
+      "text": "What precondition MUST hold before applying Binary Search on a 1D Java array?",
       "options": [
         "The array must be sorted in ascending or descending order.",
         "The array length must be even.",
@@ -7610,7 +7610,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 34] For `int arr[] = new int[8];`, what is the valid index range in Java?",
+      "text": "For `int arr[] = new int[8];`, what is the valid index range in Java?",
       "options": [
         "0 to 7",
         "1 to 8",
@@ -7625,7 +7625,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 34] What does `\"ENCAPSULATE\".substring(1, 4)` return in Java?",
+      "text": "What does `\"ENCAPSULATE\".substring(1, 4)` return in Java?",
       "options": [
         "\"NCA\"",
         "\"ENCA\"",
@@ -7640,7 +7640,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 34] What is the ASCII/Unicode character corresponding to `(char) 78` in Java?",
+      "text": "What is the ASCII/Unicode character corresponding to `(char) 78` in Java?",
       "options": [
         "'N'",
         "'O'",
@@ -7655,7 +7655,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 35] Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
+      "text": "Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
       "options": [
         "Encapsulation",
         "Polymorphism",
@@ -7670,7 +7670,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 35] In Java, what is the exact size in bytes of the `char` primitive data type?",
+      "text": "In Java, what is the exact size in bytes of the `char` primitive data type?",
       "options": [
         "2 bytes (16 bits Unicode)",
         "1 byte",
@@ -7685,7 +7685,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 35] Evaluate in Java: `int a = 16, b = 5; System.out.print((++a) + (++b));`",
+      "text": "Evaluate in Java: `int a = 16, b = 5; System.out.print((++a) + (++b));`",
       "options": [
         "23",
         "21",
@@ -7700,7 +7700,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 35] Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
+      "text": "Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
       "options": [
         "new",
         "this",
@@ -7715,7 +7715,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 35] Why is a Java class called a 'composite data type'?",
+      "text": "Why is a Java class called a 'composite data type'?",
       "options": [
         "It groups multiple primitive or reference variables of different types under one unit.",
         "It stores only integers.",
@@ -7730,7 +7730,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 35] A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
+      "text": "A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
       "options": [
         "Impure (mutator) method",
         "Pure method",
@@ -7745,7 +7745,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 35] Method Overloading in Java implements which Object-Oriented feature?",
+      "text": "Method Overloading in Java implements which Object-Oriented feature?",
       "options": [
         "Compile-time Polymorphism",
         "Multiple Inheritance",
@@ -7760,7 +7760,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Constructors (Default, Parameterized & Constructor Overloading)",
       "topic": "Constructors (Default, Parameterized & Constructor Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 35] Which statement is true about a Java Constructor?",
+      "text": "Which statement is true about a Java Constructor?",
       "options": [
         "It has the exact same name as the class and no return type, not even void.",
         "It must return int.",
@@ -7775,7 +7775,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 35] Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
+      "text": "Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
       "options": [
         "Autoboxing",
         "Unboxing",
@@ -7790,7 +7790,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 35] What does `Math.rint(-4.5)` return in Java?",
+      "text": "What does `Math.rint(-4.5)` return in Java?",
       "options": [
         "-4.0",
         "-5.0",
@@ -7805,7 +7805,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Encapsulation and Scope of Variables",
       "topic": "Encapsulation and Scope of Variables",
       "difficulty": "Moderate",
-      "text": "[Set 35] Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
+      "text": "Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
       "options": [
         "protected",
         "private",
@@ -7820,7 +7820,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 35] What precondition MUST hold before applying Binary Search on a 1D Java array?",
+      "text": "What precondition MUST hold before applying Binary Search on a 1D Java array?",
       "options": [
         "The array must be sorted in ascending or descending order.",
         "The array length must be even.",
@@ -7835,7 +7835,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 35] For `int arr[] = new int[8];`, what is the valid index range in Java?",
+      "text": "For `int arr[] = new int[8];`, what is the valid index range in Java?",
       "options": [
         "0 to 7",
         "1 to 8",
@@ -7850,7 +7850,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 35] What does `\"CONSTRUCTOR\".substring(1, 4)` return in Java?",
+      "text": "What does `\"CONSTRUCTOR\".substring(1, 4)` return in Java?",
       "options": [
         "\"ONS\"",
         "\"CONS\"",
@@ -7865,7 +7865,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 35] What is the ASCII/Unicode character corresponding to `(char) 79` in Java?",
+      "text": "What is the ASCII/Unicode character corresponding to `(char) 79` in Java?",
       "options": [
         "'O'",
         "'P'",
@@ -7880,7 +7880,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 36] Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
+      "text": "Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
       "options": [
         "Encapsulation",
         "Polymorphism",
@@ -7895,7 +7895,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 36] In Java, what is the exact size in bytes of the `char` primitive data type?",
+      "text": "In Java, what is the exact size in bytes of the `char` primitive data type?",
       "options": [
         "2 bytes (16 bits Unicode)",
         "1 byte",
@@ -7910,7 +7910,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 36] Evaluate in Java: `int a = 10, b = 6; System.out.print((++a) + (++b));`",
+      "text": "Evaluate in Java: `int a = 10, b = 6; System.out.print((++a) + (++b));`",
       "options": [
         "18",
         "16",
@@ -7925,7 +7925,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 36] Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
+      "text": "Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
       "options": [
         "new",
         "this",
@@ -7940,7 +7940,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 36] Why is a Java class called a 'composite data type'?",
+      "text": "Why is a Java class called a 'composite data type'?",
       "options": [
         "It groups multiple primitive or reference variables of different types under one unit.",
         "It stores only integers.",
@@ -7955,7 +7955,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 36] A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
+      "text": "A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
       "options": [
         "Impure (mutator) method",
         "Pure method",
@@ -7970,7 +7970,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 36] Method Overloading in Java implements which Object-Oriented feature?",
+      "text": "Method Overloading in Java implements which Object-Oriented feature?",
       "options": [
         "Compile-time Polymorphism",
         "Multiple Inheritance",
@@ -7985,7 +7985,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Constructors (Default, Parameterized & Constructor Overloading)",
       "topic": "Constructors (Default, Parameterized & Constructor Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 36] Which statement is true about a Java Constructor?",
+      "text": "Which statement is true about a Java Constructor?",
       "options": [
         "It has the exact same name as the class and no return type, not even void.",
         "It must return int.",
@@ -8000,7 +8000,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 36] Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
+      "text": "Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
       "options": [
         "Autoboxing",
         "Unboxing",
@@ -8015,7 +8015,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 36] What does `Math.rint(-4.5)` return in Java?",
+      "text": "What does `Math.rint(-4.5)` return in Java?",
       "options": [
         "-4.0",
         "-5.0",
@@ -8030,7 +8030,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Encapsulation and Scope of Variables",
       "topic": "Encapsulation and Scope of Variables",
       "difficulty": "Moderate",
-      "text": "[Set 36] Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
+      "text": "Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
       "options": [
         "protected",
         "private",
@@ -8045,7 +8045,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 36] What precondition MUST hold before applying Binary Search on a 1D Java array?",
+      "text": "What precondition MUST hold before applying Binary Search on a 1D Java array?",
       "options": [
         "The array must be sorted in ascending or descending order.",
         "The array length must be even.",
@@ -8060,7 +8060,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 36] For `int arr[] = new int[8];`, what is the valid index range in Java?",
+      "text": "For `int arr[] = new int[8];`, what is the valid index range in Java?",
       "options": [
         "0 to 7",
         "1 to 8",
@@ -8075,7 +8075,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 36] What does `\"POLYMORPH\".substring(1, 4)` return in Java?",
+      "text": "What does `\"POLYMORPH\".substring(1, 4)` return in Java?",
       "options": [
         "\"OLY\"",
         "\"POLY\"",
@@ -8090,7 +8090,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 36] What is the ASCII/Unicode character corresponding to `(char) 80` in Java?",
+      "text": "What is the ASCII/Unicode character corresponding to `(char) 80` in Java?",
       "options": [
         "'P'",
         "'Q'",
@@ -8105,7 +8105,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 37] Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
+      "text": "Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
       "options": [
         "Encapsulation",
         "Polymorphism",
@@ -8120,7 +8120,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 37] In Java, what is the exact size in bytes of the `char` primitive data type?",
+      "text": "In Java, what is the exact size in bytes of the `char` primitive data type?",
       "options": [
         "2 bytes (16 bits Unicode)",
         "1 byte",
@@ -8135,7 +8135,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 37] Evaluate in Java: `int a = 11, b = 3; System.out.print((++a) + (++b));`",
+      "text": "Evaluate in Java: `int a = 11, b = 3; System.out.print((++a) + (++b));`",
       "options": [
         "16",
         "14",
@@ -8150,7 +8150,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 37] Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
+      "text": "Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
       "options": [
         "new",
         "this",
@@ -8165,7 +8165,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 37] Why is a Java class called a 'composite data type'?",
+      "text": "Why is a Java class called a 'composite data type'?",
       "options": [
         "It groups multiple primitive or reference variables of different types under one unit.",
         "It stores only integers.",
@@ -8180,7 +8180,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 37] A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
+      "text": "A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
       "options": [
         "Impure (mutator) method",
         "Pure method",
@@ -8195,7 +8195,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 37] Method Overloading in Java implements which Object-Oriented feature?",
+      "text": "Method Overloading in Java implements which Object-Oriented feature?",
       "options": [
         "Compile-time Polymorphism",
         "Multiple Inheritance",
@@ -8210,7 +8210,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Constructors (Default, Parameterized & Constructor Overloading)",
       "topic": "Constructors (Default, Parameterized & Constructor Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 37] Which statement is true about a Java Constructor?",
+      "text": "Which statement is true about a Java Constructor?",
       "options": [
         "It has the exact same name as the class and no return type, not even void.",
         "It must return int.",
@@ -8225,7 +8225,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 37] Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
+      "text": "Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
       "options": [
         "Autoboxing",
         "Unboxing",
@@ -8240,7 +8240,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 37] What does `Math.rint(-4.5)` return in Java?",
+      "text": "What does `Math.rint(-4.5)` return in Java?",
       "options": [
         "-4.0",
         "-5.0",
@@ -8255,7 +8255,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Encapsulation and Scope of Variables",
       "topic": "Encapsulation and Scope of Variables",
       "difficulty": "Moderate",
-      "text": "[Set 37] Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
+      "text": "Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
       "options": [
         "protected",
         "private",
@@ -8270,7 +8270,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 37] What precondition MUST hold before applying Binary Search on a 1D Java array?",
+      "text": "What precondition MUST hold before applying Binary Search on a 1D Java array?",
       "options": [
         "The array must be sorted in ascending or descending order.",
         "The array length must be even.",
@@ -8285,7 +8285,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 37] For `int arr[] = new int[8];`, what is the valid index range in Java?",
+      "text": "For `int arr[] = new int[8];`, what is the valid index range in Java?",
       "options": [
         "0 to 7",
         "1 to 8",
@@ -8300,7 +8300,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 37] What does `\"INHERITANCE\".substring(1, 4)` return in Java?",
+      "text": "What does `\"INHERITANCE\".substring(1, 4)` return in Java?",
       "options": [
         "\"NHE\"",
         "\"INHE\"",
@@ -8315,7 +8315,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 37] What is the ASCII/Unicode character corresponding to `(char) 81` in Java?",
+      "text": "What is the ASCII/Unicode character corresponding to `(char) 81` in Java?",
       "options": [
         "'Q'",
         "'R'",
@@ -8330,7 +8330,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 38] Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
+      "text": "Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
       "options": [
         "Encapsulation",
         "Polymorphism",
@@ -8345,7 +8345,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 38] In Java, what is the exact size in bytes of the `char` primitive data type?",
+      "text": "In Java, what is the exact size in bytes of the `char` primitive data type?",
       "options": [
         "2 bytes (16 bits Unicode)",
         "1 byte",
@@ -8360,7 +8360,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 38] Evaluate in Java: `int a = 12, b = 4; System.out.print((++a) + (++b));`",
+      "text": "Evaluate in Java: `int a = 12, b = 4; System.out.print((++a) + (++b));`",
       "options": [
         "18",
         "16",
@@ -8375,7 +8375,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 38] Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
+      "text": "Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
       "options": [
         "new",
         "this",
@@ -8390,7 +8390,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 38] Why is a Java class called a 'composite data type'?",
+      "text": "Why is a Java class called a 'composite data type'?",
       "options": [
         "It groups multiple primitive or reference variables of different types under one unit.",
         "It stores only integers.",
@@ -8405,7 +8405,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 38] A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
+      "text": "A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
       "options": [
         "Impure (mutator) method",
         "Pure method",
@@ -8420,7 +8420,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 38] Method Overloading in Java implements which Object-Oriented feature?",
+      "text": "Method Overloading in Java implements which Object-Oriented feature?",
       "options": [
         "Compile-time Polymorphism",
         "Multiple Inheritance",
@@ -8435,7 +8435,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Constructors (Default, Parameterized & Constructor Overloading)",
       "topic": "Constructors (Default, Parameterized & Constructor Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 38] Which statement is true about a Java Constructor?",
+      "text": "Which statement is true about a Java Constructor?",
       "options": [
         "It has the exact same name as the class and no return type, not even void.",
         "It must return int.",
@@ -8450,7 +8450,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 38] Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
+      "text": "Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
       "options": [
         "Autoboxing",
         "Unboxing",
@@ -8465,7 +8465,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 38] What does `Math.rint(-4.5)` return in Java?",
+      "text": "What does `Math.rint(-4.5)` return in Java?",
       "options": [
         "-4.0",
         "-5.0",
@@ -8480,7 +8480,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Encapsulation and Scope of Variables",
       "topic": "Encapsulation and Scope of Variables",
       "difficulty": "Moderate",
-      "text": "[Set 38] Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
+      "text": "Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
       "options": [
         "protected",
         "private",
@@ -8495,7 +8495,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 38] What precondition MUST hold before applying Binary Search on a 1D Java array?",
+      "text": "What precondition MUST hold before applying Binary Search on a 1D Java array?",
       "options": [
         "The array must be sorted in ascending or descending order.",
         "The array length must be even.",
@@ -8510,7 +8510,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 38] For `int arr[] = new int[8];`, what is the valid index range in Java?",
+      "text": "For `int arr[] = new int[8];`, what is the valid index range in Java?",
       "options": [
         "0 to 7",
         "1 to 8",
@@ -8525,7 +8525,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 38] What does `\"ABSTRACTION\".substring(1, 4)` return in Java?",
+      "text": "What does `\"ABSTRACTION\".substring(1, 4)` return in Java?",
       "options": [
         "\"BST\"",
         "\"ABST\"",
@@ -8540,7 +8540,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 38] What is the ASCII/Unicode character corresponding to `(char) 82` in Java?",
+      "text": "What is the ASCII/Unicode character corresponding to `(char) 82` in Java?",
       "options": [
         "'R'",
         "'S'",
@@ -8555,7 +8555,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 39] Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
+      "text": "Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
       "options": [
         "Encapsulation",
         "Polymorphism",
@@ -8570,7 +8570,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 39] In Java, what is the exact size in bytes of the `char` primitive data type?",
+      "text": "In Java, what is the exact size in bytes of the `char` primitive data type?",
       "options": [
         "2 bytes (16 bits Unicode)",
         "1 byte",
@@ -8585,7 +8585,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 39] Evaluate in Java: `int a = 13, b = 5; System.out.print((++a) + (++b));`",
+      "text": "Evaluate in Java: `int a = 13, b = 5; System.out.print((++a) + (++b));`",
       "options": [
         "20",
         "18",
@@ -8600,7 +8600,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 39] Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
+      "text": "Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
       "options": [
         "new",
         "this",
@@ -8615,7 +8615,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 39] Why is a Java class called a 'composite data type'?",
+      "text": "Why is a Java class called a 'composite data type'?",
       "options": [
         "It groups multiple primitive or reference variables of different types under one unit.",
         "It stores only integers.",
@@ -8630,7 +8630,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 39] A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
+      "text": "A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
       "options": [
         "Impure (mutator) method",
         "Pure method",
@@ -8645,7 +8645,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 39] Method Overloading in Java implements which Object-Oriented feature?",
+      "text": "Method Overloading in Java implements which Object-Oriented feature?",
       "options": [
         "Compile-time Polymorphism",
         "Multiple Inheritance",
@@ -8660,7 +8660,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Constructors (Default, Parameterized & Constructor Overloading)",
       "topic": "Constructors (Default, Parameterized & Constructor Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 39] Which statement is true about a Java Constructor?",
+      "text": "Which statement is true about a Java Constructor?",
       "options": [
         "It has the exact same name as the class and no return type, not even void.",
         "It must return int.",
@@ -8675,7 +8675,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 39] Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
+      "text": "Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
       "options": [
         "Autoboxing",
         "Unboxing",
@@ -8690,7 +8690,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 39] What does `Math.rint(-4.5)` return in Java?",
+      "text": "What does `Math.rint(-4.5)` return in Java?",
       "options": [
         "-4.0",
         "-5.0",
@@ -8705,7 +8705,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Encapsulation and Scope of Variables",
       "topic": "Encapsulation and Scope of Variables",
       "difficulty": "Moderate",
-      "text": "[Set 39] Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
+      "text": "Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
       "options": [
         "protected",
         "private",
@@ -8720,7 +8720,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 39] What precondition MUST hold before applying Binary Search on a 1D Java array?",
+      "text": "What precondition MUST hold before applying Binary Search on a 1D Java array?",
       "options": [
         "The array must be sorted in ascending or descending order.",
         "The array length must be even.",
@@ -8735,7 +8735,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 39] For `int arr[] = new int[8];`, what is the valid index range in Java?",
+      "text": "For `int arr[] = new int[8];`, what is the valid index range in Java?",
       "options": [
         "0 to 7",
         "1 to 8",
@@ -8750,7 +8750,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 39] What does `\"VARIABLE\".substring(1, 4)` return in Java?",
+      "text": "What does `\"VARIABLE\".substring(1, 4)` return in Java?",
       "options": [
         "\"ARI\"",
         "\"VARI\"",
@@ -8765,7 +8765,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 39] What is the ASCII/Unicode character corresponding to `(char) 83` in Java?",
+      "text": "What is the ASCII/Unicode character corresponding to `(char) 83` in Java?",
       "options": [
         "'S'",
         "'T'",
@@ -8780,7 +8780,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 40] Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
+      "text": "Which OOP principle binds data members and methods together into a single unit (class) while hiding internal details?",
       "options": [
         "Encapsulation",
         "Polymorphism",
@@ -8795,7 +8795,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 40] In Java, what is the exact size in bytes of the `char` primitive data type?",
+      "text": "In Java, what is the exact size in bytes of the `char` primitive data type?",
       "options": [
         "2 bytes (16 bits Unicode)",
         "1 byte",
@@ -8810,7 +8810,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "topic": "Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)",
       "difficulty": "Moderate",
-      "text": "[Set 40] Evaluate in Java: `int a = 14, b = 6; System.out.print((++a) + (++b));`",
+      "text": "Evaluate in Java: `int a = 14, b = 6; System.out.print((++a) + (++b));`",
       "options": [
         "22",
         "20",
@@ -8825,7 +8825,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 40] Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
+      "text": "Which keyword is used in Java to dynamically allocate memory for a new object of a class?",
       "options": [
         "new",
         "this",
@@ -8840,7 +8840,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "topic": "Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)",
       "difficulty": "Moderate",
-      "text": "[Set 40] Why is a Java class called a 'composite data type'?",
+      "text": "Why is a Java class called a 'composite data type'?",
       "options": [
         "It groups multiple primitive or reference variables of different types under one unit.",
         "It stores only integers.",
@@ -8855,7 +8855,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 40] A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
+      "text": "A Java method that accepts an object/array and modifies the original state of the passed argument is called:",
       "options": [
         "Impure (mutator) method",
         "Pure method",
@@ -8870,7 +8870,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 40] Method Overloading in Java implements which Object-Oriented feature?",
+      "text": "Method Overloading in Java implements which Object-Oriented feature?",
       "options": [
         "Compile-time Polymorphism",
         "Multiple Inheritance",
@@ -8885,7 +8885,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Constructors (Default, Parameterized & Constructor Overloading)",
       "topic": "Constructors (Default, Parameterized & Constructor Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 40] Which statement is true about a Java Constructor?",
+      "text": "Which statement is true about a Java Constructor?",
       "options": [
         "It has the exact same name as the class and no return type, not even void.",
         "It must return int.",
@@ -8900,7 +8900,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 40] Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
+      "text": "Automatic conversion of a primitive `int` into an `Integer` wrapper object in Java is known as:",
       "options": [
         "Autoboxing",
         "Unboxing",
@@ -8915,7 +8915,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 40] What does `Math.rint(-4.5)` return in Java?",
+      "text": "What does `Math.rint(-4.5)` return in Java?",
       "options": [
         "-4.0",
         "-5.0",
@@ -8930,7 +8930,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Encapsulation and Scope of Variables",
       "topic": "Encapsulation and Scope of Variables",
       "difficulty": "Moderate",
-      "text": "[Set 40] Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
+      "text": "Which Java access specifier makes a member accessible within the same class and subclasses/same package, but NOT unrelated classes in other packages?",
       "options": [
         "protected",
         "private",
@@ -8945,7 +8945,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 40] What precondition MUST hold before applying Binary Search on a 1D Java array?",
+      "text": "What precondition MUST hold before applying Binary Search on a 1D Java array?",
       "options": [
         "The array must be sorted in ascending or descending order.",
         "The array length must be even.",
@@ -8960,7 +8960,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "topic": "Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)",
       "difficulty": "Moderate",
-      "text": "[Set 40] For `int arr[] = new int[8];`, what is the valid index range in Java?",
+      "text": "For `int arr[] = new int[8];`, what is the valid index range in Java?",
       "options": [
         "0 to 7",
         "1 to 8",
@@ -8975,7 +8975,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 40] What does `\"COMPILER\".substring(1, 4)` return in Java?",
+      "text": "What does `\"COMPILER\".substring(1, 4)` return in Java?",
       "options": [
         "\"OMP\"",
         "\"COMP\"",
@@ -8990,7 +8990,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 40] What is the ASCII/Unicode character corresponding to `(char) 84` in Java?",
+      "text": "What is the ASCII/Unicode character corresponding to `(char) 84` in Java?",
       "options": [
         "'T'",
         "'U'",
@@ -9008,7 +9008,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Distinguish between Call by Value and Call by Reference in Java.",
+      "text": "Distinguish between Call by Value and Call by Reference in Java.",
       "ans": "Primitive arguments pass a copy (Call by Value: original unchanged). Object/array references pass a copy of the reference (Call by Reference effect: mutations persist on original object).",
       "sol": "Java technically passes all parameters by value, where object value is the reference.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9017,7 +9017,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
+      "text": "Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
       "ans": "isLetterOrDigit returns true for A-Z, a-z, 0-9; isWhitespace returns true for space, tab ('\\t'), newline ('\\n').",
       "sol": "Both are static methods of java.lang.Character.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9026,7 +9026,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Predict output: `String s = \"COMPUTER\"; System.out.println(s.length() + \" \" + s.indexOf('M'));`",
+      "text": "Predict output: `String s = \"COMPUTER\"; System.out.println(s.length() + \" \" + s.indexOf('M'));`",
       "ans": "8 2",
       "sol": "length() is 8; first occurrence of 'M' is index 2.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9035,7 +9035,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Distinguish between Call by Value and Call by Reference in Java.",
+      "text": "Distinguish between Call by Value and Call by Reference in Java.",
       "ans": "Primitive arguments pass a copy (Call by Value: original unchanged). Object/array references pass a copy of the reference (Call by Reference effect: mutations persist on original object).",
       "sol": "Java technically passes all parameters by value, where object value is the reference.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9044,7 +9044,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
+      "text": "Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
       "ans": "isLetterOrDigit returns true for A-Z, a-z, 0-9; isWhitespace returns true for space, tab ('\\t'), newline ('\\n').",
       "sol": "Both are static methods of java.lang.Character.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9053,7 +9053,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Predict output: `String s = \"BLUEJ\"; System.out.println(s.length() + \" \" + s.indexOf('U'));`",
+      "text": "Predict output: `String s = \"BLUEJ\"; System.out.println(s.length() + \" \" + s.indexOf('U'));`",
       "ans": "5 2",
       "sol": "length() is 5; first occurrence of 'U' is index 2.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9062,7 +9062,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Distinguish between Call by Value and Call by Reference in Java.",
+      "text": "Distinguish between Call by Value and Call by Reference in Java.",
       "ans": "Primitive arguments pass a copy (Call by Value: original unchanged). Object/array references pass a copy of the reference (Call by Reference effect: mutations persist on original object).",
       "sol": "Java technically passes all parameters by value, where object value is the reference.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9071,7 +9071,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
+      "text": "Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
       "ans": "isLetterOrDigit returns true for A-Z, a-z, 0-9; isWhitespace returns true for space, tab ('\\t'), newline ('\\n').",
       "sol": "Both are static methods of java.lang.Character.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9080,7 +9080,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Predict output: `String s = \"ALGORITHM\"; System.out.println(s.length() + \" \" + s.indexOf('G'));`",
+      "text": "Predict output: `String s = \"ALGORITHM\"; System.out.println(s.length() + \" \" + s.indexOf('G'));`",
       "ans": "9 2",
       "sol": "length() is 9; first occurrence of 'G' is index 2.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9089,7 +9089,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Distinguish between Call by Value and Call by Reference in Java.",
+      "text": "Distinguish between Call by Value and Call by Reference in Java.",
       "ans": "Primitive arguments pass a copy (Call by Value: original unchanged). Object/array references pass a copy of the reference (Call by Reference effect: mutations persist on original object).",
       "sol": "Java technically passes all parameters by value, where object value is the reference.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9098,7 +9098,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
+      "text": "Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
       "ans": "isLetterOrDigit returns true for A-Z, a-z, 0-9; isWhitespace returns true for space, tab ('\\t'), newline ('\\n').",
       "sol": "Both are static methods of java.lang.Character.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9107,7 +9107,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Predict output: `String s = \"ENCAPSULATE\"; System.out.println(s.length() + \" \" + s.indexOf('C'));`",
+      "text": "Predict output: `String s = \"ENCAPSULATE\"; System.out.println(s.length() + \" \" + s.indexOf('C'));`",
       "ans": "11 2",
       "sol": "length() is 11; first occurrence of 'C' is index 2.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9116,7 +9116,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Distinguish between Call by Value and Call by Reference in Java.",
+      "text": "Distinguish between Call by Value and Call by Reference in Java.",
       "ans": "Primitive arguments pass a copy (Call by Value: original unchanged). Object/array references pass a copy of the reference (Call by Reference effect: mutations persist on original object).",
       "sol": "Java technically passes all parameters by value, where object value is the reference.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9125,7 +9125,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
+      "text": "Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
       "ans": "isLetterOrDigit returns true for A-Z, a-z, 0-9; isWhitespace returns true for space, tab ('\\t'), newline ('\\n').",
       "sol": "Both are static methods of java.lang.Character.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9134,7 +9134,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Predict output: `String s = \"CONSTRUCTOR\"; System.out.println(s.length() + \" \" + s.indexOf('N'));`",
+      "text": "Predict output: `String s = \"CONSTRUCTOR\"; System.out.println(s.length() + \" \" + s.indexOf('N'));`",
       "ans": "11 2",
       "sol": "length() is 11; first occurrence of 'N' is index 2.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9143,7 +9143,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Distinguish between Call by Value and Call by Reference in Java.",
+      "text": "Distinguish between Call by Value and Call by Reference in Java.",
       "ans": "Primitive arguments pass a copy (Call by Value: original unchanged). Object/array references pass a copy of the reference (Call by Reference effect: mutations persist on original object).",
       "sol": "Java technically passes all parameters by value, where object value is the reference.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9152,7 +9152,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
+      "text": "Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
       "ans": "isLetterOrDigit returns true for A-Z, a-z, 0-9; isWhitespace returns true for space, tab ('\\t'), newline ('\\n').",
       "sol": "Both are static methods of java.lang.Character.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9161,7 +9161,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Predict output: `String s = \"POLYMORPH\"; System.out.println(s.length() + \" \" + s.indexOf('L'));`",
+      "text": "Predict output: `String s = \"POLYMORPH\"; System.out.println(s.length() + \" \" + s.indexOf('L'));`",
       "ans": "9 2",
       "sol": "length() is 9; first occurrence of 'L' is index 2.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9170,7 +9170,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Distinguish between Call by Value and Call by Reference in Java.",
+      "text": "Distinguish between Call by Value and Call by Reference in Java.",
       "ans": "Primitive arguments pass a copy (Call by Value: original unchanged). Object/array references pass a copy of the reference (Call by Reference effect: mutations persist on original object).",
       "sol": "Java technically passes all parameters by value, where object value is the reference.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9179,7 +9179,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
+      "text": "Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
       "ans": "isLetterOrDigit returns true for A-Z, a-z, 0-9; isWhitespace returns true for space, tab ('\\t'), newline ('\\n').",
       "sol": "Both are static methods of java.lang.Character.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9188,7 +9188,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Predict output: `String s = \"INHERITANCE\"; System.out.println(s.length() + \" \" + s.indexOf('H'));`",
+      "text": "Predict output: `String s = \"INHERITANCE\"; System.out.println(s.length() + \" \" + s.indexOf('H'));`",
       "ans": "11 2",
       "sol": "length() is 11; first occurrence of 'H' is index 2.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9197,7 +9197,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Distinguish between Call by Value and Call by Reference in Java.",
+      "text": "Distinguish between Call by Value and Call by Reference in Java.",
       "ans": "Primitive arguments pass a copy (Call by Value: original unchanged). Object/array references pass a copy of the reference (Call by Reference effect: mutations persist on original object).",
       "sol": "Java technically passes all parameters by value, where object value is the reference.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9206,7 +9206,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
+      "text": "Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
       "ans": "isLetterOrDigit returns true for A-Z, a-z, 0-9; isWhitespace returns true for space, tab ('\\t'), newline ('\\n').",
       "sol": "Both are static methods of java.lang.Character.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9215,7 +9215,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Predict output: `String s = \"ABSTRACTION\"; System.out.println(s.length() + \" \" + s.indexOf('S'));`",
+      "text": "Predict output: `String s = \"ABSTRACTION\"; System.out.println(s.length() + \" \" + s.indexOf('S'));`",
       "ans": "11 2",
       "sol": "length() is 11; first occurrence of 'S' is index 2.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9224,7 +9224,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Distinguish between Call by Value and Call by Reference in Java.",
+      "text": "Distinguish between Call by Value and Call by Reference in Java.",
       "ans": "Primitive arguments pass a copy (Call by Value: original unchanged). Object/array references pass a copy of the reference (Call by Reference effect: mutations persist on original object).",
       "sol": "Java technically passes all parameters by value, where object value is the reference.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9233,7 +9233,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
+      "text": "Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
       "ans": "isLetterOrDigit returns true for A-Z, a-z, 0-9; isWhitespace returns true for space, tab ('\\t'), newline ('\\n').",
       "sol": "Both are static methods of java.lang.Character.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9242,7 +9242,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Predict output: `String s = \"VARIABLE\"; System.out.println(s.length() + \" \" + s.indexOf('R'));`",
+      "text": "Predict output: `String s = \"VARIABLE\"; System.out.println(s.length() + \" \" + s.indexOf('R'));`",
       "ans": "8 2",
       "sol": "length() is 8; first occurrence of 'R' is index 2.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9251,7 +9251,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Distinguish between Call by Value and Call by Reference in Java.",
+      "text": "Distinguish between Call by Value and Call by Reference in Java.",
       "ans": "Primitive arguments pass a copy (Call by Value: original unchanged). Object/array references pass a copy of the reference (Call by Reference effect: mutations persist on original object).",
       "sol": "Java technically passes all parameters by value, where object value is the reference.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9260,7 +9260,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
+      "text": "Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
       "ans": "isLetterOrDigit returns true for A-Z, a-z, 0-9; isWhitespace returns true for space, tab ('\\t'), newline ('\\n').",
       "sol": "Both are static methods of java.lang.Character.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9269,7 +9269,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Predict output: `String s = \"COMPILER\"; System.out.println(s.length() + \" \" + s.indexOf('M'));`",
+      "text": "Predict output: `String s = \"COMPILER\"; System.out.println(s.length() + \" \" + s.indexOf('M'));`",
       "ans": "8 2",
       "sol": "length() is 8; first occurrence of 'M' is index 2.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9278,7 +9278,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Distinguish between Call by Value and Call by Reference in Java.",
+      "text": "Distinguish between Call by Value and Call by Reference in Java.",
       "ans": "Primitive arguments pass a copy (Call by Value: original unchanged). Object/array references pass a copy of the reference (Call by Reference effect: mutations persist on original object).",
       "sol": "Java technically passes all parameters by value, where object value is the reference.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9287,7 +9287,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
+      "text": "Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
       "ans": "isLetterOrDigit returns true for A-Z, a-z, 0-9; isWhitespace returns true for space, tab ('\\t'), newline ('\\n').",
       "sol": "Both are static methods of java.lang.Character.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9296,7 +9296,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Predict output: `String s = \"COMPUTER\"; System.out.println(s.length() + \" \" + s.indexOf('M'));`",
+      "text": "Predict output: `String s = \"COMPUTER\"; System.out.println(s.length() + \" \" + s.indexOf('M'));`",
       "ans": "8 2",
       "sol": "length() is 8; first occurrence of 'M' is index 2.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9305,7 +9305,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Distinguish between Call by Value and Call by Reference in Java.",
+      "text": "Distinguish between Call by Value and Call by Reference in Java.",
       "ans": "Primitive arguments pass a copy (Call by Value: original unchanged). Object/array references pass a copy of the reference (Call by Reference effect: mutations persist on original object).",
       "sol": "Java technically passes all parameters by value, where object value is the reference.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9314,7 +9314,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
+      "text": "Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
       "ans": "isLetterOrDigit returns true for A-Z, a-z, 0-9; isWhitespace returns true for space, tab ('\\t'), newline ('\\n').",
       "sol": "Both are static methods of java.lang.Character.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9323,7 +9323,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Predict output: `String s = \"BLUEJ\"; System.out.println(s.length() + \" \" + s.indexOf('U'));`",
+      "text": "Predict output: `String s = \"BLUEJ\"; System.out.println(s.length() + \" \" + s.indexOf('U'));`",
       "ans": "5 2",
       "sol": "length() is 5; first occurrence of 'U' is index 2.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9332,7 +9332,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Distinguish between Call by Value and Call by Reference in Java.",
+      "text": "Distinguish between Call by Value and Call by Reference in Java.",
       "ans": "Primitive arguments pass a copy (Call by Value: original unchanged). Object/array references pass a copy of the reference (Call by Reference effect: mutations persist on original object).",
       "sol": "Java technically passes all parameters by value, where object value is the reference.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9341,7 +9341,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
+      "text": "Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
       "ans": "isLetterOrDigit returns true for A-Z, a-z, 0-9; isWhitespace returns true for space, tab ('\\t'), newline ('\\n').",
       "sol": "Both are static methods of java.lang.Character.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9350,7 +9350,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Predict output: `String s = \"ALGORITHM\"; System.out.println(s.length() + \" \" + s.indexOf('G'));`",
+      "text": "Predict output: `String s = \"ALGORITHM\"; System.out.println(s.length() + \" \" + s.indexOf('G'));`",
       "ans": "9 2",
       "sol": "length() is 9; first occurrence of 'G' is index 2.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9359,7 +9359,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Distinguish between Call by Value and Call by Reference in Java.",
+      "text": "Distinguish between Call by Value and Call by Reference in Java.",
       "ans": "Primitive arguments pass a copy (Call by Value: original unchanged). Object/array references pass a copy of the reference (Call by Reference effect: mutations persist on original object).",
       "sol": "Java technically passes all parameters by value, where object value is the reference.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9368,7 +9368,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
+      "text": "Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
       "ans": "isLetterOrDigit returns true for A-Z, a-z, 0-9; isWhitespace returns true for space, tab ('\\t'), newline ('\\n').",
       "sol": "Both are static methods of java.lang.Character.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9377,7 +9377,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Predict output: `String s = \"ENCAPSULATE\"; System.out.println(s.length() + \" \" + s.indexOf('C'));`",
+      "text": "Predict output: `String s = \"ENCAPSULATE\"; System.out.println(s.length() + \" \" + s.indexOf('C'));`",
       "ans": "11 2",
       "sol": "length() is 11; first occurrence of 'C' is index 2.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9386,7 +9386,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 15] Distinguish between Call by Value and Call by Reference in Java.",
+      "text": "Distinguish between Call by Value and Call by Reference in Java.",
       "ans": "Primitive arguments pass a copy (Call by Value: original unchanged). Object/array references pass a copy of the reference (Call by Reference effect: mutations persist on original object).",
       "sol": "Java technically passes all parameters by value, where object value is the reference.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9395,7 +9395,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 15] Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
+      "text": "Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
       "ans": "isLetterOrDigit returns true for A-Z, a-z, 0-9; isWhitespace returns true for space, tab ('\\t'), newline ('\\n').",
       "sol": "Both are static methods of java.lang.Character.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9404,7 +9404,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 15] Predict output: `String s = \"CONSTRUCTOR\"; System.out.println(s.length() + \" \" + s.indexOf('N'));`",
+      "text": "Predict output: `String s = \"CONSTRUCTOR\"; System.out.println(s.length() + \" \" + s.indexOf('N'));`",
       "ans": "11 2",
       "sol": "length() is 11; first occurrence of 'N' is index 2.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9413,7 +9413,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 16] Distinguish between Call by Value and Call by Reference in Java.",
+      "text": "Distinguish between Call by Value and Call by Reference in Java.",
       "ans": "Primitive arguments pass a copy (Call by Value: original unchanged). Object/array references pass a copy of the reference (Call by Reference effect: mutations persist on original object).",
       "sol": "Java technically passes all parameters by value, where object value is the reference.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9422,7 +9422,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 16] Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
+      "text": "Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
       "ans": "isLetterOrDigit returns true for A-Z, a-z, 0-9; isWhitespace returns true for space, tab ('\\t'), newline ('\\n').",
       "sol": "Both are static methods of java.lang.Character.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9431,7 +9431,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 16] Predict output: `String s = \"POLYMORPH\"; System.out.println(s.length() + \" \" + s.indexOf('L'));`",
+      "text": "Predict output: `String s = \"POLYMORPH\"; System.out.println(s.length() + \" \" + s.indexOf('L'));`",
       "ans": "9 2",
       "sol": "length() is 9; first occurrence of 'L' is index 2.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9440,7 +9440,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 17] Distinguish between Call by Value and Call by Reference in Java.",
+      "text": "Distinguish between Call by Value and Call by Reference in Java.",
       "ans": "Primitive arguments pass a copy (Call by Value: original unchanged). Object/array references pass a copy of the reference (Call by Reference effect: mutations persist on original object).",
       "sol": "Java technically passes all parameters by value, where object value is the reference.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9449,7 +9449,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 17] Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
+      "text": "Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
       "ans": "isLetterOrDigit returns true for A-Z, a-z, 0-9; isWhitespace returns true for space, tab ('\\t'), newline ('\\n').",
       "sol": "Both are static methods of java.lang.Character.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9458,7 +9458,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 17] Predict output: `String s = \"INHERITANCE\"; System.out.println(s.length() + \" \" + s.indexOf('H'));`",
+      "text": "Predict output: `String s = \"INHERITANCE\"; System.out.println(s.length() + \" \" + s.indexOf('H'));`",
       "ans": "11 2",
       "sol": "length() is 11; first occurrence of 'H' is index 2.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9467,7 +9467,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 18] Distinguish between Call by Value and Call by Reference in Java.",
+      "text": "Distinguish between Call by Value and Call by Reference in Java.",
       "ans": "Primitive arguments pass a copy (Call by Value: original unchanged). Object/array references pass a copy of the reference (Call by Reference effect: mutations persist on original object).",
       "sol": "Java technically passes all parameters by value, where object value is the reference.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9476,7 +9476,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 18] Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
+      "text": "Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
       "ans": "isLetterOrDigit returns true for A-Z, a-z, 0-9; isWhitespace returns true for space, tab ('\\t'), newline ('\\n').",
       "sol": "Both are static methods of java.lang.Character.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9485,7 +9485,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 18] Predict output: `String s = \"ABSTRACTION\"; System.out.println(s.length() + \" \" + s.indexOf('S'));`",
+      "text": "Predict output: `String s = \"ABSTRACTION\"; System.out.println(s.length() + \" \" + s.indexOf('S'));`",
       "ans": "11 2",
       "sol": "length() is 11; first occurrence of 'S' is index 2.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9494,7 +9494,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 19] Distinguish between Call by Value and Call by Reference in Java.",
+      "text": "Distinguish between Call by Value and Call by Reference in Java.",
       "ans": "Primitive arguments pass a copy (Call by Value: original unchanged). Object/array references pass a copy of the reference (Call by Reference effect: mutations persist on original object).",
       "sol": "Java technically passes all parameters by value, where object value is the reference.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9503,7 +9503,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 19] Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
+      "text": "Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
       "ans": "isLetterOrDigit returns true for A-Z, a-z, 0-9; isWhitespace returns true for space, tab ('\\t'), newline ('\\n').",
       "sol": "Both are static methods of java.lang.Character.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9512,7 +9512,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 19] Predict output: `String s = \"VARIABLE\"; System.out.println(s.length() + \" \" + s.indexOf('R'));`",
+      "text": "Predict output: `String s = \"VARIABLE\"; System.out.println(s.length() + \" \" + s.indexOf('R'));`",
       "ans": "8 2",
       "sol": "length() is 8; first occurrence of 'R' is index 2.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9521,7 +9521,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 20] Distinguish between Call by Value and Call by Reference in Java.",
+      "text": "Distinguish between Call by Value and Call by Reference in Java.",
       "ans": "Primitive arguments pass a copy (Call by Value: original unchanged). Object/array references pass a copy of the reference (Call by Reference effect: mutations persist on original object).",
       "sol": "Java technically passes all parameters by value, where object value is the reference.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9530,7 +9530,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 20] Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
+      "text": "Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
       "ans": "isLetterOrDigit returns true for A-Z, a-z, 0-9; isWhitespace returns true for space, tab ('\\t'), newline ('\\n').",
       "sol": "Both are static methods of java.lang.Character.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9539,7 +9539,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 20] Predict output: `String s = \"COMPILER\"; System.out.println(s.length() + \" \" + s.indexOf('M'));`",
+      "text": "Predict output: `String s = \"COMPILER\"; System.out.println(s.length() + \" \" + s.indexOf('M'));`",
       "ans": "8 2",
       "sol": "length() is 8; first occurrence of 'M' is index 2.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9548,7 +9548,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 21] Distinguish between Call by Value and Call by Reference in Java.",
+      "text": "Distinguish between Call by Value and Call by Reference in Java.",
       "ans": "Primitive arguments pass a copy (Call by Value: original unchanged). Object/array references pass a copy of the reference (Call by Reference effect: mutations persist on original object).",
       "sol": "Java technically passes all parameters by value, where object value is the reference.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9557,7 +9557,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 21] Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
+      "text": "Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
       "ans": "isLetterOrDigit returns true for A-Z, a-z, 0-9; isWhitespace returns true for space, tab ('\\t'), newline ('\\n').",
       "sol": "Both are static methods of java.lang.Character.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9566,7 +9566,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 21] Predict output: `String s = \"COMPUTER\"; System.out.println(s.length() + \" \" + s.indexOf('M'));`",
+      "text": "Predict output: `String s = \"COMPUTER\"; System.out.println(s.length() + \" \" + s.indexOf('M'));`",
       "ans": "8 2",
       "sol": "length() is 8; first occurrence of 'M' is index 2.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9575,7 +9575,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 22] Distinguish between Call by Value and Call by Reference in Java.",
+      "text": "Distinguish between Call by Value and Call by Reference in Java.",
       "ans": "Primitive arguments pass a copy (Call by Value: original unchanged). Object/array references pass a copy of the reference (Call by Reference effect: mutations persist on original object).",
       "sol": "Java technically passes all parameters by value, where object value is the reference.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9584,7 +9584,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 22] Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
+      "text": "Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
       "ans": "isLetterOrDigit returns true for A-Z, a-z, 0-9; isWhitespace returns true for space, tab ('\\t'), newline ('\\n').",
       "sol": "Both are static methods of java.lang.Character.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9593,7 +9593,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 22] Predict output: `String s = \"BLUEJ\"; System.out.println(s.length() + \" \" + s.indexOf('U'));`",
+      "text": "Predict output: `String s = \"BLUEJ\"; System.out.println(s.length() + \" \" + s.indexOf('U'));`",
       "ans": "5 2",
       "sol": "length() is 5; first occurrence of 'U' is index 2.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9602,7 +9602,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 23] Distinguish between Call by Value and Call by Reference in Java.",
+      "text": "Distinguish between Call by Value and Call by Reference in Java.",
       "ans": "Primitive arguments pass a copy (Call by Value: original unchanged). Object/array references pass a copy of the reference (Call by Reference effect: mutations persist on original object).",
       "sol": "Java technically passes all parameters by value, where object value is the reference.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9611,7 +9611,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 23] Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
+      "text": "Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
       "ans": "isLetterOrDigit returns true for A-Z, a-z, 0-9; isWhitespace returns true for space, tab ('\\t'), newline ('\\n').",
       "sol": "Both are static methods of java.lang.Character.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9620,7 +9620,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 23] Predict output: `String s = \"ALGORITHM\"; System.out.println(s.length() + \" \" + s.indexOf('G'));`",
+      "text": "Predict output: `String s = \"ALGORITHM\"; System.out.println(s.length() + \" \" + s.indexOf('G'));`",
       "ans": "9 2",
       "sol": "length() is 9; first occurrence of 'G' is index 2.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9629,7 +9629,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 24] Distinguish between Call by Value and Call by Reference in Java.",
+      "text": "Distinguish between Call by Value and Call by Reference in Java.",
       "ans": "Primitive arguments pass a copy (Call by Value: original unchanged). Object/array references pass a copy of the reference (Call by Reference effect: mutations persist on original object).",
       "sol": "Java technically passes all parameters by value, where object value is the reference.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9638,7 +9638,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 24] Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
+      "text": "Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
       "ans": "isLetterOrDigit returns true for A-Z, a-z, 0-9; isWhitespace returns true for space, tab ('\\t'), newline ('\\n').",
       "sol": "Both are static methods of java.lang.Character.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9647,7 +9647,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 24] Predict output: `String s = \"ENCAPSULATE\"; System.out.println(s.length() + \" \" + s.indexOf('C'));`",
+      "text": "Predict output: `String s = \"ENCAPSULATE\"; System.out.println(s.length() + \" \" + s.indexOf('C'));`",
       "ans": "11 2",
       "sol": "length() is 11; first occurrence of 'C' is index 2.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9656,7 +9656,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 25] Distinguish between Call by Value and Call by Reference in Java.",
+      "text": "Distinguish between Call by Value and Call by Reference in Java.",
       "ans": "Primitive arguments pass a copy (Call by Value: original unchanged). Object/array references pass a copy of the reference (Call by Reference effect: mutations persist on original object).",
       "sol": "Java technically passes all parameters by value, where object value is the reference.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9665,7 +9665,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 25] Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
+      "text": "Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
       "ans": "isLetterOrDigit returns true for A-Z, a-z, 0-9; isWhitespace returns true for space, tab ('\\t'), newline ('\\n').",
       "sol": "Both are static methods of java.lang.Character.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9674,7 +9674,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 25] Predict output: `String s = \"CONSTRUCTOR\"; System.out.println(s.length() + \" \" + s.indexOf('N'));`",
+      "text": "Predict output: `String s = \"CONSTRUCTOR\"; System.out.println(s.length() + \" \" + s.indexOf('N'));`",
       "ans": "11 2",
       "sol": "length() is 11; first occurrence of 'N' is index 2.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9683,7 +9683,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 26] Distinguish between Call by Value and Call by Reference in Java.",
+      "text": "Distinguish between Call by Value and Call by Reference in Java.",
       "ans": "Primitive arguments pass a copy (Call by Value: original unchanged). Object/array references pass a copy of the reference (Call by Reference effect: mutations persist on original object).",
       "sol": "Java technically passes all parameters by value, where object value is the reference.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9692,7 +9692,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 26] Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
+      "text": "Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
       "ans": "isLetterOrDigit returns true for A-Z, a-z, 0-9; isWhitespace returns true for space, tab ('\\t'), newline ('\\n').",
       "sol": "Both are static methods of java.lang.Character.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9701,7 +9701,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 26] Predict output: `String s = \"POLYMORPH\"; System.out.println(s.length() + \" \" + s.indexOf('L'));`",
+      "text": "Predict output: `String s = \"POLYMORPH\"; System.out.println(s.length() + \" \" + s.indexOf('L'));`",
       "ans": "9 2",
       "sol": "length() is 9; first occurrence of 'L' is index 2.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9710,7 +9710,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 27] Distinguish between Call by Value and Call by Reference in Java.",
+      "text": "Distinguish between Call by Value and Call by Reference in Java.",
       "ans": "Primitive arguments pass a copy (Call by Value: original unchanged). Object/array references pass a copy of the reference (Call by Reference effect: mutations persist on original object).",
       "sol": "Java technically passes all parameters by value, where object value is the reference.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9719,7 +9719,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 27] Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
+      "text": "Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
       "ans": "isLetterOrDigit returns true for A-Z, a-z, 0-9; isWhitespace returns true for space, tab ('\\t'), newline ('\\n').",
       "sol": "Both are static methods of java.lang.Character.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9728,7 +9728,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 27] Predict output: `String s = \"INHERITANCE\"; System.out.println(s.length() + \" \" + s.indexOf('H'));`",
+      "text": "Predict output: `String s = \"INHERITANCE\"; System.out.println(s.length() + \" \" + s.indexOf('H'));`",
       "ans": "11 2",
       "sol": "length() is 11; first occurrence of 'H' is index 2.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9737,7 +9737,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 28] Distinguish between Call by Value and Call by Reference in Java.",
+      "text": "Distinguish between Call by Value and Call by Reference in Java.",
       "ans": "Primitive arguments pass a copy (Call by Value: original unchanged). Object/array references pass a copy of the reference (Call by Reference effect: mutations persist on original object).",
       "sol": "Java technically passes all parameters by value, where object value is the reference.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9746,7 +9746,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 28] Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
+      "text": "Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
       "ans": "isLetterOrDigit returns true for A-Z, a-z, 0-9; isWhitespace returns true for space, tab ('\\t'), newline ('\\n').",
       "sol": "Both are static methods of java.lang.Character.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9755,7 +9755,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 28] Predict output: `String s = \"ABSTRACTION\"; System.out.println(s.length() + \" \" + s.indexOf('S'));`",
+      "text": "Predict output: `String s = \"ABSTRACTION\"; System.out.println(s.length() + \" \" + s.indexOf('S'));`",
       "ans": "11 2",
       "sol": "length() is 11; first occurrence of 'S' is index 2.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9764,7 +9764,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 29] Distinguish between Call by Value and Call by Reference in Java.",
+      "text": "Distinguish between Call by Value and Call by Reference in Java.",
       "ans": "Primitive arguments pass a copy (Call by Value: original unchanged). Object/array references pass a copy of the reference (Call by Reference effect: mutations persist on original object).",
       "sol": "Java technically passes all parameters by value, where object value is the reference.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9773,7 +9773,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 29] Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
+      "text": "Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
       "ans": "isLetterOrDigit returns true for A-Z, a-z, 0-9; isWhitespace returns true for space, tab ('\\t'), newline ('\\n').",
       "sol": "Both are static methods of java.lang.Character.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9782,7 +9782,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 29] Predict output: `String s = \"VARIABLE\"; System.out.println(s.length() + \" \" + s.indexOf('R'));`",
+      "text": "Predict output: `String s = \"VARIABLE\"; System.out.println(s.length() + \" \" + s.indexOf('R'));`",
       "ans": "8 2",
       "sol": "length() is 8; first occurrence of 'R' is index 2.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9791,7 +9791,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 30] Distinguish between Call by Value and Call by Reference in Java.",
+      "text": "Distinguish between Call by Value and Call by Reference in Java.",
       "ans": "Primitive arguments pass a copy (Call by Value: original unchanged). Object/array references pass a copy of the reference (Call by Reference effect: mutations persist on original object).",
       "sol": "Java technically passes all parameters by value, where object value is the reference.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9800,7 +9800,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 30] Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
+      "text": "Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
       "ans": "isLetterOrDigit returns true for A-Z, a-z, 0-9; isWhitespace returns true for space, tab ('\\t'), newline ('\\n').",
       "sol": "Both are static methods of java.lang.Character.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9809,7 +9809,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 30] Predict output: `String s = \"COMPILER\"; System.out.println(s.length() + \" \" + s.indexOf('M'));`",
+      "text": "Predict output: `String s = \"COMPILER\"; System.out.println(s.length() + \" \" + s.indexOf('M'));`",
       "ans": "8 2",
       "sol": "length() is 8; first occurrence of 'M' is index 2.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9818,7 +9818,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 31] Distinguish between Call by Value and Call by Reference in Java.",
+      "text": "Distinguish between Call by Value and Call by Reference in Java.",
       "ans": "Primitive arguments pass a copy (Call by Value: original unchanged). Object/array references pass a copy of the reference (Call by Reference effect: mutations persist on original object).",
       "sol": "Java technically passes all parameters by value, where object value is the reference.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9827,7 +9827,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 31] Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
+      "text": "Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
       "ans": "isLetterOrDigit returns true for A-Z, a-z, 0-9; isWhitespace returns true for space, tab ('\\t'), newline ('\\n').",
       "sol": "Both are static methods of java.lang.Character.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9836,7 +9836,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 31] Predict output: `String s = \"COMPUTER\"; System.out.println(s.length() + \" \" + s.indexOf('M'));`",
+      "text": "Predict output: `String s = \"COMPUTER\"; System.out.println(s.length() + \" \" + s.indexOf('M'));`",
       "ans": "8 2",
       "sol": "length() is 8; first occurrence of 'M' is index 2.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9845,7 +9845,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 32] Distinguish between Call by Value and Call by Reference in Java.",
+      "text": "Distinguish between Call by Value and Call by Reference in Java.",
       "ans": "Primitive arguments pass a copy (Call by Value: original unchanged). Object/array references pass a copy of the reference (Call by Reference effect: mutations persist on original object).",
       "sol": "Java technically passes all parameters by value, where object value is the reference.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9854,7 +9854,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 32] Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
+      "text": "Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
       "ans": "isLetterOrDigit returns true for A-Z, a-z, 0-9; isWhitespace returns true for space, tab ('\\t'), newline ('\\n').",
       "sol": "Both are static methods of java.lang.Character.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9863,7 +9863,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 32] Predict output: `String s = \"BLUEJ\"; System.out.println(s.length() + \" \" + s.indexOf('U'));`",
+      "text": "Predict output: `String s = \"BLUEJ\"; System.out.println(s.length() + \" \" + s.indexOf('U'));`",
       "ans": "5 2",
       "sol": "length() is 5; first occurrence of 'U' is index 2.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9872,7 +9872,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 33] Distinguish between Call by Value and Call by Reference in Java.",
+      "text": "Distinguish between Call by Value and Call by Reference in Java.",
       "ans": "Primitive arguments pass a copy (Call by Value: original unchanged). Object/array references pass a copy of the reference (Call by Reference effect: mutations persist on original object).",
       "sol": "Java technically passes all parameters by value, where object value is the reference.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9881,7 +9881,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 33] Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
+      "text": "Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
       "ans": "isLetterOrDigit returns true for A-Z, a-z, 0-9; isWhitespace returns true for space, tab ('\\t'), newline ('\\n').",
       "sol": "Both are static methods of java.lang.Character.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9890,7 +9890,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 33] Predict output: `String s = \"ALGORITHM\"; System.out.println(s.length() + \" \" + s.indexOf('G'));`",
+      "text": "Predict output: `String s = \"ALGORITHM\"; System.out.println(s.length() + \" \" + s.indexOf('G'));`",
       "ans": "9 2",
       "sol": "length() is 9; first occurrence of 'G' is index 2.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9899,7 +9899,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 34] Distinguish between Call by Value and Call by Reference in Java.",
+      "text": "Distinguish between Call by Value and Call by Reference in Java.",
       "ans": "Primitive arguments pass a copy (Call by Value: original unchanged). Object/array references pass a copy of the reference (Call by Reference effect: mutations persist on original object).",
       "sol": "Java technically passes all parameters by value, where object value is the reference.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9908,7 +9908,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 34] Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
+      "text": "Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
       "ans": "isLetterOrDigit returns true for A-Z, a-z, 0-9; isWhitespace returns true for space, tab ('\\t'), newline ('\\n').",
       "sol": "Both are static methods of java.lang.Character.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9917,7 +9917,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 34] Predict output: `String s = \"ENCAPSULATE\"; System.out.println(s.length() + \" \" + s.indexOf('C'));`",
+      "text": "Predict output: `String s = \"ENCAPSULATE\"; System.out.println(s.length() + \" \" + s.indexOf('C'));`",
       "ans": "11 2",
       "sol": "length() is 11; first occurrence of 'C' is index 2.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9926,7 +9926,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 35] Distinguish between Call by Value and Call by Reference in Java.",
+      "text": "Distinguish between Call by Value and Call by Reference in Java.",
       "ans": "Primitive arguments pass a copy (Call by Value: original unchanged). Object/array references pass a copy of the reference (Call by Reference effect: mutations persist on original object).",
       "sol": "Java technically passes all parameters by value, where object value is the reference.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9935,7 +9935,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 35] Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
+      "text": "Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
       "ans": "isLetterOrDigit returns true for A-Z, a-z, 0-9; isWhitespace returns true for space, tab ('\\t'), newline ('\\n').",
       "sol": "Both are static methods of java.lang.Character.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9944,7 +9944,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 35] Predict output: `String s = \"CONSTRUCTOR\"; System.out.println(s.length() + \" \" + s.indexOf('N'));`",
+      "text": "Predict output: `String s = \"CONSTRUCTOR\"; System.out.println(s.length() + \" \" + s.indexOf('N'));`",
       "ans": "11 2",
       "sol": "length() is 11; first occurrence of 'N' is index 2.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9953,7 +9953,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 36] Distinguish between Call by Value and Call by Reference in Java.",
+      "text": "Distinguish between Call by Value and Call by Reference in Java.",
       "ans": "Primitive arguments pass a copy (Call by Value: original unchanged). Object/array references pass a copy of the reference (Call by Reference effect: mutations persist on original object).",
       "sol": "Java technically passes all parameters by value, where object value is the reference.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9962,7 +9962,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 36] Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
+      "text": "Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
       "ans": "isLetterOrDigit returns true for A-Z, a-z, 0-9; isWhitespace returns true for space, tab ('\\t'), newline ('\\n').",
       "sol": "Both are static methods of java.lang.Character.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9971,7 +9971,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 36] Predict output: `String s = \"POLYMORPH\"; System.out.println(s.length() + \" \" + s.indexOf('L'));`",
+      "text": "Predict output: `String s = \"POLYMORPH\"; System.out.println(s.length() + \" \" + s.indexOf('L'));`",
       "ans": "9 2",
       "sol": "length() is 9; first occurrence of 'L' is index 2.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9980,7 +9980,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 37] Distinguish between Call by Value and Call by Reference in Java.",
+      "text": "Distinguish between Call by Value and Call by Reference in Java.",
       "ans": "Primitive arguments pass a copy (Call by Value: original unchanged). Object/array references pass a copy of the reference (Call by Reference effect: mutations persist on original object).",
       "sol": "Java technically passes all parameters by value, where object value is the reference.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9989,7 +9989,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 37] Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
+      "text": "Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
       "ans": "isLetterOrDigit returns true for A-Z, a-z, 0-9; isWhitespace returns true for space, tab ('\\t'), newline ('\\n').",
       "sol": "Both are static methods of java.lang.Character.",
       "rubric": "2 marks for accurate explanation / working."
@@ -9998,7 +9998,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 37] Predict output: `String s = \"INHERITANCE\"; System.out.println(s.length() + \" \" + s.indexOf('H'));`",
+      "text": "Predict output: `String s = \"INHERITANCE\"; System.out.println(s.length() + \" \" + s.indexOf('H'));`",
       "ans": "11 2",
       "sol": "length() is 11; first occurrence of 'H' is index 2.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10007,7 +10007,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 38] Distinguish between Call by Value and Call by Reference in Java.",
+      "text": "Distinguish between Call by Value and Call by Reference in Java.",
       "ans": "Primitive arguments pass a copy (Call by Value: original unchanged). Object/array references pass a copy of the reference (Call by Reference effect: mutations persist on original object).",
       "sol": "Java technically passes all parameters by value, where object value is the reference.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10016,7 +10016,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 38] Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
+      "text": "Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
       "ans": "isLetterOrDigit returns true for A-Z, a-z, 0-9; isWhitespace returns true for space, tab ('\\t'), newline ('\\n').",
       "sol": "Both are static methods of java.lang.Character.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10025,7 +10025,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 38] Predict output: `String s = \"ABSTRACTION\"; System.out.println(s.length() + \" \" + s.indexOf('S'));`",
+      "text": "Predict output: `String s = \"ABSTRACTION\"; System.out.println(s.length() + \" \" + s.indexOf('S'));`",
       "ans": "11 2",
       "sol": "length() is 11; first occurrence of 'S' is index 2.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10034,7 +10034,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 39] Distinguish between Call by Value and Call by Reference in Java.",
+      "text": "Distinguish between Call by Value and Call by Reference in Java.",
       "ans": "Primitive arguments pass a copy (Call by Value: original unchanged). Object/array references pass a copy of the reference (Call by Reference effect: mutations persist on original object).",
       "sol": "Java technically passes all parameters by value, where object value is the reference.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10043,7 +10043,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 39] Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
+      "text": "Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
       "ans": "isLetterOrDigit returns true for A-Z, a-z, 0-9; isWhitespace returns true for space, tab ('\\t'), newline ('\\n').",
       "sol": "Both are static methods of java.lang.Character.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10052,7 +10052,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 39] Predict output: `String s = \"VARIABLE\"; System.out.println(s.length() + \" \" + s.indexOf('R'));`",
+      "text": "Predict output: `String s = \"VARIABLE\"; System.out.println(s.length() + \" \" + s.indexOf('R'));`",
       "ans": "8 2",
       "sol": "length() is 8; first occurrence of 'R' is index 2.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10061,7 +10061,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 40] Distinguish between Call by Value and Call by Reference in Java.",
+      "text": "Distinguish between Call by Value and Call by Reference in Java.",
       "ans": "Primitive arguments pass a copy (Call by Value: original unchanged). Object/array references pass a copy of the reference (Call by Reference effect: mutations persist on original object).",
       "sol": "Java technically passes all parameters by value, where object value is the reference.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10070,7 +10070,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 40] Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
+      "text": "Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
       "ans": "isLetterOrDigit returns true for A-Z, a-z, 0-9; isWhitespace returns true for space, tab ('\\t'), newline ('\\n').",
       "sol": "Both are static methods of java.lang.Character.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10079,7 +10079,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 40] Predict output: `String s = \"COMPILER\"; System.out.println(s.length() + \" \" + s.indexOf('M'));`",
+      "text": "Predict output: `String s = \"COMPILER\"; System.out.println(s.length() + \" \" + s.indexOf('M'));`",
       "ans": "8 2",
       "sol": "length() is 8; first occurrence of 'M' is index 2.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10090,7 +10090,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Distinguish between Call by Value and Call by Reference in Java.",
+      "text": "Distinguish between Call by Value and Call by Reference in Java.",
       "ans": "Primitive arguments pass a copy (Call by Value: original unchanged). Object/array references pass a copy of the reference (Call by Reference effect: mutations persist on original object).",
       "sol": "Java technically passes all parameters by value, where object value is the reference.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10099,7 +10099,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
+      "text": "Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
       "ans": "isLetterOrDigit returns true for A-Z, a-z, 0-9; isWhitespace returns true for space, tab ('\\t'), newline ('\\n').",
       "sol": "Both are static methods of java.lang.Character.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10108,7 +10108,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 1] Predict output: `String s = \"COMPUTER\"; System.out.println(s.length() + \" \" + s.indexOf('M'));`",
+      "text": "Predict output: `String s = \"COMPUTER\"; System.out.println(s.length() + \" \" + s.indexOf('M'));`",
       "ans": "8 2",
       "sol": "length() is 8; first occurrence of 'M' is index 2.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10117,7 +10117,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Distinguish between Call by Value and Call by Reference in Java.",
+      "text": "Distinguish between Call by Value and Call by Reference in Java.",
       "ans": "Primitive arguments pass a copy (Call by Value: original unchanged). Object/array references pass a copy of the reference (Call by Reference effect: mutations persist on original object).",
       "sol": "Java technically passes all parameters by value, where object value is the reference.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10126,7 +10126,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
+      "text": "Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
       "ans": "isLetterOrDigit returns true for A-Z, a-z, 0-9; isWhitespace returns true for space, tab ('\\t'), newline ('\\n').",
       "sol": "Both are static methods of java.lang.Character.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10135,7 +10135,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 2] Predict output: `String s = \"BLUEJ\"; System.out.println(s.length() + \" \" + s.indexOf('U'));`",
+      "text": "Predict output: `String s = \"BLUEJ\"; System.out.println(s.length() + \" \" + s.indexOf('U'));`",
       "ans": "5 2",
       "sol": "length() is 5; first occurrence of 'U' is index 2.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10144,7 +10144,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Distinguish between Call by Value and Call by Reference in Java.",
+      "text": "Distinguish between Call by Value and Call by Reference in Java.",
       "ans": "Primitive arguments pass a copy (Call by Value: original unchanged). Object/array references pass a copy of the reference (Call by Reference effect: mutations persist on original object).",
       "sol": "Java technically passes all parameters by value, where object value is the reference.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10153,7 +10153,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
+      "text": "Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
       "ans": "isLetterOrDigit returns true for A-Z, a-z, 0-9; isWhitespace returns true for space, tab ('\\t'), newline ('\\n').",
       "sol": "Both are static methods of java.lang.Character.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10162,7 +10162,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 3] Predict output: `String s = \"ALGORITHM\"; System.out.println(s.length() + \" \" + s.indexOf('G'));`",
+      "text": "Predict output: `String s = \"ALGORITHM\"; System.out.println(s.length() + \" \" + s.indexOf('G'));`",
       "ans": "9 2",
       "sol": "length() is 9; first occurrence of 'G' is index 2.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10171,7 +10171,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Distinguish between Call by Value and Call by Reference in Java.",
+      "text": "Distinguish between Call by Value and Call by Reference in Java.",
       "ans": "Primitive arguments pass a copy (Call by Value: original unchanged). Object/array references pass a copy of the reference (Call by Reference effect: mutations persist on original object).",
       "sol": "Java technically passes all parameters by value, where object value is the reference.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10180,7 +10180,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
+      "text": "Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
       "ans": "isLetterOrDigit returns true for A-Z, a-z, 0-9; isWhitespace returns true for space, tab ('\\t'), newline ('\\n').",
       "sol": "Both are static methods of java.lang.Character.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10189,7 +10189,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 4] Predict output: `String s = \"ENCAPSULATE\"; System.out.println(s.length() + \" \" + s.indexOf('C'));`",
+      "text": "Predict output: `String s = \"ENCAPSULATE\"; System.out.println(s.length() + \" \" + s.indexOf('C'));`",
       "ans": "11 2",
       "sol": "length() is 11; first occurrence of 'C' is index 2.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10198,7 +10198,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Distinguish between Call by Value and Call by Reference in Java.",
+      "text": "Distinguish between Call by Value and Call by Reference in Java.",
       "ans": "Primitive arguments pass a copy (Call by Value: original unchanged). Object/array references pass a copy of the reference (Call by Reference effect: mutations persist on original object).",
       "sol": "Java technically passes all parameters by value, where object value is the reference.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10207,7 +10207,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
+      "text": "Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
       "ans": "isLetterOrDigit returns true for A-Z, a-z, 0-9; isWhitespace returns true for space, tab ('\\t'), newline ('\\n').",
       "sol": "Both are static methods of java.lang.Character.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10216,7 +10216,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 5] Predict output: `String s = \"CONSTRUCTOR\"; System.out.println(s.length() + \" \" + s.indexOf('N'));`",
+      "text": "Predict output: `String s = \"CONSTRUCTOR\"; System.out.println(s.length() + \" \" + s.indexOf('N'));`",
       "ans": "11 2",
       "sol": "length() is 11; first occurrence of 'N' is index 2.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10225,7 +10225,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Distinguish between Call by Value and Call by Reference in Java.",
+      "text": "Distinguish between Call by Value and Call by Reference in Java.",
       "ans": "Primitive arguments pass a copy (Call by Value: original unchanged). Object/array references pass a copy of the reference (Call by Reference effect: mutations persist on original object).",
       "sol": "Java technically passes all parameters by value, where object value is the reference.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10234,7 +10234,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
+      "text": "Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
       "ans": "isLetterOrDigit returns true for A-Z, a-z, 0-9; isWhitespace returns true for space, tab ('\\t'), newline ('\\n').",
       "sol": "Both are static methods of java.lang.Character.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10243,7 +10243,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 6] Predict output: `String s = \"POLYMORPH\"; System.out.println(s.length() + \" \" + s.indexOf('L'));`",
+      "text": "Predict output: `String s = \"POLYMORPH\"; System.out.println(s.length() + \" \" + s.indexOf('L'));`",
       "ans": "9 2",
       "sol": "length() is 9; first occurrence of 'L' is index 2.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10252,7 +10252,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Distinguish between Call by Value and Call by Reference in Java.",
+      "text": "Distinguish between Call by Value and Call by Reference in Java.",
       "ans": "Primitive arguments pass a copy (Call by Value: original unchanged). Object/array references pass a copy of the reference (Call by Reference effect: mutations persist on original object).",
       "sol": "Java technically passes all parameters by value, where object value is the reference.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10261,7 +10261,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
+      "text": "Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
       "ans": "isLetterOrDigit returns true for A-Z, a-z, 0-9; isWhitespace returns true for space, tab ('\\t'), newline ('\\n').",
       "sol": "Both are static methods of java.lang.Character.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10270,7 +10270,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 7] Predict output: `String s = \"INHERITANCE\"; System.out.println(s.length() + \" \" + s.indexOf('H'));`",
+      "text": "Predict output: `String s = \"INHERITANCE\"; System.out.println(s.length() + \" \" + s.indexOf('H'));`",
       "ans": "11 2",
       "sol": "length() is 11; first occurrence of 'H' is index 2.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10279,7 +10279,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Distinguish between Call by Value and Call by Reference in Java.",
+      "text": "Distinguish between Call by Value and Call by Reference in Java.",
       "ans": "Primitive arguments pass a copy (Call by Value: original unchanged). Object/array references pass a copy of the reference (Call by Reference effect: mutations persist on original object).",
       "sol": "Java technically passes all parameters by value, where object value is the reference.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10288,7 +10288,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
+      "text": "Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
       "ans": "isLetterOrDigit returns true for A-Z, a-z, 0-9; isWhitespace returns true for space, tab ('\\t'), newline ('\\n').",
       "sol": "Both are static methods of java.lang.Character.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10297,7 +10297,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 8] Predict output: `String s = \"ABSTRACTION\"; System.out.println(s.length() + \" \" + s.indexOf('S'));`",
+      "text": "Predict output: `String s = \"ABSTRACTION\"; System.out.println(s.length() + \" \" + s.indexOf('S'));`",
       "ans": "11 2",
       "sol": "length() is 11; first occurrence of 'S' is index 2.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10306,7 +10306,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Distinguish between Call by Value and Call by Reference in Java.",
+      "text": "Distinguish between Call by Value and Call by Reference in Java.",
       "ans": "Primitive arguments pass a copy (Call by Value: original unchanged). Object/array references pass a copy of the reference (Call by Reference effect: mutations persist on original object).",
       "sol": "Java technically passes all parameters by value, where object value is the reference.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10315,7 +10315,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
+      "text": "Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
       "ans": "isLetterOrDigit returns true for A-Z, a-z, 0-9; isWhitespace returns true for space, tab ('\\t'), newline ('\\n').",
       "sol": "Both are static methods of java.lang.Character.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10324,7 +10324,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 9] Predict output: `String s = \"VARIABLE\"; System.out.println(s.length() + \" \" + s.indexOf('R'));`",
+      "text": "Predict output: `String s = \"VARIABLE\"; System.out.println(s.length() + \" \" + s.indexOf('R'));`",
       "ans": "8 2",
       "sol": "length() is 8; first occurrence of 'R' is index 2.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10333,7 +10333,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Distinguish between Call by Value and Call by Reference in Java.",
+      "text": "Distinguish between Call by Value and Call by Reference in Java.",
       "ans": "Primitive arguments pass a copy (Call by Value: original unchanged). Object/array references pass a copy of the reference (Call by Reference effect: mutations persist on original object).",
       "sol": "Java technically passes all parameters by value, where object value is the reference.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10342,7 +10342,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
+      "text": "Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
       "ans": "isLetterOrDigit returns true for A-Z, a-z, 0-9; isWhitespace returns true for space, tab ('\\t'), newline ('\\n').",
       "sol": "Both are static methods of java.lang.Character.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10351,7 +10351,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 10] Predict output: `String s = \"COMPILER\"; System.out.println(s.length() + \" \" + s.indexOf('M'));`",
+      "text": "Predict output: `String s = \"COMPILER\"; System.out.println(s.length() + \" \" + s.indexOf('M'));`",
       "ans": "8 2",
       "sol": "length() is 8; first occurrence of 'M' is index 2.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10360,7 +10360,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Distinguish between Call by Value and Call by Reference in Java.",
+      "text": "Distinguish between Call by Value and Call by Reference in Java.",
       "ans": "Primitive arguments pass a copy (Call by Value: original unchanged). Object/array references pass a copy of the reference (Call by Reference effect: mutations persist on original object).",
       "sol": "Java technically passes all parameters by value, where object value is the reference.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10369,7 +10369,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
+      "text": "Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
       "ans": "isLetterOrDigit returns true for A-Z, a-z, 0-9; isWhitespace returns true for space, tab ('\\t'), newline ('\\n').",
       "sol": "Both are static methods of java.lang.Character.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10378,7 +10378,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 11] Predict output: `String s = \"COMPUTER\"; System.out.println(s.length() + \" \" + s.indexOf('M'));`",
+      "text": "Predict output: `String s = \"COMPUTER\"; System.out.println(s.length() + \" \" + s.indexOf('M'));`",
       "ans": "8 2",
       "sol": "length() is 8; first occurrence of 'M' is index 2.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10387,7 +10387,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Distinguish between Call by Value and Call by Reference in Java.",
+      "text": "Distinguish between Call by Value and Call by Reference in Java.",
       "ans": "Primitive arguments pass a copy (Call by Value: original unchanged). Object/array references pass a copy of the reference (Call by Reference effect: mutations persist on original object).",
       "sol": "Java technically passes all parameters by value, where object value is the reference.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10396,7 +10396,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
+      "text": "Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
       "ans": "isLetterOrDigit returns true for A-Z, a-z, 0-9; isWhitespace returns true for space, tab ('\\t'), newline ('\\n').",
       "sol": "Both are static methods of java.lang.Character.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10405,7 +10405,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 12] Predict output: `String s = \"BLUEJ\"; System.out.println(s.length() + \" \" + s.indexOf('U'));`",
+      "text": "Predict output: `String s = \"BLUEJ\"; System.out.println(s.length() + \" \" + s.indexOf('U'));`",
       "ans": "5 2",
       "sol": "length() is 5; first occurrence of 'U' is index 2.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10414,7 +10414,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Distinguish between Call by Value and Call by Reference in Java.",
+      "text": "Distinguish between Call by Value and Call by Reference in Java.",
       "ans": "Primitive arguments pass a copy (Call by Value: original unchanged). Object/array references pass a copy of the reference (Call by Reference effect: mutations persist on original object).",
       "sol": "Java technically passes all parameters by value, where object value is the reference.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10423,7 +10423,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "topic": "Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
+      "text": "Distinguish between `Character.isLetterOrDigit(ch)` and `Character.isWhitespace(ch)`.",
       "ans": "isLetterOrDigit returns true for A-Z, a-z, 0-9; isWhitespace returns true for space, tab ('\\t'), newline ('\\n').",
       "sol": "Both are static methods of java.lang.Character.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10432,7 +10432,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "String Handling (String Class Methods & Manipulation)",
       "topic": "String Handling (String Class Methods & Manipulation)",
       "difficulty": "Moderate",
-      "text": "[Set 13] Predict output: `String s = \"ALGORITHM\"; System.out.println(s.length() + \" \" + s.indexOf('G'));`",
+      "text": "Predict output: `String s = \"ALGORITHM\"; System.out.println(s.length() + \" \" + s.indexOf('G'));`",
       "ans": "9 2",
       "sol": "length() is 9; first occurrence of 'G' is index 2.",
       "rubric": "2 marks for accurate explanation / working."
@@ -10441,7 +10441,7 @@ export const ICSE_10_COMPUTER_APP_BANK = {
       "chapter": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "topic": "User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)",
       "difficulty": "Moderate",
-      "text": "[Set 14] Distinguish between Call by Value and Call by Reference in Java.",
+      "text": "Distinguish between Call by Value and Call by Reference in Java.",
       "ans": "Primitive arguments pass a copy (Call by Value: original unchanged). Object/array references pass a copy of the reference (Call by Reference effect: mutations persist on original object).",
       "sol": "Java technically passes all parameters by value, where object value is the reference.",
       "rubric": "2 marks for accurate explanation / working."
