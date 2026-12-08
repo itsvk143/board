@@ -514,7 +514,6 @@ export default function App() {
                   <option value="recommended">Recommended & High Yield</option>
                   <option value="newest">Latest Session (Year Desc)</option>
                   <option value="difficulty">Difficulty (Hardest First)</option>
-                  <option value="marks">Maximum Marks</option>
                 </select>
               </div>
             </div>
