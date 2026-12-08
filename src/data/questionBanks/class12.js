@@ -21,6 +21,16 @@ import { ISC_12_COMMERCE_BANK } from './isc12/commerce.js';
 import { ISC_12_HISTORY_BANK } from './isc12/history.js';
 import { ISC_12_POL_SCI_BANK } from './isc12/politicalScience.js';
 import { ISC_12_PE_BANK } from './isc12/physicalEducation.js';
+import { IB_12_DP_PHYSICS_BANK } from './ib12/physics.js';
+import { IB_12_DP_CHEMISTRY_BANK } from './ib12/chemistry.js';
+import { IB_12_DP_BIOLOGY_BANK } from './ib12/biology.js';
+import { IB_12_DP_MATH_AA_BANK } from './ib12/mathAa.js';
+import { IB_12_DP_MATH_AI_BANK } from './ib12/mathAi.js';
+import { IB_12_DP_CS_BANK } from './ib12/cs.js';
+import { IB_12_DP_ENG_LANG_LIT_BANK } from './ib12/langLit.js';
+import { IB_12_DP_ECONOMICS_BANK } from './ib12/economics.js';
+import { IB_12_DP_BUSINESS_BANK } from './ib12/business.js';
+import { IB_12_DP_HISTORY_BANK } from './ib12/history.js';
 
 /**
  * Class 12 Authentic Question Bank Repository
@@ -73,6 +83,18 @@ export const CLASS_12_QUESTIONS = {
   'isc-history': ISC_12_HISTORY_BANK,
   'isc-political-science': ISC_12_POL_SCI_BANK,
   'isc-physical-education': ISC_12_PE_BANK,
+
+  // 10c. IB DIPLOMA PROGRAMME (CLASS 12) Dedicated Question Banks
+  'ib-dp-physics': IB_12_DP_PHYSICS_BANK,
+  'ib-dp-chemistry': IB_12_DP_CHEMISTRY_BANK,
+  'ib-dp-biology': IB_12_DP_BIOLOGY_BANK,
+  'ib-dp-math-aa': IB_12_DP_MATH_AA_BANK,
+  'ib-dp-math-ai': IB_12_DP_MATH_AI_BANK,
+  'ib-dp-cs': IB_12_DP_CS_BANK,
+  'ib-dp-lang-lit': IB_12_DP_ENG_LANG_LIT_BANK,
+  'ib-dp-economics': IB_12_DP_ECONOMICS_BANK,
+  'ib-dp-business': IB_12_DP_BUSINESS_BANK,
+  'ib-dp-history': IB_12_DP_HISTORY_BANK,
 
   // 11. CLASS 12 POLITICAL SCIENCE
   'political-science': {

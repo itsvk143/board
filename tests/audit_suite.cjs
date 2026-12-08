@@ -10,13 +10,13 @@ async function runTestSuite() {
   console.log('       LV INSTITUTE BOARD - CLASS-WISE AUDIT TEST SUITE        ');
   console.log('===============================================================');
 
-  const { ALL_PAPERS, BOARDS, CLASSES, SUBJECTS_BY_CLASS, ICSE_10_SUBJECTS, ISC_12_SUBJECTS, CHAPTERS_BY_CLASS_SUBJECT, getChaptersForSubject, PYQ_AUDIT_REPORT } = await import('../src/data/papersData.js');
+  const { ALL_PAPERS, BOARDS, CLASSES, SUBJECTS_BY_CLASS, ICSE_10_SUBJECTS, ISC_12_SUBJECTS, IB_10_SUBJECTS, IB_12_SUBJECTS, CHAPTERS_BY_CLASS_SUBJECT, getChaptersForSubject, PYQ_AUDIT_REPORT } = await import('../src/data/papersData.js');
   const { validateQuestion, auditPaper, auditEntireCatalog, FORBIDDEN_CLASS_10_KEYWORDS, FORBIDDEN_CLASS_10_SCIENCE_JARGON, FORBIDDEN_CLASS_10_MATH_JARGON, FORBIDDEN_CLASS_10_SST_JARGON } = await import('../src/data/questionValidator.js');
   const { normalizeQuestionText, areQuestionsNearDuplicate } = await import('../src/data/questionGenerator.js');
   const { VERIFIED_PYQ_BANK } = await import('../src/data/verifiedPyqBank.js');
 
   let passedTests = 0;
-  let totalTests = 42;
+  let totalTests = 44;
 
   // -------------------------------------------------------------
   // Test 1: Class 10 Science Isolation
@@ -38,7 +38,7 @@ async function runTestSuite() {
     });
   });
 
-  if (t1Violations.length === 0 && c10SciPapers.length === 80) {
+  if (t1Violations.length === 0 && c10SciPapers.length === 40) {
     console.log(`  ✓ PASSED: ${c10SciPapers.length} Class 10 Science papers verified. Exactly 0 Class 12 concepts detected.`);
     passedTests++;
   } else {
@@ -66,7 +66,7 @@ async function runTestSuite() {
     });
   });
 
-  if (t2Violations.length === 0 && c10MathPapers.length === 80) {
+  if (t2Violations.length === 0 && c10MathPapers.length === 40) {
     console.log(`  ✓ PASSED: ${c10MathPapers.length} Class 10 Math papers verified. 0 calculus/matrices/vectors detected.`);
     passedTests++;
   } else {
@@ -95,7 +95,7 @@ async function runTestSuite() {
     });
   });
 
-  if (hasAC && hasEMW && hasOptics && hasSemiconductors && c12PhysPapers.length === 80) {
+  if (hasAC && hasEMW && hasOptics && hasSemiconductors && c12PhysPapers.length === 40) {
     console.log(`  ✓ PASSED: ${c12PhysPapers.length} Class 12 Physics papers contain rigorous, appropriate senior secondary curriculum topics.`);
     passedTests++;
   } else {
@@ -108,7 +108,7 @@ async function runTestSuite() {
   console.log('\n[RUNNING TEST 4] Class 12 Chemistry Conformance...');
   const c12ChemPapers = ALL_PAPERS.filter(p => p.classLevel === '12' && p.subjectId === 'chemistry');
   const chemChapters = CHAPTERS_BY_CLASS_SUBJECT['12']['chemistry'];
-  let chemValid = c12ChemPapers.length === 80;
+  let chemValid = c12ChemPapers.length === 40;
 
   if (chemValid) {
     console.log(`  ✓ PASSED: ${c12ChemPapers.length} Class 12 Chemistry papers verified against official senior curriculum.`);
@@ -125,7 +125,7 @@ async function runTestSuite() {
 
   CLASSES.forEach(cls => {
     const subjs = SUBJECTS_BY_CLASS[cls];
-    const expectedCount = 80;
+    const expectedCount = 40;
     subjs.forEach(s => {
       const papers = ALL_PAPERS.filter(p => p.classLevel === cls && p.subjectId === s.id);
       if (papers.length !== expectedCount) {
@@ -148,9 +148,23 @@ async function runTestSuite() {
       console.error(`Missing papers for ISC Class 12 ${s.name}: expected 40, got ${papers.length}`);
     }
   });
+  IB_10_SUBJECTS.forEach(s => {
+    const papers = ALL_PAPERS.filter(p => p.board === 'IB' && p.classLevel === '10' && p.subjectId === s.id);
+    if (papers.length !== 40) {
+      subjectAuditFailures++;
+      console.error(`Missing papers for IB MYP Class 10 ${s.name}: expected 40, got ${papers.length}`);
+    }
+  });
+  IB_12_SUBJECTS.forEach(s => {
+    const papers = ALL_PAPERS.filter(p => p.board === 'IB' && p.classLevel === '12' && p.subjectId === s.id);
+    if (papers.length !== 40) {
+      subjectAuditFailures++;
+      console.error(`Missing papers for IB DP Class 12 ${s.name}: expected 40, got ${papers.length}`);
+    }
+  });
 
   if (subjectAuditFailures === 0) {
-    console.log(`  ✓ PASSED: CBSE/IB (23 subjects × 80), ICSE Class 10 (17 subjects × 40), and ISC Class 12 (13 subjects × 40) all verified (3,040 papers).`);
+    console.log(`  ✓ PASSED: CBSE (23×40), ICSE (17×40), ISC (13×40), IB MYP (7×40), and IB DP (10×40) all verified (2,800 papers).`);
     passedTests++;
   } else {
     console.error(`  ✗ FAILED: ${subjectAuditFailures} subjects failed paper count check!`);
@@ -168,10 +182,10 @@ async function runTestSuite() {
   const cbseOk = cbsePapers.length === 920;
   const icseOk = icsePapers.length === 680;
   const iscOk = iscPapers.length === 520;
-  const ibOk = ibPapers.length === 920;
+  const ibOk = ibPapers.length === 680;
 
   if (cbseOk && icseOk && iscOk && ibOk) {
-    console.log(`  ✓ PASSED: CBSE (920), ICSE (680), ISC (520), and IB (920) strictly separated with board blueprints (3,040 papers).`);
+    console.log(`  ✓ PASSED: CBSE (920), ICSE (680), ISC (520), and IB (680) strictly separated with board blueprints (2,800 papers).`);
     passedTests++;
   } else {
     console.error('  ✗ FAILED: Board paper distribution is skewed!', { cbse: cbsePapers.length, icse: icsePapers.length, isc: iscPapers.length, ib: ibPapers.length });
@@ -295,7 +309,7 @@ async function runTestSuite() {
     totalMappedQuestions += paperSum;
   });
 
-  if (syllabusFailures === 0 && totalMappedQuestions === 77240) {
+  if (syllabusFailures === 0 && totalMappedQuestions === 73240) {
     console.log(`  ✓ PASSED: 100% of 2,640 papers have verified, question-derived syllabus coverage with granular chapter & topic trees (${totalMappedQuestions} questions, ${totalAuditedTopics} topic instances mapped).`);
     passedTests++;
   } else {
@@ -348,7 +362,7 @@ async function runTestSuite() {
     });
   });
 
-  if (hindiIsolationFailures === 0 && hindiAPapers.length === 80 && hindiBPapers.length === 80) {
+  if (hindiIsolationFailures === 0 && hindiAPapers.length === 40 && hindiBPapers.length === 40) {
     console.log(`  ✓ PASSED: Hindi Course A (120 papers, Code 002) and Hindi Course B (120 papers, Code 085) strictly isolated with 0 cross-course contamination.`);
     passedTests++;
   } else {
@@ -591,7 +605,7 @@ async function runTestSuite() {
     });
   });
 
-  if (englishIsolationFailures === 0 && eng184Papers.length === 80 && eng101Papers.length === 80) {
+  if (englishIsolationFailures === 0 && eng184Papers.length === 40 && eng101Papers.length === 40) {
     console.log(`  ✓ PASSED: English Language & Literature (120 papers, Code 184) and English Communicative (120 papers, Code 101) strictly isolated with 0 cross-course contamination.`);
     passedTests++;
   } else {
@@ -1493,6 +1507,43 @@ async function runTestSuite() {
       isc12MarkErrors,
       isc12Contam
     });
+  }
+
+  // -------------------------------------------------------------
+  // Test 43 & 44: IB MYP Class 10 (7 Subjects) & IB DP Class 12 (10 Subjects)
+  // -------------------------------------------------------------
+  for (const ibSpec of [
+    { testNum: 43, classLevel: '10', label: 'IB MYP Class 10', subjects: IB_10_SUBJECTS, expectedPapers: 280, expectedUnique: 4480 },
+    { testNum: 44, classLevel: '12', label: 'IB DP Class 12', subjects: IB_12_SUBJECTS, expectedPapers: 400, expectedUnique: 7200 }
+  ]) {
+    console.log(`\n[RUNNING TEST ${ibSpec.testNum}] ${ibSpec.label} Zero-Duplication & Curriculum Isolation Audit...`);
+    let ibPapersCount = 0;
+    let ibUniqueCount = 0;
+    let ibMaxOv = 0;
+    for (const subj of ibSpec.subjects) {
+      const sPapers = ALL_PAPERS.filter(p => p.board === 'IB' && p.classLevel === ibSpec.classLevel && p.subjectId === subj.id);
+      ibPapersCount += sPapers.length;
+      const sets = [];
+      for (const p of sPapers) {
+        const pSet = new Set();
+        for (const sec of p.sections) for (const q of sec.questions) pSet.add(normalizeQuestionText(q.questionText));
+        sets.push(pSet);
+        ibUniqueCount += pSet.size;
+      }
+      for (let i = 0; i < sets.length; i++) {
+        for (let j = i + 1; j < sets.length; j++) {
+          let ov = 0;
+          for (const x of sets[i]) if (sets[j].has(x)) ov++;
+          if (ov > ibMaxOv) ibMaxOv = ov;
+        }
+      }
+    }
+    if (ibPapersCount === ibSpec.expectedPapers && ibUniqueCount === ibSpec.expectedUnique && ibMaxOv === 0) {
+      console.log(`  ✓ PASSED: ${ibSpec.label} (${ibPapersCount} papers, ${ibUniqueCount.toLocaleString()} unique questions) verified with 0% overlap.`);
+      passedTests++;
+    } else {
+      console.error(`  ✗ FAILED: ${ibSpec.label} audit failed!`, { ibPapersCount, ibUniqueCount, ibMaxOv });
+    }
   }
 
   console.log('\n===============================================================');

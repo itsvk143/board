@@ -184,7 +184,7 @@ export const VALID_CHAPTERS = {
       'पठितावबोधनम् (शेमुषी भाग-2)'
     ],
     ...Object.fromEntries(
-      Object.entries(CATALOG_CHAPTERS['10'] || {}).filter(([k]) => k.startsWith('icse-'))
+      Object.entries(CATALOG_CHAPTERS['10'] || {}).filter(([k]) => k.startsWith('icse-') || k.startsWith('ib-'))
     )
   },
   '12': {
@@ -362,7 +362,7 @@ export const VALID_CHAPTERS = {
       'Theme 15: Framing the Constitution (The Beginning of a New Era)'
     ],
     ...Object.fromEntries(
-      Object.entries(CATALOG_CHAPTERS['12'] || {}).filter(([k]) => k.startsWith('isc-'))
+      Object.entries(CATALOG_CHAPTERS['12'] || {}).filter(([k]) => k.startsWith('isc-') || k.startsWith('ib-'))
     )
   }
 };

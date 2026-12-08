@@ -81,6 +81,29 @@ export const ISC_12_SUBJECTS = [
   { id: 'isc-physical-education', name: 'Physical Education', code: '875', externalMarks: 70, internalMarks: 30, icon: '🏃', textbooks: 'CISCE ISC Class XII Physical Education (70M Theory + 30M Practical)' },
 ];
 
+export const IB_10_SUBJECTS = [
+  { id: 'ib-myp-lang-lit', name: 'MYP Language & Literature', code: 'MYP-LL', externalMarks: 80, internalMarks: 20, icon: '📖', textbooks: 'IB MYP Year 5 eAssessment (Criteria A–D: Analysing, Organising, Producing Text, Using Language)' },
+  { id: 'ib-myp-lang-acq', name: 'MYP Language Acquisition', code: 'MYP-LA', externalMarks: 80, internalMarks: 20, icon: '🗣️', textbooks: 'IB MYP Year 5 Language Acquisition (Emergent / Capable / Proficient)' },
+  { id: 'ib-myp-ins', name: 'MYP Individuals & Societies', code: 'MYP-IS', externalMarks: 80, internalMarks: 20, icon: '🌍', textbooks: 'IB MYP Integrated Humanities (History, Geography, Economics & Global Contexts)' },
+  { id: 'ib-myp-sciences', name: 'MYP Integrated Sciences', code: 'MYP-SCI', externalMarks: 80, internalMarks: 20, icon: '🔬', textbooks: 'IB MYP Year 5 Integrated Physics, Chemistry & Biology (Criteria A–D)' },
+  { id: 'ib-myp-math-std', name: 'MYP Mathematics (Std & Ext)', code: 'MYP-MATH', externalMarks: 80, internalMarks: 20, icon: '📐', textbooks: 'IB MYP Year 5 Mathematics (Number, Algebra, Geometry, Trigonometry, Statistics)' },
+  { id: 'ib-myp-design', name: 'MYP Design & Computing', code: 'MYP-DES', externalMarks: 80, internalMarks: 20, icon: '💻', textbooks: 'IB MYP Design Cycle (Inquiring, Developing Ideas, Creating Solution, Evaluating)' },
+  { id: 'ib-myp-id', name: 'MYP Interdisciplinary (IDU)', code: 'MYP-IDU', externalMarks: 80, internalMarks: 20, icon: '🔗', textbooks: 'IB MYP Year 5 Interdisciplinary Unit eAssessment (Evaluating, Synthesising, Reflecting)' },
+];
+
+export const IB_12_SUBJECTS = [
+  { id: 'ib-dp-physics', name: 'Physics (HL / SL)', code: 'DP-PHY', externalMarks: 80, internalMarks: 20, icon: '⚡', textbooks: 'IB DP Physics 2027 (Space, Time & Motion, Particulate Nature, Wave Behaviour, Fields, Nuclear/Quantum)' },
+  { id: 'ib-dp-chemistry', name: 'Chemistry (HL / SL)', code: 'DP-CHEM', externalMarks: 80, internalMarks: 20, icon: '🧪', textbooks: 'IB DP Chemistry 2027 (Models of Particulate Nature, Bonding, Classification, Energetics, Kinetics, Equilibrium)' },
+  { id: 'ib-dp-biology', name: 'Biology (HL / SL)', code: 'DP-BIO', externalMarks: 80, internalMarks: 20, icon: '🧬', textbooks: 'IB DP Biology 2027 (Unity & Diversity, Form & Function, Interaction & Interdependence, Continuity & Change)' },
+  { id: 'ib-dp-math-aa', name: 'Mathematics: Analysis & Approaches', code: 'DP-MAA', externalMarks: 80, internalMarks: 20, icon: '∫', textbooks: 'IB DP Mathematics AA HL/SL (Number & Algebra, Functions, Geometry & Trig, Statistics, Calculus)' },
+  { id: 'ib-dp-math-ai', name: 'Mathematics: Applications & Interpretation', code: 'DP-MAI', externalMarks: 80, internalMarks: 20, icon: '📊', textbooks: 'IB DP Mathematics AI HL/SL (Financial Modelling, Voronoi, Graph Theory, Distributions, Calculus)' },
+  { id: 'ib-dp-cs', name: 'Computer Science (HL / SL)', code: 'DP-CS', externalMarks: 80, internalMarks: 20, icon: '💻', textbooks: 'IB DP Computer Science (System Fundamentals, Organisation, Networks, Computational Thinking, OOP & Abstract Data)' },
+  { id: 'ib-dp-lang-lit', name: 'English A: Language & Literature', code: 'DP-ENG', externalMarks: 80, internalMarks: 20, icon: '📝', textbooks: 'IB DP Paper 1 Guided Textual Analysis & Paper 2 Comparative Literary Essay' },
+  { id: 'ib-dp-economics', name: 'Economics (HL / SL)', code: 'DP-ECO', externalMarks: 80, internalMarks: 20, icon: '📈', textbooks: 'IB DP Economics (Microeconomics, Macroeconomics, Global Economy & Real-World Evaluation)' },
+  { id: 'ib-dp-business', name: 'Business Management (HL / SL)', code: 'DP-BM', externalMarks: 80, internalMarks: 20, icon: '💼', textbooks: 'IB DP Business Management (HR, Finance & Accounts, Marketing, Operations & Strategy Toolkits)' },
+  { id: 'ib-dp-history', name: 'History (HL / SL)', code: 'DP-HIST', externalMarks: 80, internalMarks: 20, icon: '🏺', textbooks: 'IB DP History (Move to Global War, Authoritarian States, Cold War & OPCVL Source Analysis)' },
+];
+
 export function getSubjectsForBoardClass(board, classLevel) {
   const cKey = String(classLevel) === '12' ? '12' : '10';
   if (board === 'ICSE') {
@@ -88,6 +111,9 @@ export function getSubjectsForBoardClass(board, classLevel) {
   }
   if (board === 'ISC') {
     return cKey === '12' ? ISC_12_SUBJECTS : [];
+  }
+  if (board === 'IB') {
+    return cKey === '10' ? IB_10_SUBJECTS : IB_12_SUBJECTS;
   }
   return SUBJECTS_BY_CLASS[cKey] || [];
 }
@@ -384,6 +410,49 @@ export const CHAPTERS_BY_CLASS_SUBJECT = {
       'Meal Planning and Balanced Nutrition for Different Age Groups',
       'Food Preservation, Storage and Kitchen Hygiene',
       'Textiles, Fabric Selection, Laundering and Stain Removal'
+    ],
+    // IB MYP Year 5 (Class 10) Chapters
+    'ib-myp-lang-lit': [
+      'Criterion A: Analysing Unseen Literary & Non-Literary Texts',
+      'Criterion B: Organising Comparative Commentary',
+      'Criterion C: Producing Text & Creative Adaptation',
+      'Criterion D: Using Language, Register & Stylistic Devices'
+    ],
+    'ib-myp-lang-acq': [
+      'Identities & Culture: Reading Comprehension',
+      'Personal & Social Relationships: Multimodal Texts',
+      'Global Issues & Environment: Interactive Writing',
+      'Grammar, Idiomatic Register & Cultural Conventions'
+    ],
+    'ib-myp-ins': [
+      'Criterion A: Knowing and Understanding Humanities Concepts',
+      'Criterion B: Investigating Historical & Geographical Questions',
+      'Criterion C: Communicating Evidence & Source Evaluation (OPCVL)',
+      'Criterion D: Thinking Critically on Globalisation, Trade & Sustainability'
+    ],
+    'ib-myp-sciences': [
+      'Criterion A: Atomic Structure, Stoichiometry & Energetics',
+      'Criterion A: Mechanics, Waves, Electricity & Energy Systems',
+      'Criterion A: Cell Biology, Genetics, Ecology & Human Physiology',
+      'Criteria B & C: Inquiring, Designing & Processing Experimental Data',
+      'Criterion D: Reflecting on the Impacts of Science'
+    ],
+    'ib-myp-math-std': [
+      'Number & Algebra (Surds, Quadratics, Functions & Sequences)',
+      'Geometry & Trigonometry (Circle Theorems, Sine/Cosine Rules & Bearings)',
+      'Statistics & Probability (Bivariate Data, Cumulative Frequency & Tree Diagrams)',
+      'Criterion B & D: Investigating Patterns & Real-Life Modelling'
+    ],
+    'ib-myp-design': [
+      'Criterion A: Inquiring and Analysing User Needs',
+      'Criterion B: Developing Ideas & Design Specifications',
+      'Criterion C: Creating Algorithms, Prototypes & Digital Solutions',
+      'Criterion D: Evaluating Testing Results & Social Impact'
+    ],
+    'ib-myp-id': [
+      'Criterion A: Evaluating Disciplinary Perspectives',
+      'Criterion B: Synthesising Multi-Disciplinary Evidence',
+      'Criterion C: Reflecting on Interdisciplinary Global Action'
     ]
   },
   '12': {
@@ -638,6 +707,67 @@ export const CHAPTERS_BY_CLASS_SUBJECT = {
       'Section A: Career Aspects in Physical Education & Competitions/Tournaments',
       'Section A: Health Education, Sports Injuries & First Aid',
       'Section B: Rules, Skills & Techniques of Major Games (Cricket, Football, Basketball, Athletics)'
+    ],
+    // IB Diploma Programme (Class 12) Chapters
+    'ib-dp-physics': [
+      'Space, Time and Motion (Kinematics, Forces, Momentum & Relativity)',
+      'The Particulate Nature of Matter (Thermal Physics, Ideal Gases & Circuits)',
+      'Wave Behaviour (SHM, Standing Waves, Doppler & Diffraction)',
+      'Fields (Gravitational, Electric, Magnetic & Electromagnetic Induction)',
+      'Nuclear and Quantum Physics (Photoelectric Effect, Binding Energy & Fission)'
+    ],
+    'ib-dp-chemistry': [
+      'Structure 1–3: Models of Particulate Nature, Bonding & Periodicity',
+      'Reactivity 1: Energetics, Enthalpy, Entropy & Gibbs Free Energy',
+      'Reactivity 2: Chemical Kinetics & Equilibrium',
+      'Reactivity 3: Acids, Bases, Redox & Electrochemistry',
+      'Organic Chemistry & Analytical Techniques (MS, IR, ¹H NMR)'
+    ],
+    'ib-dp-biology': [
+      'Unity and Diversity (Water, Nucleic Acids, Cell Structure & Evolution)',
+      'Form and Function (Membranes, Enzymes, Respiration & Photosynthesis)',
+      'Interaction and Interdependence (Neural, Immunity, Ecosystems & Climate)',
+      'Continuity and Change (DNA Replication, Gene Expression, Inheritance & Speciation)'
+    ],
+    'ib-dp-math-aa': [
+      'Topic 1: Number and Algebra (Sequences, Binomial, Complex Numbers & Proof)',
+      'Topic 2: Functions (Composite, Inverse, Polynomials & Transformations)',
+      'Topic 3: Geometry and Trigonometry (Vectors, Planes & Trig Identities)',
+      'Topic 4: Statistics and Probability (Bayes, Binomial & Normal Distributions)',
+      'Topic 5: Calculus (Differentiation, Integration, Maclaurin & Differential Equations)'
+    ],
+    'ib-dp-math-ai': [
+      'Topic 1 & 2: Financial Modelling, Matrices & Eigenvalues',
+      'Topic 3: Voronoi Diagrams, Graph Theory & Algorithms',
+      'Topic 4: Statistical Testing (Chi-Squared, t-Test & Spearman Correlation)',
+      'Topic 5: Modelling with Differential Equations & Numerical Integration'
+    ],
+    'ib-dp-cs': [
+      'System Fundamentals, Computer Organisation & Logic Gates',
+      'Networks, Protocols & Cybersecurity',
+      'Computational Thinking, Pseudocode & Algorithm Efficiency',
+      'Object-Oriented Programming & Abstract Data Structures (Lists, Trees, Graphs)'
+    ],
+    'ib-dp-lang-lit': [
+      'Paper 1: Guided Textual Analysis (Non-Literary Multimodal Texts)',
+      'Paper 2: Comparative Literary Essay (Context, Style & Theme)',
+      'Global Issues, Authorial Choices & Reader Response'
+    ],
+    'ib-dp-economics': [
+      'Microeconomics (Elasticities, Market Failure & Market Power)',
+      'Macroeconomics (AD-AS, Fiscal/Monetary Policy, Inflation & Growth)',
+      'The Global Economy (Trade, Exchange Rates, BoP & Sustainable Development)'
+    ],
+    'ib-dp-business': [
+      'Business Organisation, Stakeholders & Strategic Toolkits (SWOT, STEEPLE, Ansoff)',
+      'Human Resource Management & Organisational Culture',
+      'Finance and Accounts (Ratio Analysis, Investment Appraisal & Cash Flow)',
+      'Marketing Mix, Operations & Lean Production'
+    ],
+    'ib-dp-history': [
+      'Paper 1 Source Analysis (OPCVL): The Move to Global War (1931–1941)',
+      'Paper 2: Authoritarian States (20th Century Case Studies)',
+      'Paper 2: The Cold War: Superpower Tensions and Rivalries (1945–1991)'
     ]
   }
 };

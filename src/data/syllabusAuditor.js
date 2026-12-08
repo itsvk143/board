@@ -526,7 +526,7 @@ export const SYLLABUS_MASTER_TOPIC_REGISTRY = {
     },
     ...Object.fromEntries(
       Object.entries(CATALOG_CHAPTERS['10'] || {})
-        .filter(([k]) => k.startsWith('icse-'))
+        .filter(([k]) => k.startsWith('icse-') || k.startsWith('ib-'))
         .map(([k, chs]) => [k, Object.fromEntries(chs.map(ch => [ch, [ch]]))])
     )
   },
@@ -973,7 +973,7 @@ export const SYLLABUS_MASTER_TOPIC_REGISTRY = {
     },
     ...Object.fromEntries(
       Object.entries(CATALOG_CHAPTERS['12'] || {})
-        .filter(([k]) => k.startsWith('isc-'))
+        .filter(([k]) => k.startsWith('isc-') || k.startsWith('ib-'))
         .map(([k, chs]) => [k, Object.fromEntries(chs.map(ch => [ch, [ch]]))])
     )
   }

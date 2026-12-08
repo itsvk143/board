@@ -3,7 +3,7 @@ import Navbar from './components/Navbar';
 import FilterSidebar from './components/FilterSidebar';
 import PaperCard from './components/PaperCard';
 import SubjectDirectory from './components/SubjectDirectory';
-import { SUBJECTS_BY_CLASS, ICSE_10_SUBJECTS, ISC_12_SUBJECTS } from './data/subjectsCatalog';
+import { SUBJECTS_BY_CLASS, ICSE_10_SUBJECTS, ISC_12_SUBJECTS, IB_10_SUBJECTS, IB_12_SUBJECTS } from './data/subjectsCatalog';
 import { INITIAL_METADATA, TOTAL_CATALOG_COUNT, loadMetadataForScope } from './data/metadata/index.js';
 import { fetchPaperById } from './data/paperApi';
 import {
@@ -303,7 +303,7 @@ export default function App() {
   // Active subject object if filtered
   const activeSubjectObj = useMemo(() => {
     if (filters.subjectId === 'ALL') return null;
-    const allSubjs = [...SUBJECTS_BY_CLASS['10'], ...ICSE_10_SUBJECTS, ...ISC_12_SUBJECTS, ...SUBJECTS_BY_CLASS['12']];
+    const allSubjs = [...SUBJECTS_BY_CLASS['10'], ...ICSE_10_SUBJECTS, ...IB_10_SUBJECTS, ...ISC_12_SUBJECTS, ...IB_12_SUBJECTS, ...SUBJECTS_BY_CLASS['12']];
     return allSubjs.find(s => s.id === filters.subjectId);
   }, [filters.subjectId]);
 

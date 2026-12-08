@@ -15,12 +15,14 @@ import { auditAndRepairAllPapers } from './pyqReplacementEngine.js';
 import {
   ICSE_10_SUBJECTS,
   ISC_12_SUBJECTS,
+  IB_10_SUBJECTS,
+  IB_12_SUBJECTS,
   getSubjectsForBoardClass,
   getClassesForBoard,
   CHAPTERS_BY_CLASS_SUBJECT as CATALOG_CHAPTERS
 } from './subjectsCatalog.js';
 
-export { ICSE_10_SUBJECTS, ISC_12_SUBJECTS, getSubjectsForBoardClass, getClassesForBoard };
+export { ICSE_10_SUBJECTS, ISC_12_SUBJECTS, IB_10_SUBJECTS, IB_12_SUBJECTS, getSubjectsForBoardClass, getClassesForBoard };
 
 export const BOARDS = ['CBSE', 'ICSE', 'ISC', 'IB'];
 export const CLASSES = ['10', '12'];
@@ -364,12 +366,12 @@ export function getChaptersForSubject(classLevel, subjectId) {
 }
 
 Object.entries(CATALOG_CHAPTERS['10'] || {}).forEach(([k, v]) => {
-  if (k.startsWith('icse-') && !CHAPTERS_BY_CLASS_SUBJECT['10'][k]) {
+  if ((k.startsWith('icse-') || k.startsWith('ib-')) && !CHAPTERS_BY_CLASS_SUBJECT['10'][k]) {
     CHAPTERS_BY_CLASS_SUBJECT['10'][k] = v;
   }
 });
 Object.entries(CATALOG_CHAPTERS['12'] || {}).forEach(([k, v]) => {
-  if (k.startsWith('isc-') && !CHAPTERS_BY_CLASS_SUBJECT['12'][k]) {
+  if ((k.startsWith('isc-') || k.startsWith('ib-')) && !CHAPTERS_BY_CLASS_SUBJECT['12'][k]) {
     CHAPTERS_BY_CLASS_SUBJECT['12'][k] = v;
   }
 });

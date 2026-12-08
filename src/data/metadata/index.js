@@ -6,7 +6,7 @@
 import cbse10Metadata from './CBSE-10.js';
 
 export const INITIAL_METADATA = cbse10Metadata;
-export const TOTAL_CATALOG_COUNT = 3040;
+export const TOTAL_CATALOG_COUNT = 2800;
 
 const shardCache = new Map([['CBSE-10', cbse10Metadata]]);
 

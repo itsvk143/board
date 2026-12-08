@@ -26,6 +26,13 @@ import { ICSE_10_ECONOMIC_APP_BANK } from './icse10EconomicAppBank.js';
 import { ICSE_10_COMMERCIAL_APP_BANK } from './icse10CommercialAppBank.js';
 import { ICSE_10_PE_BANK } from './icse10PeBank.js';
 import { ICSE_10_HOME_SCIENCE_BANK } from './icse10HomeScienceBank.js';
+import { IB_10_MYP_LANG_LIT_BANK } from './ib10/langLit.js';
+import { IB_10_MYP_LANG_ACQ_BANK } from './ib10/langAcq.js';
+import { IB_10_MYP_INS_BANK } from './ib10/ins.js';
+import { IB_10_MYP_SCIENCES_BANK } from './ib10/sciences.js';
+import { IB_10_MYP_MATH_BANK } from './ib10/mathStd.js';
+import { IB_10_MYP_DESIGN_BANK } from './ib10/design.js';
+import { IB_10_MYP_IDU_BANK } from './ib10/idu.js';
 /**
  * Class 10 Authentic Question Bank Repository
  * LV Institute Board Examination System
@@ -84,4 +91,13 @@ export const CLASS_10_QUESTIONS = {
   'icse-commercial-applications': ICSE_10_COMMERCIAL_APP_BANK,
   'icse-physical-education': ICSE_10_PE_BANK,
   'icse-home-science': ICSE_10_HOME_SCIENCE_BANK,
+
+  // 13. IB MYP YEAR 5 (CLASS 10) Dedicated Question Banks
+  'ib-myp-lang-lit': IB_10_MYP_LANG_LIT_BANK,
+  'ib-myp-lang-acq': IB_10_MYP_LANG_ACQ_BANK,
+  'ib-myp-ins': IB_10_MYP_INS_BANK,
+  'ib-myp-sciences': IB_10_MYP_SCIENCES_BANK,
+  'ib-myp-math-std': IB_10_MYP_MATH_BANK,
+  'ib-myp-design': IB_10_MYP_DESIGN_BANK,
+  'ib-myp-id': IB_10_MYP_IDU_BANK,
 };

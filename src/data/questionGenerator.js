@@ -817,7 +817,7 @@ export function generate2026AlignedSections(subjectId, classLevel, paperNumber, 
 
   const isEngCore12 = classKey === '12' && subjectId === 'english' && templates?.q1Reading12;
 
-  const skipConceptMerge = (classKey === '10' && (subjectId === 'sanskrit' || subjectId === 'computer-applications' || subjectId === 'information-technology' || subjectId === 'artificial-intelligence' || subjectId.startsWith('icse-'))) || (classKey === '12' && subjectId.startsWith('isc-'));
+  const skipConceptMerge = (classKey === '10' && (subjectId === 'sanskrit' || subjectId === 'computer-applications' || subjectId === 'information-technology' || subjectId === 'artificial-intelligence' || subjectId.startsWith('icse-') || subjectId.startsWith('ib-'))) || (classKey === '12' && (subjectId.startsWith('isc-') || subjectId.startsWith('ib-')));
   const mergePool = (primary, concept) => (skipConceptMerge || (primary && concept && primary === concept)) ? primary : [...(primary || []), ...(concept || [])];
   const rawMcqs = mergePool(templates?.mcqs || classBank[defaultSubject]?.mcqs, conceptTemplates.mcqs);
   const rawArs = mergePool(templates?.ars || classBank[defaultSubject]?.ars, conceptTemplates.ars);
@@ -902,8 +902,9 @@ export function generate2026AlignedSections(subjectId, classLevel, paperNumber, 
   const isClass12NewDisjoint = isClass12CsDisjoint || isClass12PeDisjoint || isClass12EcoBstDisjoint || isClass12AccDisjoint;
   const isIcse10Disjoint = board === 'ICSE' && classKey === '10' && subjectId.startsWith('icse-');
   const isIsc12Disjoint = board === 'ISC' && classKey === '12' && subjectId.startsWith('isc-');
+  const isIbDisjoint = board === 'IB' && subjectId.startsWith('ib-');
   const isSstOrMathDisjoint = isSstDisjoint || isClass12MathDisjoint;
-  const isDisjointSlot = isSstOrMathDisjoint || isClass12Sci33Disjoint || isClass12NewDisjoint || isClass10CaDisjoint || isIcse10Disjoint || isIsc12Disjoint;
+  const isDisjointSlot = isSstOrMathDisjoint || isClass12Sci33Disjoint || isClass12NewDisjoint || isClass10CaDisjoint || isIcse10Disjoint || isIsc12Disjoint || isIbDisjoint;
   const sstSlot = (tier === 'model' ? 20 : (tier === 'pyq' ? 30 : 0)) + (paperNumber - 1);
   const sections = [];
   let globalQNum = 1;
@@ -1127,7 +1128,7 @@ export function generate2026AlignedSections(subjectId, classLevel, paperNumber, 
       } else if (board === 'IB') {
         if (secSpec.sectionId === 'A') {
           const marks = qNum <= 5 ? 3 : 4;
-          const preferredIndex = (i + paperNumber) % sa.length;
+          const preferredIndex = isIbDisjoint ? (sstSlot * secSpec.questionCount + i) : ((i + paperNumber) % sa.length);
           const t = pickUniqueItem(sa, preferredIndex, 'Data-Based Analysis', qNum, secSpec);
           qObj = {
             id: `${paperId}-q${qNum}`,
@@ -1148,7 +1149,7 @@ export function generate2026AlignedSections(subjectId, classLevel, paperNumber, 
           };
         } else if (secSpec.sectionId === 'B') {
           const marks = i < 5 ? 6 : 5;
-          const preferredIndex = (i + paperNumber) % la.length;
+          const preferredIndex = isIbDisjoint ? (sstSlot * secSpec.questionCount + i) : ((i + paperNumber) % la.length);
           const t = pickUniqueItem(la, preferredIndex, 'Extended Problem Solving', qNum, secSpec);
           qObj = {
             id: `${paperId}-q${qNum}`,
