@@ -16,6 +16,7 @@ import {
   CLASSES,
   SUBJECTS_BY_CLASS,
   getSubjectsForBoardClass,
+  getClassesForBoard,
   YEARS,
   DIFFICULTIES,
   TIERS,
@@ -44,9 +45,9 @@ export default function FilterSidebar({
     : [];
 
   const handleReset = () => {
-    setFilters({
-      board: 'CBSE',
-      classLevel: '10',
+    setFilters(prev => ({
+      board: prev.board || 'CBSE',
+      classLevel: prev.board === 'ICSE' ? '10' : (prev.board === 'ISC' ? '12' : (prev.classLevel || '10')),
       subjectId: 'ALL',
       year: 'ALL',
       difficulty: 'ALL',
@@ -57,7 +58,7 @@ export default function FilterSidebar({
       searchQuery: '',
       onlyBookmarks: false,
       onlyFavorites: false,
-    });
+    }));
   };
 
   const isFiltered =
@@ -131,12 +132,18 @@ export default function FilterSidebar({
             <GraduationCap size={15} />
             <span>Target Board</span>
           </label>
-          <div className="filter-btn-grid cols-3">
+          <div className="filter-btn-grid cols-2">
             {BOARDS.map(b => (
               <button
                 key={b}
                 className={`filter-btn ${filters.board === b ? 'active' : ''}`}
-                onClick={() => setFilters(prev => ({ ...prev, board: b }))}
+                onClick={() => setFilters(prev => ({
+                  ...prev,
+                  board: b,
+                  classLevel: b === 'ICSE' ? '10' : (b === 'ISC' ? '12' : prev.classLevel),
+                  subjectId: 'ALL',
+                  chapter: 'ALL'
+                }))}
               >
                 {b}
               </button>
@@ -151,17 +158,19 @@ export default function FilterSidebar({
             <span>Class Level</span>
           </label>
           <div className="filter-btn-grid cols-3">
-            <button
-              className={`filter-btn ${filters.classLevel === 'ALL' ? 'active' : ''}`}
-              onClick={() => setFilters(prev => ({ ...prev, classLevel: 'ALL' }))}
-            >
-              All
-            </button>
-            {CLASSES.map(cls => (
+            {getClassesForBoard(filters.board).length > 1 && (
+              <button
+                className={`filter-btn ${filters.classLevel === 'ALL' ? 'active' : ''}`}
+                onClick={() => setFilters(prev => ({ ...prev, classLevel: 'ALL', subjectId: 'ALL', chapter: 'ALL' }))}
+              >
+                All
+              </button>
+            )}
+            {getClassesForBoard(filters.board).map(cls => (
               <button
                 key={cls}
                 className={`filter-btn ${filters.classLevel === cls ? 'active' : ''}`}
-                onClick={() => setFilters(prev => ({ ...prev, classLevel: cls }))}
+                onClick={() => setFilters(prev => ({ ...prev, classLevel: cls, subjectId: 'ALL', chapter: 'ALL' }))}
               >
                 Class {cls}
               </button>

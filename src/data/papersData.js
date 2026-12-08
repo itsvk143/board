@@ -14,13 +14,15 @@ import { auditPaperSyllabus } from './syllabusAuditor.js';
 import { auditAndRepairAllPapers } from './pyqReplacementEngine.js';
 import {
   ICSE_10_SUBJECTS,
+  ISC_12_SUBJECTS,
   getSubjectsForBoardClass,
+  getClassesForBoard,
   CHAPTERS_BY_CLASS_SUBJECT as CATALOG_CHAPTERS
 } from './subjectsCatalog.js';
 
-export { ICSE_10_SUBJECTS, getSubjectsForBoardClass };
+export { ICSE_10_SUBJECTS, ISC_12_SUBJECTS, getSubjectsForBoardClass, getClassesForBoard };
 
-export const BOARDS = ['CBSE', 'ICSE', 'IB'];
+export const BOARDS = ['CBSE', 'ICSE', 'ISC', 'IB'];
 export const CLASSES = ['10', '12'];
 
 export const SUBJECTS_BY_CLASS = {
@@ -364,6 +366,11 @@ export function getChaptersForSubject(classLevel, subjectId) {
 Object.entries(CATALOG_CHAPTERS['10'] || {}).forEach(([k, v]) => {
   if (k.startsWith('icse-') && !CHAPTERS_BY_CLASS_SUBJECT['10'][k]) {
     CHAPTERS_BY_CLASS_SUBJECT['10'][k] = v;
+  }
+});
+Object.entries(CATALOG_CHAPTERS['12'] || {}).forEach(([k, v]) => {
+  if (k.startsWith('isc-') && !CHAPTERS_BY_CLASS_SUBJECT['12'][k]) {
+    CHAPTERS_BY_CLASS_SUBJECT['12'][k] = v;
   }
 });
 

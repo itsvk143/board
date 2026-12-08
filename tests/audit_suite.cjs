@@ -10,13 +10,13 @@ async function runTestSuite() {
   console.log('       LV INSTITUTE BOARD - CLASS-WISE AUDIT TEST SUITE        ');
   console.log('===============================================================');
 
-  const { ALL_PAPERS, BOARDS, CLASSES, SUBJECTS_BY_CLASS, ICSE_10_SUBJECTS, CHAPTERS_BY_CLASS_SUBJECT, getChaptersForSubject, PYQ_AUDIT_REPORT } = await import('../src/data/papersData.js');
+  const { ALL_PAPERS, BOARDS, CLASSES, SUBJECTS_BY_CLASS, ICSE_10_SUBJECTS, ISC_12_SUBJECTS, CHAPTERS_BY_CLASS_SUBJECT, getChaptersForSubject, PYQ_AUDIT_REPORT } = await import('../src/data/papersData.js');
   const { validateQuestion, auditPaper, auditEntireCatalog, FORBIDDEN_CLASS_10_KEYWORDS, FORBIDDEN_CLASS_10_SCIENCE_JARGON, FORBIDDEN_CLASS_10_MATH_JARGON, FORBIDDEN_CLASS_10_SST_JARGON } = await import('../src/data/questionValidator.js');
   const { normalizeQuestionText, areQuestionsNearDuplicate } = await import('../src/data/questionGenerator.js');
   const { VERIFIED_PYQ_BANK } = await import('../src/data/verifiedPyqBank.js');
 
   let passedTests = 0;
-  let totalTests = 41;
+  let totalTests = 42;
 
   // -------------------------------------------------------------
   // Test 1: Class 10 Science Isolation
@@ -95,7 +95,7 @@ async function runTestSuite() {
     });
   });
 
-  if (hasAC && hasEMW && hasOptics && hasSemiconductors && c12PhysPapers.length === 120) {
+  if (hasAC && hasEMW && hasOptics && hasSemiconductors && c12PhysPapers.length === 80) {
     console.log(`  ✓ PASSED: ${c12PhysPapers.length} Class 12 Physics papers contain rigorous, appropriate senior secondary curriculum topics.`);
     passedTests++;
   } else {
@@ -108,7 +108,7 @@ async function runTestSuite() {
   console.log('\n[RUNNING TEST 4] Class 12 Chemistry Conformance...');
   const c12ChemPapers = ALL_PAPERS.filter(p => p.classLevel === '12' && p.subjectId === 'chemistry');
   const chemChapters = CHAPTERS_BY_CLASS_SUBJECT['12']['chemistry'];
-  let chemValid = c12ChemPapers.length === 120;
+  let chemValid = c12ChemPapers.length === 80;
 
   if (chemValid) {
     console.log(`  ✓ PASSED: ${c12ChemPapers.length} Class 12 Chemistry papers verified against official senior curriculum.`);
@@ -125,7 +125,7 @@ async function runTestSuite() {
 
   CLASSES.forEach(cls => {
     const subjs = SUBJECTS_BY_CLASS[cls];
-    const expectedCount = cls === '10' ? 80 : 120;
+    const expectedCount = 80;
     subjs.forEach(s => {
       const papers = ALL_PAPERS.filter(p => p.classLevel === cls && p.subjectId === s.id);
       if (papers.length !== expectedCount) {
@@ -141,31 +141,40 @@ async function runTestSuite() {
       console.error(`Missing papers for ICSE Class 10 ${s.name}: expected 40, got ${papers.length}`);
     }
   });
+  ISC_12_SUBJECTS.forEach(s => {
+    const papers = ALL_PAPERS.filter(p => p.board === 'ISC' && p.classLevel === '12' && p.subjectId === s.id);
+    if (papers.length !== 40) {
+      subjectAuditFailures++;
+      console.error(`Missing papers for ISC Class 12 ${s.name}: expected 40, got ${papers.length}`);
+    }
+  });
 
   if (subjectAuditFailures === 0) {
-    console.log(`  ✓ PASSED: CBSE/IB Class 10 (11 subjects × 80), ICSE Class 10 (17 subjects × 40), and Class 12 (12 subjects × 120) all verified (3,000 papers).`);
+    console.log(`  ✓ PASSED: CBSE/IB (23 subjects × 80), ICSE Class 10 (17 subjects × 40), and ISC Class 12 (13 subjects × 40) all verified (3,040 papers).`);
     passedTests++;
   } else {
     console.error(`  ✗ FAILED: ${subjectAuditFailures} subjects failed paper count check!`);
   }
 
   // -------------------------------------------------------------
-  // Test 6: Board Separation (CBSE, ICSE, IB)
+  // Test 6: Board Separation (CBSE, ICSE, ISC, IB)
   // -------------------------------------------------------------
   console.log('\n[RUNNING TEST 6] Board Separation & Blueprint Conformity...');
   const cbsePapers = ALL_PAPERS.filter(p => p.board === 'CBSE');
   const icsePapers = ALL_PAPERS.filter(p => p.board === 'ICSE');
+  const iscPapers = ALL_PAPERS.filter(p => p.board === 'ISC');
   const ibPapers = ALL_PAPERS.filter(p => p.board === 'IB');
 
   const cbseOk = cbsePapers.length === 920;
-  const icseOk = icsePapers.length === 1160;
+  const icseOk = icsePapers.length === 680;
+  const iscOk = iscPapers.length === 520;
   const ibOk = ibPapers.length === 920;
 
-  if (cbseOk && icseOk && ibOk) {
-    console.log(`  ✓ PASSED: CBSE (920 papers), ICSE (1,160 papers), and IB (920 papers) strictly separated with board blueprints.`);
+  if (cbseOk && icseOk && iscOk && ibOk) {
+    console.log(`  ✓ PASSED: CBSE (920), ICSE (680), ISC (520), and IB (920) strictly separated with board blueprints (3,040 papers).`);
     passedTests++;
   } else {
-    console.error('  ✗ FAILED: Board paper distribution is skewed!');
+    console.error('  ✗ FAILED: Board paper distribution is skewed!', { cbse: cbsePapers.length, icse: icsePapers.length, isc: iscPapers.length, ib: ibPapers.length });
   }
 
   // -------------------------------------------------------------
@@ -286,7 +295,7 @@ async function runTestSuite() {
     totalMappedQuestions += paperSum;
   });
 
-  if (syllabusFailures === 0 && totalMappedQuestions === 76080) {
+  if (syllabusFailures === 0 && totalMappedQuestions === 77240) {
     console.log(`  ✓ PASSED: 100% of 2,640 papers have verified, question-derived syllabus coverage with granular chapter & topic trees (${totalMappedQuestions} questions, ${totalAuditedTopics} topic instances mapped).`);
     passedTests++;
   } else {
@@ -1423,6 +1432,66 @@ async function runTestSuite() {
       icse10MaxOverlap,
       icse10MarkErrors,
       icse10Contam
+    });
+  }
+
+  // -------------------------------------------------------------
+  // Test 42: ISC Class 12 (CISCE 2027) 13-Subject Audit
+  // -------------------------------------------------------------
+  console.log('\n[RUNNING TEST 42] ISC Class 12 (CISCE 2027) 13-Subject Blueprint, Marks & Zero-Duplication Audit...');
+  let isc12TotalPapers = 0;
+  let isc12UniqueTotal = 0;
+  let isc12MaxOverlap = 0;
+  let isc12MarkErrors = 0;
+  let isc12Contam = 0;
+
+  for (const subj of ISC_12_SUBJECTS) {
+    const sPapers = ALL_PAPERS.filter(p => p.board === 'ISC' && p.classLevel === '12' && p.subjectId === subj.id);
+    isc12TotalPapers += sPapers.length;
+    const expectedMarks = subj.externalMarks;
+    const paperSets = [];
+    for (const p of sPapers) {
+      if (p.maxMarks !== expectedMarks) isc12MarkErrors++;
+      const pSet = new Set();
+      for (const sec of p.sections) {
+        for (const q of sec.questions) {
+          const n = normalizeQuestionText(q.questionText);
+          pSet.add(n);
+          const lower = (q.questionText || '').toLowerCase();
+          if (subj.id === 'isc-computer-science' && (lower.includes('python') || lower.includes('dataframe'))) isc12Contam++;
+          if (subj.id === 'isc-english-2' && (lower.includes('flamingo') || lower.includes('vistas'))) isc12Contam++;
+          if (subj.id === 'isc-history' && lower.includes('bricks, beads and bones')) isc12Contam++;
+          if (subj.id === 'isc-political-science' && lower.includes('end of bipolarity')) isc12Contam++;
+        }
+      }
+      paperSets.push(pSet);
+      isc12UniqueTotal += pSet.size;
+    }
+    for (let i = 0; i < paperSets.length; i++) {
+      for (let j = i + 1; j < paperSets.length; j++) {
+        let ov = 0;
+        for (const x of paperSets[i]) if (paperSets[j].has(x)) ov++;
+        if (ov > isc12MaxOverlap) isc12MaxOverlap = ov;
+      }
+    }
+  }
+
+  if (
+    isc12TotalPapers === 520 &&
+    isc12UniqueTotal === 15080 &&
+    isc12MaxOverlap === 0 &&
+    isc12MarkErrors === 0 &&
+    isc12Contam === 0
+  ) {
+    console.log(`  ✓ PASSED: All 13 ISC Class 12 (CISCE 2027) subjects (520 papers, 15,080 unique questions) verified with 0% overlap, accurate 80M/70M external marks, and 0 CBSE contamination.`);
+    passedTests++;
+  } else {
+    console.error(`  ✗ FAILED: ISC Class 12 audit failed!`, {
+      isc12TotalPapers,
+      isc12UniqueTotal,
+      isc12MaxOverlap,
+      isc12MarkErrors,
+      isc12Contam
     });
   }
 

@@ -970,7 +970,12 @@ export const SYLLABUS_MASTER_TOPIC_REGISTRY = {
         'The Salt March of 1930 and Round Table Conferences',
         'Quit India Movement (1942) and the Path to Independence'
       ]
-    }
+    },
+    ...Object.fromEntries(
+      Object.entries(CATALOG_CHAPTERS['12'] || {})
+        .filter(([k]) => k.startsWith('isc-'))
+        .map(([k, chs]) => [k, Object.fromEntries(chs.map(ch => [ch, [ch]]))])
+    )
   }
 };
 

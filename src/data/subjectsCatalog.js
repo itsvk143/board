@@ -3,8 +3,14 @@
  * Zero question banks or paper content imported here.
  */
 
-export const BOARDS = ['CBSE', 'ICSE', 'IB'];
+export const BOARDS = ['CBSE', 'ICSE', 'ISC', 'IB'];
 export const CLASSES = ['10', '12'];
+
+export function getClassesForBoard(board) {
+  if (board === 'ICSE') return ['10'];
+  if (board === 'ISC') return ['12'];
+  return CLASSES;
+}
 
 export const SUBJECTS_BY_CLASS = {
   '10': [
@@ -59,10 +65,29 @@ export const ICSE_10_SUBJECTS = [
   { id: 'icse-home-science', name: 'Home Science', code: '68', group: 'Group III (Section A)', externalMarks: 100, internalMarks: 100, icon: '🏠', textbooks: 'CISCE Class X Home Science' },
 ];
 
+export const ISC_12_SUBJECTS = [
+  { id: 'isc-english-1', name: 'English Language (Paper 1)', code: '801', externalMarks: 80, internalMarks: 20, icon: '📝', textbooks: 'CISCE ISC English Language Paper 1 (Composition, Directed Writing, Proposal, Grammar, Comprehension)' },
+  { id: 'isc-english-2', name: 'Literature in English (Paper 2)', code: '801', externalMarks: 80, internalMarks: 20, icon: '🎭', textbooks: 'Macbeth (Acts III–V), Prism (Short Stories) & Rhapsody (Poems)' },
+  { id: 'isc-physics', name: 'Physics', code: '861', externalMarks: 70, internalMarks: 30, icon: '⚡', textbooks: 'CISCE ISC Class XII Physics (70M Theory + 30M Practical/Project)' },
+  { id: 'isc-chemistry', name: 'Chemistry', code: '862', externalMarks: 70, internalMarks: 30, icon: '🧪', textbooks: 'CISCE ISC Class XII Chemistry (70M Theory + 30M Practical/Project)' },
+  { id: 'isc-biology', name: 'Biology', code: '863', externalMarks: 70, internalMarks: 30, icon: '🧬', textbooks: 'CISCE ISC Class XII Biology (70M Theory + 30M Practical/Project)' },
+  { id: 'isc-mathematics', name: 'Mathematics', code: '860', externalMarks: 80, internalMarks: 20, icon: '∫', textbooks: 'CISCE ISC Class XII Mathematics (Sec A 65M + Sec B/C 15M; Project 20M)' },
+  { id: 'isc-computer-science', name: 'Computer Science', code: '868', externalMarks: 70, internalMarks: 30, icon: '☕', textbooks: 'CISCE ISC Computer Science (Java OOP, Boolean Algebra, Propositional Logic & Data Structures)' },
+  { id: 'isc-economics', name: 'Economics', code: '856', externalMarks: 80, internalMarks: 20, icon: '📈', textbooks: 'CISCE ISC Class XII Economics (Microeconomic Theory & Macroeconomics)' },
+  { id: 'isc-accountancy', name: 'Accountancy', code: '858', externalMarks: 80, internalMarks: 20, icon: '📑', textbooks: 'CISCE ISC Class XII Accountancy (Partnership, Companies, Financial Analysis)' },
+  { id: 'isc-commerce', name: 'Commerce', code: '857', externalMarks: 80, internalMarks: 20, icon: '💼', textbooks: 'CISCE ISC Class XII Commerce (Business Environment, Financing, Management, Marketing)' },
+  { id: 'isc-history', name: 'History', code: '851', externalMarks: 80, internalMarks: 20, icon: '🏺', textbooks: 'CISCE ISC Class XII History (Indian History & World History: Cold War, Decolonisation, Middle East)' },
+  { id: 'isc-political-science', name: 'Political Science', code: '852', externalMarks: 80, internalMarks: 20, icon: '🏛️', textbooks: 'CISCE ISC Class XII Political Science (Forms of Govt, Constitution, Judiciary, Local Self-Govt)' },
+  { id: 'isc-physical-education', name: 'Physical Education', code: '875', externalMarks: 70, internalMarks: 30, icon: '🏃', textbooks: 'CISCE ISC Class XII Physical Education (70M Theory + 30M Practical)' },
+];
+
 export function getSubjectsForBoardClass(board, classLevel) {
   const cKey = String(classLevel) === '12' ? '12' : '10';
-  if (board === 'ICSE' && cKey === '10') {
-    return ICSE_10_SUBJECTS;
+  if (board === 'ICSE') {
+    return cKey === '10' ? ICSE_10_SUBJECTS : [];
+  }
+  if (board === 'ISC') {
+    return cKey === '12' ? ISC_12_SUBJECTS : [];
   }
   return SUBJECTS_BY_CLASS[cKey] || [];
 }
@@ -499,6 +524,120 @@ export const CHAPTERS_BY_CLASS_SUBJECT = {
       'Theme 11: Rebels and the Raj (1857 Revolt and its Representations)',
       'Theme 13: Mahatma Gandhi and the Nationalist Movement',
       'Theme 15: Framing the Constitution (The Beginning of a New Era)'
+    ],
+    // ISC Class 12 (CISCE 2027) Official Chapter Lists
+    'isc-english-1': [
+      'Composition (Descriptive, Narrative, Argumentative, Short Story & Reflective)',
+      'Directed Writing (Article, Book/Film Review, Speech, Report & Statement of Purpose)',
+      'Proposal Writing (Heading, Objectives & List of Measures)',
+      'Functional Grammar (Transformation of Sentences, Prepositions & Phrasal Verbs)',
+      'Unseen Comprehension & Precis (Summary Writing)'
+    ],
+    'isc-english-2': [
+      'Drama: Macbeth (Act III)',
+      'Drama: Macbeth (Act IV)',
+      'Drama: Macbeth (Act V)',
+      'Prose (Prism): Atithi/Guest, The Cookie Lady & There Will Come Soft Rains',
+      'Prose (Prism): Indigo & The Medicine Bag',
+      'Poetry (Rhapsody): Telephone Conversation, Tithonus & Beethoven',
+      'Poetry (Rhapsody): Small Towns and the River & Death Be Not Proud'
+    ],
+    'isc-physics': [
+      'Electrostatics (Coulomb Law, Electric Field, Gauss Theorem & Capacitance)',
+      'Current Electricity (Kirchhoff Laws, Wheatstone Bridge & Potentiometer)',
+      'Magnetic Effects of Current and Magnetism (Biot-Savart, Ampere Law & Moving Coil Galvanometer)',
+      'Electromagnetic Induction and Alternating Currents (LCR, Resonance & Transformer)',
+      'Electromagnetic Waves',
+      'Optics (Ray Optics, Optical Instruments, Huygens Wave Theory, Interference & Diffraction)',
+      'Dual Nature of Radiation and Matter',
+      'Atoms and Nuclei (Bohr Model, Binding Energy, Fission & Fusion)',
+      'Electronic Devices (Semiconductors, p-n Junction, Rectifiers & Logic Gates)'
+    ],
+    'isc-chemistry': [
+      'Solutions (Raoult Law, Colligative Properties & van t Hoff Factor)',
+      'Electrochemistry (Nernst Equation, Kohlrausch Law & Batteries)',
+      'Chemical Kinetics (Rate Law, Order, Integrated Equations & Arrhenius Equation)',
+      'd- and f-Block Elements (Transition Metals, KMnO4, K2Cr2O7 & Lanthanoids)',
+      'Coordination Compounds (IUPAC, Werner Theory, VBT & Crystal Field Theory)',
+      'Haloalkanes and Haloarenes (SN1/SN2 & Elimination)',
+      'Alcohols, Phenols and Ethers',
+      'Aldehydes, Ketones and Carboxylic Acids',
+      'Organic Compounds Containing Nitrogen (Amines & Diazonium Salts)',
+      'Biomolecules (Carbohydrates, Proteins, Enzymes, Vitamins & Nucleic Acids)'
+    ],
+    'isc-biology': [
+      'Sexual Reproduction in Flowering Plants & Human Reproduction',
+      'Reproductive Health',
+      'Molecular Inheritance & Principles of Variation (Mendel, Linkage, DNA Replication, Lac Operon)',
+      'Evolution (Origin of Life, Hardy-Weinberg Principle & Human Evolution)',
+      'Human Health and Diseases (Immunity, AIDS, Cancer & Microbes in Human Welfare)',
+      'Biotechnology: Principles, Processes and Applications (rDNA, PCR, Bt Crops)',
+      'Organisms and Populations, Ecosystem & Biodiversity Conservation'
+    ],
+    'isc-mathematics': [
+      'Section A: Relations, Functions & Inverse Trigonometric Functions',
+      'Section A: Matrices & Determinants',
+      'Section A: Continuity, Differentiability & Applications of Derivatives',
+      'Section A: Integrals & Differential Equations',
+      'Section A: Probability (Bayes Theorem & Random Variables)',
+      'Section B: Vectors & Three-Dimensional Geometry (Lines & Planes)',
+      'Section C: Application of Calculus in Commerce, Linear Regression & Linear Programming'
+    ],
+    'isc-computer-science': [
+      'Boolean Algebra (Laws, De Morgan Theorems, SOP/POS & Karnaugh Maps)',
+      'Computer Hardware (Logic Gates, Half/Full Adders, Encoders, Decoders & Multiplexers)',
+      'Propositional Logic & Truth Tables',
+      'Java Implementation of Algorithms & Recursion',
+      'Object-Oriented Programming in Java: Inheritance, Polymorphism & Interfaces',
+      'Data Structures (Stacks, Queues, Linked Lists, Binary Trees & Complexity)'
+    ],
+    'isc-economics': [
+      'Microeconomic Theory: Demand, Elasticity of Demand & Consumer Equilibrium',
+      'Microeconomic Theory: Laws of Returns, Cost, Revenue & Producer Equilibrium',
+      'Forms of Market & Price Determination under Perfect Competition',
+      'Theory of Income and Employment (Keynesian AD-AS & Multiplier)',
+      'Money and Banking (Commercial Banks & Central Bank RBI)',
+      'Balance of Payments, Foreign Exchange Rate & Public Finance (Fiscal Policy)',
+      'National Income Aggregates (GDP, GNP, Circular Flow & Measurement)'
+    ],
+    'isc-accountancy': [
+      'Section A: Accounting for Partnership Firms (Fundamentals, Goodwill & Reconstitution)',
+      'Section A: Dissolution of Partnership Firm',
+      'Section A: Joint Stock Company Accounts (Issue & Forfeiture of Shares)',
+      'Section A: Issue and Redemption of Debentures',
+      'Section A: Financial Statements of Companies (Schedule III)',
+      'Section B: Financial Statement Analysis, Comparative/Common Size & Accounting Ratios',
+      'Section B: Cash Flow Statement (AS-3 Revised)'
+    ],
+    'isc-commerce': [
+      'Business Environment (Dimensions & SWOT Analysis)',
+      'Financing: Capital Structure, Sources of Finance (Shares, Debentures, Loans) & Banking (RTGS/NEFT/UPI)',
+      'Management: Meaning, Principles (Fayol & Taylor) & Functions (POSDC)',
+      'Marketing: Concept, Marketing Mix (4 Ps), Branding, Labelling & Packaging',
+      'Consumer Protection Act 2019 & Consumer Rights'
+    ],
+    'isc-history': [
+      'Section A (Indian History): Towards Independence and Partition (1939–1947)',
+      'Section A (Indian History): Establishment & Consolidation of Indian Democracy (1947–1966)',
+      'Section A (Indian History): Changing Face of Indian Democracy (1966–1986) & Movements',
+      'Section B (World History): World War II (1939–1945) & Cold War (1945–1991)',
+      'Section B (World History): De-Colonisation in Asia (China) and Africa (Ghana, Kenya)',
+      'Section B (World History): Middle East (Israeli-Palestinian Conflict 1916–1993) & Protest Movements'
+    ],
+    'isc-political-science': [
+      'Forms of Government (Totalitarian, Authoritarian & Democratic; Unitary & Federal)',
+      'Constitution (Meaning, Types & Amendment Procedures) & Franchise/Representation',
+      'Organs of Government: The Legislature (Parliament) & The Executive (President, PM)',
+      'Organs of Government: The Judiciary (Supreme Court, Judicial Review & Activism)',
+      'Indian Democracy: Local Self-Government (73rd & 74th Amendments)',
+      'Challenges Faced by Indian Democracy (Caste, Communalism & Regionalism)'
+    ],
+    'isc-physical-education': [
+      'Section A: Sociological Aspects of Physical Education',
+      'Section A: Training Methods (Isometric, Isotonic, Isokinetic, Circuit & Fartlek)',
+      'Section A: Career Aspects in Physical Education & Competitions/Tournaments',
+      'Section A: Health Education, Sports Injuries & First Aid',
+      'Section B: Rules, Skills & Techniques of Major Games (Cricket, Football, Basketball, Athletics)'
     ]
   }
 };

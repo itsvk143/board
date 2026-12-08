@@ -360,7 +360,10 @@ export const VALID_CHAPTERS = {
       'Theme 11: Rebels and the Raj (1857 Revolt and its Representations)',
       'Theme 13: Mahatma Gandhi and the Nationalist Movement',
       'Theme 15: Framing the Constitution (The Beginning of a New Era)'
-    ]
+    ],
+    ...Object.fromEntries(
+      Object.entries(CATALOG_CHAPTERS['12'] || {}).filter(([k]) => k.startsWith('isc-'))
+    )
   }
 };
 

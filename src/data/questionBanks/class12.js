@@ -8,6 +8,19 @@ import { CLASS_12_PE_BANK } from './class12PeBank.js';
 import { CLASS_12_ECO_BANK } from './class12EcoBank.js';
 import { CLASS_12_ACC_BANK } from './class12AccBank.js';
 import { CLASS_12_BST_BANK } from './class12BstBank.js';
+import { ISC_12_ENG_LANG_BANK } from './isc12/englishLanguage.js';
+import { ISC_12_ENG_LIT_BANK } from './isc12/literatureInEnglish.js';
+import { ISC_12_PHYSICS_BANK } from './isc12/physics.js';
+import { ISC_12_CHEMISTRY_BANK } from './isc12/chemistry.js';
+import { ISC_12_BIOLOGY_BANK } from './isc12/biology.js';
+import { ISC_12_MATH_BANK } from './isc12/mathematics.js';
+import { ISC_12_CS_BANK } from './isc12/computerScience.js';
+import { ISC_12_ECONOMICS_BANK } from './isc12/economics.js';
+import { ISC_12_ACCOUNTANCY_BANK } from './isc12/accountancy.js';
+import { ISC_12_COMMERCE_BANK } from './isc12/commerce.js';
+import { ISC_12_HISTORY_BANK } from './isc12/history.js';
+import { ISC_12_POL_SCI_BANK } from './isc12/politicalScience.js';
+import { ISC_12_PE_BANK } from './isc12/physicalEducation.js';
 
 /**
  * Class 12 Authentic Question Bank Repository
@@ -45,6 +58,21 @@ export const CLASS_12_QUESTIONS = {
 
   // 10. CLASS 12 PHYSICAL EDUCATION (048)
   'physical-education': CLASS_12_PE_BANK,
+
+  // 10b. ISC CLASS 12 (CISCE 2027) Dedicated Question Banks
+  'isc-english-1': ISC_12_ENG_LANG_BANK,
+  'isc-english-2': ISC_12_ENG_LIT_BANK,
+  'isc-physics': ISC_12_PHYSICS_BANK,
+  'isc-chemistry': ISC_12_CHEMISTRY_BANK,
+  'isc-biology': ISC_12_BIOLOGY_BANK,
+  'isc-mathematics': ISC_12_MATH_BANK,
+  'isc-computer-science': ISC_12_CS_BANK,
+  'isc-economics': ISC_12_ECONOMICS_BANK,
+  'isc-accountancy': ISC_12_ACCOUNTANCY_BANK,
+  'isc-commerce': ISC_12_COMMERCE_BANK,
+  'isc-history': ISC_12_HISTORY_BANK,
+  'isc-political-science': ISC_12_POL_SCI_BANK,
+  'isc-physical-education': ISC_12_PE_BANK,
 
   // 11. CLASS 12 POLITICAL SCIENCE
   'political-science': {

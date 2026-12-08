@@ -1023,6 +1023,43 @@ export const BLUEPRINT_2026 = {
     }
   },
 
+  ISC: {
+    '12-80-20': {
+      name: 'ISC Class 12 (CISCE 2027) Theory 80M + Project 20M Blueprint',
+      board: 'ISC',
+      classLevel: '12',
+      totalQuestions: 29,
+      maxMarks: 80,
+      internalMarks: 20,
+      durationMinutes: 180,
+      competencyPercent: 50,
+      instructionsSummary: 'External Theory: 80 Marks (3 Hours) | Internal Project Assessment: 20 Marks. Sections A (16M), B (20M), C (24M), D (20M).',
+      sections: [
+        { sectionId: 'A', title: 'Section A (Compulsory Objective & Very Short — 16 Marks)', instructions: 'Questions 1 to 14 are compulsory objective and very short questions.', questionCount: 14, totalMarks: 16, qRange: [1, 14] },
+        { sectionId: 'B', title: 'Section B (Short Answer — 20 Marks)', instructions: 'Questions 15 to 19 carry short structured problems.', questionCount: 5, marksPerQ: 4, totalMarks: 20, qRange: [15, 19] },
+        { sectionId: 'C', title: 'Section C (Structured Answer — 24 Marks)', instructions: 'Questions 20 to 26 carry analytical structured questions.', questionCount: 7, totalMarks: 24, qRange: [20, 26] },
+        { sectionId: 'D', title: 'Section D (Long Answer & Case/Extract Analysis — 20 Marks)', instructions: 'Questions 27 to 29 carry extended analytical sub-parts.', questionCount: 3, totalMarks: 20, qRange: [27, 29] }
+      ]
+    },
+    '12-70-30': {
+      name: 'ISC Class 12 (CISCE 2027) Theory 70M + Practical 30M Blueprint',
+      board: 'ISC',
+      classLevel: '12',
+      totalQuestions: 29,
+      maxMarks: 70,
+      internalMarks: 30,
+      durationMinutes: 180,
+      competencyPercent: 50,
+      instructionsSummary: 'External Theory: 70 Marks (3 Hours) | Practical Examination + Project + File: 30 Marks.',
+      sections: [
+        { sectionId: 'A', title: 'Section A (Compulsory Objective & Very Short — 16 Marks)', instructions: 'Questions 1 to 14 are compulsory objective and very short questions.', questionCount: 14, totalMarks: 16, qRange: [1, 14] },
+        { sectionId: 'B', title: 'Section B (Short Answer — 10 Marks)', instructions: 'Questions 15 to 19 carry 2 marks each.', questionCount: 5, marksPerQ: 2, totalMarks: 10, qRange: [15, 19] },
+        { sectionId: 'C', title: 'Section C (Structured Answer — 21 Marks)', instructions: 'Questions 20 to 26 carry 3 marks each.', questionCount: 7, marksPerQ: 3, totalMarks: 21, qRange: [20, 26] },
+        { sectionId: 'D', title: 'Section D (Long Answer & Case Analysis — 23 Marks)', instructions: 'Questions 27 to 29 carry comprehensive analytical sub-parts.', questionCount: 3, totalMarks: 23, qRange: [27, 29] }
+      ]
+    }
+  },
+
   IB: {
     '10': {
       name: 'IB MYP eAssessment 2027 Blueprint',
@@ -1119,6 +1156,18 @@ export function getBlueprint(board, classLevel, subjectId) {
       return BLUEPRINT_2026.CBSE['12-math'];
     }
     return BLUEPRINT_2026.CBSE['12-science'];
+  }
+  if (board === 'ISC') {
+    if ([
+      'isc-physics',
+      'isc-chemistry',
+      'isc-biology',
+      'isc-computer-science',
+      'isc-physical-education'
+    ].includes(subjectId)) {
+      return BLUEPRINT_2026.ISC['12-70-30'];
+    }
+    return BLUEPRINT_2026.ISC['12-80-20'];
   }
   if (board === 'ICSE') {
     if (String(classLevel) === '10') {

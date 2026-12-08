@@ -30,7 +30,7 @@ export default function Navbar({
               <span className="brand-badge">v2.4</span>
             </div>
             <div className="brand-subtitle">
-              Comprehensive Question Paper Library • CBSE • ICSE • IB
+              Comprehensive Question Paper Library • CBSE • ICSE • ISC • IB
             </div>
           </div>
         </div>
@@ -60,11 +60,17 @@ export default function Navbar({
         <div className="navbar-actions">
           {/* Quick Board Filters */}
           <div className="board-pill-group">
-            {['CBSE', 'ICSE', 'IB'].map((b) => (
+            {['CBSE', 'ICSE', 'ISC', 'IB'].map((b) => (
               <button
                 key={b}
                 className={`board-pill ${filters.board === b ? 'active' : ''}`}
-                onClick={() => setFilters(prev => ({ ...prev, board: b }))}
+                onClick={() => setFilters(prev => ({
+                  ...prev,
+                  board: b,
+                  classLevel: b === 'ICSE' ? '10' : (b === 'ISC' ? '12' : prev.classLevel),
+                  subjectId: 'ALL',
+                  chapter: 'ALL'
+                }))}
               >
                 {b}
               </button>
@@ -73,7 +79,7 @@ export default function Navbar({
 
           {/* Quick Class Selection (Compact & placed near Board Selection) */}
           <div className="board-pill-group class-pill-group">
-            {['10', '12'].map((c) => (
+            {(filters.board === 'ICSE' ? ['10'] : (filters.board === 'ISC' ? ['12'] : ['10', '12'])).map((c) => (
               <button
                 key={c}
                 className={`board-pill ${filters.classLevel === c ? 'active' : ''}`}

@@ -17,6 +17,7 @@ export default function SubjectDirectory({
   filters,
   setFilters,
   onSelectSubjectAndClass,
+  metadataPapers = [],
 }) {
 
 
@@ -71,7 +72,7 @@ export default function SubjectDirectory({
                   <span className="class-group-count">{subjects.length} Subjects Available</span>
                 </div>
                 <div className="class-group-note">
-                  CBSE • ICSE • IB Standards
+                  CBSE • ICSE • ISC • IB Standards
                 </div>
               </div>
 
@@ -79,6 +80,13 @@ export default function SubjectDirectory({
                 {subjects.map((subj) => {
                   const isSelected =
                     filters.classLevel === cls && filters.subjectId === subj.id;
+                  const matchingPapers = metadataPapers.filter(
+                    p => p.board === filters.board && String(p.classLevel) === String(cls) && p.subjectId === subj.id
+                  );
+                  const totalCount = matchingPapers.length || 40;
+                  const practiceCount = matchingPapers.length ? matchingPapers.filter(p => p.tier === 'practice').length : 20;
+                  const modelCount = matchingPapers.length ? matchingPapers.filter(p => p.tier === 'model').length : 10;
+                  const pyqCount = matchingPapers.length ? matchingPapers.filter(p => p.tier === 'pyq').length : 10;
 
                   return (
                     <div
@@ -92,7 +100,9 @@ export default function SubjectDirectory({
                           {subj.icon}
                         </div>
                         <div className="subj-top-badges">
-                          <span className="subj-class-badge">Class {cls}</span>
+                          <span className="subj-class-badge">
+                            {filters.board} Class {cls}{subj.code ? ` · Code ${subj.code}` : ''}
+                          </span>
                           {isSelected && (
                             <span className="subj-active-badge">
                               <Check size={12} /> Active Filter
@@ -105,21 +115,21 @@ export default function SubjectDirectory({
                       <div className="subj-card-body">
                         <h3 className="subj-card-name">{subj.name}</h3>
                         <div className="subj-papers-meta">
-                          <strong>40 Question Papers</strong> per Board
+                          <strong>{totalCount} Question Papers</strong> ({filters.board} {cls}th)
                         </div>
 
                         {/* 3-Tier Breakdown Badges */}
                         <div className="subj-tier-breakdown">
-                          <span className="tier-pill-mini practice">20 Practice</span>
-                          <span className="tier-pill-mini model">10 Model</span>
-                          <span className="tier-pill-mini pyq">10 PYQs</span>
+                          <span className="tier-pill-mini practice">{practiceCount} Practice</span>
+                          <span className="tier-pill-mini model">{modelCount} Model</span>
+                          <span className="tier-pill-mini pyq">{pyqCount} PYQs</span>
                         </div>
                       </div>
 
                       {/* Card Footer Button */}
                       <div className="subj-card-footer">
                         <span className="subj-explore-text">
-                          {isSelected ? 'Viewing Papers Below' : 'Explore 40 Papers'}
+                          {isSelected ? 'Viewing Papers Below' : `Explore ${totalCount} Papers`}
                         </span>
                         <ArrowRight size={15} className="subj-arrow-icon" />
                       </div>
