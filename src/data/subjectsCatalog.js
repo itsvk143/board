@@ -15,9 +15,10 @@ export const SUBJECTS_BY_CLASS = {
     { id: 'english-101', name: 'English Communicative', code: '101', icon: '🗣️', textbooks: 'Interact in English' },
     { id: 'hindi-a', name: 'Hindi Course A', code: '002', icon: '✍️', textbooks: 'Kshitij & Kritika' },
     { id: 'hindi-b', name: 'Hindi Course B', code: '085', icon: '📖', textbooks: 'Sparsh & Sanchayan' },
-    { id: 'computer-applications', name: 'Computer Applications & IT', icon: '💻' },
-    { id: 'artificial-intelligence', name: 'Artificial Intelligence', icon: '🤖' },
-    { id: 'sanskrit', name: 'Sanskrit', icon: '📜' },
+    { id: 'computer-applications', name: 'Computer Applications', code: '165', icon: '💻' },
+    { id: 'information-technology', name: 'Information Technology', code: '402', icon: '🖥️' },
+    { id: 'artificial-intelligence', name: 'Artificial Intelligence', code: '417', icon: '🤖' },
+    { id: 'sanskrit', name: 'Sanskrit', code: '122', icon: '📜' },
   ],
   '12': [
     { id: 'physics', name: 'Physics', icon: '⚡' },
@@ -34,6 +35,37 @@ export const SUBJECTS_BY_CLASS = {
     { id: 'history', name: 'History', icon: '🏺' },
   ],
 };
+
+export const ICSE_10_SUBJECTS = [
+  // Group I — Compulsory Subjects (80 External + 20 Internal)
+  { id: 'icse-english-1', name: 'English Language (Paper 1)', code: '01-1', group: 'Group I', externalMarks: 80, internalMarks: 20, icon: '📝', textbooks: 'CISCE English Language Paper 1' },
+  { id: 'icse-english-2', name: 'Literature in English (Paper 2)', code: '01-2', group: 'Group I', externalMarks: 80, internalMarks: 20, icon: '🎭', textbooks: 'Julius Caesar (Acts III–V) & Treasure Chest' },
+  { id: 'icse-hindi', name: 'Hindi (Second Language)', code: '05', group: 'Group I', externalMarks: 80, internalMarks: 20, icon: '✍️', textbooks: 'Sahitya Sagar & Ekanki Sanchay' },
+  { id: 'icse-history-civics', name: 'History & Civics (HCG Paper 1)', code: '50-1', group: 'Group I', externalMarks: 80, internalMarks: 20, icon: '🏛️', textbooks: 'CISCE History & Civics' },
+  { id: 'icse-geography', name: 'Geography (HCG Paper 2)', code: '50-2', group: 'Group I', externalMarks: 80, internalMarks: 20, icon: '🗺️', textbooks: 'Survey of India Topo Maps & Geography of India' },
+  // Group II — Elective Subjects (80 External + 20 Internal)
+  { id: 'icse-mathematics', name: 'Mathematics', code: '51', group: 'Group II', externalMarks: 80, internalMarks: 20, icon: '📐', textbooks: 'CISCE Class X Mathematics' },
+  { id: 'icse-physics', name: 'Physics (Science Paper 1)', code: '52-1', group: 'Group II', externalMarks: 80, internalMarks: 20, icon: '⚡', textbooks: 'CISCE Class X Physics' },
+  { id: 'icse-chemistry', name: 'Chemistry (Science Paper 2)', code: '52-2', group: 'Group II', externalMarks: 80, internalMarks: 20, icon: '🧪', textbooks: 'CISCE Class X Chemistry' },
+  { id: 'icse-biology', name: 'Biology (Science Paper 3)', code: '52-3', group: 'Group II', externalMarks: 80, internalMarks: 20, icon: '🧬', textbooks: 'CISCE Class X Biology' },
+  { id: 'icse-economics', name: 'Economics', code: '64', group: 'Group II', externalMarks: 80, internalMarks: 20, icon: '📈', textbooks: 'CISCE Class X Economics' },
+  { id: 'icse-commercial-studies', name: 'Commercial Studies', code: '63', group: 'Group II', externalMarks: 80, internalMarks: 20, icon: '💼', textbooks: 'CISCE Class X Commercial Studies' },
+  // Group III — Section A & Section B Flagships (100 External + 100 Internal, scaled 50:50)
+  { id: 'icse-computer-applications', name: 'Computer Applications (Java)', code: '86', group: 'Group III (Section A)', externalMarks: 100, internalMarks: 100, icon: '☕', textbooks: 'Object-Oriented Programming in Java (BlueJ)' },
+  { id: 'icse-robotics-ai', name: 'Robotics & Artificial Intelligence', code: '66', group: 'Group III (Section B - Vocational)', externalMarks: 100, internalMarks: 100, icon: '🤖', textbooks: 'CISCE Robotics & AI (Sensors, Tinkercad, Python)' },
+  { id: 'icse-economic-applications', name: 'Economic Applications', code: '87', group: 'Group III (Section A)', externalMarks: 100, internalMarks: 100, icon: '💹', textbooks: 'CISCE Class X Economic Applications' },
+  { id: 'icse-commercial-applications', name: 'Commercial Applications', code: '88', group: 'Group III (Section A)', externalMarks: 100, internalMarks: 100, icon: '🏪', textbooks: 'CISCE Class X Commercial Applications' },
+  { id: 'icse-physical-education', name: 'Physical Education', code: '72', group: 'Group III (Section A)', externalMarks: 100, internalMarks: 100, icon: '🏃', textbooks: 'CISCE Class X Physical Education' },
+  { id: 'icse-home-science', name: 'Home Science', code: '68', group: 'Group III (Section A)', externalMarks: 100, internalMarks: 100, icon: '🏠', textbooks: 'CISCE Class X Home Science' },
+];
+
+export function getSubjectsForBoardClass(board, classLevel) {
+  const cKey = String(classLevel) === '12' ? '12' : '10';
+  if (board === 'ICSE' && cKey === '10') {
+    return ICSE_10_SUBJECTS;
+  }
+  return SUBJECTS_BY_CLASS[cKey] || [];
+}
 
 export const YEARS = ['2027', '2026', '2025', '2024', '2023', '2022', '2021', '2020'];
 export const DIFFICULTIES = ['Easy', 'Medium', 'Hard'];
@@ -179,6 +211,154 @@ export const CHAPTERS_BY_CLASS_SUBJECT = {
       'प्रत्ययाः (क्त, क्तवतु, मतुप्, ठक्, त्व, तल्, टाप्)',
       'शब्दरूपाणि व धातुरूपाणि (सर्वलकारेषु रूपाणि)',
       'अपठित-अवबोधनम्, पत्रलेखनम् व चित्रवर्णनम्'
+    ],
+    // ICSE Class 10 (2027) Official CISCE Chapter Lists
+    'icse-english-1': [
+      'Composition (Descriptive, Narrative, Argumentative, Story & Picture)',
+      'Letter Writing (Formal & Informal)',
+      'Notice and Email Writing',
+      'Unseen Comprehension & Precis (Summary Writing)',
+      'Functional Grammar (Tenses, Prepositions, Synthesis & Transformation)'
+    ],
+    'icse-english-2': [
+      'Drama: Julius Caesar (Act III)',
+      'Drama: Julius Caesar (Act IV)',
+      'Drama: Julius Caesar (Act V)',
+      'Prose (Treasure Chest): With the Photographer & The Elevator',
+      'Prose (Treasure Chest): The Girl Who Can & The Pedestrian',
+      'Prose (Treasure Chest): The Last Lesson',
+      'Poetry (Treasure Chest): Haunted Houses & The Glove and the Lions',
+      'Poetry (Treasure Chest): When Great Trees Fall & A Considerable Speck',
+      'Poetry (Treasure Chest): The Power of Music'
+    ],
+    'icse-hindi': [
+      'व्याकरण एवं रचना (प्रस्ताव, पत्र, अपठित गद्यांश, मुहावरे, वाक्य परिवर्तन)',
+      'साहित्य सागर — गद्य (बात अठन्नी की, काकी, महायज्ञ का पुरस्कार, नेताजी का चश्मा)',
+      'साहित्य सागर — पद्य (साखी, गिरिधर की कुंडलियाँ, स्वर्ग बना सकते हैं, विनय के पद)',
+      'एकांकी संचय (संस्कार और भावना, बहू की विदा, मातृभूमि का मान, महाभारत की एक साँझ)'
+    ],
+    'icse-history-civics': [
+      'The Union Legislature (Lok Sabha & Rajya Sabha)',
+      'The Union Executive (President, Prime Minister & Council of Ministers)',
+      'The Judiciary (Supreme Court, High Courts & Subordinate Courts)',
+      'The Indian National Movement (1857–1917): First War, Early & Assertive Nationalists',
+      'Mass Phase of the National Movement (1915–1947): Gandhi, INA & Independence',
+      'The Contemporary World: First & Second World Wars, Rise of Dictatorships',
+      'United Nations (Agencies & Objectives) and Non-Aligned Movement (NAM)'
+    ],
+    'icse-geography': [
+      'Interpretation of Topographical Maps (Grid Reference, Scale, Contours, Drainage)',
+      'Map of India (Mountains, Rivers, Soils, Winds, Cities & Minerals)',
+      'Climate of India (Monsoons & Seasons)',
+      'Soil Resources and Natural Vegetation of India',
+      'Water Resources and Irrigation',
+      'Mineral & Energy Resources (Conventional & Non-Conventional)',
+      'Agriculture in India (Food Crops & Cash Crops)',
+      'Manufacturing Industries (Agro-Based & Mineral-Based)',
+      'Transport and Waste Management'
+    ],
+    'icse-mathematics': [
+      'Goods and Services Tax (GST), Banking (Recurring Deposit) & Shares and Dividends',
+      'Linear Inequations & Quadratic Equations in One Variable',
+      'Ratio and Proportion, Factorisation (Remainder & Factor Theorems)',
+      'Matrices & Arithmetic and Geometric Progressions (AP & GP)',
+      'Coordinate Geometry (Reflection, Section & Mid-Point Formula, Equation of a Line)',
+      'Geometry: Similarity, Loci & Circles (Angle, Cyclic & Tangent Properties)',
+      'Mensuration: Cylinder, Cone and Sphere',
+      'Trigonometry (Identities, Heights and Distances)',
+      'Statistics (Histograms, Ogives, Mean, Median, Mode) & Probability'
+    ],
+    'icse-physics': [
+      'Force, Work, Power and Energy (Moments, Equilibrium, Machines & Conservation)',
+      'Light: Refraction at Plane Surfaces, Total Internal Reflection & Lenses',
+      'Spectrum and Electromagnetic Spectrum',
+      'Sound: Echoes, Natural, Damped & Forced Vibrations, Resonance',
+      'Current Electricity and Household Circuits',
+      'Electromagnetism (Magnetic Effect, DC Motor, Electromagnetic Induction & Transformer)',
+      'Calorimetry (Specific Heat Capacity & Latent Heat)',
+      'Modern Physics: Radioactivity & Nuclear Energy'
+    ],
+    'icse-chemistry': [
+      'Periodic Table, Periodic Properties and Variations of Properties',
+      'Chemical Bonding (Electrovalent, Covalent & Coordinate)',
+      'Acids, Bases and Salts & Analytical Chemistry (NaOH & NH4OH Tests)',
+      'Mole Concept and Stoichiometry (Gay-Lussac Law, Avogadro Law, Empirical Formula)',
+      'Electrolysis (Preferential Discharge, Electroplating & Refining)',
+      'Metallurgy (Extraction of Aluminium & Alloys)',
+      'Study of Compounds: HCl, Ammonia (NH3), Nitric Acid (HNO3) & Sulphuric Acid (H2SO4)',
+      'Organic Chemistry (IUPAC Nomenclature, Alkanes, Alkenes, Alkynes, Alcohols & Carboxylic Acids)'
+    ],
+    'icse-biology': [
+      'Basic Biology: Cell Cycle, Mitosis, Meiosis, Chromosomes & Genetics',
+      'Plant Physiology: Absorption by Roots, Transpiration & Photosynthesis',
+      'Chemical Coordination in Plants (Plant Hormones)',
+      'Human Anatomy: Circulatory System & Excretory System',
+      'Human Anatomy: Nervous System, Sense Organs & Endocrine System',
+      'Human Reproductive System',
+      'Population Growth, Human Evolution & Pollution Control'
+    ],
+    'icse-economics': [
+      'The Productive Mechanism (Factors of Production: Land, Labour, Capital, Entrepreneur)',
+      'Theory of Demand and Elasticity of Demand',
+      'Theory of Supply and Market Structures',
+      'Meaning and Functions of Money & Inflation',
+      'Commercial Banks and Central Bank (RBI)',
+      'Public Finance (Public Revenue, Taxes, Public Expenditure & Debt)',
+      'Consumer Awareness and Rights'
+    ],
+    'icse-commercial-studies': [
+      'Stakeholders in Commercial Organisations',
+      'Marketing and Sales (Product, Pricing, Advertising & Consumer Protection)',
+      'Finance and Accounting (Capital & Revenue, Final Accounts, Costs & Budgeting)',
+      'Human Resources (Recruitment, Selection, Training & Industrial Relations)',
+      'Logistics (Transportation, Warehousing & Insurance)',
+      'Banking, E-Commerce & Government Initiatives'
+    ],
+    'icse-computer-applications': [
+      'Revision of Class IX Java Syllabus (OOP Principles, Tokens, Conditionals & Loops)',
+      'Class as the Basis of All Computation (Objects, Access Specifiers & Composite Types)',
+      'User-Defined Methods (Pure/Impure, Call by Value/Reference & Overloading)',
+      'Constructors (Default, Parameterized & Constructor Overloading)',
+      'Library Classes (Wrapper Classes, Autoboxing, Unboxing & Math Methods)',
+      'Encapsulation and Scope of Variables',
+      'Arrays (Single-Dimensional, Linear/Binary Search, Bubble/Selection Sort)',
+      'String Handling (String Class Methods & Manipulation)'
+    ],
+    'icse-robotics-ai': [
+      'Introduction to Robotics & Evolution of Robots',
+      'Robotic Subsystems: Mechanical, Electrical (Sensors: IR, Ultrasonic) & Actuators',
+      'Microcontrollers, Tinkercad Simulation & Embedded Control',
+      'Introduction to Artificial Intelligence & Machine Learning Foundations',
+      'Python Programming for Robotics & AI (Lists, Loops, Functions & Libraries)',
+      'AI Project Cycle, Data Visualization & Ethics in Robotics/AI'
+    ],
+    'icse-economic-applications': [
+      'Demand and Supply: Basic Concepts & Elasticity',
+      'Factors of Production (Land, Labour, Capital, Entrepreneur)',
+      'Alternative Market Structures (Perfect Competition, Monopoly, Monopolistic, Oligopoly)',
+      'The State and Economic Development (Public Sector & Privatisation)',
+      'Money and Banking (Commercial Banks & Central Bank)'
+    ],
+    'icse-commercial-applications': [
+      'Understanding the Basics of Markets and Marketing Mix (4 Ps)',
+      'Advertising, Sales Promotion and Brand Building',
+      'Accounting Books and Financial Statements (Receipts & Payments, Income & Expenditure)',
+      'Banking Transactions and Non-Banking Financial Institutions',
+      'Human Resource Management, Public Relations & Environmental Ethics'
+    ],
+    'icse-physical-education': [
+      'Human Growth and Development',
+      'Physical Education, Physical Fitness and Body Types',
+      'Sports Training (Principles, Warm-up, Conditioning & Cooling Down)',
+      'Safety in Sports and First Aid for Common Sports Injuries',
+      'Rules, Skills and Terminology of Major Games (Cricket, Football, Basketball, Badminton)'
+    ],
+    'icse-home-science': [
+      'Budgeting, Savings and Consumer Education',
+      'Human Growth and Development (Middle Childhood & Adolescence)',
+      'Meal Planning and Balanced Nutrition for Different Age Groups',
+      'Food Preservation, Storage and Kitchen Hygiene',
+      'Textiles, Fabric Selection, Laundering and Stain Removal'
     ]
   },
   '12': {

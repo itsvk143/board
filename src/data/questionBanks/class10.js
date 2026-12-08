@@ -9,6 +9,23 @@ import { CLASS_10_CA_BANK } from './class10CaBank.js';
 import { CLASS_10_IT_BANK } from './class10ItBank.js';
 import { CLASS_10_AI_BANK } from './class10AiBank.js';
 import { CLASS_10_SKT_BANK } from './class10SktBank.js';
+import { ICSE_10_ENG_LANG_BANK } from './icse10EngLangBank.js';
+import { ICSE_10_ENG_LIT_BANK } from './icse10EngLitBank.js';
+import { ICSE_10_HINDI_BANK } from './icse10HindiBank.js';
+import { ICSE_10_HCG1_BANK } from './icse10Hcg1Bank.js';
+import { ICSE_10_HCG2_BANK } from './icse10Hcg2Bank.js';
+import { ICSE_10_MATH_BANK } from './icse10MathBank.js';
+import { ICSE_10_PHYSICS_BANK } from './icse10PhysicsBank.js';
+import { ICSE_10_CHEMISTRY_BANK } from './icse10ChemistryBank.js';
+import { ICSE_10_BIOLOGY_BANK } from './icse10BiologyBank.js';
+import { ICSE_10_ECONOMICS_BANK } from './icse10EconomicsBank.js';
+import { ICSE_10_COMMERCIAL_STUDIES_BANK } from './icse10CommercialStudiesBank.js';
+import { ICSE_10_COMPUTER_APP_BANK } from './icse10ComputerAppBank.js';
+import { ICSE_10_ROBOTICS_AI_BANK } from './icse10RoboticsAiBank.js';
+import { ICSE_10_ECONOMIC_APP_BANK } from './icse10EconomicAppBank.js';
+import { ICSE_10_COMMERCIAL_APP_BANK } from './icse10CommercialAppBank.js';
+import { ICSE_10_PE_BANK } from './icse10PeBank.js';
+import { ICSE_10_HOME_SCIENCE_BANK } from './icse10HomeScienceBank.js';
 /**
  * Class 10 Authentic Question Bank Repository
  * LV Institute Board Examination System
@@ -47,5 +64,24 @@ export const CLASS_10_QUESTIONS = {
   'english-184': CLASS_10_ENGLISH_184_BANK,
   'english-101': CLASS_10_ENGLISH_101_BANK,
   'hindi-a': CLASS_10_HINDI_A_BANK,
-  'hindi-b': CLASS_10_HINDI_B_BANK
+  'hindi-b': CLASS_10_HINDI_B_BANK,
+
+  // 12. ICSE CLASS 10 (2027) — Dedicated Group I, II & III Question Banks
+  'icse-english-1': ICSE_10_ENG_LANG_BANK,
+  'icse-english-2': ICSE_10_ENG_LIT_BANK,
+  'icse-hindi': ICSE_10_HINDI_BANK,
+  'icse-history-civics': ICSE_10_HCG1_BANK,
+  'icse-geography': ICSE_10_HCG2_BANK,
+  'icse-mathematics': ICSE_10_MATH_BANK,
+  'icse-physics': ICSE_10_PHYSICS_BANK,
+  'icse-chemistry': ICSE_10_CHEMISTRY_BANK,
+  'icse-biology': ICSE_10_BIOLOGY_BANK,
+  'icse-economics': ICSE_10_ECONOMICS_BANK,
+  'icse-commercial-studies': ICSE_10_COMMERCIAL_STUDIES_BANK,
+  'icse-computer-applications': ICSE_10_COMPUTER_APP_BANK,
+  'icse-robotics-ai': ICSE_10_ROBOTICS_AI_BANK,
+  'icse-economic-applications': ICSE_10_ECONOMIC_APP_BANK,
+  'icse-commercial-applications': ICSE_10_COMMERCIAL_APP_BANK,
+  'icse-physical-education': ICSE_10_PE_BANK,
+  'icse-home-science': ICSE_10_HOME_SCIENCE_BANK,
 };

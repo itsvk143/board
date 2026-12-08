@@ -817,7 +817,7 @@ export function generate2026AlignedSections(subjectId, classLevel, paperNumber, 
 
   const isEngCore12 = classKey === '12' && subjectId === 'english' && templates?.q1Reading12;
 
-  const skipConceptMerge = (classKey === '10' && (subjectId === 'sanskrit' || subjectId === 'computer-applications' || subjectId === 'information-technology' || subjectId === 'artificial-intelligence'));
+  const skipConceptMerge = (classKey === '10' && (subjectId === 'sanskrit' || subjectId === 'computer-applications' || subjectId === 'information-technology' || subjectId === 'artificial-intelligence' || subjectId.startsWith('icse-')));
   const mergePool = (primary, concept) => (skipConceptMerge || (primary && concept && primary === concept)) ? primary : [...(primary || []), ...(concept || [])];
   const rawMcqs = mergePool(templates?.mcqs || classBank[defaultSubject]?.mcqs, conceptTemplates.mcqs);
   const rawArs = mergePool(templates?.ars || classBank[defaultSubject]?.ars, conceptTemplates.ars);
@@ -854,7 +854,24 @@ export function generate2026AlignedSections(subjectId, classLevel, paperNumber, 
     'computer-applications': '165',
     'information-technology': '402',
     'artificial-intelligence': '417',
-    'sanskrit': '122'
+    'sanskrit': '122',
+    'icse-english-1': '01-1',
+    'icse-english-2': '01-2',
+    'icse-hindi': '05',
+    'icse-history-civics': '50-1',
+    'icse-geography': '50-2',
+    'icse-mathematics': '51',
+    'icse-physics': '52-1',
+    'icse-chemistry': '52-2',
+    'icse-biology': '52-3',
+    'icse-economics': '64',
+    'icse-commercial-studies': '63',
+    'icse-computer-applications': '86',
+    'icse-robotics-ai': '66',
+    'icse-economic-applications': '87',
+    'icse-commercial-applications': '88',
+    'icse-physical-education': '72',
+    'icse-home-science': '68'
   };
   const subjectCode = (classKey === '10' && c10Codes[subjectId]) ? c10Codes[subjectId] : ((classKey === '12' && c12Codes[subjectId]) ? c12Codes[subjectId] : null);
 
@@ -870,8 +887,9 @@ export function generate2026AlignedSections(subjectId, classLevel, paperNumber, 
   const isClass12EcoBstDisjoint = board === 'CBSE' && classKey === '12' && (subjectId === 'economics' || subjectId === 'business-studies');
   const isClass12AccDisjoint = board === 'CBSE' && classKey === '12' && subjectId === 'accountancy';
   const isClass12NewDisjoint = isClass12CsDisjoint || isClass12PeDisjoint || isClass12EcoBstDisjoint || isClass12AccDisjoint;
+  const isIcse10Disjoint = board === 'ICSE' && classKey === '10' && subjectId.startsWith('icse-');
   const isSstOrMathDisjoint = isSstDisjoint || isClass12MathDisjoint;
-  const isDisjointSlot = isSstOrMathDisjoint || isClass12Sci33Disjoint || isClass12NewDisjoint || isClass10CaDisjoint;
+  const isDisjointSlot = isSstOrMathDisjoint || isClass12Sci33Disjoint || isClass12NewDisjoint || isClass10CaDisjoint || isIcse10Disjoint;
   const sstSlot = (tier === 'model' ? 20 : (tier === 'pyq' ? 30 : 0)) + (paperNumber - 1);
   const sections = [];
   let globalQNum = 1;
@@ -1023,7 +1041,7 @@ export function generate2026AlignedSections(subjectId, classLevel, paperNumber, 
           // ICSE Class 10: Section A & Section B
           if (secSpec.sectionId === 'A') {
             if (qNum <= 15) {
-              const preferredIndex = (i * 2 + paperNumber * 3) % mcqs.length;
+              const preferredIndex = isIcse10Disjoint ? (sstSlot * 15 + i) : ((i * 2 + paperNumber * 3) % mcqs.length);
               const t = pickUniqueItem(mcqs, preferredIndex, 'MCQ', qNum, secSpec);
               qObj = {
                 id: `${paperId}-q${qNum}`,
@@ -1044,7 +1062,7 @@ export function generate2026AlignedSections(subjectId, classLevel, paperNumber, 
                 solution: t.sol
               };
             } else {
-              const preferredIndex = (i + paperNumber) % vsa.length;
+              const preferredIndex = isIcse10Disjoint ? (sstSlot * 3 + (i - 15)) : ((i + paperNumber) % vsa.length);
               const t = pickUniqueItem(vsa, preferredIndex, 'Very Short Answer', qNum, secSpec);
               qObj = {
                 id: `${paperId}-q${qNum}`,
@@ -1067,13 +1085,13 @@ export function generate2026AlignedSections(subjectId, classLevel, paperNumber, 
           } else if (secSpec.sectionId === 'B') {
             const primaryLen = (caseStudies.length >= 6) ? caseStudies.length : (la.length >= 6 ? la.length : sa.length);
             const pool = (caseStudies.length >= 6) ? [...caseStudies, ...la, ...sa] : (la.length >= 6 ? [...la, ...sa] : sa);
-            const preferredIndex = (i + paperNumber) % primaryLen;
+            const preferredIndex = isIcse10Disjoint ? (sstSlot * 6 + i) : ((i + paperNumber) % primaryLen);
             const t = pickUniqueItem(pool, preferredIndex, 'Structured Long Answer', qNum, secSpec);
             qObj = {
               id: `${paperId}-q${qNum}`,
               qNumber: qNum,
               type: 'Structured Long Answer',
-              marks: 10,
+              marks: secSpec.marksPerQ || 10,
               classLevel: classKey,
               subjectId,
               course: courseId || t.course || null,

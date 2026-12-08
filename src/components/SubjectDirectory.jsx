@@ -10,7 +10,7 @@ import {
   Check
 } from 'lucide-react';
 import {
-  SUBJECTS_BY_CLASS
+  getSubjectsForBoardClass
 } from '../data/subjectsCatalog';
 
 export default function SubjectDirectory({
@@ -62,7 +62,7 @@ export default function SubjectDirectory({
 
         {/* Subjects List by Class */}
         {classesToDisplay.map((cls) => {
-          const subjects = SUBJECTS_BY_CLASS[cls] || [];
+          const subjects = getSubjectsForBoardClass(filters.board, cls);
           return (
             <div key={cls} className="class-subject-group">
               <div className="class-group-header">

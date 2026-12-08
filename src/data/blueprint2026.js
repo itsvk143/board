@@ -840,6 +840,141 @@ export const BLUEPRINT_2026 = {
         }
       ]
     },
+    '10-eng-lang': {
+      name: 'ICSE Class 10 English Language (Paper 1, Code 01-1) Blueprint (2027)',
+      board: 'ICSE',
+      classLevel: '10',
+      totalQuestions: 24,
+      maxMarks: 80,
+      internalMarks: 20,
+      durationMinutes: 120,
+      competencyPercent: 45,
+      instructionsSummary: 'External Theory: 80 Marks (2 Hours) | Internal Assessment (Aural & Oral): 20 Marks. Section A (Functional Grammar, Comprehension & Precis — 40M) and Section B (Composition, Letters, Notice & Email — 40M).',
+      sections: [
+        { sectionId: 'A', title: 'Section A (Grammar, Comprehension & Precis — 40 Marks Compulsory)', instructions: 'Complete all 18 compulsory grammar, vocabulary, comprehension, and summary items.', questionCount: 18, totalMarks: 40, qRange: [1, 18] },
+        { sectionId: 'B', title: 'Section B (Composition, Letter, Notice & Email — 40 Marks)', instructions: 'Attempt structured writing tasks (Composition, Formal/Informal Letter, Notice & Email).', questionCount: 6, marksPerQ: 10, totalMarks: 40, qRange: [19, 24] }
+      ]
+    },
+    '10-eng-lit': {
+      name: 'ICSE Class 10 Literature in English (Paper 2, Code 01-2) Blueprint (2027)',
+      board: 'ICSE',
+      classLevel: '10',
+      totalQuestions: 24,
+      maxMarks: 80,
+      internalMarks: 20,
+      durationMinutes: 120,
+      competencyPercent: 45,
+      instructionsSummary: 'External Theory: 80 Marks (2 Hours) | Internal Assessment: 20 Marks. Prescribed texts: Julius Caesar (Acts III–V) & Treasure Chest (Prose & Poetry).',
+      sections: [
+        { sectionId: 'A', title: 'Section A (Compulsory Objective & Extract MCQs — 40 Marks)', instructions: 'All 18 compulsory questions covering Julius Caesar (Acts III–V) and Treasure Chest Prose & Poetry.', questionCount: 18, totalMarks: 40, qRange: [1, 18] },
+        { sectionId: 'B', title: 'Section B (Reference to Context — Attempt 4 of 6 — 40 Marks)', instructions: 'Attempt at least 1 from Drama (Julius Caesar), 1 from Prose, and 1 from Poetry, plus 1 free choice.', questionCount: 6, marksPerQ: 10, totalMarks: 40, qRange: [19, 24] }
+      ]
+    },
+    '10-hindi': {
+      name: 'ICSE Class 10 Hindi (Second Language, Code 05) Blueprint (2027)',
+      board: 'ICSE',
+      classLevel: '10',
+      totalQuestions: 24,
+      maxMarks: 80,
+      internalMarks: 20,
+      durationMinutes: 180,
+      competencyPercent: 40,
+      instructionsSummary: 'External Theory: 80 Marks (3 Hours) | Internal Assessment: 20 Marks. Section A (Language & Grammar — 40M) and Section B (Sahitya Sagar & Ekanki Sanchay — 40M).',
+      sections: [
+        { sectionId: 'A', title: 'Section A (व्याकरण एवं अपठित बोध — 40 Marks Compulsory)', instructions: 'All 18 compulsory grammar, vocabulary, and comprehension questions.', questionCount: 18, totalMarks: 40, qRange: [1, 18] },
+        { sectionId: 'B', title: 'Section B (साहित्य सागर एवं एकांकी संचय — Attempt Any 4 — 40 Marks)', instructions: 'Attempt any 4 structured literature questions.', questionCount: 6, marksPerQ: 10, totalMarks: 40, qRange: [19, 24] }
+      ]
+    },
+    '10-hcg-1': {
+      name: 'ICSE Class 10 History & Civics (HCG Paper 1, Code 50-1) Blueprint (2027)',
+      board: 'ICSE',
+      classLevel: '10',
+      totalQuestions: 24,
+      maxMarks: 80,
+      internalMarks: 20,
+      durationMinutes: 120,
+      competencyPercent: 40,
+      instructionsSummary: 'External Theory: 80 Marks (2 Hours) | Internal Assessment: 20 Marks. Part I Compulsory (Civics & History Short Qs) & Part II (Attempt 2 Civics + 3 History).',
+      sections: [
+        { sectionId: 'A', title: 'Part I (Compulsory Short & Objective Questions — 40 Marks)', instructions: 'Attempt all 18 compulsory questions from Civics and History.', questionCount: 18, totalMarks: 40, qRange: [1, 18] },
+        { sectionId: 'B', title: 'Part II (Structured Questions: Civics & History — 40 Marks)', instructions: 'Attempt 4 structured questions across Union Legislature/Executive/Judiciary, National Movement & Contemporary World.', questionCount: 6, marksPerQ: 10, totalMarks: 40, qRange: [19, 24] }
+      ]
+    },
+    '10-hcg-2': {
+      name: 'ICSE Class 10 Geography (HCG Paper 2, Code 50-2) Blueprint (2027)',
+      board: 'ICSE',
+      classLevel: '10',
+      totalQuestions: 24,
+      maxMarks: 80,
+      internalMarks: 20,
+      durationMinutes: 120,
+      competencyPercent: 45,
+      instructionsSummary: 'External Theory: 80 Marks (2 Hours) | Internal Assessment: 20 Marks. Part I (Topographical Map, India Map & MCQs) & Part II (Geography of India).',
+      sections: [
+        { sectionId: 'A', title: 'Part I (Map Work, Topo Sheet & Objective Questions — 40 Marks)', instructions: 'All 18 compulsory questions on Topographical Maps, India Map features, and concepts.', questionCount: 18, totalMarks: 40, qRange: [1, 18] },
+        { sectionId: 'B', title: 'Part II (Geography of India — Attempt Any 4 — 40 Marks)', instructions: 'Attempt any 4 structured questions covering Climate, Soils, Vegetation, Water, Minerals, Agriculture, Industries & Waste.', questionCount: 6, marksPerQ: 10, totalMarks: 40, qRange: [19, 24] }
+      ]
+    },
+    '10-math': {
+      name: 'ICSE Class 10 Mathematics (Code 51) Blueprint (2027)',
+      board: 'ICSE',
+      classLevel: '10',
+      totalQuestions: 24,
+      maxMarks: 80,
+      internalMarks: 20,
+      durationMinutes: 180,
+      competencyPercent: 45,
+      instructionsSummary: 'External Theory: 80 Marks (3 Hours) | Internal Assessment: 20 Marks. Section A (40 Marks Compulsory) and Section B (40 Marks, attempt 4).',
+      sections: [
+        { sectionId: 'A', title: 'Section A (Compulsory — 40 Marks)', instructions: 'All 18 compulsory questions across Commercial Math, Algebra, Geometry, Trigonometry & Statistics.', questionCount: 18, totalMarks: 40, qRange: [1, 18] },
+        { sectionId: 'B', title: 'Section B (Attempt Any 4 Questions — 40 Marks)', instructions: 'Answer any 4 structured multi-part problems (10 Marks each).', questionCount: 6, marksPerQ: 10, totalMarks: 40, qRange: [19, 24] }
+      ]
+    },
+    '10-science': {
+      name: 'ICSE Class 10 Science (Physics / Chemistry / Biology) Blueprint (2027)',
+      board: 'ICSE',
+      classLevel: '10',
+      totalQuestions: 24,
+      maxMarks: 80,
+      internalMarks: 20,
+      durationMinutes: 120,
+      competencyPercent: 45,
+      instructionsSummary: 'External Theory: 80 Marks (2 Hours) | Internal Practical Assessment: 20 Marks. Section A (40 Marks Compulsory) and Section B (40 Marks, attempt 4 of 6).',
+      sections: [
+        { sectionId: 'A', title: 'Section A (Compulsory — 40 Marks)', instructions: 'All 18 compulsory MCQs and short-answer questions.', questionCount: 18, totalMarks: 40, qRange: [1, 18] },
+        { sectionId: 'B', title: 'Section B (Attempt Any 4 Questions — 40 Marks)', instructions: 'Answer any 4 structured questions (10 Marks each).', questionCount: 6, marksPerQ: 10, totalMarks: 40, qRange: [19, 24] }
+      ]
+    },
+    '10-group2-comm': {
+      name: 'ICSE Class 10 Group II Commerce / Economics Blueprint (2027)',
+      board: 'ICSE',
+      classLevel: '10',
+      totalQuestions: 24,
+      maxMarks: 80,
+      internalMarks: 20,
+      durationMinutes: 120,
+      competencyPercent: 40,
+      instructionsSummary: 'External Theory: 80 Marks (2 Hours) | Internal Project Assessment: 20 Marks. Section A (40M Compulsory) and Section B (40M, attempt 4 of 6).',
+      sections: [
+        { sectionId: 'A', title: 'Section A (Compulsory — 40 Marks)', instructions: 'All 18 compulsory objective and short-answer questions.', questionCount: 18, totalMarks: 40, qRange: [1, 18] },
+        { sectionId: 'B', title: 'Section B (Attempt Any 4 Questions — 40 Marks)', instructions: 'Answer any 4 structured questions (10 Marks each).', questionCount: 6, marksPerQ: 10, totalMarks: 40, qRange: [19, 24] }
+      ]
+    },
+    '10-group3-100': {
+      name: 'ICSE Class 10 Group III (Section A & B) Blueprint (2027)',
+      board: 'ICSE',
+      classLevel: '10',
+      totalQuestions: 24,
+      maxMarks: 100,
+      internalMarks: 100,
+      durationMinutes: 120,
+      competencyPercent: 50,
+      instructionsSummary: 'Group III (50% External + 50% Internal): External Theory 100 Marks (2 Hours) | Internal Practical / Project Work 100 Marks.',
+      sections: [
+        { sectionId: 'A', title: 'Section A (Compulsory — 40 Marks)', instructions: 'All 18 compulsory objective and short-answer / output-prediction questions.', questionCount: 18, totalMarks: 40, qRange: [1, 18] },
+        { sectionId: 'B', title: 'Section B (Attempt Any 4 Questions — 60 Marks)', instructions: 'Answer any 4 structured / programming / practical-scenario questions (15 Marks each).', questionCount: 6, marksPerQ: 15, totalMarks: 60, qRange: [19, 24] }
+      ]
+    },
     '12': {
       name: 'ISC Class 12 Specimen 2027 Blueprint',
       board: 'ICSE',
@@ -986,6 +1121,26 @@ export function getBlueprint(board, classLevel, subjectId) {
     return BLUEPRINT_2026.CBSE['12-science'];
   }
   if (board === 'ICSE') {
+    if (String(classLevel) === '10') {
+      if (subjectId === 'icse-english-1') return BLUEPRINT_2026.ICSE['10-eng-lang'];
+      if (subjectId === 'icse-english-2') return BLUEPRINT_2026.ICSE['10-eng-lit'];
+      if (subjectId === 'icse-hindi') return BLUEPRINT_2026.ICSE['10-hindi'];
+      if (subjectId === 'icse-history-civics') return BLUEPRINT_2026.ICSE['10-hcg-1'];
+      if (subjectId === 'icse-geography') return BLUEPRINT_2026.ICSE['10-hcg-2'];
+      if (subjectId === 'icse-mathematics') return BLUEPRINT_2026.ICSE['10-math'];
+      if (['icse-physics', 'icse-chemistry', 'icse-biology'].includes(subjectId)) return BLUEPRINT_2026.ICSE['10-science'];
+      if (['icse-economics', 'icse-commercial-studies'].includes(subjectId)) return BLUEPRINT_2026.ICSE['10-group2-comm'];
+      if ([
+        'icse-computer-applications',
+        'icse-robotics-ai',
+        'icse-economic-applications',
+        'icse-commercial-applications',
+        'icse-physical-education',
+        'icse-home-science'
+      ].includes(subjectId)) {
+        return BLUEPRINT_2026.ICSE['10-group3-100'];
+      }
+    }
     return BLUEPRINT_2026.ICSE[classLevel] || BLUEPRINT_2026.ICSE['10'];
   }
   if (board === 'IB') {

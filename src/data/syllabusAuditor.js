@@ -10,6 +10,8 @@
  * 5. Generation of structured `syllabusCoverage` and `syllabusAudit` for every paper.
  */
 
+import { CHAPTERS_BY_CLASS_SUBJECT as CATALOG_CHAPTERS } from './subjectsCatalog.js';
+
 // Official Master Topic Registry by Class & Subject
 export const SYLLABUS_MASTER_TOPIC_REGISTRY = {
   '10': {
@@ -521,7 +523,12 @@ export const SYLLABUS_MASTER_TOPIC_REGISTRY = {
       'पठितावबोधनम् (शेमुषी भाग-2)': [
         'गद्यांशः, पद्यांशः, नाट्यांशः, प्रश्ननिर्माणम्, अन्वयः/भावार्थः, घटनाक्रमः, प्रसङ्गानुकूल अर्थलेखनम्'
       ]
-    }
+    },
+    ...Object.fromEntries(
+      Object.entries(CATALOG_CHAPTERS['10'] || {})
+        .filter(([k]) => k.startsWith('icse-'))
+        .map(([k, chs]) => [k, Object.fromEntries(chs.map(ch => [ch, [ch]]))])
+    )
   },
   '12': {
     'physics': {
@@ -1151,7 +1158,7 @@ export function auditPaperSyllabus(paper) {
 
           // 2. Class separation check
           if (classKey === '10') {
-            if (officialChapter.includes('Differential') || officialChapter.includes('Matrices') || officialChapter.includes('Electrostatics') || officialChapter.includes('Alternating Current')) {
+            if (officialChapter.includes('Differential') || (officialChapter.includes('Matrices') && subjectId !== 'icse-mathematics') || officialChapter.includes('Electrostatics') || officialChapter.includes('Alternating Current')) {
               invalidMappingsCount++;
             }
           }

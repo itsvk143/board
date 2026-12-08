@@ -15,6 +15,7 @@ import {
   BOARDS,
   CLASSES,
   SUBJECTS_BY_CLASS,
+  getSubjectsForBoardClass,
   YEARS,
   DIFFICULTIES,
   TIERS,
@@ -30,10 +31,10 @@ export default function FilterSidebar({
   isOpenMobile,
   onCloseMobile,
 }) {
-  // Available subjects based on class level
+  // Available subjects based on board and class level
   const availableSubjects = filters.classLevel && filters.classLevel !== 'ALL'
-    ? SUBJECTS_BY_CLASS[filters.classLevel] || []
-    : [...SUBJECTS_BY_CLASS['10'], ...SUBJECTS_BY_CLASS['12']].filter(
+    ? getSubjectsForBoardClass(filters.board, filters.classLevel)
+    : [...getSubjectsForBoardClass(filters.board, '10'), ...getSubjectsForBoardClass(filters.board, '12')].filter(
         (v, i, a) => a.findIndex(t => t.id === v.id) === i
       );
 

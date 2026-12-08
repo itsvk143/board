@@ -8,6 +8,8 @@
  * 3. 100% syllabus alignment per official CBSE, ICSE, and IB blueprints.
  */
 
+import { CHAPTERS_BY_CLASS_SUBJECT as CATALOG_CHAPTERS } from './subjectsCatalog.js';
+
 // Official syllabi chapters by class and subject
 export const VALID_CHAPTERS = {
   '10': {
@@ -180,7 +182,10 @@ export const VALID_CHAPTERS = {
       'रचनात्मकं कार्यम्',
       'अनुप्रयुक्तव्याकरणम्',
       'पठितावबोधनम् (शेमुषी भाग-2)'
-    ]
+    ],
+    ...Object.fromEntries(
+      Object.entries(CATALOG_CHAPTERS['10'] || {}).filter(([k]) => k.startsWith('icse-'))
+    )
   },
   '12': {
     'physics': [

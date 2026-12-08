@@ -10,13 +10,13 @@ async function runTestSuite() {
   console.log('       LV INSTITUTE BOARD - CLASS-WISE AUDIT TEST SUITE        ');
   console.log('===============================================================');
 
-  const { ALL_PAPERS, BOARDS, CLASSES, SUBJECTS_BY_CLASS, CHAPTERS_BY_CLASS_SUBJECT, getChaptersForSubject, PYQ_AUDIT_REPORT } = await import('../src/data/papersData.js');
+  const { ALL_PAPERS, BOARDS, CLASSES, SUBJECTS_BY_CLASS, ICSE_10_SUBJECTS, CHAPTERS_BY_CLASS_SUBJECT, getChaptersForSubject, PYQ_AUDIT_REPORT } = await import('../src/data/papersData.js');
   const { validateQuestion, auditPaper, auditEntireCatalog, FORBIDDEN_CLASS_10_KEYWORDS, FORBIDDEN_CLASS_10_SCIENCE_JARGON, FORBIDDEN_CLASS_10_MATH_JARGON, FORBIDDEN_CLASS_10_SST_JARGON } = await import('../src/data/questionValidator.js');
   const { normalizeQuestionText, areQuestionsNearDuplicate } = await import('../src/data/questionGenerator.js');
   const { VERIFIED_PYQ_BANK } = await import('../src/data/verifiedPyqBank.js');
 
   let passedTests = 0;
-  let totalTests = 40;
+  let totalTests = 41;
 
   // -------------------------------------------------------------
   // Test 1: Class 10 Science Isolation
@@ -38,7 +38,7 @@ async function runTestSuite() {
     });
   });
 
-  if (t1Violations.length === 0 && c10SciPapers.length === 120) {
+  if (t1Violations.length === 0 && c10SciPapers.length === 80) {
     console.log(`  ✓ PASSED: ${c10SciPapers.length} Class 10 Science papers verified. Exactly 0 Class 12 concepts detected.`);
     passedTests++;
   } else {
@@ -66,7 +66,7 @@ async function runTestSuite() {
     });
   });
 
-  if (t2Violations.length === 0 && c10MathPapers.length === 120) {
+  if (t2Violations.length === 0 && c10MathPapers.length === 80) {
     console.log(`  ✓ PASSED: ${c10MathPapers.length} Class 10 Math papers verified. 0 calculus/matrices/vectors detected.`);
     passedTests++;
   } else {
@@ -125,17 +125,25 @@ async function runTestSuite() {
 
   CLASSES.forEach(cls => {
     const subjs = SUBJECTS_BY_CLASS[cls];
+    const expectedCount = cls === '10' ? 80 : 120;
     subjs.forEach(s => {
       const papers = ALL_PAPERS.filter(p => p.classLevel === cls && p.subjectId === s.id);
-      if (papers.length !== 120) {
+      if (papers.length !== expectedCount) {
         subjectAuditFailures++;
-        console.error(`Missing papers for Class ${cls} ${s.name}: expected 120, got ${papers.length}`);
+        console.error(`Missing papers for Class ${cls} ${s.name}: expected ${expectedCount}, got ${papers.length}`);
       }
     });
   });
+  ICSE_10_SUBJECTS.forEach(s => {
+    const papers = ALL_PAPERS.filter(p => p.board === 'ICSE' && p.classLevel === '10' && p.subjectId === s.id);
+    if (papers.length !== 40) {
+      subjectAuditFailures++;
+      console.error(`Missing papers for ICSE Class 10 ${s.name}: expected 40, got ${papers.length}`);
+    }
+  });
 
   if (subjectAuditFailures === 0) {
-    console.log(`  ✓ PASSED: All 22 subjects across Class 10 (10 subjects including Hindi A & B, English 184 & 101) and Class 12 (12 subjects) contain exactly 40 papers per board (120 per subject).`);
+    console.log(`  ✓ PASSED: CBSE/IB Class 10 (11 subjects × 80), ICSE Class 10 (17 subjects × 40), and Class 12 (12 subjects × 120) all verified (3,000 papers).`);
     passedTests++;
   } else {
     console.error(`  ✗ FAILED: ${subjectAuditFailures} subjects failed paper count check!`);
@@ -150,11 +158,11 @@ async function runTestSuite() {
   const ibPapers = ALL_PAPERS.filter(p => p.board === 'IB');
 
   const cbseOk = cbsePapers.length === 920;
-  const icseOk = icsePapers.length === 920;
+  const icseOk = icsePapers.length === 1160;
   const ibOk = ibPapers.length === 920;
 
   if (cbseOk && icseOk && ibOk) {
-    console.log(`  ✓ PASSED: CBSE (920 papers), ICSE (920 papers), and IB (920 papers) strictly separated with board blueprints.`);
+    console.log(`  ✓ PASSED: CBSE (920 papers), ICSE (1,160 papers), and IB (920 papers) strictly separated with board blueprints.`);
     passedTests++;
   } else {
     console.error('  ✗ FAILED: Board paper distribution is skewed!');
@@ -278,7 +286,7 @@ async function runTestSuite() {
     totalMappedQuestions += paperSum;
   });
 
-  if (syllabusFailures === 0 && totalMappedQuestions === 70320) {
+  if (syllabusFailures === 0 && totalMappedQuestions === 76080) {
     console.log(`  ✓ PASSED: 100% of 2,640 papers have verified, question-derived syllabus coverage with granular chapter & topic trees (${totalMappedQuestions} questions, ${totalAuditedTopics} topic instances mapped).`);
     passedTests++;
   } else {
@@ -331,7 +339,7 @@ async function runTestSuite() {
     });
   });
 
-  if (hindiIsolationFailures === 0 && hindiAPapers.length === 120 && hindiBPapers.length === 120) {
+  if (hindiIsolationFailures === 0 && hindiAPapers.length === 80 && hindiBPapers.length === 80) {
     console.log(`  ✓ PASSED: Hindi Course A (120 papers, Code 002) and Hindi Course B (120 papers, Code 085) strictly isolated with 0 cross-course contamination.`);
     passedTests++;
   } else {
@@ -574,7 +582,7 @@ async function runTestSuite() {
     });
   });
 
-  if (englishIsolationFailures === 0 && eng184Papers.length === 120 && eng101Papers.length === 120) {
+  if (englishIsolationFailures === 0 && eng184Papers.length === 80 && eng101Papers.length === 80) {
     console.log(`  ✓ PASSED: English Language & Literature (120 papers, Code 184) and English Communicative (120 papers, Code 101) strictly isolated with 0 cross-course contamination.`);
     passedTests++;
   } else {
@@ -1354,6 +1362,68 @@ async function runTestSuite() {
         excludedCount
       });
     }
+  }
+
+  // -------------------------------------------------------------
+  // Test 41: ICSE Class 10 (2027) 17-Subject Group I/II/III Audit
+  // -------------------------------------------------------------
+  console.log('\n[RUNNING TEST 41] ICSE Class 10 (2027) 17-Subject Group I/II/III Blueprint & Zero-Duplication Audit...');
+  let icse10TotalPapers = 0;
+  let icse10UniqueTotal = 0;
+  let icse10MaxOverlap = 0;
+  let icse10MarkErrors = 0;
+  let icse10Contam = 0;
+
+  for (const subj of ICSE_10_SUBJECTS) {
+    const sPapers = ALL_PAPERS.filter(p => p.board === 'ICSE' && p.classLevel === '10' && p.subjectId === subj.id);
+    icse10TotalPapers += sPapers.length;
+    const expectedMarks = subj.externalMarks;
+    const paperSets = [];
+    for (const p of sPapers) {
+      if (p.maxMarks !== expectedMarks) icse10MarkErrors++;
+      const pSet = new Set();
+      for (const sec of p.sections) {
+        for (const q of sec.questions) {
+          const n = normalizeQuestionText(q.questionText);
+          pSet.add(n);
+          const lower = (q.questionText || '').toLowerCase();
+          if (subj.id === 'icse-computer-applications' && (lower.includes('<h1>') || lower.includes('libreoffice'))) {
+            icse10Contam++;
+          }
+          if (subj.id === 'icse-english-2' && lower.includes('first flight')) {
+            icse10Contam++;
+          }
+        }
+      }
+      paperSets.push(pSet);
+      icse10UniqueTotal += pSet.size;
+    }
+    for (let i = 0; i < paperSets.length; i++) {
+      for (let j = i + 1; j < paperSets.length; j++) {
+        let ov = 0;
+        for (const x of paperSets[i]) if (paperSets[j].has(x)) ov++;
+        if (ov > icse10MaxOverlap) icse10MaxOverlap = ov;
+      }
+    }
+  }
+
+  if (
+    icse10TotalPapers === 680 &&
+    icse10UniqueTotal === 16320 &&
+    icse10MaxOverlap === 0 &&
+    icse10MarkErrors === 0 &&
+    icse10Contam === 0
+  ) {
+    console.log(`  ✓ PASSED: All 17 ICSE Class 10 (2027) subjects (680 papers, 16,320 unique questions) verified with 0% overlap, accurate Group I/II (80M) vs Group III (100M) marks, and 0 CBSE contamination.`);
+    passedTests++;
+  } else {
+    console.error(`  ✗ FAILED: ICSE Class 10 audit failed!`, {
+      icse10TotalPapers,
+      icse10UniqueTotal,
+      icse10MaxOverlap,
+      icse10MarkErrors,
+      icse10Contam
+    });
   }
 
   console.log('\n===============================================================');

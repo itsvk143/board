@@ -12,6 +12,13 @@ import { generate2026AlignedSections } from './questionGenerator.js';
 import { getSubjectTrendAnalysis } from './trendAnalysis.js';
 import { auditPaperSyllabus } from './syllabusAuditor.js';
 import { auditAndRepairAllPapers } from './pyqReplacementEngine.js';
+import {
+  ICSE_10_SUBJECTS,
+  getSubjectsForBoardClass,
+  CHAPTERS_BY_CLASS_SUBJECT as CATALOG_CHAPTERS
+} from './subjectsCatalog.js';
+
+export { ICSE_10_SUBJECTS, getSubjectsForBoardClass };
 
 export const BOARDS = ['CBSE', 'ICSE', 'IB'];
 export const CLASSES = ['10', '12'];
@@ -348,8 +355,17 @@ export function getChaptersForSubject(classLevel, subjectId) {
   if (CHAPTERS_BY_CLASS_SUBJECT[cKey]?.[subjectId]) {
     return CHAPTERS_BY_CLASS_SUBJECT[cKey][subjectId];
   }
+  if (CATALOG_CHAPTERS[cKey]?.[subjectId]) {
+    return CATALOG_CHAPTERS[cKey][subjectId];
+  }
   return CHAPTERS_BY_SUBJECT[subjectId] || ['Core Syllabus Unit 1', 'Core Syllabus Unit 2', 'Core Syllabus Unit 3'];
 }
+
+Object.entries(CATALOG_CHAPTERS['10'] || {}).forEach(([k, v]) => {
+  if (k.startsWith('icse-') && !CHAPTERS_BY_CLASS_SUBJECT['10'][k]) {
+    CHAPTERS_BY_CLASS_SUBJECT['10'][k] = v;
+  }
+});
 
 export const CHAPTERS_BY_SUBJECT = {
   'mathematics': [
@@ -628,7 +644,7 @@ export function buildQuestionPaperCatalog() {
 
   BOARDS.forEach(board => {
     CLASSES.forEach(classLevel => {
-      const subjects = SUBJECTS_BY_CLASS[classLevel] || [];
+      const subjects = getSubjectsForBoardClass(board, classLevel);
 
       subjects.forEach(subj => {
         const subjectId = subj.id;
