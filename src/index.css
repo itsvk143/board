@@ -4383,10 +4383,6 @@ button, input, select {
     align-items: flex-start;
   }
 
-  .board-pill-group {
-    display: none;
-  }
-
   .brand-subtitle {
     display: none;
   }
@@ -4397,8 +4393,174 @@ button, input, select {
   }
 }
 
+/* Mobile & Tablet Sticky Curriculum Selection Bar (< 768px) */
+.mobile-curriculum-bar {
+  display: none;
+}
+
+.mobile-curriculum-inner {
+  max-width: 1480px;
+  margin: 0 auto;
+  padding: 10px 14px;
+}
+
+.mobile-curriculum-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.mobile-select-group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.mobile-select-label {
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.mobile-select-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.mobile-select-control {
+  width: 100%;
+  min-height: 44px;
+  appearance: none;
+  -webkit-appearance: none;
+  background: #101729;
+  border: 1px solid var(--border-medium);
+  border-radius: 10px;
+  padding: 0 34px 0 12px;
+  color: var(--text-primary);
+  font-family: inherit;
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.mobile-select-control:focus {
+  outline: none;
+  border-color: var(--accent-indigo);
+  box-shadow: 0 0 0 3px rgba(102, 87, 245, 0.22);
+}
+
+.mobile-select-arrow {
+  position: absolute;
+  right: 10px;
+  color: var(--text-muted);
+  pointer-events: none;
+}
+
+.mobile-search-row {
+  display: none;
+  position: relative;
+  align-items: center;
+  margin-top: 8px;
+}
+
+.mobile-search-icon {
+  position: absolute;
+  left: 12px;
+  color: var(--text-muted);
+  pointer-events: none;
+}
+
+.mobile-search-input {
+  width: 100%;
+  min-height: 44px;
+  background: #101729;
+  border: 1px solid var(--border-medium);
+  border-radius: 10px;
+  padding: 0 36px 0 36px;
+  color: var(--text-primary);
+  font-size: 0.86rem;
+}
+
+.mobile-search-input:focus {
+  outline: none;
+  border-color: var(--accent-indigo);
+  box-shadow: 0 0 0 3px rgba(102, 87, 245, 0.22);
+}
+
+.mobile-search-clear {
+  position: absolute;
+  right: 10px;
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  font-size: 1.15rem;
+  cursor: pointer;
+  padding: 6px;
+}
+
+[data-theme="light"] .mobile-curriculum-bar {
+  background: rgba(248, 250, 252, 0.96);
+  border-bottom-color: rgba(15, 23, 42, 0.1);
+}
+
+[data-theme="light"] .mobile-select-control,
+[data-theme="light"] .mobile-search-input {
+  background: #ffffff;
+  border-color: rgba(15, 23, 42, 0.16);
+  color: #0f172a;
+}
+
+@media (max-width: 767px) {
+  .board-pill-group {
+    display: none;
+  }
+
+  .mobile-curriculum-bar {
+    display: block;
+    position: sticky;
+    top: 66px;
+    z-index: 45;
+    background: rgba(11, 16, 32, 0.94);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border-bottom: 1px solid var(--border-subtle);
+  }
+}
+
 @media (max-width: 640px) {
   .navbar-search-wrapper {
+    display: none;
+  }
+
+  .mobile-search-row {
+    display: flex;
+  }
+
+  .navbar-container {
+    padding: 0 10px;
+    gap: 8px;
+  }
+
+  .navbar-actions {
+    gap: 6px;
+  }
+
+  .admin-login-nav-btn,
+  .audit-nav-trigger-btn {
+    padding: 6px 8px;
+    font-size: 0.72rem;
+  }
+
+  .brand-title {
+    font-size: 0.95rem;
+  }
+
+  .brand-badge {
     display: none;
   }
 
@@ -4432,6 +4594,17 @@ button, input, select {
     bottom: 16px;
     right: 14px;
     gap: 8px;
+  }
+}
+
+@media (max-width: 359px) {
+  .mobile-curriculum-grid {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .admin-login-nav-btn span {
+    display: none;
   }
 }
 

@@ -3,7 +3,7 @@ import Navbar from './components/Navbar';
 import FilterSidebar from './components/FilterSidebar';
 import PaperCard from './components/PaperCard';
 import SubjectDirectory from './components/SubjectDirectory';
-import { SUBJECTS_BY_CLASS, ICSE_10_SUBJECTS, ISC_12_SUBJECTS, IB_10_SUBJECTS, IB_12_SUBJECTS } from './data/subjectsCatalog';
+import { SUBJECTS_BY_CLASS, ICSE_10_SUBJECTS, ISC_12_SUBJECTS, IB_10_SUBJECTS, IB_12_SUBJECTS, BOARDS, getClassesForBoard } from './data/subjectsCatalog';
 import { INITIAL_METADATA, TOTAL_CATALOG_COUNT, loadMetadataForScope } from './data/metadata/index.js';
 import { fetchPaperById } from './data/paperApi';
 import {
@@ -27,21 +27,68 @@ import {
   Rows
 } from 'lucide-react';
 
+function resolveInitialBoardClass() {
+  if (typeof window === 'undefined') return { board: 'CBSE', classLevel: '10' };
+  const params = new URLSearchParams(window.location.search);
+  const qBoard = (params.get('board') || '').toUpperCase();
+  const board = BOARDS.includes(qBoard) ? qBoard : 'CBSE';
+  const validClasses = getClassesForBoard(board);
+  const qClass = params.get('class') || '';
+  const classLevel = validClasses.includes(qClass) ? qClass : (validClasses.includes('10') ? '10' : validClasses[0]);
+  return { board, classLevel };
+}
+
 export default function App() {
-  const [filters, setFilters] = useState({
-    board: 'CBSE',
-    classLevel: '10',
-    subjectId: 'ALL',
-    year: 'ALL',
-    difficulty: 'ALL',
-    chapter: 'ALL',
-    questionType: 'ALL',
-    language: 'ALL',
-    tier: 'all',
-    searchQuery: '',
-    onlyBookmarks: false,
-    onlyFavorites: false,
+  const [filters, setFilters] = useState(() => {
+    const { board, classLevel } = resolveInitialBoardClass();
+    return {
+      board,
+      classLevel,
+      subjectId: 'ALL',
+      year: 'ALL',
+      difficulty: 'ALL',
+      chapter: 'ALL',
+      questionType: 'ALL',
+      language: 'ALL',
+      tier: 'all',
+      searchQuery: '',
+      onlyBookmarks: false,
+      onlyFavorites: false,
+    };
   });
+
+  // Sync board & class query params cleanly for refresh and browser back/forward
+  useEffect(() => {
+    if (typeof window === 'undefined') return;
+    const url = new URL(window.location.href);
+    const curB = url.searchParams.get('board');
+    const curC = url.searchParams.get('class');
+    const nextB = filters.board === 'ALL' ? null : filters.board;
+    const nextC = filters.classLevel === 'ALL' ? null : filters.classLevel;
+    if (curB !== nextB || curC !== nextC) {
+      if (nextB) url.searchParams.set('board', nextB);
+      else url.searchParams.delete('board');
+      if (nextC) url.searchParams.set('class', nextC);
+      else url.searchParams.delete('class');
+      window.history.replaceState({}, '', url.toString());
+    }
+  }, [filters.board, filters.classLevel]);
+
+  useEffect(() => {
+    if (typeof window === 'undefined') return;
+    const onPopState = () => {
+      const { board, classLevel } = resolveInitialBoardClass();
+      setFilters(prev => ({
+        ...prev,
+        board,
+        classLevel,
+        subjectId: 'ALL',
+        chapter: 'ALL'
+      }));
+    };
+    window.addEventListener('popstate', onPopState);
+    return () => window.removeEventListener('popstate', onPopState);
+  }, []);
 
   const [sortBy, setSortBy] = useState('recommended');
   const [visibleCount, setVisibleCount] = useState(40);

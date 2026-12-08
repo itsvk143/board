@@ -1,5 +1,6 @@
 import React from 'react';
-import { Bookmark, Heart, Sparkles, Search, SlidersHorizontal, Sun, Moon, ShieldCheck, Lock, LogOut } from 'lucide-react';
+import { Bookmark, Heart, Search, SlidersHorizontal, Sun, Moon, ShieldCheck, Lock, LogOut, ChevronDown } from 'lucide-react';
+import { BOARDS, getClassesForBoard } from '../data/subjectsCatalog';
 
 export default function Navbar({
   filters,
@@ -16,7 +17,33 @@ export default function Navbar({
   isAdmin,
   adminUser,
 }) {
+  const availableClasses = getClassesForBoard(filters.board);
+
+  const handleBoardSelect = (nextBoard) => {
+    setFilters(prev => {
+      const valid = getClassesForBoard(nextBoard);
+      const nextClass = valid.includes(prev.classLevel) ? prev.classLevel : valid[0];
+      return {
+        ...prev,
+        board: nextBoard,
+        classLevel: nextClass,
+        subjectId: 'ALL',
+        chapter: 'ALL',
+      };
+    });
+  };
+
+  const handleClassSelect = (nextClass) => {
+    setFilters(prev => ({
+      ...prev,
+      classLevel: nextClass,
+      subjectId: 'ALL',
+      chapter: 'ALL',
+    }));
+  };
+
   return (
+    <>
     <header className="navbar-root">
       <div className="navbar-container">
         {/* Brand Logo */}
@@ -60,17 +87,11 @@ export default function Navbar({
         <div className="navbar-actions">
           {/* Quick Board Filters */}
           <div className="board-pill-group">
-            {['CBSE', 'ICSE', 'ISC', 'IB'].map((b) => (
+            {BOARDS.map((b) => (
               <button
                 key={b}
                 className={`board-pill ${filters.board === b ? 'active' : ''}`}
-                onClick={() => setFilters(prev => ({
-                  ...prev,
-                  board: b,
-                  classLevel: b === 'ICSE' ? '10' : (b === 'ISC' ? '12' : prev.classLevel),
-                  subjectId: 'ALL',
-                  chapter: 'ALL'
-                }))}
+                onClick={() => handleBoardSelect(b)}
               >
                 {b}
               </button>
@@ -79,16 +100,11 @@ export default function Navbar({
 
           {/* Quick Class Selection (Compact & placed near Board Selection) */}
           <div className="board-pill-group class-pill-group">
-            {(filters.board === 'ICSE' ? ['10'] : (filters.board === 'ISC' ? ['12'] : ['10', '12'])).map((c) => (
+            {availableClasses.map((c) => (
               <button
                 key={c}
                 className={`board-pill ${filters.classLevel === c ? 'active' : ''}`}
-                onClick={() => setFilters(prev => ({
-                  ...prev,
-                  classLevel: c,
-                  subjectId: 'ALL',
-                  chapter: 'ALL'
-                }))}
+                onClick={() => handleClassSelect(c)}
               >
                 Class {c}
               </button>
@@ -180,5 +196,76 @@ export default function Navbar({
         </div>
       </div>
     </header>
+
+    {/* Dedicated Sticky Mobile/Tablet Board & Class Selection Bar (< 768px) */}
+    <div className="mobile-curriculum-bar" role="region" aria-label="Curriculum Selection">
+      <div className="mobile-curriculum-inner">
+        <div className="mobile-curriculum-grid">
+          <div className="mobile-select-group">
+            <label htmlFor="mobile-board-select" className="mobile-select-label">
+              BOARD TYPE
+            </label>
+            <div className="mobile-select-wrap">
+              <select
+                id="mobile-board-select"
+                className="mobile-select-control"
+                value={filters.board}
+                onChange={(e) => handleBoardSelect(e.target.value)}
+                aria-label="Board Type"
+              >
+                {BOARDS.map((b) => (
+                  <option key={b} value={b}>{b}</option>
+                ))}
+              </select>
+              <ChevronDown size={16} className="mobile-select-arrow" aria-hidden="true" />
+            </div>
+          </div>
+
+          <div className="mobile-select-group">
+            <label htmlFor="mobile-class-select" className="mobile-select-label">
+              SELECT CLASS
+            </label>
+            <div className="mobile-select-wrap">
+              <select
+                id="mobile-class-select"
+                className="mobile-select-control"
+                value={filters.classLevel}
+                onChange={(e) => handleClassSelect(e.target.value)}
+                aria-label="Select Class"
+              >
+                {availableClasses.map((c) => (
+                  <option key={c} value={c}>Class {c}</option>
+                ))}
+              </select>
+              <ChevronDown size={16} className="mobile-select-arrow" aria-hidden="true" />
+            </div>
+          </div>
+        </div>
+
+        {/* Responsive Search Field for <= 640px where desktop search hides */}
+        <div className="mobile-search-row">
+          <Search className="mobile-search-icon" size={16} />
+          <input
+            type="text"
+            className="mobile-search-input"
+            placeholder="Search papers, chapters, topics..."
+            value={filters.searchQuery || ''}
+            onChange={(e) => setFilters(prev => ({ ...prev, searchQuery: e.target.value }))}
+            aria-label="Search papers"
+          />
+          {filters.searchQuery && (
+            <button
+              type="button"
+              className="mobile-search-clear"
+              onClick={() => setFilters(prev => ({ ...prev, searchQuery: '' }))}
+              aria-label="Clear search"
+            >
+              ×
+            </button>
+          )}
+        </div>
+      </div>
+    </div>
+    </>
   );
 }
